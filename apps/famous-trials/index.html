@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="../../shared/volume-bridge.js" data-cat="lecture"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Famous Trials Audiobook: Voices of the Ancients</title>
+<style>
+body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 800px; margin: 0 auto; padding: 1rem; line-height: 1.6; background: #f9f9f9; color: #222; }
+h1, h2 { color: #1a365d; }
+button, select, input[type=range] { font-size: 1.2rem; padding: 0.75rem 1.5rem; margin: 0.5rem; border-radius: 8px; border: 2px solid #2b6cb0; background: #fff; cursor: pointer; }
+button:focus, select:focus { outline: 3px solid #4299e1; }
+.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; margin: 1rem 0; padding: 1rem; background: #edf2f7; border-radius: 12px; }
+.chapter { display: none; }
+.chapter.active { display: block; }
+.toc button { display: block; width: 100%; text-align: left; margin: 0.25rem 0; }
+.status { font-weight: bold; margin: 1rem 0; text-align: center; }
+</style>
+</head>
+<body>
+<h1>Famous Trials Audiobook</h1>
+<p>Accessible audiobook of landmark trials with commentary from historical lawgivers (imagined with knowledge of later history). Uses your device's default voice via Web Speech API. Works well with VoiceOver and iOS Speak Screen / default voice.</p>
+
+<div class="controls" role="group" aria-label="Playback controls">
+<button id="playPause" aria-label="Play or pause narration">Play</button>
+<button id="prev" aria-label="Previous chapter">Previous</button>
+<button id="next" aria-label="Next chapter">Next</button>
+<label for="rate">Speed: <input id="rate" type="range" min="0.5" max="2" step="0.1" value="1" aria-label="Speech speed"></label>
+<span id="rateValue">1.0</span>
+</div>
+<div class="status" id="status" aria-live="polite">Ready. Select a chapter or press Play.</div>
+
+<h2>Chapters</h2>
+<div id="toc" class="toc" role="navigation" aria-label="Table of contents"></div>
+
+<div id="content"></div>
+
+<script>
+const chapters = [
+  {
+    title: "The Trial of Socrates (399 BC)",
+    text: `In 399 BC, the philosopher Socrates was tried in Athens by a jury of about 501 citizens. He was charged with impiety—not acknowledging the city's gods and introducing new ones—and with corrupting the youth. Accounts from Plato and Xenophon show Socrates defending himself by arguing that his questioning served the city by exposing ignorance. He was convicted by a narrow margin and sentenced to death by drinking hemlock. He refused to escape, respecting the laws he had lived under. The trial remains a symbol of the tension between free inquiry and public authority.
+
+Commentary from Hammurabi, lawgiver of Babylon: "I carved laws in stone so all could see them. Socrates questioned what cannot be carved. In my time, a man who undermined the gods risked the stability of the city. Yet if the law is only stone and not wisdom, it becomes a tomb. Later ages show that killing the questioner does not kill the question. Perhaps the true law is the one that survives the hemlock."
+
+From Aristotle, who knew the aftermath: "My teacher’s teacher died for asking what justice is. I later wrote that the rule of law is better than the rule of any man. Athens learned this painfully. The narrow vote shows democracy can be as tyrannical as any king when it fears its own citizens’ minds. The examined life, as he said, is worth living—even when the city disagrees."
+
+From Cicero, Roman advocate: "I have read the Apology with tears. Socrates’ rhetoric was not that of the courtroom, yet his integrity outlasted the verdict. In Rome we perfected procedure, but we too killed men for ideas. The lesson is that a trial without space for the gadfly becomes a funeral for the republic."`
+  },
+  {
+    title: "Galileo’s Trial before the Inquisition (1633)",
+    text: `In 1633, Galileo Galilei was tried by the Roman Inquisition for supporting the Copernican view that the Earth moves around the Sun, contrary to the Church’s interpretation of Scripture. He had been warned earlier not to defend the idea as fact. Under pressure he recanted, was sentenced to house arrest, and spent his remaining years under restriction. The trial became a symbol of the conflict between emerging science and religious authority.
+
+Commentary from Solon, the Athenian reformer: "I replaced Draco’s harsh code with milder laws so that the city could endure. The Inquisition sought to protect a settled order, much as I sought to prevent faction. Yet when evidence from the heavens contradicts the old books, the wise legislator adjusts the books, not the sky. Later centuries proved Galileo right; the Church eventually adjusted. Law that refuses new evidence becomes obsolete stone."
+
+From Justinian, compiler of Roman law: "I gathered the old jurists so that law would be clear and lasting. Galileo gathered observations so that nature would be clear. Both acts are acts of order. The tragedy is that the tribunal treated a question of fact as a question of faith. In the Corpus Juris we distinguished fact from authority. Had they done the same, the trial would have been a footnote, not a warning."`
+  },
+  {
+    title: "The Scopes Monkey Trial (1925)",
+    text: `In 1925 in Dayton, Tennessee, teacher John Scopes was tried for violating the Butler Act, which forbade teaching human evolution in public schools. The trial was staged for publicity. Clarence Darrow defended; William Jennings Bryan prosecuted. Darrow cross-examined Bryan on biblical literalism. Scopes was convicted and fined, but the verdict was overturned on a technicality. The case highlighted the clash between science and religious fundamentalism in American education.
+
+Commentary from Jeremy Bentham, utilitarian reformer: "I measured laws by the greatest happiness of the greatest number. Teaching a well-supported theory of nature increases knowledge and reduces superstition; that is utility. Bryan’s defense of a fixed text against evidence is the old priestcraft I fought. The trial itself, though theatrical, publicized the question and thereby advanced the sum of human happiness more than the statute ever did."
+
+From William Blackstone, commentator on English law: "The common law protects established order, yet it also grows by reason. A statute that forbids a scientific idea is a statute against reason itself. In my Commentaries I noted that laws contrary to the laws of nature are void. Evolution, once evidence accumulated, became such a law of nature. The Tennessee statute was therefore void in the higher sense, even if the local court upheld it."`
+  },
+  {
+    title: "The Nuremberg Trials (1945–1946)",
+    text: `After World War II, the Allied powers tried leading Nazi officials at Nuremberg for crimes against peace, war crimes, and crimes against humanity. Twenty-two defendants faced the International Military Tribunal. Twelve received death sentences, others imprisonment; a few were acquitted. The trials established that individuals, including heads of state, could be held accountable under international law and introduced the concept of crimes against humanity into modern jurisprudence.
+
+Commentary from Hugo Grotius, father of international law: "I wrote that even in war there are laws. The Nazis violated every one. Nuremberg was the long-delayed enforcement of what I argued centuries earlier: that the law of nations binds sovereigns. The charge of aggressive war as the supreme crime fulfills the vision that peace is the normal condition of states. The trials were imperfect, yet they were necessary; without them the law of nations would have remained a book."
+
+From Thomas Aquinas: "Law is an ordinance of reason for the common good. The Nazi regime was an ordinance of unreason for the destruction of peoples. Natural law, which I held to be higher than positive law, condemned their acts long before the tribunal sat. The judges applied what reason required. Some call it victor’s justice; I call it the minimum demanded by the common good of humanity."`
+  },
+  {
+    title: "The Trial of O.J. Simpson (1995)",
+    text: `In 1995, former football star O.J. Simpson was tried in Los Angeles for the murders of his ex-wife Nicole Brown Simpson and Ronald Goldman. The televised trial became a national spectacle. Despite DNA evidence, the jury acquitted him. The case exposed deep racial divisions in the American justice system and raised questions about celebrity, police conduct, and the role of media in high-profile trials.
+
+Commentary from Aristotle: "Justice is giving each what is due, according to the mean. The evidence pointed one way; the verdict went another. In the Politics I warned that large democracies can be swayed by passion and rhetoric rather than equity. The trial showed a system in which procedure was followed yet many doubted the result. Later civil judgment reached a different conclusion, illustrating that law has more than one forum."
+
+From Sir Edward Coke: "The common law is the perfection of reason. When a jury, properly instructed, reaches a verdict, that is the law of the case. Yet reason also demands that evidence be weighed without fear or favor. The spectacle itself damaged the appearance of justice. In my time we fought to make courts open; here openness became theater. The lesson is that publicity without restraint can undermine the very legitimacy Coke sought to protect."`
+  }
+];
+
+let current = 0;
+let synth = window.speechSynthesis;
+let utterance = null;
+let isPlaying = false;
+let rate = 1;
+
+function init() {
+  const toc = document.getElementById('toc');
+  chapters.forEach((ch, i) => {
+    const btn = document.createElement('button');
+    btn.textContent = ch.title;
+    btn.setAttribute('aria-label', 'Play chapter: ' + ch.title);
+    btn.onclick = () => { current = i; loadChapter(); speak(); };
+    toc.appendChild(btn);
+  });
+  loadChapter();
+}
+
+function loadChapter() {
+  document.getElementById('content').innerHTML = `<h2>${chapters[current].title}</h2><div class="chapter active"><p>${chapters[current].text.replace(/\n/g, '</p><p>')}</p></div>`;
+  document.getElementById('status').textContent = `Chapter ${current + 1} of ${chapters.length}: ${chapters[current].title}`;
+}
+
+function speak() {
+  if (synth.speaking) synth.cancel();
+  utterance = new SpeechSynthesisUtterance(chapters[current].text);
+  utterance.rate = rate;
+  utterance.onend = () => { isPlaying = false; document.getElementById('playPause').textContent = 'Play'; };
+  utterance.onerror = () => { isPlaying = false; };
+  synth.speak(utterance);
+  isPlaying = true;
+  document.getElementById('playPause').textContent = 'Pause';
+}
+
+document.getElementById('playPause').onclick = () => {
+  if (synth.speaking && !synth.paused) {
+    synth.pause();
+    isPlaying = false;
+    document.getElementById('playPause').textContent = 'Play';
+  } else if (synth.paused) {
+    synth.resume();
+    isPlaying = true;
+    document.getElementById('playPause').textContent = 'Pause';
+  } else {
+    speak();
+  }
+};
+
+document.getElementById('next').onclick = () => {
+  if (current < chapters.length - 1) {
+    current++;
+    loadChapter();
+    if (isPlaying) speak();
+  }
+};
+
+document.getElementById('prev').onclick = () => {
+  if (current > 0) {
+    current--;
+    loadChapter();
+    if (isPlaying) speak();
+  }
+};
+
+document.getElementById('rate').oninput = (e) => {
+  rate = parseFloat(e.target.value);
+  document.getElementById('rateValue').textContent = rate.toFixed(1);
+  if (synth.speaking) {
+    synth.cancel();
+    speak();
+  }
+};
+
+init();
+</script>
+</body>
+</html>

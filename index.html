@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Combined Sanctuary: home</title>
+<meta name="description" content="Ahsan's sanctuaries, lectures and Crease by Ear in one app.">
+<link rel="stylesheet" href="shell/shell.css">
+</head>
+<body>
+<header id="top">
+  <h1>Combined Sanctuary</h1>
+  <nav aria-label="Sections">
+    <ul class="nav">
+      <li><a href="#home" data-view="home">Home</a></li>
+      <li><a href="#sanctuary" data-view="sanctuary">Sanctuary</a></li>
+      <li><a href="#lectures" data-view="lectures">Lectures</a></li>
+      <li><a href="#crease" data-view="crease">Crease by Ear</a></li>
+    </ul>
+  </nav>
+  <details id="volumes" open>
+    <summary>Volume sliders</summary>
+    <div class="vol">
+      <label for="vol-lecture">Lecture volume</label>
+      <input type="range" id="vol-lecture" min="0" max="100" step="5" value="100" aria-describedby="vol-lecture-help">
+      <output id="vol-lecture-out" for="vol-lecture">100 percent</output>
+      <p id="vol-lecture-help" class="help">Spoken lectures, Long Passage and Fun mode. 100 percent leaves each app at its own level.</p>
+    </div>
+    <div class="vol">
+      <label for="vol-nature">Nature and meditation volume</label>
+      <input type="range" id="vol-nature" min="0" max="100" step="5" value="100" aria-describedby="vol-nature-help">
+      <output id="vol-nature-out" for="vol-nature">100 percent</output>
+      <p id="vol-nature-help" class="help">Sanctuary sounds, tones and the reading bed. Works while a lecture plays. 100 percent leaves each app at its own level.</p>
+    </div>
+  </details>
+</header>
+
+<main id="main">
+  <section id="view-home" class="view" aria-labelledby="h-home">
+    <h2 id="h-home" tabindex="-1">Home</h2>
+    <p>Choose a section. Sanctuary sounds keep playing while you go to Lectures, so you can hear both together and set each volume with the sliders above.</p>
+    <ul class="big">
+      <li><a class="btn" href="#sanctuary">Sanctuary: sound worlds, Long Passage and Fun listening</a></li>
+      <li><a class="btn" href="#lectures">Lectures: every lecture series</a></li>
+      <li><a class="btn" href="#crease">Crease by Ear: the cricket game</a></li>
+    </ul>
+    <h3>Playing or open now</h3>
+    <ul id="open-list" class="list"><li>Nothing is open.</li></ul>
+  </section>
+
+  <section id="view-sanctuary" class="view" aria-labelledby="h-sanctuary" hidden>
+    <h2 id="h-sanctuary" tabindex="-1">Sanctuary</h2>
+    <h3>Listening modes</h3>
+    <ul class="list"><li><a class="btn" href="#reader">Long Passage and Fun modes, read aloud over a sanctuary bed</a></li></ul>
+    <h3>Sanctuary apps</h3>
+    <ul id="list-nature" class="list"></ul>
+  </section>
+
+  <section id="view-lectures" class="view" aria-labelledby="h-lectures" hidden>
+    <h2 id="h-lectures" tabindex="-1">Lectures</h2>
+    <p>Each lecture app opens as it always has. Only one voice plays at a time: opening a lecture app stops Long Passage or Fun reading.</p>
+    <ul id="list-lecture" class="list"></ul>
+  </section>
+
+  <section id="view-crease" class="view" aria-labelledby="h-crease" hidden>
+    <h2 id="h-crease" tabindex="-1">Crease by Ear</h2>
+    <p>The cricket game, version 2.1 second batch, with power over several swings, the whoosh and per-ball timing. It keeps its own sound settings.</p>
+    <ul id="list-game" class="list"></ul>
+  </section>
+
+  <section id="view-reader" class="view" aria-labelledby="h-reader" hidden>
+    <h2 id="h-reader" tabindex="-1">Long Passage and Fun</h2>
+    <p>Spoken with your phone's voice. Speech follows Lecture volume, the bed follows Nature and meditation volume.</p>
+    <div class="row">
+      <label for="r-series">Series</label>
+      <select id="r-series"></select>
+    </div>
+    <div class="row">
+      <label for="r-lecture">Lecture</label>
+      <select id="r-lecture"></select>
+    </div>
+    <fieldset>
+      <legend>Listening mode</legend>
+      <label><input type="radio" name="r-mode" value="long" checked> Long Passage</label>
+      <label><input type="radio" name="r-mode" value="fun"> Fun, 10 to 15 second bites</label>
+    </fieldset>
+    <div class="buttons" role="group" aria-label="Playback">
+      <button id="r-play" type="button">Play</button>
+      <button id="r-pause" type="button">Pause</button>
+      <button id="r-stop" type="button">Stop</button>
+      <button id="r-where" type="button">Where was I</button>
+    </div>
+    <p id="r-status" class="status" role="status" aria-live="polite"></p>
+
+    <h3>Long Passage</h3>
+    <div class="buttons" role="group" aria-label="Lecture">
+      <button id="r-prev" type="button">Previous lecture</button>
+      <button id="r-next" type="button">Next lecture</button>
+    </div>
+    <label class="check"><input type="checkbox" id="r-auto" checked> Auto-advance to the next lecture</label>
+    <label class="check"><input type="checkbox" id="r-across"> Continue across series</label>
+    <label class="check"><input type="checkbox" id="r-stopend"> Stop at the end of this lecture</label>
+    <div class="row"><label for="r-sleep">Sleep timer</label>
+      <input type="range" id="r-sleep" min="0" max="120" step="5" value="0"><output id="r-sleep-out" for="r-sleep">off</output></div>
+    <div class="row"><label for="r-bed">Ambient bed</label>
+      <select id="r-bed">
+        <option value="">Off</option><option value="rain">Rain on a window</option><option value="fire">A crackling fire</option>
+        <option value="sea">Ocean waves</option><option value="night">Night</option><option value="birds">Dawn chorus</option><option value="fountain">Courtyard fountain</option>
+      </select></div>
+    <label class="check"><input type="checkbox" id="r-soft"> Soft transition of the bed between lectures</label>
+
+    <h3>Fun mode</h3>
+    <div class="buttons" role="group" aria-label="Bites">
+      <button id="r-nextbite" type="button">Next bite</button>
+      <button id="r-repeat" type="button">Repeat bite</button>
+      <button id="r-full" type="button">Full passage from here</button>
+      <button id="r-shuffle" type="button">Shuffle bites</button>
+    </div>
+    <label class="check"><input type="checkbox" id="r-keep"> Keep going: next bite plays after the gap</label>
+    <label class="check"><input type="checkbox" id="r-shuffleall"> Shuffle across all series</label>
+    <div class="row"><label for="r-bite">Bite length</label>
+      <input type="range" id="r-bite" min="10" max="15" step="1" value="12"><output id="r-bite-out" for="r-bite">12 seconds</output></div>
+    <div class="row"><label for="r-gap">Gap between bites</label>
+      <input type="range" id="r-gap" min="0.5" max="8" step="0.5" value="2"><output id="r-gap-out" for="r-gap">2 seconds</output></div>
+    <div class="row"><label for="r-jingle">Jingle volume</label>
+      <input type="range" id="r-jingle" min="0" max="100" step="5" value="20"><output id="r-jingle-out" for="r-jingle">20 percent</output></div>
+    <div class="row"><label for="r-play-amt">Playfulness</label>
+      <input type="range" id="r-play-amt" min="0" max="100" step="5" value="30"><output id="r-play-amt-out" for="r-play-amt">30 percent</output></div>
+
+    <h3>Both modes</h3>
+    <div class="row"><label for="r-rate">Reading speed</label>
+      <input type="range" id="r-rate" min="0.6" max="1.6" step="0.05" value="1"><output id="r-rate-out" for="r-rate">1 times</output></div>
+
+    <h3 id="r-text-h">Text on screen</h3>
+    <div id="r-text" class="text"></div>
+  </section>
+
+  <section id="view-app" class="view" aria-labelledby="h-app" hidden>
+    <h2 id="h-app" tabindex="-1">App</h2>
+    <div class="buttons">
+      <a class="btn" href="#home" id="app-back">Back to home, keep playing</a>
+      <button type="button" id="app-close">Close this app and stop its sound</button>
+      <a id="app-own" href="#">Open on its own page instead</a>
+    </div>
+    <div id="frames"></div>
+  </section>
+</main>
+<script src="shell/apps.js"></script>
+<script src="shell/reader.js"></script>
+<script src="shell/shell.js"></script>
+</body>
+</html>

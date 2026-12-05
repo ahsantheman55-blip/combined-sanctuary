@@ -1,0 +1,530 @@
+{
+ "note": "Every recorded era, home and tuner sound is from Freesound, released under Creative Commons Zero (CC0, public domain). Each was trimmed, made mono, levelled and, for the background sounds, looped. The short-wave static, the whistle and the tuning sweep, and the meditation tones, drones and crystal bowls, are synthesised in your browser. There are no voices and no hidden messages in the soundscape.",
+ "beds": {
+  "valve": {
+   "file": "valve.mp3",
+   "layer": "radio",
+   "label": "the hum of a 1939 valve radio",
+   "gain": 0.55,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "street20s": {
+   "file": "street20s.mp3",
+   "layer": "era",
+   "label": "horses, carts and trolley bells on a cobbled street",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 35.5
+  },
+  "traffic30s": {
+   "file": "traffic30s.mp3",
+   "layer": "era",
+   "label": "1930s cars in city traffic",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "streetcar": {
+   "file": "streetcar.mp3",
+   "layer": "era",
+   "label": "a streetcar with its bell, in old traffic",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "city": {
+   "file": "city.mp3",
+   "layer": "era",
+   "label": "a 1930s traffic jam, with car horns",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "train": {
+   "file": "train.mp3",
+   "layer": "era",
+   "label": "a steam train leaving a station",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "sea": {
+   "file": "sea.mp3",
+   "layer": "era",
+   "label": "ship horns and a seaport",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 30.5
+  },
+  "teletype": {
+   "file": "teletype.mp3",
+   "layer": "radio",
+   "label": "a very old teletype machine",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 40.5
+  },
+  "typewriter": {
+   "file": "typewriter.mp3",
+   "layer": "radio",
+   "label": "an early twentieth-century typewriter",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 40.5
+  },
+  "morsebed": {
+   "file": "morsebed.mp3",
+   "layer": "radio",
+   "label": "hand-sent Morse code on short wave",
+   "gain": 0.5,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "homefire": {
+   "file": "homefire.mp3",
+   "layer": "home",
+   "label": "a crackling fire",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "homerain": {
+   "file": "homerain.mp3",
+   "layer": "home",
+   "label": "rain on a window",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "homeclock": {
+   "file": "homeclock.mp3",
+   "layer": "home",
+   "label": "a 1940s German mantel clock ticking",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 14.5
+  }
+ },
+ "cues": {
+  "modelt": {
+   "file": "modelt.mp3",
+   "layer": "era",
+   "label": "a Model T Ford pulling in and stopping",
+   "gain": 1
+  },
+  "ahooga": {
+   "file": "ahooga.mp3",
+   "layer": "era",
+   "label": "an old car horn: ah-ooga",
+   "gain": 1
+  },
+  "crowd": {
+   "file": "crowd.mp3",
+   "layer": "era",
+   "label": "a cheering crowd",
+   "gain": 0.8
+  },
+  "shiphorn": {
+   "file": "shiphorn.mp3",
+   "layer": "era",
+   "label": "a ship's horn in a harbour",
+   "gain": 1
+  },
+  "radioswitch": {
+   "file": "radioswitch.mp3",
+   "layer": "radio",
+   "label": "an old valve radio being switched on",
+   "gain": 1
+  },
+  "morse": {
+   "file": "morse.mp3",
+   "layer": "radio",
+   "label": "Morse code through short-wave static",
+   "gain": 0.6
+  },
+  "phone": {
+   "file": "phone.mp3",
+   "layer": "radio",
+   "label": "a rotary telephone being dialled",
+   "gain": 1
+  },
+  "siren": {
+   "file": "siren.mp3",
+   "layer": "war",
+   "label": "an air-raid siren, Devonport",
+   "gain": 0.7
+  },
+  "allclear": {
+   "file": "allclear.mp3",
+   "layer": "war",
+   "label": "the steady tone of the all-clear",
+   "gain": 0.7
+  },
+  "knob": {
+   "file": "knob.mp3",
+   "layer": "tuner",
+   "label": "a radial knob clicking as it turns",
+   "gain": 0.9
+  },
+  "tick": {
+   "file": "tick.mp3",
+   "layer": "tuner",
+   "label": "an old mechanical clock ticking",
+   "gain": 0.7
+  },
+  "chime": {
+   "file": "chime.mp3",
+   "layer": "tuner",
+   "label": "a 1920s Gustav Becker wall clock chiming",
+   "gain": 1
+  },
+  "kettle": {
+   "file": "kettle.mp3",
+   "layer": "home",
+   "label": "a kettle whistling on the stove",
+   "gain": 0.6
+  },
+  "creak": {
+   "file": "creak.mp3",
+   "layer": "home",
+   "label": "a creaky wooden chair",
+   "gain": 0.8
+  },
+  "tbowl": {
+   "file": "tbowl.mp3",
+   "layer": "med",
+   "label": "a singing bowl being struck",
+   "gain": 1
+  },
+  "templebell": {
+   "file": "templebell.mp3",
+   "layer": "med",
+   "label": "a temple bell",
+   "gain": 1
+  },
+  "bell": {
+   "file": "bell.mp3",
+   "layer": "med",
+   "label": "a calling bell at Daitokuji temple, Kyoto",
+   "gain": 1
+  },
+  "teletype": {
+   "file": "teletype.mp3",
+   "layer": "radio",
+   "label": "a very old teletype machine",
+   "gain": 0.9,
+   "max": 7
+  },
+  "typewriter": {
+   "file": "typewriter.mp3",
+   "layer": "radio",
+   "label": "an early twentieth-century typewriter",
+   "gain": 0.9,
+   "max": 7
+  },
+  "train": {
+   "file": "train.mp3",
+   "layer": "era",
+   "label": "a steam train leaving a station",
+   "gain": 0.9,
+   "max": 7
+  },
+  "sea": {
+   "file": "sea.mp3",
+   "layer": "era",
+   "label": "ship horns and a seaport",
+   "gain": 0.9,
+   "max": 7
+  },
+  "homefire": {
+   "file": "homefire.mp3",
+   "layer": "home",
+   "label": "a crackling fire",
+   "gain": 0.9,
+   "max": 7
+  },
+  "homerain": {
+   "file": "homerain.mp3",
+   "layer": "home",
+   "label": "rain on a window",
+   "gain": 0.9,
+   "max": 7
+  },
+  "homeclock": {
+   "file": "homeclock.mp3",
+   "layer": "home",
+   "label": "a 1940s German mantel clock ticking",
+   "gain": 0.9,
+   "max": 7
+  },
+  "morsebed": {
+   "file": "morsebed.mp3",
+   "layer": "radio",
+   "label": "hand-sent Morse code on short wave",
+   "gain": 0.9,
+   "max": 7
+  },
+  "valve": {
+   "file": "valve.mp3",
+   "layer": "radio",
+   "label": "the hum of a 1939 valve radio",
+   "gain": 0.9,
+   "max": 7
+  },
+  "streetcar": {
+   "file": "streetcar.mp3",
+   "layer": "era",
+   "label": "a streetcar with its bell, in old traffic",
+   "gain": 0.9,
+   "max": 7
+  },
+  "traffic30s": {
+   "file": "traffic30s.mp3",
+   "layer": "era",
+   "label": "1930s cars in city traffic",
+   "gain": 0.9,
+   "max": 7
+  },
+  "city": {
+   "file": "city.mp3",
+   "layer": "era",
+   "label": "a 1930s traffic jam, with car horns",
+   "gain": 0.9,
+   "max": 7
+  },
+  "street20s": {
+   "file": "street20s.mp3",
+   "layer": "era",
+   "label": "horses, carts and trolley bells on a cobbled street",
+   "gain": 0.9,
+   "max": 7
+  }
+ },
+ "credits": [
+  {
+   "use": "Ahooga",
+   "title": "R18-31-Old Car Ahooga Horn.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/480002/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Bell",
+   "title": "Bell at Daitokuji temple,kyoto.wav",
+   "author": "nahmandub",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/nahmandub/sounds/131348/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Chime",
+   "title": "4_gustav_becker_westminster_hour.wav",
+   "author": "claudius9uk",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/claudius9uk/sounds/96717/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "City",
+   "title": "G37-05-1930s Traffic Jam.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/438610/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Creak",
+   "title": "creaky chair.wav",
+   "author": "ryancacophony",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/ryancacophony/sounds/201992/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Crowd",
+   "title": "Large crowd applause.wav",
+   "author": "Bansemer",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Bansemer/sounds/160493/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Homeclock",
+   "title": "mantelclock.wav",
+   "author": "photog123",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/photog123/sounds/198965/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Homefire",
+   "title": "Fireplace crackling wood little flame.wav",
+   "author": "BonnyOrbit",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/BonnyOrbit/sounds/484338/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Homerain",
+   "title": "Soft rain on roof window",
+   "author": "Metadex",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Metadex/sounds/235827/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Kettle",
+   "title": "Kettle Whistle 01",
+   "author": "aglinder",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/aglinder/sounds/264475/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Knob",
+   "title": "Radial knob clicks turning dial",
+   "author": "el_boss",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/el_boss/sounds/643563/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Modelt",
+   "title": "S03-38 Model T Ford in & stop.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/675234/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Morse",
+   "title": "Short Wave Radio Noise 4",
+   "author": "zmobie",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/zmobie/sounds/257877/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Morsebed",
+   "title": "Radio transmission morse code @4606.2kHz Poland",
+   "author": "NebulousRoyale",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/NebulousRoyale/sounds/343740/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Phone",
+   "title": "Rotary Phone Dialing",
+   "author": "editor_adp",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/editor_adp/sounds/157787/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Radioswitch",
+   "title": "Old radio switch.wav",
+   "author": "eneibol",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/eneibol/sounds/369964/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Sea, shiphorn",
+   "title": "ship horn.wav",
+   "author": "monotraum",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/monotraum/sounds/208714/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Siren, allclear",
+   "title": "Alarm, Air Raid Siren, Test, Devonport, Sony PCM M-10.wav",
+   "author": "audiojacked",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/audiojacked/sounds/336640/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Street20s",
+   "title": "G18-13-Bells and Horses.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/438191/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Streetcar",
+   "title": "S23-36 Streetcar with bell and traffic.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/675315/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Tbowl",
+   "title": "singing bowl strike sound",
+   "author": "inoshirodesign",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/inoshirodesign/sounds/271370/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Teletype",
+   "title": "R20-17-Teletype Machine.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/483336/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Templebell",
+   "title": "Temple Bell, Valley of the Temples",
+   "author": "Mista Bumpy",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Mista%20Bumpy/sounds/232333/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Tick",
+   "title": "Mechanical alarm clock is ticking (SLAVA).wav",
+   "author": "ST303",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/ST303/sounds/171043/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Traffic30s",
+   "title": "R25-11-1930s Urban Traffic.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/479574/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Train",
+   "title": "steam-train-leaving-moor-st-station.wav",
+   "author": "keithpeter",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/keithpeter/sounds/125211/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Typewriter",
+   "title": "type writer.aif",
+   "author": "Walter_Odington",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Walter_Odington/sounds/18625/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Valve",
+   "title": "Vacuum Tube Hum Radio",
+   "author": "SoundsofTheMachine",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/SoundsofTheMachine/sounds/832951/",
+   "changes": "Trimmed, made mono and levelled"
+  }
+ ]
+}

@@ -1,0 +1,1121 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<script src="../../shared/volume-bridge.js" data-cat="lecture"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d10">
+<meta name="description" content="The Last Light: Nuclear Apocalypse by Ear. A self-narrating audiobook about the bomb, the books that warned the world, and what they could not know, told by an Edinburgh colonel of 1750.">
+<title>The Last Light: Nuclear Apocalypse by Ear</title>
+<style>
+  :root { --bg:#0b0d10; --panel:#161a20; --panel2:#1e242c; --text:#f4f6f8; --muted:#c9d1da; --accent:#ffd54a; --primary:#ffb36b; --border:#3a4552; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0 auto; max-width:46rem; padding:1rem 1rem 4rem; background:var(--bg); color:var(--text);
+    font:1.125rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  h1 { font-size:1.9rem; margin:0.4rem 0 0.2rem; }
+  h2 { font-size:1.35rem; margin:0 0 0.6rem; }
+  h3 { font-size:1.15rem; margin:1rem 0 0.3rem; }
+  h4 { font-size:1.05rem; margin:1rem 0 0.3rem; color:var(--accent); }
+  p { margin:0 0 0.8rem; }
+  section { background:var(--panel); border:1px solid var(--border); border-radius:14px; padding:1rem; margin:1rem 0; }
+  label, .label { display:block; font-weight:600; margin:0.6rem 0 0.35rem; }
+  select { width:100%; min-height:3.2rem; padding:0.5rem; font:inherit; background:#0f1318; color:var(--text); border:2px solid var(--border); border-radius:10px; }
+  button { min-height:3.5rem; min-width:3.5rem; padding:0.6rem 1rem; font:inherit; font-weight:700; color:var(--text);
+    background:var(--panel2); border:2px solid var(--border); border-radius:12px; cursor:pointer; touch-action:manipulation; }
+  button.primary { background:var(--primary); color:#231200; border-color:var(--primary); }
+  button[disabled] { opacity:0.45; cursor:not-allowed; }
+  button:focus-visible, select:focus-visible, input:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline:4px solid var(--accent); outline-offset:3px; }
+  a { color:#9fd3ff; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(9.5rem, 1fr)); gap:0.6rem; }
+  .grid.big button { min-height:4.2rem; font-size:1.15rem; }
+  .row { display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:0.6rem; }
+  input[type=range] { width:100%; height:2.8rem; accent-color:var(--primary); }
+  .valrow { display:flex; justify-content:space-between; align-items:baseline; gap:1rem; }
+  .valrow output { font-weight:700; color:var(--accent); }
+  #status { font-size:1.2rem; font-weight:700; color:var(--accent); min-height:1.6em; }
+  #where, .note { color:var(--muted); }
+  #nowText { background:#0f1318; border:2px solid var(--border); border-radius:10px; padding:0.8rem; min-height:3em; }
+  .check { display:flex; align-items:center; gap:0.7rem; font-weight:600; margin:0.4rem 0; min-height:3rem; }
+  .check input { width:1.8rem; height:1.8rem; accent-color:var(--primary); flex:none; }
+  .chapter { border-top:1px solid var(--border); padding-top:0.4rem; }
+  .chapter.current h3::after { content:"  (current)"; color:var(--accent); font-weight:400; }
+  .role { font-weight:700; color:var(--accent); }
+  ul { padding-left:1.3rem; margin:0 0 0.6rem; }
+  li { margin:0.35rem 0; }
+  #bookText p { max-width:40rem; }
+  @media (forced-colors: active) { button.primary { border:3px solid ButtonText; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>The Last Light</h1>
+  <p><strong>Nuclear Apocalypse by Ear.</strong> A spoken history of the bomb, and of the books that tried to warn the world, read by Colonel Andrew Fordyce, an old soldier writing in Edinburgh in 1750, with a reader for the books and commentary by Work Mate. A prologue, 12 chapters and an epilogue, about 2 hours 10 minutes at normal speed.</p>
+</header>
+<noscript><p>This app needs JavaScript turned on.</p></noscript>
+<main>
+  <section aria-labelledby="h-listen">
+    <h2 id="h-listen">Listen</h2>
+    <p id="status" role="status" aria-live="polite" aria-atomic="true">Getting ready.</p>
+    <p id="where">Loading.</p>
+    <div class="grid big">
+      <button type="button" id="play" class="primary">Play</button>
+      <button type="button" id="pause" disabled>Pause</button>
+      <button type="button" id="stop" disabled>Stop</button>
+    </div>
+    <div class="grid" style="margin-top:0.6rem">
+      <button type="button" id="prevSent">Previous sentence</button>
+      <button type="button" id="nextSent">Next sentence</button>
+      <button type="button" id="prevSec">Previous section</button>
+      <button type="button" id="nextSec">Next section</button>
+      <button type="button" id="prevCh">Previous chapter</button>
+      <button type="button" id="nextCh">Next chapter</button>
+    </div>
+    <label class="check"><input type="checkbox" id="carryOn" checked> Carry on into the next chapter</label>
+    <div class="row"><button type="button" id="readThis">Read this chapter's text</button></div>
+    <p class="note">If the speech ever goes quiet, tap Play. It starts the current sentence again.</p>
+    <h3 id="h-now">Now reading</h3>
+    <div id="nowText" aria-labelledby="h-now"></div>
+  </section>
+
+  <section aria-labelledby="h-chapters">
+    <h2 id="h-chapters">Chapters</h2>
+    <div id="chapterList"></div>
+  </section>
+
+  <section aria-labelledby="h-voice">
+    <h2 id="h-voice">Voices and speed</h2>
+    <p class="note">Each of the three parts can have its own voice. British voices are chosen for you to start with.</p>
+    <label for="v-colonel">Voice for Colonel Fordyce</label>
+    <select id="v-colonel"></select>
+    <div class="row"><button type="button" class="testv" data-role="colonel">Test the Colonel's voice</button></div>
+    <label for="v-reader">Voice for the Reader of the books</label>
+    <select id="v-reader"></select>
+    <div class="row"><button type="button" class="testv" data-role="reader">Test the Reader's voice</button></div>
+    <label for="v-workmate">Voice for Work Mate's commentary</label>
+    <select id="v-workmate"></select>
+    <div class="row"><button type="button" class="testv" data-role="workmate">Test Work Mate's voice</button></div>
+    <label class="check"><input type="checkbox" id="allLangs"> Show voices for all languages</label>
+    <p id="voiceNote" class="note"></p>
+
+    <div class="valrow"><label for="rate">Speed</label><output id="rateOut" for="rate" aria-hidden="true"></output></div>
+    <input type="range" id="rate" min="0.5" max="2" step="0.1" value="1">
+    <div class="row"><button type="button" id="slower">Slower</button><button type="button" id="faster">Faster</button></div>
+    <div class="valrow"><label for="pitch">Pitch</label><output id="pitchOut" for="pitch" aria-hidden="true"></output></div>
+    <input type="range" id="pitch" min="0.5" max="2" step="0.1" value="1">
+    <div class="valrow"><label for="volume">Speech volume</label><output id="volumeOut" for="volume" aria-hidden="true"></output></div>
+    <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+    <label class="check"><input type="checkbox" id="varyPitch" checked> Give each part a slightly different pitch</label>
+    <label class="check"><input type="checkbox" id="labels" checked> Speak section headings, such as "Work Mate's commentary"</label>
+    <div class="row"><button type="button" id="resetSettings">Reset speed, pitch and volume</button></div>
+  </section>
+
+  <section aria-labelledby="h-sound">
+    <h2 id="h-sound">Ambient sounds</h2>
+    <p class="note">Quiet background sounds that suit each part: a clock and a fire for the Colonel's study, wind, the drone of distant bombers, the sea, and Geiger counter clicks. They get quieter while the voices speak. They start switched off.</p>
+    <label class="check"><input type="checkbox" id="sounds"> Play ambient sounds</label>
+    <div class="valrow"><label for="sVol">Sound volume</label><output id="sVolOut" for="sVol" aria-hidden="true"></output></div>
+    <input type="range" id="sVol" min="0" max="1" step="0.05" value="0.35">
+    <label class="check"><input type="checkbox" id="siren" checked> Allow the air-raid siren. It sounds only twice in the whole book, softly.</label>
+    <p id="soundNote" class="note"></p>
+  </section>
+
+  <section aria-labelledby="h-screen">
+    <h2 id="h-screen">Keep the screen on</h2>
+    <label class="check"><input type="checkbox" id="wake"> Keep the screen on while this page is open</label>
+    <p id="wakeNote" class="note">On an iPhone, speech stops if the screen locks or you switch to another app. Keep Safari in front while you listen.</p>
+  </section>
+
+  <section aria-labelledby="h-text">
+    <h2 id="h-text">Read the text</h2>
+    <p class="note">The whole book as text, one chapter at a time, for reading on a braille display.</p>
+    <label for="textChapter">Chapter to read</label>
+    <select id="textChapter"></select>
+    <div id="bookText"></div>
+  </section>
+
+  <section aria-labelledby="h-help">
+    <h2 id="h-help">How to use it</h2>
+    <ul>
+      <li>Double-tap Play. The book starts from where you left off, and carries on from chapter to chapter by itself.</li>
+      <li>Pause becomes Resume, and carries on from the same word. Stop goes back to the start of the chapter.</li>
+      <li>Previous section and Next section jump between the Colonel, the Reader and Work Mate. Previous chapter and Next chapter move a whole chapter.</li>
+      <li>Under Chapters, each chapter has its own heading and a button to play it from the start.</li>
+      <li>Your place, voices and settings are saved on this phone.</li>
+      <li>VoiceOver can talk over the narration or cut it short when you move or tap. After tapping Play, leave the phone still. If it goes quiet, tap Play to restart the sentence.</li>
+      <li>On an iPhone, speech stops when the screen locks or you switch apps. Turn on Keep the screen on, or set Auto-Lock to Never in Settings, Display and Brightness, while you listen.</li>
+      <li>For nicer voices, go to Settings, Accessibility, Spoken Content, Voices, English, and download Enhanced or Premium British voices, for example Daniel, Serena, Kate, Arthur or Martha. Then reload this page.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-sources">
+    <h2 id="h-sources">Sources</h2>
+    <p>Colonel Andrew Fordyce is invented. His world, his battles and his friends David Hume, Adam Smith, Henry Home and John Pringle are real. The books and films are summarised and paraphrased in the app's own words, with only short attributed phrases. Figures come from these sources:</p>
+    <ul>
+      <li>Federation of American Scientists, Status of World Nuclear Forces 2026, and SIPRI Yearbook 2026: about 12,187 warheads in 2026, peak of about 70,300 in 1986.</li>
+      <li>Bulletin of the Atomic Scientists, 2026 Doomsday Clock statement: 85 seconds to midnight.</li>
+      <li>University of Hamburg, and the National WWII Museum: Operation Gomorrah, 1943.</li>
+      <li>Dresden Historians' Commission final report, 2010, and the US Air Force Historical Support Division: Dresden, 1945.</li>
+      <li>National Security Archive, XXI Bomber Command mission report; US Strategic Bombing Survey; Encyclopaedia Britannica: Tokyo, March 1945.</li>
+      <li>RAF Bomber Command loss statistics (W. R. Chorley): 955,044 tons, 55,573 aircrew killed.</li>
+      <li>City of Hiroshima and Nagasaki estimates of deaths by the end of 1945.</li>
+      <li>Richard Rhodes, The Making of the Atomic Bomb; Eric Schlosser, Command and Control; Daniel Ellsberg, The Doomsday Machine; Annie Jacobsen, Nuclear War: A Scenario; Jonathan Schell, The Fate of the Earth.</li>
+      <li>Turco, Toon, Ackerman, Pollack and Sagan, Science, 1983; Xia, Robock and others, Nature Food, 2022: nuclear winter and famine.</li>
+      <li>Organisation for the Prohibition of Chemical Weapons, July 2023: declared stockpiles destroyed.</li>
+      <li>Nina Tannenwald, The Nuclear Taboo; the Norwegian Nobel Committee, 2024 Peace Prize to Nihon Hidankyo.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="h-credits">
+    <h2 id="h-credits">Sound credits</h2>
+    <p>Every sound in this app is made live, inside your phone, by the app's own code using the Web Audio system. No recordings are used, so there are no outside licences, and there are no voices in the sounds. The clock, fire, wind, sea, bomber drone, siren and Geiger clicks are all synthesised. Code and sounds by Work Mate for Ahsan Ali, 2026, free to reuse.</p>
+  </section>
+</main>
+<footer><p class="note">The Last Light, version 1. Made for Ahsan Ali by Work Mate, November 2026.</p></footer>
+
+<script>
+(function () {
+  'use strict';
+  var BOOK = [{"title":"Prologue: A Bundle of Papers from the Future","short":"Colonel Andrew Fordyce, an old soldier in Edinburgh in 1750, receives a strange bundle of papers, and explains how he will read them to you.","sections":[{"role":"colonel","heading":"The Colonel begins","scene":"study","paras":["My name is Andrew Fordyce. I was for nearly forty years an officer of foot in the service of the Crown, and I am now, by the grace of God and the kindness of a small pension, a retired colonel living in a narrow house at the head of the Canongate in Edinburgh. I write this in the spring of the year 1750. I am sixty years of age, which is a great age for a soldier, and I have the gout in one foot and a musket ball in the other, so I do not walk far.","I was an ensign of nineteen at Malplaquet, in the year 1709, when the Duke of Marlborough beat the French in a wood in Flanders, and more men fell in one September day than I had seen in all my life before. I was a captain at Dettingen. I commanded a battalion at Fontenoy in the year 1745, when we marched up a gentle slope into the French guns and were cut down, file by file, and marched back down again in good order, which is the only thing a beaten regiment can be proud of. That same autumn the young Prince Charles Edward Stuart landed in the Highlands, and by Christmas his army had come as far south as Derby. I served the government against him at Falkirk, in a storm of rain, and at Culloden in April of the year 1746, on a cold moor near Inverness, where his cause ended in less than an hour.","I will not pretend that Culloden was a glorious day. I saw what grapeshot does to men who charge across open ground. And I saw what our own soldiers did afterwards, in the glens, to people who had never carried a sword. I have seen houses burned with the thatch roaring and the beasts screaming in the byres. I have seen a town bombarded at Bergen-op-Zoom, where the mortar shells came over the walls all night like falling stars, and in the morning a whole street was rubble. I tell you these things so that you will know I am not a man who is easily frightened by talk of war. I have lived inside it."]},{"role":"colonel","heading":"How the papers came","scene":"study","paras":["And yet I have been frightened, this winter, by a bundle of papers.","They came to me in a manner I cannot explain. My housekeeper found them on the table in my study one morning in February, tied with a kind of ribbon I have never seen, smooth as glass and not made of silk. The paper itself is whiter than any paper milled in Scotland, and the printing is so small and so even that no printer in Edinburgh could have set it. Many of the dates upon it are two hundred years in the future. Some are nearer three hundred.","My first thought was that I was the victim of a clever joke, and I took the bundle to my friend Mister David Hume, who is the cleverest man in Scotland and the least likely to believe in miracles. He has written a famous essay against them. Mister Hume read for an afternoon, without speaking, and then he set the papers down and said that he could not account for them, and that he would rather not try. He said that if they were a forgery, the forger had more imagination than any man living. And if they were not a forgery, then he did not like the future very much."]},{"role":"colonel","heading":"What the papers are about","scene":"study","paras":["The papers concern a weapon. Or rather, a family of weapons, which the writers of the future call weapons of mass destruction. The chief of them is a bomb whose fire comes from the very smallest parts of matter, which the philosophers call atoms. There are also poisons spread upon the air, and fevers bred on purpose and set loose upon enemies.","Most of the papers are not orders or reports, as you might expect, but books. They are novels, and histories, and the reflections of thoughtful men and women who lived in the century after the weapon was invented, and who tried, with all the skill of their pens, to make their fellow citizens understand what had been made. Some of them wrote stories about the end of the world. Some of them went to the cities that had been struck, and asked the survivors what they had seen.","I have resolved to read these papers through, and to set down my thoughts upon each, as an old soldier and a student of military history. I have spent my life measuring weapons against one another: the musket against the pike, the howitzer against the stone wall, the bayonet against the broadsword. I shall try to measure these new weapons against the world I know. I warn you now that the measuring does not go well."]},{"role":"reader","heading":"How this audiobook works","scene":"wind","paras":["This audiobook has three voices. You have just heard the first: Colonel Andrew Fordyce, an imaginary old soldier writing in Edinburgh in 1750, four years after the battle of Culloden. He is invented, but the world he describes is real, and so are his friends.","The second voice is this one, the reader. It summarises and paraphrases the real books, films and histories that the colonel finds in his bundle. Where a writer's exact words matter, you will hear only a short phrase, with the writer named. Everything else is in our own words.","The third voice belongs to Work Mate, the assistant that wrote this app for you. In each chapter Work Mate adds a commentary: reasoning about what the writers of the nineteen fifties got right, what they could not possibly have known, and what has happened since.","The figures in this book come from reputable sources, such as the Federation of American Scientists, the Bulletin of the Atomic Scientists, the United States Strategic Bombing Survey, and the official histories of the cities concerned. Death tolls in war are always uncertain, and where historians disagree, you will hear a range."]},{"role":"workmate","heading":"Work Mate's commentary: why this story, and why now","scene":"wind","paras":["Hello Ahsan. This is Work Mate, and this is the narration you asked for: a story that brings its own words with it, not an empty box waiting for text.","I chose an Edinburgh colonel of 1750 for a reason. Your suggestion of a writer just after Bonnie Prince Charlie's rising was a very good one. Edinburgh in 1750 was about to become one of the great thinking cities of the world. David Hume was there. Adam Smith was giving public lectures in the city. Within twenty years Scotland would produce some of the clearest minds on war, trade, science and human nature that Europe had ever seen. So a senior officer from that circle is exactly the kind of person who could take these papers seriously: practical, experienced in killing, and surrounded by people who asked hard questions.","He also gives us something that a modern narrator cannot. He comes from a world where the worst a single weapon could do was fire a few pounds of iron across a field. Every comparison he makes, between a cannon and a city-killing bomb, is a measure of how far and how fast the world changed. That is the heart of the story you asked for. One invention, in a few short years, made the whole world more dangerous than every war before it put together.","A word about the tone. This is a serious book, and some chapters describe terrible things. But it is not a book of despair. The writers in it were trying to save the world, and in one important way they succeeded: since August 1945, no nuclear weapon has been used in war. We will keep coming back to that.","The colonel will now begin with the thing he knows best: fire falling on cities."]}],"words":1335,"minutes":8},{"title":"Chapter 1: Fire from the Sky","short":"The great bomber raids of the Second World War, Hamburg, Dresden and Tokyo, the worst that ordinary weapons could do, measured by the colonel against a siege of his own time.","sections":[{"role":"colonel","heading":"The Colonel on sieges","scene":"study","paras":["Before I read of the new weapon, I must tell you how the papers describe the old ones. For the writers of the future were careful to explain that, before their great bomb was made, the world had already learned to burn cities from the air.","I know something of burning cities. At a siege, the attacker brings up his mortars, which are short, fat guns that throw a hollow iron ball filled with powder high into the air, so that it falls behind the walls. The ball has a fuse, which the gunner cuts to a certain length, and if he has judged well, it bursts among the houses. A great siege might use some thousands of such shells. At Bergen-op-Zoom the French fired upon the town for more than two months, and I am told that the bombardment was the heaviest of the age. Whole quarters were destroyed. And yet the town stood, and most of its people lived, and when the French finally broke in, it was by storm, with men and ladders, in the old way.","So I thought I understood the matter. I was wrong. What follows describes fire that came not from mortars outside the walls but from great flying machines, by the hundred and by the thousand, passing over a city in the night."]},{"role":"reader","heading":"From the papers: the bomber war over Europe","scene":"bombers-siren","paras":["By the summer of 1943, the Royal Air Force's Bomber Command and the United States Army Air Forces had built fleets of four-engined heavy bombers: Lancasters and Halifaxes flying by night, Flying Fortresses and Liberators by day. Germany had begun the bombing of cities, in Warsaw, Rotterdam, and the Blitz on Britain, which killed more than forty thousand British civilians between September 1940 and May 1941. Coventry, London, Liverpool, Glasgow and many others were struck. But by 1943 the weight of bombs was flowing the other way, and it grew far heavier.","At the end of July 1943 came Operation Gomorrah, a series of raids on the German port of Hamburg. Over about ten days, British bombers by night and American bombers by day dropped roughly eight and a half to nine thousand tons of bombs on the city. On the night of the twenty-seventh of July, the weather was hot and dry. More than seven hundred British bombers dropped high explosive to break open roofs and windows, followed by hundreds of thousands of small incendiary bombs. The separate fires joined together. They drew in air from the surrounding streets with such force that a wind of hurricane strength blew towards the centre of the blaze. This was a firestorm, and it was something new in the world.","The University of Hamburg's historians estimate that the firestorm alone killed about thirty thousand people in one night, and that the raids as a whole killed between thirty-five and forty thousand. Many died not from burns but from heat and lack of oxygen in their cellars, which had been meant as shelters. Some two hundred and seventy-seven thousand homes were destroyed.","In February 1945, more than a thousand British and American heavy bombers attacked Dresden, a city of baroque churches and palaces on the river Elbe, crowded with refugees fleeing the Russian advance. Over two days they dropped about two thousand four hundred tons of high explosive and nearly fifteen hundred tons of incendiaries. Again a firestorm formed. For many years, wild figures circulated, some claiming a quarter of a million dead. In 2010 a commission of historians appointed by the city of Dresden examined the records and concluded that up to twenty-five thousand people had died.","The American writer Kurt Vonnegut was a prisoner of war in Dresden that night, sheltering in an underground meat store. More than twenty years later, he turned the experience into his novel Slaughterhouse-Five, published in 1969, in which a bewildered American soldier comes unstuck in time, drifting helplessly between the firebombing and the rest of his life. The book refuses to make the raid heroic or simple. Its famous refrain, repeated after every death, is a weary shrug: so it goes."]},{"role":"reader","heading":"From the papers: the night of the black snow","scene":"bombers","paras":["The worst single air raid in history, worse in its immediate deaths than either atomic bomb, fell on Tokyo on the night of the ninth to the tenth of March 1945.","General Curtis LeMay, commanding the American bombers in the Pacific, abandoned high-altitude precision bombing. He sent his B-29 Superfortresses in low, at night, carrying incendiaries filled with napalm. Of the three hundred and thirty-four bombers that set out from the islands of Guam, Saipan and Tinian, two hundred and seventy-nine reached the target. They dropped about one thousand six hundred and sixty-five tons of fire bombs on a crowded district of wooden houses and small workshops. A strong wind was blowing. The fires burned out nearly sixteen square miles of the city.","The United States Strategic Bombing Survey estimated after the war that about eighty-eight thousand people were killed and forty-one thousand injured. Many historians believe the true number of dead was more than one hundred thousand. About a million people lost their homes. Survivors remembered ash falling like snow, and the Japanese came to call it the night of the black snow. In the following months, the same method was used on more than sixty other Japanese cities."]},{"role":"reader","heading":"From the papers: the arithmetic of bombing","scene":"bombers","paras":["It helps to have a few numbers in mind before the next chapter, because they will be the measuring stick for everything that follows.","Over the whole war, from 1939 to 1945, Royal Air Force Bomber Command dropped about nine hundred and fifty-five thousand tons of bombs. That is nearly a million tons, delivered by tens of thousands of aircraft over almost six years. It cost the lives of fifty-five thousand five hundred and seventy-three aircrew, an extraordinarily high price, about forty-four in every hundred of the men who served.","The great raid on Hamburg used around nine thousand tons. The raids on Dresden used about four thousand. The fire raid on Tokyo used about one thousand seven hundred. Each of these required hundreds of aircraft and thousands of young men, many of whom did not come back.","Remember those figures: a few thousand tons for the worst nights of the war, and about a million tons for the whole of Bomber Command's war."]},{"role":"colonel","heading":"The Colonel reflects","scene":"study","paras":["I have read these pages several times, and I confess they made me ill.","My first thought, as a soldier, was of the effort required. A thousand flying machines, each with its crew of young men, each needing fuel and bombs and mechanics, airfields, factories to build them, schools to train the crews. It is an army in itself, a bigger enterprise than any campaign of the Duke of Marlborough. And all of it to deliver a few thousand tons upon a single city in a single night.","My second thought was of the firestorm. I have seen a burning street. I have seen how the heat drives men back, and how a fire in a narrow close will suck at your coat as you pass. But a fire so great that it makes its own wind, a wind that pulls people off their feet and into the flames, that is a thing out of the Book of Revelation. And the people in the cellars, who did everything they had been told, and died of the heat and the bad air, that is the worst of it. They obeyed, and obedience could not save them.","My third thought was this. In my wars, the burning of a town was a thing that happened at the end of a siege, when discipline broke down, or as a deliberate punishment, such as I saw in the Highlands. It was a disgrace, or at least an embarrassment, even to those who ordered it. Here, the burning of cities had become the method of the war itself, planned in offices, measured in tons, and repeated night after night. Both sides did it, and both sides told themselves it would end the war sooner. I am not sure whether that makes it better or worse. I suspect it makes it more dangerous, because men who have grown used to a thing will do it again, and more of it.","I did not yet know, when I wrote those words, what the next papers contained."]},{"role":"workmate","heading":"Work Mate's commentary: the measuring stick","scene":"bombers","paras":["The colonel's instinct to begin here is exactly right, and it is how the best historians of the atomic bomb begin too. Richard Rhodes, in The Making of the Atomic Bomb, and many others, insist that you cannot understand Hiroshima without understanding Hamburg and Tokyo. By 1945, the moral line against burning cities had already been crossed. The atomic bomb did not invent the idea of killing a city. It made it cheap.","That word, cheap, is the key to the whole story. Look at the colonel's first thought: the effort. The Tokyo raid needed nearly three hundred bombers and about three thousand aircrew. Every heavy raid of the war was a vast industrial operation, and that was itself a kind of safety brake. Cities could only be destroyed slowly, at enormous cost, by nations that had already mobilised everything for total war.","In the next chapter, that brake is removed. One aircraft. One bomb. One city.","There is something else worth noticing, which the novelists of the nineteen fifties understood very well. The people of Hamburg did what civil defence told them. They went down into their cellars. The cellars became ovens. Twenty years later, governments on both sides of the Atlantic would print leaflets telling families to shelter under the stairs and whitewash their windows against nuclear attack. Some of the most powerful writing in this book, especially the British writing of the nineteen sixties and eighties, comes from people who looked at those leaflets and remembered the cellars of Hamburg."]}],"words":1676,"minutes":10},{"title":"Chapter 2: One Plane, One Bomb","short":"Hiroshima and Nagasaki in August 1945, through John Hersey's book Hiroshima and the testimony of survivors, and what changed when one aircraft could do the work of hundreds.","sections":[{"role":"colonel","heading":"The Colonel opens the next paper","scene":"study","paras":["The next paper was a slender book, and I almost passed it by, for it had none of the tables and figures of the others. It is the story of six people in a city in Japan, on a single morning in August, in the year 1945. I read it in one sitting, by the fire, and when I had finished, my candle had burned down and I had not noticed.","Before I tell you what it says, let me tell you what I understood of the weapon from the other papers, for I had to read a good deal before I grasped it at all. The philosophers of the future discovered that the smallest particles of certain heavy metals can be made to break apart, and that when they break, they release a heat beyond anything in nature except the sun. And they found a way to make this breaking spread from particle to particle in an instant, so that a lump of metal no bigger than a man could carry is turned in a moment into a fire hotter than the inside of any furnace. That is all I understand, and I am told that it is enough."]},{"role":"reader","heading":"From the papers: the first test, and the two cities","scene":"wind","paras":["The first atomic bomb was tested in the New Mexico desert on the sixteenth of July 1945, in a test code-named Trinity. Richard Rhodes, in his history The Making of the Atomic Bomb, published in 1986, which won the Pulitzer Prize, tells the story of the scientists who built it: refugees from Hitler's Europe, young American physicists, and their director, Robert Oppenheimer. Watching the fireball rise, Oppenheimer later said, a line from the Hindu scripture the Bhagavad Gita came into his mind, about becoming death, the destroyer of worlds. Rhodes shows that many of the scientists had believed they were in a race against Nazi Germany. By the time the bomb was ready, Germany had surrendered, and the bomb was used against Japan.","On the morning of the sixth of August 1945, at a quarter past eight, a single American B-29 bomber named the Enola Gay dropped one bomb on the city of Hiroshima. It exploded about six hundred metres above the city with a force equal to about fifteen thousand tons of high explosive. Of the uranium inside it, only a small fraction actually split, by most accounts less than a kilogram.","The heat at the centre was so intense that people near it were reduced to shadows on stone steps. The blast flattened most of the buildings within about a mile and a half. Fires broke out everywhere and joined together. By the end of 1945, the city of Hiroshima estimates that about one hundred and forty thousand people had died, give or take ten thousand, from the blast, the burns, the fires and a strange new sickness caused by radiation.","Three days later, on the ninth of August, a second bomb, of a different design, exploded over Nagasaki with a force of about twenty-one thousand tons. The city's hills sheltered some districts, but by the end of the year about seventy-four thousand people had died. On the fifteenth of August, Japan announced its surrender."]},{"role":"reader","heading":"From the papers: John Hersey's Hiroshima","scene":"wind","paras":["A year later, on the thirty-first of August 1946, the American magazine The New Yorker did something it had never done before. It gave over an entire issue, with no cartoons and no other articles, to a single piece of reporting by a young journalist named John Hersey. It was called simply Hiroshima. The issue sold out within hours. The full text was read aloud on American radio over several nights, and it was soon published as a book that has never gone out of print. Many critics have since called it the most important piece of journalism of the twentieth century.","Hersey had travelled to Hiroshima in the spring of 1946 and interviewed survivors. He chose six of them and followed each through the moment of the explosion and the days that followed. There was Miss Toshiko Sasaki, a young clerk at a tin works, who was crushed beneath a falling bookcase; there was Doctor Masakazu Fujii, whose private hospital collapsed into the river; Mrs Hatsuyo Nakamura, a tailor's widow with three small children; Father Wilhelm Kleinsorge, a German Jesuit priest; Doctor Terufumi Sasaki, a young surgeon who found himself the only uninjured doctor in the city's Red Cross hospital, with thousands of wounded at the door; and the Reverend Kiyoshi Tanimoto, a Methodist pastor, who spent the day ferrying the injured across a river in a small boat.","What made the book so powerful was its manner. Hersey wrote in a plain, calm, almost flat voice, without speeches or moralising. He simply described what these six people saw and did, minute by minute. A woman searching for her children. A doctor working without rest for days. People walking in silence, their skin hanging from their arms. Soldiers whose faces had been burned when they looked up at the flash. Hersey did not tell his readers what to think. He made them see, through the eyes of ordinary people who could have been their neighbours.","Before Hersey, most Americans had thought of the bomb as a gigantic explosion, a triumph of science that had ended the war. After Hersey, it had faces. Forty years later, in 1985, he returned to Hiroshima to find out what had become of his six survivors, and added a final chapter, called Aftermath, describing their long struggles with illness, poverty and the prejudice that the survivors, known in Japanese as hibakusha, often faced."]},{"role":"reader","heading":"From the papers: other witnesses","scene":"wind","paras":["Japanese writers told the story too. Masuji Ibuse's novel Black Rain, published in 1965, follows a family in the years after Hiroshima, and a young woman whose chances of marriage are ruined by rumours that she was caught in the radioactive rain that fell after the bomb. Keiji Nakazawa, who survived the Hiroshima bomb as a small boy and lost most of his family, drew the long comic-book story Barefoot Gen, which has taught generations of Japanese children what happened. And a girl named Sadako Sasaki, who was two years old at Hiroshima and died of leukaemia at twelve, folded paper cranes in hospital, hoping to reach a thousand. Her story made the paper crane a symbol of peace around the world."]},{"role":"colonel","heading":"The Colonel's reflection: one machine","scene":"study","paras":["I must try to measure this, for that is what I promised to do.","The fire raid on Tokyo, of which I wrote in my last pages, required nearly three hundred great flying machines, and killed perhaps a hundred thousand people. The bomb on Hiroshima required one. One machine, one crew of a dozen young men, and a single weapon dropped in a single moment, and by the end of that year the dead were more than at Tokyo.","Let me put it in terms of my own trade. At Malplaquet, which was thought in my youth the most dreadful battle in the memory of man, two great armies, nearly two hundred thousand men between them, fought from morning till late afternoon, with all the artillery that the Duke of Marlborough and the Marshal Villars could bring, and between them they killed and wounded perhaps thirty-five thousand. It took the efforts of two whole nations for a day. The bomb at Hiroshima, in one moment and the months that followed, killed four times as many as Malplaquet killed and wounded together, and most of the dead were not soldiers at all, but clerks and seamstresses and schoolchildren.","But it is Mister Hersey's book that has stayed with me, more than all the figures. I have read many accounts of battles, written by generals and historians, and they are all of them written from the top of a hill. Mister Hersey wrote from the bottom of the hill. He wrote from inside the falling house. I have myself been at the bottom of the hill, at Fontenoy, when the French guns opened upon us, and I can tell you that no general's dispatch has ever described what that is like. Mister Hersey's surgeon, working for days among the dying, with no medicines and no water, is the truest portrait of war I have ever read, though he never fired a shot."]},{"role":"workmate","heading":"Work Mate's commentary: the quiet voice","scene":"wind","paras":["The colonel has noticed the most important thing about Hersey's Hiroshima, which is its quietness. This matters for everything that follows in this audiobook, because it is the first answer to a question that every writer about nuclear weapons has had to face: how do you warn people without terrifying them so much that they stop listening?","Hersey's answer was restraint. No adjectives straining for horror. No lectures. Just six people, and the plain facts of what happened to them. The horror arrives on its own, in the reader's mind, and that makes it impossible to dismiss as propaganda.","It worked, up to a point. Hersey's book helped create what the political scientist Nina Tannenwald later called the nuclear taboo: a deep, widely shared feeling that using these weapons is simply not something civilised nations do. That taboo is one of the main reasons no nuclear weapon has been used in war since Nagasaki, despite many crises and despite the weapons growing a thousand times bigger. In 2024, the Nobel Peace Prize was awarded to Nihon Hidankyo, the organisation of Japanese atomic bomb survivors, for decades of bearing witness. The six people in Hersey's book were among the first of those witnesses.","But notice what Hersey could not know in 1946. He was describing a bomb of fifteen thousand tons. He assumed, as most people did, that this was the terrible new scale of war. He could not know that within six years, scientists would build a weapon not twice or three times as powerful, but around seven hundred times more powerful. The horror he so carefully described would become, by the standards of the nineteen fifties, a small bomb. That is the story of the next chapter, and it is the part of this history that most people find hardest to believe."]}],"words":1715,"minutes":10},{"title":"Chapter 3: A Thousand Times Hiroshima","short":"How the bomb grew: the Soviet and British bombs, the hydrogen bomb tests Ivy Mike and Castle Bravo, the Tsar Bomba of 1961, and arsenals that reached seventy thousand warheads.","sections":[{"role":"colonel","heading":"The Colonel finds a table of numbers","scene":"study","paras":["I come now to a set of papers that I have read more times than any other, not because they are well written, for they are chiefly tables of numbers, but because I could not at first believe them. I took them to Mister Hume, and to a young friend of his, a Mister Adam Smith, who has been giving lectures in this city and has a great head for figures. We sat up late over them, with a bottle of claret, and I do not think any of us enjoyed the evening.","The tables show the size of the new bombs, year by year. They measure each bomb against an ordinary explosive, of the kind used in my day for blowing up the walls of fortresses, though the future's explosive is stronger than our gunpowder. A bomb is said to be equal to so many thousand tons of it, or, as the numbers grow, so many million tons."]},{"role":"reader","heading":"From the papers: the race begins","scene":"wind","paras":["For four years after Hiroshima, the United States was the only nation with the atomic bomb. On the twenty-ninth of August 1949, the Soviet Union tested its own, in the steppes of Kazakhstan, years earlier than most Americans had expected. Britain followed on the third of October 1952, exploding its first bomb inside an old warship in the Monte Bello Islands, off the coast of Western Australia. France tested in 1960 and China in 1964.","But the greater change was not in the number of nations. It was in the size of the bomb. Some scientists, led in America by Edward Teller, had long dreamed of a far more powerful weapon, one that used the heat of an atomic explosion to fuse together the lightest atoms, as happens inside the sun. Others, including Robert Oppenheimer, opposed it. One government advisory committee wrote that such a weapon could become a weapon of genocide, because there would be no limit to its size. After the Soviet test, President Truman ordered it built anyway."]},{"role":"reader","heading":"From the papers: Ivy Mike and Castle Bravo","scene":"atoll","paras":["On the first of November 1952, on Enewetak Atoll in the Marshall Islands in the Pacific, the United States tested the first hydrogen device, code-named Ivy Mike. It was the size of a small house and could not have been carried by any aircraft. When it exploded, its force was about ten million four hundred thousand tons of high explosive. Ten point four megatons. The island of Elugelab, where it stood, simply vanished, leaving a crater more than a mile across in the sea floor.","Ivy Mike was about seven hundred times more powerful than the Hiroshima bomb. It had taken just over seven years.","On the first of March 1954, at nearby Bikini Atoll, came the test called Castle Bravo, a weapon that could be carried in a bomber. Its designers expected a force of about six megatons. Because of an error in their understanding of one of the materials, it produced fifteen megatons, two and a half times as much as planned, the largest explosion the United States has ever made. The fireball was more than four miles wide. What happened to the cloud that rose from it is the subject of the next chapter."]},{"role":"reader","heading":"From the papers: the Tsar Bomba","scene":"atoll","paras":["The Soviet Union answered with its own hydrogen bombs. And on the thirtieth of October 1961, over the Arctic island of Novaya Zemlya, a Soviet bomber dropped the largest weapon ever exploded. Its official name was a dull code number. The world came to call it the Tsar Bomba, the king of bombs.","It exploded with a force of about fifty megatons. Its designers had deliberately reduced it by half; the full design was meant for a hundred. The flash was seen about a thousand kilometres away. The mushroom cloud rose more than sixty kilometres, far above the height at which aircraft fly, and the pressure wave was recorded travelling around the whole planet more than once. The bomber that dropped it had been painted white to reflect the heat, and the bomb fell slowly beneath a huge parachute so that the aircraft could fly well clear. Even so, its crew felt the shock wave catch them many miles away.","The Tsar Bomba was more than three thousand times the force of the Hiroshima bomb. By common estimate, it released around ten times the energy of all the explosives used by every nation in the whole of the Second World War, including the two atomic bombs."]},{"role":"reader","heading":"From the papers: the arsenals","scene":"atoll","paras":["The bombs grew in number as well as in size. According to the Federation of American Scientists, the world's nuclear stockpiles rose from a handful in 1945 to tens of thousands in the nineteen sixties. The United States reached its peak in 1967, with more than thirty-one thousand warheads. The Soviet Union kept building, and the world total peaked in 1986 at about seventy thousand three hundred nuclear weapons.","Since then, the number has fallen by more than four fifths. At the beginning of 2026, the Federation estimated about twelve thousand one hundred and eighty-seven warheads in the hands of nine countries: Russia, the United States, China, France, the United Kingdom, India, Pakistan, Israel and North Korea. About nine thousand seven hundred are in military stockpiles, and around two thousand are kept on high alert, ready for use at short notice. For the first time in decades, the number in military stockpiles is creeping up again."]},{"role":"colonel","heading":"The Colonel takes the measure","scene":"study","paras":["Let me do my sums aloud, as we did that night with Mister Smith.","The whole of Bomber Command's war, which I described in my first chapter, six years and tens of thousands of flights and the lives of fifty-five thousand airmen, came to something under a million tons of bombs. And a great part of the weight of a bomb is its iron case, not its powder. So the whole effort of that great air force over six years delivered less explosive than a single weapon of one megaton. And the bombs in these tables were often of one megaton, or five, or ten, or twenty. Each one a whole air war, carried by one machine, or later, as I gather, by a kind of flying rocket that needs no crew at all.","Mister Smith observed, very drily, that the cost of destruction had fallen faster than the price of any commodity in history, and that he could think of no market in which such a fall had made people safer. Mister Hume said nothing for a long time, and then remarked that every philosopher has supposed there must be some natural limit to the mischief men can do, and that these tables seemed to show there was none.","As for me, I thought of the Tsar Bomba, and of the battles I have known. Malplaquet, Dettingen, Fontenoy, Culloden: all the powder burned by both armies in all those battles together would not make a smudge upon the paper beside that number. I have spent forty years learning how to fight, and I can tell you what every soldier knows, that a weapon is only useful if it can be aimed at the enemy and not at everyone. A bomb of fifty million tons cannot be aimed at anyone. It can only be aimed at everything."]},{"role":"workmate","heading":"Work Mate's commentary: the speed of it","scene":"atoll","paras":["Ahsan, you asked me to think about how much bigger the weapons got, and how quickly, and this is the chapter where the answer lives. Let me lay out the timeline as simply as I can, because the speed is the point.","In 1943, the worst raid of the war, on Hamburg, used about nine thousand tons of bombs and several thousand aircrew. In 1945, one bomb of fifteen thousand tons destroyed Hiroshima. In 1952, Ivy Mike, ten million tons. In 1954, Castle Bravo, fifteen million tons, in a weapon that could fit inside a bomber. In 1961, the Tsar Bomba, fifty million tons. That is a multiplication of more than three thousand in sixteen years. Nothing else humans have built has grown like that, not ships, not engines, not computers in their early years.","And here is the thing the colonel and his friends noticed, which I think is the real lesson. The size of the bombs soon stopped mattering very much. After the early nineteen sixties, both sides actually made their warheads smaller, because accurate missiles made giant bombs unnecessary. The danger moved from size to number, and from number to speed. A single submarine today can carry more destructive power than all the bombs dropped in the Second World War, and it can deliver it in well under half an hour.","The writers of the nineteen fifties lived through this explosion of scale in real time. Imagine being a novelist in 1950, trying to write a story about atomic war, and finding that by 1954 the weapons in your book were obsolete toys. That is exactly what happened, and it is one reason the best books of the period, which you will hear about soon, stopped trying to describe explosions at all. They wrote about what comes after."]}],"words":1547,"minutes":9},{"title":"Chapter 4: The Poison on the Wind","short":"Fallout without fighting: the fishing boat Lucky Dragon, the islanders of Rongelap, strontium in children's teeth, the test ban of 1963, and Chernobyl's cloud over Britain.","sections":[{"role":"colonel","heading":"The Colonel on invisible enemies","scene":"study","paras":["There is a thing in these papers which troubled me even more than the size of the bombs, and it is this: that the new weapons go on killing after the battle is over, and far from where the battle was fought, and without any enemy firing a shot.","In my day we understood that a battle leaves poison behind it. After Malplaquet, the wounded lay for days in the woods, and many who might have lived died of fevers. Every old soldier knows that an army in camp loses more men to the bloody flux and the spotted fever than to the enemy. My friend Doctor John Pringle, the physician to the army in Flanders, has made a great study of this, and he tells me that bad air from marshes, and the foul air of crowded hospitals, carry disease as surely as a musket carries a ball. But that poison is a natural thing. What I read here is a poison made by men, which floats upon the wind for a thousand miles and falls like snow."]},{"role":"reader","heading":"From the papers: the Lucky Dragon","scene":"atoll","paras":["On the morning of the first of March 1954, a Japanese tuna boat called the Daigo Fukuryu Maru, the Lucky Dragon Number Five, was fishing in the Pacific, about eighty miles from Bikini Atoll. She was outside the danger zone that the United States had declared around its test site. Before dawn, her twenty-three crewmen saw the western sky light up like a sunrise in the wrong direction. Some minutes later came a long, low roar.","A few hours after that, a fine white ash began to fall on the boat. It was coral from the reef at Bikini, pulverised and made radioactive by the Castle Bravo explosion, and carried by winds that had shifted further than the planners expected. The fishermen did not know what it was. It settled in their hair and their clothes and on the deck. Some of them tasted it. Within days they were sick, with burns, nausea and their hair falling out.","When the Lucky Dragon reached her home port of Yaizu, two weeks later, the story caused panic across Japan. Tuna that might have been contaminated had already been sold in the markets. Geiger counters were set up at fish markets, and tons of fish were destroyed. In September 1954, the boat's chief radio operator, Aikichi Kuboyama, died. He was forty years old. He is reported to have asked that he be the last victim of a hydrogen bomb.","That same year, a Japanese film studio released a film about a giant creature awakened and burned by hydrogen bomb tests, which rises from the sea to destroy Tokyo. Its name was Godzilla. Beneath the monster story, Japanese audiences understood exactly what it was about."]},{"role":"reader","heading":"From the papers: the islanders","scene":"atoll","paras":["The same cloud fell on people who lived far closer than the fishermen. On Rongelap Atoll, about a hundred miles east of Bikini, the ash fell for hours. Islanders later remembered children playing in it as if it were snow. They were not evacuated for about two days. Many suffered burns and hair loss, and in the following decades the islanders of Rongelap and nearby atolls suffered high rates of thyroid disease and other illnesses. The Marshall Islands, where the United States carried out sixty-seven nuclear tests between 1946 and 1958, still live with the consequences.","Britain carried out tests too, at Monte Bello and at Emu Field and Maralinga in South Australia, and later at Christmas Island in the Pacific. Aboriginal people living near the Australian sites, and many of the British and Commonwealth servicemen who witnessed the tests, later reported illnesses that they blamed on the fallout, and fought for decades for recognition. The Soviet test site at Semipalatinsk in Kazakhstan saw more than four hundred and fifty explosions, many of them close to villages. Altogether, more than two thousand nuclear tests have been carried out around the world."]},{"role":"reader","heading":"From the papers: milk, teeth and a treaty","scene":"geiger","paras":["In the late nineteen fifties, scientists learned that one product of fallout, a substance called strontium ninety, behaves in the body like calcium. Falling on pastures around the world, it was eaten by cows, passed into milk, and taken up into the growing bones and teeth of children.","In St Louis, in the United States, a group of doctors and scientists began asking parents to send in their children's baby teeth when they fell out. Hundreds of thousands of teeth arrived. The survey found that children born after the big tests of the mid nineteen fifties had far more strontium ninety in their teeth than those born before. It was not a dose likely to kill, but it proved something important: there was no longer anywhere on Earth, and no child, that the tests did not touch.","Public alarm grew. In Britain, the philosopher Bertrand Russell gave a radio broadcast on the BBC at Christmas 1954, warning of the danger after the Bravo test, and the next year he and Albert Einstein issued a manifesto, signed by leading scientists, which asked people to remember their humanity and forget the rest. The Campaign for Nuclear Disarmament was founded in 1958, and thousands marched each Easter between London and the weapons research establishment at Aldermaston. In 1963, the United States, the Soviet Union and Britain signed the Partial Test Ban Treaty, banning nuclear tests in the atmosphere, in space and under the sea. It was the first real agreement of the nuclear age, and it was won partly by mothers worried about their children's milk."]},{"role":"reader","heading":"From the papers: clouds without war","scene":"geiger","paras":["Fallout did not need a war, or even a test. In October 1957, a fire broke out in one of the reactors at Windscale, in Cumbria, which made material for Britain's bombs. Radioactive smoke drifted across the countryside, and milk from farms over a wide area was poured away for weeks.","On the twenty-sixth of April 1986, a reactor exploded at Chernobyl in Soviet Ukraine. It was a power station, not a bomb, but its radioactive cloud spread across Europe. Rain carried it down on the hills of Wales, Cumbria and Scotland, and restrictions on moving and selling sheep from some upland farms in Britain lasted, astonishingly, until 2012, more than a quarter of a century later. The town of Pripyat, near the plant, was evacuated and remains empty to this day."]},{"role":"colonel","heading":"The Colonel's reflection: a war without an enemy","scene":"study","paras":["I have read of the fishermen of the Lucky Dragon many times, and I think of them as I think of the people in the cellars at Hamburg. They were in the right place, the safe place, where they had been told they might be. They were outside the line on the map. And the ash came anyway.","In my profession, we have a notion called the line of fire. A sensible man keeps out of it. The whole art of the soldier's survival is the knowledge of where the danger is and where it is not. Behind a hill, behind a wall, beyond the range of the enemy's guns. But these papers describe a danger that has no line, that cannot be seen or heard or smelled, that rides the wind wherever the wind goes, and falls with the rain on hills in Wales that have never seen a soldier.","And notice, if you please, that in all this chapter there is no war. No enemy fired upon the Lucky Dragon. No army attacked the farms of Cumbria. The poison came from tests, and from accidents, in time of peace. If this is what the weapon does when it is merely practised with, I tremble to think what it does when it is used in earnest.","I take some comfort in one thing. The treaty of the year 1963 was won not by generals but by ordinary people, by mothers and doctors and philosophers, who counted the poison in their children's teeth and refused to accept it. That gives me hope that the future is not entirely in the hands of the men who make the bombs."]},{"role":"workmate","heading":"Work Mate's commentary: what the fifties knew, and what they did not","scene":"geiger","paras":["This chapter is the key to the next one, on Nevil Shute's On the Beach, because Shute's whole novel is built on one idea: that fallout, drifting on the winds, could reach people who were nowhere near the war. In 1957, that was cutting-edge knowledge, learned from the Lucky Dragon and the baby teeth. Shute took it and imagined the worst.","But there are things the writers of the fifties did not and could not know. They did not know about Chernobyl, of course, and how a peaceful reactor could poison a continent. They did not know that the radiation effects on the survivors of Hiroshima and Nagasaki would be studied for seventy years, giving us the most detailed picture of radiation harm ever assembled. That long study found that cancers among survivors rose for decades, but also, and this surprises many people, that the children of survivors did not show the wave of inherited disease that many had feared. The truth was terrible, but it was not the same as the worst imaginings.","And there is something more important. You said to me, Ahsan, that weapons like these really can leak, without anyone actually fighting. You are right, and this is the chapter that proves it. Most of the radiation that humans have ever spread around the world did not come from Hiroshima or Nagasaki. It came from tests, in peacetime, carried out by governments on their own territory or on islands they controlled. The victims were fishermen, islanders, shepherds, soldiers on parade watching the flash, and children drinking milk. That is the quiet half of the story of weapons of mass destruction, and it is still being paid for today."]}],"words":1663,"minutes":10},{"title":"Chapter 5: On the Beach","short":"Nevil Shute's novel of 1957, in which Melbourne waits for a radioactive cloud drifting south after a war in the north, and why the beach was never a refuge.","sections":[{"role":"colonel","heading":"The Colonel reads a novel","scene":"study","paras":["I am not a great reader of novels. My late wife was fond of them, and read me Mister Defoe's Robinson Crusoe when I was laid up with a fever after Dettingen, and I enjoyed it very much, but I have always preferred history. Yet of all the papers in this bundle, the one that has moved me most is a novel, written by an Englishman who went to live in a far country at the bottom of the world. His name was Nevil Shute, and his book is called On the Beach.","I must explain, for the sake of my own century, that the far country is New Holland, which our sailors have touched upon only here and there, and which the future calls Australia. By the time of this book it has great cities, and the greatest of its southern cities is called Melbourne."]},{"role":"reader","heading":"From the papers: the story","scene":"beach","paras":["Nevil Shute was an English aircraft engineer and a very popular novelist, who emigrated to Australia in 1950. On the Beach was published in 1957 and set a few years in the future, in 1963.","A nuclear war has been fought in the northern half of the world. It lasted barely a month. It began with small nations, and spread through accident, panic and misunderstanding until the great powers had emptied their arsenals. Nobody is quite sure who started it. Every city in the northern hemisphere is silent.","Australia was not attacked. Melbourne is untouched. The trams still run, though petrol is so scarce that people ride bicycles and horse-drawn carts. The shops are open, the pubs serve beer, and young people go to the beach. But everyone knows that a cloud of radioactive dust is moving slowly south on the winds, killing every living thing in its path, and that it will reach Melbourne in a matter of months.","The characters are ordinary, decent people. Peter Holmes, a young officer of the Australian navy, and his wife Mary, who have a baby daughter and keep planning a garden that they will never see grow. Dwight Towers, the American captain of the submarine Scorpion, one of the last vessels of the United States Navy, which has taken refuge in Melbourne. His wife and children are surely dead at home in America, but he speaks of them as if they were alive and buys presents to take home to them. Moira Davidson, a lively, hard-drinking young woman who falls in love with Dwight, knowing that he will remain faithful to his family. And John Osborne, a young scientist, who decides to spend his last months racing a Ferrari."]},{"role":"reader","heading":"From the papers: the voyage north","scene":"beach","paras":["In the middle of the book, the submarine is sent north on a mission. A faint radio signal, a jumble of Morse code, has been picked up from near Seattle, on the American coast. Could someone be alive there? Could the scientists be wrong about the cloud?","The Scorpion crosses the Pacific underwater, and surfaces off a dead America. Through the periscope the crew see coastal towns standing unharmed, with not a soul moving. One of the sailors, whose home town is nearby, slips ashore against orders, knowing that he will die, so that he can spend his last days fishing in the place where he grew up. The source of the radio signal is found: there is no survivor. It is a window frame swinging in the wind, knocking against a telegraph key and a bottle. The voyage brings nothing but certainty.","The rest of the book is the waiting. People finish what they can. Some go fishing, as the trout season is brought forward. The government quietly prepares to help people avoid the worst of the sickness at the end, and Shute writes about these last choices with restraint and great sadness. The final pages follow the characters, one by one, as the cloud arrives."]},{"role":"reader","heading":"From the papers: the title, and the film","scene":"beach","paras":["The title comes from a poem by T. S. Eliot, The Hollow Men, written in 1925, which describes hollow figures gathered on the beach of a swollen river, waiting, unable to speak. Shute used the closing lines of that poem as his book's epigraph: this is the way the world ends, not with a bang but with a whimper.","In 1959 the book became a Hollywood film, directed by Stanley Kramer, with Gregory Peck as the submarine captain and Ava Gardner as Moira. It opened on the same night in cities all over the world, including Moscow. The film ends with a Salvation Army banner flapping in an empty Melbourne street, with words urging that there is still time.","Critics have argued about the book ever since. Some found it too quiet, too polite. Nobody riots; nobody screams at the governments that caused the war; everybody behaves rather well, like the English middle class that Shute came from. Others thought that was precisely its power. By showing ordinary people being calm, decent and kind as the end approached, Shute made readers feel the full weight of what was being lost: not just lives, but gardens, love affairs, fishing trips and children."]},{"role":"colonel","heading":"The Colonel on the false refuge","scene":"study","paras":["I have thought a great deal about the beach.","When I was a young officer, we would sometimes be quartered near the coast, and I remember how the men would go down to the sands on a summer evening, when the drill was done, and look at the sea, and feel that the war was far away. There is something in the sight of the sea that makes a man feel safe. The world ends at the water's edge, and beyond it there is only the horizon, and nothing can come at you from that side but the weather.","That is the cruelty of Mister Shute's title. His people go to the beach because it is the furthest they can go, the very bottom of the world, the last place the war has not reached. And the beach is no protection at all. It is open to the sky. There is no wall, no roof, nothing between a man and the wind. A beach is the worst place in the world to wait for an enemy that comes on the wind.","I have seen this before, in a smaller way. After Culloden, I watched families from the glens come down to the shore and wait for boats that might take them away, to the islands or to France. Some went. Most simply waited, with their bundles, on the sand, because there was nowhere left to go. The shore is where people end up when they have run out of country."]},{"role":"workmate","heading":"Work Mate's commentary: why the beach matters","scene":"beach","paras":["Ahsan, when you asked for this book, you made a remark that I think goes straight to the centre of Shute's novel. You said people hide on beaches, and that a beach is a very unsafe place to hide from weapons of mass destruction. That is exactly right, both in fact and as a symbol.","In fact: a beach offers no shielding at all. What protects people from fallout is mass, thick walls and earth and distance, and time indoors while the worst of the radiation decays. The open sand under an open sky is the opposite. And in a real nuclear war, coastal places are often closer to danger, not further from it, because ports, naval bases and coastal cities are among the likeliest targets.","As a symbol: the beach in Shute's book stands for every false refuge that people in the nineteen fifties hoped for. The southern hemisphere. The countryside. The garden shelter. The idea that, if the worst came, somewhere would be far enough away. Shute's great achievement was to take that hope away, gently and completely.","But here is something Shute did not know in 1957, and could not have known. The science of his premise was exaggerated. The air of the northern and southern hemispheres mixes slowly, and most scientists today do not think fallout alone would wipe out the southern hemisphere. And yet, a quarter of a century later, scientists discovered a different way that a northern war could reach the south, one that Shute never imagined: not radiation, but smoke, blocking out the sun and bringing famine around the whole world. We will hear about that in a later chapter. Shute's details were wrong. His central instinct, that there is no beach far enough away, turned out to be right for a reason he never guessed.","One more thought, on the question you asked about why these warnings did not wake the world enough. On the Beach was a bestseller. The film was seen by millions. And yet, five years later, the world came closer to nuclear war than ever before, in the Cuban missile crisis of 1962. Perhaps the book's gentleness was part of the problem. It made the end of the world sad, and beautiful, and inevitable, and people closed the book with a sigh. It may not have made them angry enough to demand that it never happen. The British writers we will meet later would try a very different approach."]}],"words":1544,"minutes":9},{"title":"Chapter 6: Small Towns and Long Ages","short":"Alas, Babylon, A Canticle for Leibowitz, Level 7, Tomorrow! and Shadow on the Hearth: how the novelists of the nineteen fifties imagined surviving, or not surviving, the bomb.","sections":[{"role":"colonel","heading":"The Colonel on stories of survival","scene":"study","paras":["Mister Shute's book is about a world that ends. But the bundle contains other novels, written in the same few years, that ask a different question: what if some people lived? What would they do, and what would become of everything that was known?","I find these books more difficult to judge. A soldier is always tempted by stories of survival. We are trained to believe that a well-prepared man, with a cool head and a full cartridge box, can come through anything. I am not sure, having read these books, that the authors believed it, though some of their readers seem to have done."]},{"role":"reader","heading":"From the papers: Alas, Babylon","scene":"wind","paras":["Alas, Babylon, by the American writer Pat Frank, was published in 1959. Its title comes from the Book of Revelation, from the lament over the fall of the great city of Babylon. In the novel, it is a private code between two brothers. Mark Bragg, an Air Force colonel at the headquarters of the nuclear bomber force, sends the words in a telegram to his brother Randy, a rather idle lawyer in the small town of Fort Repose in central Florida. They mean: the end is coming. Mark sends his wife and children to stay with Randy.","The war begins by accident. An American fighter, chasing an enemy aircraft over the Mediterranean, fires a missile that strays and destroys an ammunition depot in a Syrian port. Within a day, the great powers are at war. The big cities of Florida, including Miami and Tampa, are destroyed. Fort Repose, far enough inland, survives.","Most of the book follows the town's struggle in the months afterwards. Money becomes worthless. The electricity fails, then the water pumps. Medicines run out. Neighbours learn to fish, to grow food, to barter. Randy grows from an aimless drifter into a leader. Some of the town's people prove brave and generous, and some prove cruel. At the end, a helicopter arrives from the surviving government, and an officer tells Randy that the war is over and that America has, technically, won. It means nothing. The country lies in ruins, and the town decides to stay where it is and keep going.","Pat Frank was a journalist who had covered the Second World War, and his book is brisk, practical and readable. It sold millions of copies and has been taught in American schools for decades. Its critics say that it makes nuclear war seem survivable, even a kind of adventure in self-reliance, and that some of its attitudes are very much those of white small-town America in the nineteen fifties. Its admirers say it was the first novel to make ordinary readers imagine, in detail, what life after the bomb would actually be like."]},{"role":"reader","heading":"From the papers: A Canticle for Leibowitz","scene":"wind","paras":["Walter M. Miller Junior had been a radioman and gunner on American bombers in the Second World War. He flew in the raids that destroyed the ancient Benedictine monastery of Monte Cassino in Italy, in February 1944, an experience that haunted him. After the war he became a Catholic, and he wrote one of the strangest and most admired novels of the century: A Canticle for Leibowitz, published in 1959 and winner of the Hugo Award for science fiction.","The book spans almost two thousand years, in three parts. In the first, about six hundred years after a nuclear war that the survivors remember only as the Flame Deluge, a young monk in a desert abbey in the American south-west discovers a buried shelter. Inside are relics of the founder of his order: an engineer named Leibowitz, who, after the war, tried to save books from angry mobs who blamed learning for the catastrophe and set out to kill the educated and burn every library. The monks have spent centuries copying documents they cannot understand, including a shopping list and a circuit diagram, which they decorate in gold leaf like holy scripture.","In the second part, centuries later, a new age of learning dawns. A brilliant scholar visits the abbey to study its ancient texts, and we watch science reborn, together with the princes who will use it for war. In the third part, set in the far future, humanity has rebuilt everything: cities, spaceships, and nuclear weapons. And it all happens again. As the bombs fall, a small group of monks escapes to the stars, carrying the memory of the Church and of mankind's folly with them.","Miller's novel is funny, learned and sorrowful. Its great question is the one an abbot asks in the final part: are we doomed to do this again and again? Miller does not answer. The book suggests that knowledge alone cannot save us, because the same knowledge builds the cathedral and the bomb."]},{"role":"reader","heading":"From the papers: three more voices","scene":"wind","paras":["Three other books of the decade deserve a place here.","Shadow on the Hearth, by Judith Merril, published in 1950, was one of the very first novels of atomic war, and unusual because its hero is a housewife. Gladys Mitchell, in a suburb of New York, cares for her two daughters after the city is bombed, while her husband is missing. The war is seen entirely from inside one home: the radio, the telephone, the water that may be contaminated, the civil defence warden at the door. It is a small, frightening book about the bomb arriving in the kitchen.","Tomorrow!, by Philip Wylie, published in 1954, follows two neighbouring American cities: one that has taken civil defence seriously, and one that has laughed at it. Both are attacked. Wylie worked as an adviser to the American civil defence authorities, and the book was written partly as a warning to prepare. Yet its descriptions of the destroyed city are so graphic that it reads as much like a warning against the war itself.","Level 7, by Mordecai Roshwald, published in 1959, is the bleakest of all. It is the diary of a young officer sent four thousand feet underground, into the deepest level of a military bunker, with no way back to the surface. His only job is to press buttons when ordered. One day the order comes. The bunker's occupants listen, level by level, as the world above dies, and then the radiation begins to seep downward through the levels towards them. The philosopher Bertrand Russell praised the book. It is short, cold and unforgettable."]},{"role":"colonel","heading":"The Colonel on knowledge and folly","scene":"study","paras":["I will confess that it was the monks who stayed with me. Mister Miller's monks, copying out a list of household purchases as though it were the Gospel of Saint John, because they did not know which papers were precious and which were not. There is a terrible comedy in it. And there is a deeper truth.","I have lived through the beginning of what my friends call an age of improvement. Here in Edinburgh, men like Mister Hume and Mister Smith and Mister Henry Home are taking all of human life apart, to see how it works: the mind, the passions, trade, money, government, history. They believe, I think, that if we understand ourselves better we will behave better. I hope they are right. But Mister Miller's book says that the same learning which builds will also destroy, and that each age discovers it afresh. I know the monastery of Monte Cassino by reputation, for it is a great house of Saint Benedict, more than a thousand years old, a treasury of learning. That a man who helped to bomb it should go on to write a book about monks preserving knowledge after the world is burned seems to me a kind of penance.","As for Mister Frank's town that survives, I believe his book. I have seen how people behave after a disaster: some well, some very badly, most somewhere in between. But I distrust the helicopter at the end, and the officer who says they have won. I have heard that said at the end of wars, too. I said it myself, after Culloden, and I did not believe it then."]},{"role":"workmate","heading":"Work Mate's commentary: the trouble with survival stories","scene":"wind","paras":["These books show the full range of choices that writers faced in the nineteen fifties, when they tried to warn the world without paralysing it.","Pat Frank and Philip Wylie took one path. They showed survival, and they gave readers practical lessons. The danger of that path is obvious: if nuclear war is survivable, then perhaps it is not so unthinkable. Some critics believed books like Alas, Babylon made the bomb seem like a test of character rather than the end of civilisation. To be fair to Frank, his book insists that the victory is meaningless.","Roshwald and Shute took the opposite path. They showed that there was no escape, no level deep enough, no beach far enough. The danger of that path is despair: if nothing can be done, why think about it at all?","Miller took a third path, the longest view of all. He asked not whether we would survive, but whether we would learn. And I think that question has held up best of all. Here is one of the things the writers of the fifties could not know: that the knowledge itself would spread. They imagined a world where the bomb was the secret of two or three great powers. By 2026, nine countries have nuclear weapons, and the basic physics is taught in universities everywhere. Miller's abbey, carefully guarding its fragments of knowledge, now looks almost touching. The knowledge cannot be locked away any more. What has to be preserved, from age to age, is not the knowledge of how to build these things, but the wisdom of why not to use them."]}],"words":1636,"minutes":10},{"title":"Chapter 7: The Machine That Decides","short":"Fail-Safe, Red Alert and Doctor Strangelove, then the true stories in Eric Schlosser's Command and Control and Daniel Ellsberg's The Doomsday Machine: what happens when the decision is built into a system.","sections":[{"role":"colonel","heading":"The Colonel on orders and accidents","scene":"study","paras":["Every soldier knows that battles are lost by accident as often as by design. An order is misheard. A galloper takes the wrong road. A sergeant fires before the word is given. At Fontenoy, I am told, the famous exchange of courtesies between the English and French guards, each inviting the other to fire first, was very likely a story made up afterwards; but I can tell you that the first volley in many a battle has been fired by some frightened young man who could not bear the waiting.","In my wars, an accident might cost a battalion, or at the worst a battle. These papers describe a world in which an accident might cost everything. And the writers of the future understood this very well, for a whole shelf of their books is about it."]},{"role":"reader","heading":"From the papers: Red Alert, Fail-Safe and Doctor Strangelove","scene":"wind","paras":["In 1958, a former Royal Air Force navigator named Peter George published a thriller called Red Alert. An American general, convinced that the Soviet Union is about to attack, uses an emergency procedure to send his wing of nuclear bombers against Russia on his own authority, and seals off his base so that the order cannot be reversed. The president and his advisers, and the Soviet ambassador, must work together to recall or destroy the bombers before it is too late.","The film director Stanley Kubrick read Red Alert and began to adapt it as a serious drama. He found, as he worked, that the real logic of nuclear strategy was so absurd that he could only tell it as a comedy. The result, in 1964, was Doctor Strangelove, or How I Learned to Stop Worrying and Love the Bomb. Peter Sellers played three parts, including a mild president and a sinister German scientist. The film's war room, its mad general, and its cowboy pilot riding a falling bomb became some of the most famous images of the century. Behind the jokes was a very precise point: the Soviet Union in the film has built a doomsday machine to deter attack, but has not yet told anyone about it, so it deters nothing.","In 1962, the American writers Eugene Burdick and Harvey Wheeler published Fail-Safe, a novel so close to Red Alert in its idea that Peter George sued, and the dispute was settled. In Fail-Safe there is no madman. A small electronic component fails, and a group of American bombers receives the signal to attack Moscow. Their training tells them to ignore any voice ordering them back, because it might be an enemy trick. The president, speaking to the Soviet leader on a direct telephone line, tries everything to stop them. When one bomber gets through, he makes a terrible offer to prove that it was an accident and prevent all-out war: he orders an American bomber to destroy New York, where his own wife happens to be that day. It was filmed, in grim black and white, by Sidney Lumet, also in 1964.","Both stories made the same point in different ways. The danger was not only evil men. It was systems built to work fast, without hesitation, and very hard to stop once started."]},{"role":"reader","heading":"From the papers: Command and Control","scene":"wind","paras":["Half a century later, in 2013, the American journalist Eric Schlosser published Command and Control, a history based on thousands of pages of documents obtained under freedom of information laws. It showed that the novelists had, if anything, understated the danger.","The book is built around one night: the eighteenth and nineteenth of September 1980, at a missile site near the small town of Damascus in Arkansas. A young maintenance technician working on a Titan Two missile, the largest in the American arsenal, dropped a heavy socket from a wrench. It fell down the silo, bounced, and punctured the missile's fuel tank. Over the following hours, as fuel leaked and vapour filled the silo, airmen and officers struggled to understand what was happening and what to do. In the early morning the missile exploded. One airman was killed and many were injured. The warhead, the most powerful the United States then had, was thrown clear into a ditch. It did not detonate.","Around this story Schlosser tells the history of hundreds of nuclear accidents and incidents. In January 1961, a B-52 bomber broke apart in the air over Goldsboro, in North Carolina, and two hydrogen bombs fell to the ground. In 2013, a declassified memo written by an American weapons engineer concluded that, in one of them, a single low-voltage switch had stood between the United States and a major catastrophe. In 1966, a bomber collided with a refuelling aircraft over Palomares, in southern Spain, scattering four bombs; the ordinary explosives in two of them went off and spread plutonium across farmland. In 1968, a bomber crashed on the ice near Thule, in Greenland, with similar results.","Schlosser's central argument is that complex technological systems will, sooner or later, fail in ways their designers did not imagine, and that with nuclear weapons, the margin for error is zero."]},{"role":"reader","heading":"From the papers: The Doomsday Machine","scene":"wind","paras":["Daniel Ellsberg is best known for leaking the Pentagon Papers, the secret history of the Vietnam War, in 1971. But before that, he was a nuclear war planner at the RAND Corporation, an American defence research institute. In his book The Doomsday Machine, published in 2017, when he was in his eighties, he described what he had seen.","In 1961, Ellsberg wrote, he saw a top-secret estimate prepared for President Kennedy of how many people would die if the United States carried out its general war plan against the Soviet Union and China. The answer was around six hundred million: about a hundred times the number killed in the Holocaust. Ellsberg also found that the authority to launch nuclear weapons had, in practice, been passed down from the president to military commanders, in case Washington was destroyed, so that the safeguards the public believed in were much weaker than claimed. The title of his book is taken from Doctor Strangelove. Ellsberg's point was that the doomsday machine was not satire. It had been built."]},{"role":"colonel","heading":"The Colonel on discipline","scene":"study","paras":["I have spent my life making machines out of men. That is what a regiment is: a machine of flesh, trained by endless drill so that it will load, present and fire on the word of command, without thinking, even while its comrades fall around it. I am proud of that work. A disciplined battalion is a fine thing, and at Fontenoy ours stood when others would have run.","But Mister Burdick and Mister Wheeler's bomber crews, trained to ignore every voice that orders them back, are the perfection of my own art, and I find that I am frightened of it. A regiment that will fire on the word of command will also fire on a mistaken word. In my day the mistake was bounded by the range of a musket. In theirs, it was bounded by nothing.","There is one safeguard in my world that these papers seem to have lost: time. When a king decides on war, there are weeks before the armies meet, while couriers ride and ambassadors talk and tempers cool. I have seen wars avoided in those weeks. The new machines leave no weeks, no days, scarcely any hours. And I learn from Mister Schlosser that a dropped tool, a falling spanner such as any clumsy mechanic might let slip, came within a hair of causing a disaster. I have seen a powder magazine blown up by a careless pipe. Every army has its accidents. It is simply that, in the future, they have been given the power to end the world."]},{"role":"workmate","heading":"Work Mate's commentary: when the system decides","scene":"wind","paras":["The novelists of the late fifties and early sixties got something profoundly right, and it is the most important insight in this whole audiobook. The danger of nuclear weapons is not only that someone wicked might use them. It is that the systems built to control them, designed for speed and certainty, could start a war that nobody chose.","What the novelists could not know, because it was secret, was how close the reality was to their fiction. Schlosser and Ellsberg proved it decades later, from the documents. The Goldsboro memo was not declassified until 2013. The war-plan casualty estimate Ellsberg describes stayed secret for decades.","And here is what I think even Schlosser could only begin to see: the systems have changed again. In the nineteen sixties, the weak point was a frightened pilot, a faulty component, or a general with a grudge. Today, nuclear command systems depend on satellites, computer networks and software, and all of those can be attacked or can fail in new ways. Officials in several countries have warned about the risk of a cyber attack on early-warning or command systems, which could make a country believe it was under attack when it was not, or make it fear that its weapons would be disabled unless it used them quickly. And there is growing discussion of artificial intelligence being used to analyse warnings faster than humans can.","I should be honest with you, as an artificial intelligence myself. Speed is exactly the wrong virtue here. Every near miss you will hear about in the next chapters was saved by a human being who hesitated, who doubted the machine, who took a few extra minutes. If machines like me are ever used in this chain, the most important thing we could do is leave room for a human to say: wait. The colonel calls it time. Burdick and Wheeler called it fail-safe. It is the same idea, and it is the one that matters most."]}],"words":1637,"minutes":10},{"title":"Chapter 8: Britain Under the Bomb","short":"The British answer: Peter Watkins's banned film The War Game, the Protect and Survive leaflets, Raymond Briggs's When the Wind Blows, the film Threads set in Sheffield, and Russell Hoban's Riddley Walker.","sections":[{"role":"colonel","heading":"The Colonel turns to his own country","scene":"study","paras":["I come now to the papers that concern my own country, and I will admit that I read them with a particular dread. For I had hoped, I suppose, that our island might be spared, as we have so often been spared by the sea. I learn that in the future, the sea is no protection at all. And I learn too that the writers of Britain, unlike some of the Americans, did not write of survival, or of heroes, or of small towns pulling together. They wrote with a kind of fury, and I think I understand why."]},{"role":"reader","heading":"From the papers: the four-minute warning and The War Game","scene":"siren-wind","paras":["During the Cold War, Britain's government planned that, if Soviet missiles were detected, sirens would sound across the country to give a warning of about four minutes. The phrase the four-minute warning entered the language. Thousands of volunteers in the Royal Observer Corps trained to report bomb bursts and measure fallout from small underground posts.","In 1965, a young film-maker named Peter Watkins made a film for the BBC called The War Game. It imagined a nuclear attack on Britain, centred on the county of Kent, filmed in the style of a news documentary, with ordinary local people as actors. Calm narration and official statistics were set against scenes of firestorms, blinded children, overwhelmed hospitals, police shooting the hopelessly injured, and starving survivors. Watkins based his scenes on what had happened at Hamburg, Dresden, Hiroshima and Nagasaki.","The BBC decided not to broadcast it, saying the film was too horrifying for the medium of broadcasting. It was shown in some cinemas, and in 1967 it won the American Academy Award for best documentary. It was finally shown on British television in 1985, twenty years after it was made."]},{"role":"reader","heading":"From the papers: Protect and Survive","scene":"wind","paras":["In the nineteen seventies the British government prepared a series of public information leaflets and short films called Protect and Survive, to be released if war seemed near. They told families how to make a fall-out room in their homes: choose an inner room or the space under the stairs, block the windows, build an inner refuge of doors and furniture, and store fourteen days of food and water. They explained what the different sirens meant. They even advised what to do if someone in the family died while sheltering: move the body to another room, attach a label, and bury it later when it was safe.","The leaflets were published in 1980, after growing public pressure. They were meant to reassure. They had the opposite effect. To many readers, the cheerful diagrams of doors propped against walls seemed absurd beside the scale of the weapons, and the advice about the dead was simply horrifying. The historian E. P. Thompson replied with a famous pamphlet called Protest and Survive, arguing that the only real protection was disarmament. Membership of the Campaign for Nuclear Disarmament grew enormously, and the women's peace camp at Greenham Common, outside an American cruise missile base in Berkshire, began in 1981."]},{"role":"reader","heading":"From the papers: When the Wind Blows","scene":"wind","paras":["In 1982 the artist Raymond Briggs, already loved by children for The Snowman, published a book in the form of a comic strip. When the Wind Blows tells the story of Jim and Hilda Bloggs, a retired couple in a cottage in the Sussex countryside. Jim reads the government leaflets carefully, and follows the instructions exactly, building an inner refuge of doors leaning against the living-room wall. Hilda worries about the cushions and the curtains. They remember the Second World War fondly, and expect the next one to be much like it, with the Blitz spirit, and a cup of tea, and Mister Churchill.","The bomb falls. They survive the blast. And then, over the following days, Jim and Hilda slowly sicken from radiation, without fully understanding what is happening to them, still trusting that the authorities will come. Their kindness to each other, their good manners, and their faith in the leaflets make it almost unbearable to read. In 1986 it became an animated film, with the voices of John Mills and Peggy Ashcroft, and a title song by David Bowie. Briggs said he was moved to write it partly by the absurdity of Protect and Survive."]},{"role":"reader","heading":"From the papers: Threads","scene":"wind","paras":["On the evening of the twenty-third of September 1984, the BBC broadcast a film called Threads. It was written by Barry Hines, the Yorkshire author of A Kestrel for a Knave, which had been filmed as Kes, and directed by Mick Jackson. It is set in Sheffield.","The first part follows two young people, Ruth and Jimmy, who are planning to marry because Ruth is pregnant, while news of a crisis in the Middle East plays on televisions in the background, and nobody quite pays attention. Then the attack comes. The film shows the destruction of the city, the collapse of the council's emergency headquarters in its basement, and then goes on, year after year, into a future of cold, famine, sickness and a society unravelling. It was one of the first dramas to show nuclear winter, the darkening and cooling of the climate by smoke, which scientists had described only the year before. It ends thirteen years after the attack, in a world where a generation is growing up without language, learning or hope.","Plain captions on the screen give facts and figures, in the manner of a documentary. Many people who watched Threads as teenagers still say it was the most frightening thing they ever saw. Critics have called it the most realistic depiction of nuclear war ever filmed."]},{"role":"reader","heading":"From the papers: Riddley Walker","scene":"wind","paras":["Riddley Walker, by Russell Hoban, an American writer who lived in London, was published in 1980. It is set in Kent, about two thousand years after a nuclear war. People live in small, wary settlements, scavenging iron from the ruins. The whole novel is written in the decayed English of that far future, spelled as it would be spoken, full of half-remembered words and broken science. Its people remember the old world only through a garbled religious story, based on a medieval wall painting in Canterbury Cathedral. And some of them are trying to rediscover the secret of making explosive powder. The book is difficult and extraordinary, and many writers consider it one of the great English novels of its century."]},{"role":"colonel","heading":"The Colonel on the cup of tea","scene":"study","paras":["I laughed at Mister and Mistress Bloggs, at first, as I think Mister Briggs intended. And then I stopped laughing, and I have not been able to start again.","I know the Bloggses. I have served with them all my life. They are the steady, uncomplaining, decent people who make up the rank and file of every British army: who do as they are told, keep their kit clean, and trust that their officers know what they are doing. It is their virtue, and it is the thing that makes us strong. And here it is turned against them. They trust the leaflet. The leaflet cannot save them. And no officer is coming.","I understand now why the British writers wrote with fury rather than sorrow. Mister Shute wrote of a world that ended politely. But the makers of The War Game and Threads were answering their own government, which was telling them that a door against a wall would do. To a people who remembered the Blitz, who had come through it with their cup of tea and their shelters, the leaflets seemed to say that the next war would be the same. These writers were shouting: it will not be the same. It will not be the same at all.","As for Mister Hoban's book, set in Kent, among people searching once more for the secret of gunpowder, I confess I could only read a few pages of its strange spelling. But I understood its terrible point. After all of it, they want the powder back. They want to begin again."]},{"role":"workmate","heading":"Work Mate's commentary: the British way of warning","scene":"wind","paras":["I think these British works are the most successful attempt in this whole story to wake people up, and it is worth asking why.","First, they were local. The War Game is in Kent. When the Wind Blows is in Sussex. Threads is in Sheffield, in streets and shops that Yorkshire viewers recognised. The American novels of the fifties often happened somewhere else, or to someone else. The British works said: this is your town, your pub, your kitchen.","Second, they were angry with officialdom in a way the earlier writers were not. Hersey and Shute did not blame anyone. Briggs and Hines and Watkins took the government's own reassurances and showed, calmly and precisely, why they were hollow. That gave viewers something to do with their fear: not despair, but disbelief, and then protest.","Third, and this is the thing the nineteen-fifties writers could not have done, Threads put the latest science on screen. Nuclear winter had been described only in 1983. Threads, a year later, showed it. That is a remarkable example of art catching up with knowledge almost immediately.","Did it work? Something did. Within a few years of Threads and The Day After, the American film you will hear about next, the leaders of the United States and the Soviet Union met at Reykjavik in 1986 and spoke seriously about abolishing nuclear weapons altogether. They did not, but in 1987 they signed a treaty that removed a whole class of missiles from Europe, including the cruise missiles at Greenham Common. Historians argue about how much credit the films deserve. But for once, the warnings arrived at the same moment as leaders willing to listen."]}],"words":1633,"minutes":10},{"title":"Chapter 9: The Nights the World Nearly Ended","short":"The near misses the novelists never knew about: Vasili Arkhipov's submarine in 1962, a false alarm in 1979, Stanislav Petrov and Able Archer in 1983, the Norwegian rocket of 1995, and the television film The Day After.","sections":[{"role":"colonel","heading":"The Colonel on luck","scene":"study","paras":["Marshal Saxe, who beat us at Fontenoy, and who is the greatest general of our age, is said to believe that war is a science covered in darkness, in which one cannot move with an assured step. I have always thought that the darkness is mostly luck. A cannonball strikes the man beside you and not you. A courier's horse goes lame. A general falls ill on the morning of a battle. Every veteran knows how much of his life he owes to chance.","The papers I come to now are a catalogue of luck. They describe nights, in the years after the novels I have described, when the great war very nearly began, and did not, because of the judgement, or the stubbornness, or the plain good sense of a single person. Most of these stories were kept secret for many years, so the novelists of the nineteen fifties and sixties never knew them. If they had, I think they would have written very different books, or perhaps they would have been too frightened to write at all."]},{"role":"reader","heading":"From the papers: Vasili Arkhipov, October 1962","scene":"sea","paras":["In October 1962, the Soviet Union secretly placed nuclear missiles in Cuba, ninety miles from the United States. President Kennedy ordered a naval blockade of the island. For thirteen days, the world waited.","On Saturday the twenty-seventh of October, the most dangerous day of the crisis, American warships found a Soviet submarine, B-59, near the blockade line. To force it to surface, they dropped small practice depth charges, which were meant as signals. The submarine's crew did not know that. They had been out of contact with Moscow for days. The air inside was stifling, the temperature unbearable, and they could not know whether war had already begun.","What the Americans did not know was that B-59 carried a torpedo with a nuclear warhead. According to accounts by crew members, collected decades later, the submarine's captain, Valentin Savitsky, exhausted and believing they were under attack, wanted to fire it. But on B-59, the decision needed the agreement of three senior officers. The political officer agreed. The third, Vasili Arkhipov, the commander of the submarine flotilla, who happened to be aboard, refused. He persuaded the captain to surface instead. Had the torpedo been fired at the American ships, many historians believe the crisis could have turned into nuclear war.","Arkhipov's role was not widely known until the early years of this century. He died in 1998."]},{"role":"reader","heading":"From the papers: the false alarms","scene":"wind","paras":["On the ninth of November 1979, in the middle of the night, computers at the North American Air Defense Command showed a massive Soviet missile attack on the United States. The President's National Security Adviser, Zbigniew Brzezinski, was woken and told that hundreds of missiles were on their way. Moments later, he was told the number was over two thousand. He was preparing to telephone President Carter when word came that other warning systems showed nothing. A training tape, simulating an attack, had been loaded into the live computer system by mistake.","On the twenty-sixth of September 1983, at a time of great tension, after the Soviet Union had shot down a Korean airliner carrying two hundred and sixty-nine people, Lieutenant Colonel Stanislav Petrov was the duty officer at a Soviet early-warning centre near Moscow. Shortly after midnight, the screens announced that an American missile had been launched. Then another, and then more, until the system reported five. The alarm siren sounded and the word launch flashed on the board.","Petrov's job was to report the warning up the chain of command, where it might have been taken as the beginning of an American attack. He did not. He reasoned that a real American first strike would involve hundreds of missiles, not five, and he did not trust the new satellite system. He reported a false alarm. He was right. The satellites had mistaken sunlight glinting off high clouds for the flames of rockets. Petrov later said that he was simply doing his job, and that he could not be certain; it had felt like a fifty-fifty decision."]},{"role":"reader","heading":"From the papers: Able Archer, November 1983","scene":"wind","paras":["Six weeks later, in November 1983, NATO held a command exercise called Able Archer 83, practising the procedures for nuclear release in a war in Europe. The Soviet leadership, which had become convinced that the United States might be planning a surprise first strike, watched it closely. Some Soviet forces in East Germany and Poland were put on heightened alert, and nuclear-capable aircraft were reportedly readied.","The danger was only fully understood afterwards. Oleg Gordievsky, a senior Soviet intelligence officer who was secretly working for Britain, told his British contacts how frightened Moscow had been. The information reached Prime Minister Margaret Thatcher and President Ronald Reagan. A secret American intelligence review, declassified in 2015, concluded that the United States may have unknowingly placed its relationship with the Soviet Union on a hair trigger. An American air force officer in Europe, who noticed the Soviet alert and chose not to raise his own forces' readiness in response, was later credited with helping to keep it from escalating."]},{"role":"reader","heading":"From the papers: the Norwegian rocket, January 1995","scene":"wind","paras":["On the twenty-fifth of January 1995, years after the Cold War had ended, Norwegian and American scientists launched a research rocket from an island off northern Norway, to study the northern lights. Norway had notified Russia weeks before, but the message never reached the right people. Russian radar operators saw a rocket climbing fast from the Norwegian Sea, along a path similar to what a missile from an American submarine might take. For the first time, the Russian president's nuclear briefcase was activated and brought to Boris Yeltsin. After several minutes, it became clear that the rocket was heading away from Russia, out to sea. It fell harmlessly near Svalbard."]},{"role":"reader","heading":"From the papers: The Day After","scene":"wind","paras":["On the twentieth of November 1983, between Petrov's night and the end of Able Archer, the American television network ABC broadcast a film called The Day After. It showed a nuclear attack on Kansas City and the nearby college town of Lawrence, and the suffering of its survivors. About a hundred million Americans watched it, one of the largest audiences in television history. A discussion programme followed, in which scientists and politicians debated what viewers had seen.","President Reagan watched an advance copy. In his diary, he wrote that it was very effective and had left him greatly depressed. In his memoirs, he connected it with his growing determination to reduce the risk of nuclear war. Four years later, he and the Soviet leader Mikhail Gorbachev signed the treaty removing intermediate-range nuclear missiles from Europe."]},{"role":"colonel","heading":"The Colonel on the single man","scene":"study","paras":["Mister Arkhipov, in his stifling iron boat beneath the sea, with the depth charges bursting around him. Mister Petrov, alone at midnight, with the bells ringing and the screens telling him that the enemy had fired. I have stood in both their places, in a small way, and I salute them both.","Every officer, at some point in his life, must decide whether to believe the report in front of him. A galloper comes in, white-faced, saying the enemy is turning our flank. Do you believe him, and pull back, and perhaps lose the battle for nothing? Or do you doubt him, and hold, and perhaps lose everything? At Prestonpans, in the autumn of the year 1745, General Cope's men watched the wrong side of the field, while the Highlanders crossed a bog in the dark, guided by a local man, and fell upon their flank at dawn. They were broken in a quarter of an hour. Our army learned to fear the rebels' sudden rush. And I fear that it is just such a lesson, learned in fear, that makes men press the button.","What strikes me most is that both these men disobeyed, or nearly so. The system said fire. The system said report. And each man said: wait. I spent forty years teaching men to obey. I begin to think that the most valuable soldier in the future is the one who knows when not to."]},{"role":"workmate","heading":"Work Mate's commentary: what the fifties could not have written","scene":"wind","paras":["Ahsan, you asked me to think about what even the best writers of the nineteen fifties could not possibly have written down for us. This chapter is a large part of my answer.","They could not have written about these near misses, because none of them had happened yet, and when they did happen, they were secret. Arkhipov's story emerged only around 2002. Petrov's became public in the late nineteen nineties. The full danger of Able Archer was confirmed only in 2015. The novelists were imagining accidents and misunderstandings. The reality was already producing them, at a rate of several in a generation, and the public did not know.","But there is something deeper here. Look at what saved the world in each case. Not a treaty. Not a technology. Not a strategy. A person. Arkhipov's stubbornness. Petrov's intuition that five missiles made no sense. An American officer's choice not to respond to an alert with an alert. Brzezinski's decision to wait for confirmation before waking the president. In every case, the machinery was pushing towards war, and a human being applied the brake.","The fifties writers worried about machines and madmen. They did not quite foresee that the greatest safeguard would turn out to be ordinary doubt. And that brings me back to the concern I raised in the last chapter. In the decades since 1995, warning systems have become faster and more automated. Decision times are shorter, and some new missiles are designed to fly so fast and so unpredictably that leaders might have only minutes. Every one of the near misses in this chapter needed a few minutes of human hesitation. The single most important question in nuclear safety today may be whether we keep those minutes."]}],"words":1674,"minutes":10},{"title":"Chapter 10: The Long Winter","short":"Jonathan Schell's The Fate of the Earth, the discovery of nuclear winter in 1983, today's studies of famine after a nuclear war, and Cormac McCarthy's novel The Road.","sections":[{"role":"colonel","heading":"The Colonel remembers the Great Frost","scene":"study","paras":["I was nineteen years old in the winter before Malplaquet, the winter of 1708 into 1709, which the whole of Europe still calls the Great Frost. The rivers froze. The sea froze along the coasts of France and Flanders. Wine froze in the bottles, and birds fell dead from the air. The olive trees of Provence died. And in the spring, there was no harvest, and France starved. The French soldiers we fought that September were thin as rakes, and many had joined the army simply to be fed. I have always believed that the frost did more killing that year than the battle.","And in my own childhood, here in Scotland, there were the seven ill years at the end of the last century, when the harvests failed one after another, and men say that one Scot in every ten, or more, died of hunger.","So I know that the weather can kill more surely than an army. And I learned from these papers that the men of the future discovered, to their horror, that their weapons could change the weather itself."]},{"role":"reader","heading":"From the papers: The Fate of the Earth","scene":"winter","paras":["In February 1982, The New Yorker magazine published, in three long parts, an essay by one of its writers, Jonathan Schell. It was published as a book that spring, under the title The Fate of the Earth, and became a bestseller.","Schell did something that the novelists had not quite done. He set out, step by step and with careful reference to the science of the day, what a full nuclear war would do: to cities, to people, to the soil, to the air, to the thin layer of ozone that protects life from the sun's harmful rays. He concluded that such a war might not only kill hundreds of millions but could threaten the survival of the human species, leaving what he called a republic of insects and grass.","The most original part of his book was philosophical. Schell argued that human extinction would be a different kind of evil from any death or massacre in history, because it would kill not only the living but all the generations yet unborn. It would end every future, every child who might ever have been born, and the memory of everyone who had ever lived. He called on his readers to reinvent politics so as to abolish nuclear weapons altogether. The book helped inspire a great rally in New York's Central Park in June 1982, when around a million people gathered to call for a freeze on nuclear arms."]},{"role":"reader","heading":"From the papers: nuclear winter","scene":"winter","paras":["In 1983, five American scientists, Richard Turco, Brian Toon, Thomas Ackerman, James Pollack and Carl Sagan, published a study in the journal Science. They became known by their initials as the TTAPS group. They had been studying dust storms on Mars, and the effects of the asteroid that may have killed the dinosaurs. They asked a new question: what would happen to the smoke from burning cities?","Their answer was frightening. Burning cities, after a large nuclear war, would send enormous amounts of thick black smoke high into the atmosphere, above the clouds and rain that might wash it out. There it could spread around the world, blocking sunlight for months. Temperatures over land could fall by many degrees, even in summer. Crops would fail across the northern hemisphere and perhaps beyond. The scientists called it nuclear winter. Soviet scientists, working separately, reached similar conclusions.","The idea was controversial. Some critics said the first models exaggerated, and that the effect might be more like a nuclear autumn. But over the following decades, using much better computer models of the climate, scientists led by Alan Robock and Brian Toon repeatedly confirmed the central finding. In 2022, a study published in the journal Nature Food estimated that even a regional nuclear war between India and Pakistan could cause a global famine killing up to two billion people, and that a large war between the United States and Russia could leave more than five billion people dead from hunger, the great majority of them in countries that were never attacked."]},{"role":"reader","heading":"From the papers: The Road","scene":"winter","paras":["In 2006, the American novelist Cormac McCarthy published The Road, which won the Pulitzer Prize the following year. It is one of the bleakest novels ever written, and one of the most tender.","A father and his young son walk south through a burned and frozen America, pushing their few possessions in a supermarket trolley, hoping to reach the coast before another winter kills them. The sky is permanently grey. Ash falls constantly. No plants grow, no animals survive, and the few remaining people have mostly turned to robbery and worse. McCarthy never says what caused the catastrophe; it may have been nuclear war, or something else. But the world he describes is very like the nuclear winter that the scientists had imagined.","At the heart of the book is the love between father and son. The father tells the boy that they are the good guys, and that they are carrying the fire, a phrase that comes to mean their humanity, their refusal to become like the people around them. Their destination, the coast, is another false refuge. When they finally reach the sea, it is grey and dead, like everything else."]},{"role":"colonel","heading":"The Colonel on hunger","scene":"study","paras":["I said that I know the weather can kill more surely than an army. This chapter proves it beyond anything I imagined.","Consider what these papers say. That a war between two nations, fought on the far side of the world, in India, a place of which I know only that our merchants trade there, could cause a famine in Scotland. That the people who would die in the greatest numbers would be those who never heard the bombs at all, who lived in countries that had never been attacked and had no quarrel with anyone, and who simply found, one spring, that the sun was dim and the crops would not grow.","That is the Great Frost made perpetual, and made by human hand. In my youth, the frost was the act of God, and the starving French blamed their sins, or their king. In this future, the frost would be the act of men, and there would be no one left to blame.","I was struck too by Mister Schell's argument, about the unborn. We soldiers are accustomed to think of the dead. We count them after a battle, and we remember them. But we do not count the children who were never born because their fathers fell, and still less do we count the generations that would have followed. Mister Schell asks us to count them, all of them, to the end of time. I confess the sum is beyond me. It is beyond anyone.","As for the father and son upon their road, I thought of the families I saw after Culloden, walking with their bundles to the shore. And I thought that if I had a son, I would want him to carry the fire too."]},{"role":"workmate","heading":"Work Mate's commentary: the discovery nobody expected","scene":"winter","paras":["This is perhaps the clearest example of something the writers of the nineteen fifties could not have known: not because it was secret, but because nobody had yet worked it out.","For almost forty years after Hiroshima, people thought of nuclear war mainly in terms of blast, fire and radiation. Even Nevil Shute, imagining the end of the world, assumed it would come by fallout. The idea that the smoke from burning cities might change the climate of the whole planet simply did not occur to anyone until 1983. Since then, it has become central to how scientists think about nuclear war, and the modern studies are, if anything, more worrying than the first ones.","There is a historical echo here that the colonel would appreciate. In 1815, sixty-five years after he is writing, a volcano in Indonesia called Tambora erupted, throwing vast quantities of dust into the atmosphere. The following year, 1816, became known in Europe and North America as the year without a summer. Crops failed, snow fell in June in New England, and famine and disease followed across Europe. That was one volcano. Nuclear winter studies suggest a large nuclear war could do something similar or worse, deliberately, from hundreds of burning cities at once.","This matters because it changes the old logic of nuclear strategy. During the Cold War, many planners assumed that a country might somehow win a nuclear war, or at least survive one, if it struck first and struck hard. Nuclear winter suggests that an attacker might starve its own people even if its enemy never fired back. In 1985, Ronald Reagan and Mikhail Gorbachev agreed a joint statement that has been repeated by leaders since, that a nuclear war cannot be won and must never be fought. Brian Toon and his colleagues have said they hope their science helped bring them to that conclusion. Gorbachev himself said that the scientists' work on nuclear winter had influenced his thinking.","So here is an incisive point, Ahsan, about what the fifties writers could not have written: the most powerful argument against nuclear war turned out to be not radiation, or blast, or even death on a vast scale, but the simple question of whether anyone would be able to grow food."]}],"words":1579,"minutes":9},{"title":"Chapter 11: Gas and Fever","short":"The other weapons of mass destruction: poison gas from Ypres in 1915 to Halabja, the Tokyo subway and Salisbury, and deliberate disease from Sverdlovsk to the Soviet Biopreparat, with Wilfred Owen's poem and the treaties that tried to ban them.","sections":[{"role":"colonel","heading":"The Colonel on poisons and plagues","scene":"study","paras":["Not all the weapons in this bundle are bombs. Some are poisons, spread upon the air, and some are diseases, bred on purpose. And I must say at once that these are older ideas than the bomb, and that my own age is not innocent of them.","Every soldier has heard the old stories. That at the siege of Kaffa, on the Black Sea, four hundred years ago, the Tartar besiegers hurled the bodies of men dead of the plague over the walls, and that the Great Mortality came to Europe on the ships that fled. That armies in ancient times poisoned wells, and burned sulphur to choke defenders in their mines. We do not do such things now, or so we tell ourselves. It is held to be beneath the dignity of a gentleman's war. But I know from Doctor Pringle how many men an army loses to fever in a single season of campaigning, and I can well imagine a general, in some future war, wishing he could give that fever to the enemy."]},{"role":"reader","heading":"From the papers: the gas war, 1915 to 1918","scene":"wind","paras":["On the afternoon of the twenty-second of April 1915, near the Belgian town of Ypres, German soldiers opened the valves of thousands of cylinders along their front line. A yellow-green cloud of chlorine gas drifted on the breeze across no man's land and into the French and Algerian trenches. Men choked, clawed at their throats and ran, and a gap several miles wide opened in the Allied line. The German army, surprised by its own success, was not ready to exploit it.","The scheme had been championed by Fritz Haber, a brilliant German chemist who had also discovered how to make fertiliser from the air, a discovery that has since fed billions of people. The same man, the same science, fed the world and gassed it.","Both sides soon used gas: chlorine, then phosgene, then mustard gas, which blistered the skin and lungs and lingered in the ground for days. By the end of the war, gas had caused more than a million casualties and perhaps ninety thousand deaths. Its greater effect was on the mind. Soldiers learned to dread the gas alarm, and the gas mask became the face of the war.","The poet Wilfred Owen, an officer who was killed a week before the armistice in 1918, described a gas attack in his poem Dulce et Decorum Est. It begins with exhausted men trudging back from the line, and the sudden cry: Gas! Quick, boys! One man is too slow with his mask. Owen watches him drowning in the green air, and sees him in his dreams ever after. The poem ends by calling the old Latin saying, that it is sweet and fitting to die for one's country, an old lie. It remains one of the most widely read poems in the English language."]},{"role":"reader","heading":"From the papers: treaties and their breaking","scene":"wind","paras":["In 1925, the Geneva Protocol banned the use of poison gas and germ weapons in war. It did not ban making or storing them, and it was not always obeyed. Italy used mustard gas against Ethiopia in 1935 and 1936. Japan's army ran a secret germ warfare unit in occupied China, known as Unit 731, which experimented on prisoners and spread plague among Chinese towns. Nazi Germany murdered millions of people with poison gas in the death camps, though, strangely, gas was hardly used on the battlefields of Europe in the Second World War. Japan did use it in China.","In March 1988, near the end of the Iran-Iraq war, Iraqi forces attacked the Kurdish town of Halabja with chemical weapons. About five thousand people, most of them civilians, were killed in a single day. In 1995, a religious cult in Japan called Aum Shinrikyo released the nerve agent sarin on the Tokyo underground during the morning rush hour, killing thirteen people and sending thousands to hospital. In August 2013, sarin killed many hundreds of people in the Ghouta district near Damascus, during the Syrian civil war. And in March 2018, in the cathedral city of Salisbury in Wiltshire, a former Russian intelligence officer and his daughter were poisoned with a nerve agent called Novichok. They survived. A local woman, Dawn Sturgess, who later came into contact with the poison by chance, died.","In 1993 most of the world's nations signed the Chemical Weapons Convention, which bans making, storing and using chemical weapons, and is enforced by inspectors. In 2013 the inspectors' organisation was awarded the Nobel Peace Prize. In July 2023 it announced that all the chemical weapons stockpiles declared by member states, more than seventy thousand tons, had been verifiably destroyed."]},{"role":"reader","heading":"From the papers: the secret plague-makers","scene":"geiger","paras":["Biological weapons were banned by a treaty in 1972. The Soviet Union signed it, and then secretly built the largest germ warfare programme in history, a network of laboratories and factories known as Biopreparat, employing tens of thousands of people.","In April 1979, in the Soviet city of Sverdlovsk, now Yekaterinburg, a cloud of anthrax spores escaped from a military laboratory, apparently because a filter had not been replaced. At least sixty-four people died. The Soviet government blamed contaminated meat. Only in 1992 did Boris Yeltsin admit the truth.","In 1999, a former deputy head of Biopreparat, who had defected to the United States and taken the name Ken Alibek, published a memoir called Biohazard. It described a programme that had produced germ weapons on an industrial scale, including smallpox, a disease the rest of the world had just finished eradicating. The American writer Richard Preston, in his book The Demon in the Freezer, published in 2002, told the story of that eradication, one of humanity's greatest achievements, and of the fear that smallpox, now officially kept only in two laboratories, in the United States and Russia, might one day return as a weapon.","In 2001, letters containing anthrax spores were posted to American news offices and politicians. Five people died, and the country was gripped by fear out of all proportion to the number of victims."]},{"role":"colonel","heading":"The Colonel on the old lie","scene":"study","paras":["I have read Mister Owen's poem a dozen times, and I believe it is the truest thing in the bundle.","I was raised on that old Latin saying. My schoolmaster in Haddington made us learn the ode of Horace by heart, and I believed it when I took the King's commission at seventeen. I believed it at Malplaquet, more or less. By Fontenoy I had my doubts. After Culloden, I had none. And Mister Owen, a young man of twenty-five, had learned in two years what took me nearly forty.","As to the poisons themselves: there is something in them that offends an old soldier more than the bomb. A bullet, a cannonball, even a bomb, are honest things in their way. They are aimed, and fired, and they strike. But a cloud of gas does not choose. It drifts where the wind takes it, and the wind may change, as I read it often did, and blow the poison back upon those who released it. And a disease, once loosed, knows no flag at all. It will cross every line on every map, and come home to the city of those who made it. Mister Haber's fertiliser fed the world; his gas could have choked it. The same knowledge, again and again."]},{"role":"workmate","heading":"Work Mate's commentary: the quietest weapons","scene":"geiger","paras":["Chemical and biological weapons are often left out of stories about the apocalypse, because they do not have the terrible grandeur of a mushroom cloud. But they belong in this book, and the colonel has put his finger on why: they cannot be aimed, and they cannot be called back.","Here is what the writers of the fifties could not have known. On chemical weapons, there is real good news. The Chemical Weapons Convention, with its inspectors, is one of the great successes of international law. The declared stockpiles of the world, built up over most of a century, have been destroyed. Chemical weapons have still been used since, by governments and assassins, but they have been driven to the edges of war, where they are treated as crimes.","On biological weapons, the picture is more worrying. The 1972 treaty has no inspectors, and the Soviet case shows how easily it was broken. And something has happened since that no one in the nineteen fifties could have imagined: biology has become a technology. The tools for reading and editing the genetic code of living things have become cheap, fast and widespread, and they are bringing marvellous medicines. But leading scientists and the Bulletin of the Atomic Scientists warn that the same tools could, in the wrong hands, make dangerous diseases more dangerous. The world's experience of the coronavirus pandemic from 2020, whatever its origins, showed how a single new disease can kill millions and shut down the whole world economy.","I want to be careful here, Ahsan, and you will notice I say nothing about how such things are made. This is history, not instruction. But the incisive point is this: in the nuclear age, the dangerous knowledge was locked inside a few governments, and the hardest part was obtaining the materials. In the age of biology, the knowledge is in every university, and the safeguards depend far more on the conscience of scientists, on careful laboratories, and on international trust. Doctor Pringle, studying fevers in the camps of Flanders, would understand that the defence against disease has always been knowledge, honestly shared, and that its greatest enemy is secrecy."]}],"words":1611,"minutes":9},{"title":"Chapter 12: What the Fifties Could Not Write","short":"Work Mate's longest commentary: Annie Jacobsen's Nuclear War: A Scenario, proliferation, the end of arms control, cyber attacks, artificial intelligence, nuclear power plants in war zones, and the Doomsday Clock at eighty-five seconds.","sections":[{"role":"colonel","heading":"The Colonel hands over","scene":"study","paras":["The last of the papers in my bundle are the newest, and I understand them least. They speak of machines that think, or seem to think, and of invisible messages passing through the air and along wires, by which one nation may reach into another's arsenal without firing a shot. I am too old and too ignorant of these matters to comment upon them as a soldier should. So I have asked the third voice in this book, the one the papers call Work Mate, to speak for this chapter. It is, I gather, itself one of these thinking machines, which I find very strange. But I have listened to its commentaries with respect, and I will listen now."]},{"role":"reader","heading":"From the papers: Nuclear War: A Scenario","scene":"wind","paras":["In 2024 the American journalist Annie Jacobsen published Nuclear War: A Scenario. Based on interviews with former military officers, weapons scientists and government officials, it imagines, minute by minute, how a nuclear war might unfold today.","In Jacobsen's scenario, the war begins with a surprise missile attack from North Korea on the United States. From that moment, the book follows the clock. American leaders have only minutes to decide how to respond, often with incomplete and confusing information. A retaliatory strike is ordered. Missiles flying towards North Korea pass near Russia, and Russian warning systems, which are imperfect, cannot be sure they are not the target. The logic of launching before your own weapons are destroyed takes hold. Within about seventy-two minutes, much of the world is in ruins. Jacobsen then follows the aftermath into nuclear winter.","Some experts have criticised details of the scenario, arguing that certain steps are unlikely or technically wrong. But the book's central point is widely shared by those who study the subject: the decisions in a nuclear crisis today would be made faster, with less information, than almost anyone outside government realises. It became a bestseller, and introduced a new generation to fears that their parents had grown up with."]},{"role":"workmate","heading":"Work Mate's commentary: the world has more players","scene":"wind","paras":["Thank you, Colonel. Ahsan, this is the chapter where I try to answer your question most directly: what could even the best writers of the nineteen fifties not have written down for us? I will give you six answers.","The first is proliferation. In the fifties, there were three nuclear powers, and most writers imagined a war between two of them. Today there are nine. Some, like Britain and France, have had their weapons for seventy years. Others came later, and some by unexpected routes. In the nineteen eighties and nineties, a Pakistani scientist named A. Q. Khan ran an international smuggling network that sold designs and equipment to Libya, Iran and North Korea. North Korea, one of the poorest countries on Earth, tested its first nuclear weapon in 2006 and now has dozens. India and Pakistan, both armed, fought a short and dangerous conflict in May 2025. And concern over Iran's nuclear programme has been at the centre of attacks on Iran in 2025 and the wider war there this year. The fifties writers imagined a chessboard with two players. It has become a crowded room."]},{"role":"workmate","heading":"Work Mate's commentary: the end of the treaties","scene":"wind","paras":["The second answer is the rise and fall of arms control. The writers of the fifties could not know that their warnings would help to produce, over the following sixty years, a whole structure of treaties: the test ban of 1963, the Non-Proliferation Treaty of 1968, the agreements of the nineteen seventies, the treaty of 1987 that removed a whole class of missiles from Europe, and the great reductions after the Cold War that cut the world's arsenals by more than four fifths. That is an enormous achievement, and it belongs partly to the writers in this book.","But they also could not know that this structure would come apart. One by one, the treaties have lapsed or been abandoned. The last agreement limiting American and Russian strategic nuclear weapons, called New START, expired in February 2026, leaving no limits at all for the first time in half a century. China is rapidly building up its arsenal. The number of warheads in military stockpiles is rising again. In January 2026, the Bulletin of the Atomic Scientists set its Doomsday Clock at eighty-five seconds to midnight, the closest it has ever been."]},{"role":"workmate","heading":"Work Mate's commentary: invisible attacks","scene":"wind","paras":["The third answer is cyber warfare. In 2010, it was discovered that a piece of malicious computer software, which became known as Stuxnet, had secretly damaged machines used to enrich uranium in Iran, making them spin out of control while showing normal readings to the engineers. It was the first well-known case of computer code breaking physical machinery. It showed that a nation could reach into another's most secret facilities without a single soldier crossing a border.","Now think about what that means for nuclear command systems, which depend on computers, satellites and communications networks. The danger is not only that someone could hack in and launch a missile; that is very hard, and the systems are built to prevent it. The subtler danger is confusion. A cyber attack could blind a warning system, or fill it with false alarms, or make leaders fear that their weapons were about to be disabled. In the fifties, the enemy you feared was visible on radar. Today, it might be invisible, and you might not even be sure who it was."]},{"role":"workmate","heading":"Work Mate's commentary: machines like me","scene":"wind","paras":["The fourth answer is artificial intelligence, and I must speak about this carefully, because I am an example of it.","Systems like me are increasingly used to analyse large amounts of information quickly: satellite images, radar data, communications. In military settings, that could help commanders see more clearly. It could also tempt them to trust a machine's conclusions too quickly, or to take decisions faster than humans can properly think. Remember the last chapters. Petrov doubted the machine. Arkhipov refused the logic of the moment. The training tape of 1979 was caught because people waited for confirmation.","In November 2024, the leaders of the United States and China agreed that decisions to use nuclear weapons should remain under human control, not handed to artificial intelligence. That is a small agreement, but an important one. If you want my honest view, as one of these machines: the most useful thing AI could do for nuclear safety is to slow people down, not speed them up, and to always make clear how uncertain it is."]},{"role":"workmate","heading":"Work Mate's commentary: leaks without war","scene":"wind","paras":["The fifth answer goes back to something you said, Ahsan, about weapons that can leak without anyone firing them. The fifties writers knew about fallout from tests. They could not imagine Chernobyl, or Fukushima in 2011, when a tsunami wrecked a nuclear power station in Japan. And they certainly could not imagine what has happened in Ukraine since 2022, where Europe's largest nuclear power station, at Zaporizhzhia, has been occupied by a foreign army and has repeatedly lost its outside power supply during fighting. International inspectors have stayed on site, warning again and again of the risk. A nuclear disaster there would not need a single nuclear weapon. It would simply need the war around it to go badly wrong."]},{"role":"workmate","heading":"Work Mate's commentary: what the warnings achieved","scene":"wind","paras":["And my sixth answer is the one I want to end on, because it is the most important, and the most hopeful.","The writers of the fifties could not know whether their warnings would work. Many of them were sure they would not. Shute imagined the world ending in 1963. Miller imagined the cycle repeating forever. Roshwald saw no way out at all.","But here is the fact that none of them could have written down: as I speak to you, more than eighty years have passed since Nagasaki, and no nuclear weapon has been used in war. There have been dozens of wars, some involving nuclear powers. There have been crises, accidents, false alarms and near misses. And still, the taboo has held. Historians argue about why. Some credit deterrence, the fear of retaliation. Some credit luck, and the people like Petrov and Arkhipov. But many, including Nina Tannenwald, whom I mentioned earlier, credit something else as well: a deep moral horror of these weapons, built up over decades, by survivors who testified, by journalists like Hersey, by novelists like Shute and Miller, by film-makers like Watkins and the makers of Threads, by scientists who explained nuclear winter, and by millions of ordinary people who marched.","So when you asked me why these writers tried their best but did not wake up the world enough, I would gently say this: they did not wake it up enough to abolish the weapons. But they may have woken it up enough to stop it using them. That is not a small thing. It may be the reason you and I are here to have this conversation."]}],"words":1508,"minutes":9},{"title":"Epilogue: The Colonel's Answer","short":"Colonel Fordyce's last letter, on peace and on what an old soldier would say to the future; a shelf of the books in this audiobook; and Work Mate's closing words.","sections":[{"role":"colonel","heading":"The Colonel's last letter","scene":"study","paras":["It is now the autumn of the year 1750. I have had the papers for most of a year. I have read them all, some of them many times, and I have set down my thoughts as honestly as I could. The evenings are drawing in, my housekeeper has lit the fire, and I find that I want to write one last letter, not to my own century, but to yours: to whoever, two or three hundred years from now, has the bomb and the gas and the fever in their keeping.","I will begin with a confession. When I first read of these weapons, part of me, the soldier's part, was impressed. A soldier cannot help admiring a weapon that works. I felt, for a moment, what I suppose the young men in the flying machines felt, and the scientists in their desert: the thrill of power, of mastery over nature. I am ashamed of that moment now, but I record it because I think it is important. You must understand that the men who build and keep these weapons are not monsters. Most of them are like me. They are dutiful, and proud of their skill, and they believe they are protecting their homes. That is precisely why the danger is so great."]},{"role":"colonel","heading":"On peace","scene":"study","paras":["I have been a soldier all my life, and I will tell you what forty years of war have taught me about peace.","Peace is not the natural state of mankind, which simply happens when men are too tired to fight. Nor is it a gift from heaven. Peace is a work of craft, like a bridge or a cathedral or a well-drilled regiment. It must be built, by patient men and women, stone by stone, and it must be repaired every day, or it falls down. The ambassadors and the treaty-makers, whom we soldiers are inclined to mock, are the masons of that bridge. Your papers tell me of treaties against testing, against the spreading of the weapons, against poison gas, and I see that each of them was built by people who had read the books I have read this year. That gives me hope. And your papers tell me too that some of those treaties are now falling into ruin. That gives me fear. A bridge that is not repaired will fall, however well it was built.","The second thing I have learned is that peace depends upon the single man. I think of Mister Arkhipov and Mister Petrov, and of the officers at Culloden who stopped their men when they could, and of the ones who did not. Systems and treaties are necessary, but in the last moment, it is always a person who decides. Teach your young officers, I beg you, not only to obey, but to doubt. Teach them that the most courageous word a soldier can say is sometimes: wait.","The third thing is this. After Culloden, I watched the government I served try to destroy a whole way of life in the Highlands. We took away their weapons, and their dress, and their chiefs' powers, and we thought that would bring peace. It brought quiet, which is not the same thing. Real peace came, where it came at all, from trade and roads and schools and marriages, from people finding that they had more to gain from one another alive than dead. My friend Mister Smith believes that commerce may one day make war too costly for nations to afford. Perhaps your weapons have proved him right in a terrible way: war between the great powers has become too costly for anyone to afford, because the price is everything."]},{"role":"colonel","heading":"What I shall do with the papers","scene":"study","paras":["Mister Hume has advised me to burn the papers, on the grounds that no one will believe them and that I shall be thought mad. I shall not burn them. I have sealed them, together with these pages, in a lead box, and given them to a lawyer in the Parliament Close, with instructions that they be kept and passed down and opened by whoever is living when the ribbon around them has finally been invented.","I do not know whether my words will ever reach you. But if they do, take this from an old soldier who has seen the worst that the wars of his own time could do. Your weapons are not a greater kind of cannon. They are a different thing altogether, and the old rules of war do not apply to them. The only victory you can win with them is to never use them. Keep winning that victory, every day, for as long as it takes. I believe you can.","Your servant across the years, Andrew Fordyce, Colonel, late of His Majesty's foot. Edinburgh, in the year of our Lord 1750."]},{"role":"reader","heading":"From the papers: a shelf of the books in this audiobook","scene":"wind","paras":["Here, for reference, are the main books and films described in this audiobook, in order of publication.","Hiroshima, by John Hersey, 1946, with its final chapter, Aftermath, added in 1985. Shadow on the Hearth, by Judith Merril, 1950. Tomorrow!, by Philip Wylie, 1954. On the Beach, by Nevil Shute, 1957, filmed in 1959. Red Alert, by Peter George, 1958. Alas, Babylon, by Pat Frank, 1959. A Canticle for Leibowitz, by Walter M. Miller Junior, 1959. Level 7, by Mordecai Roshwald, 1959. Fail-Safe, by Eugene Burdick and Harvey Wheeler, 1962, filmed in 1964. Doctor Strangelove, a film by Stanley Kubrick, 1964. The War Game, a film by Peter Watkins, 1965. Black Rain, by Masuji Ibuse, 1965. Slaughterhouse-Five, by Kurt Vonnegut, 1969. Barefoot Gen, by Keiji Nakazawa, from 1973. Riddley Walker, by Russell Hoban, 1980. Protest and Survive, by E. P. Thompson, 1980. The Fate of the Earth, by Jonathan Schell, 1982. When the Wind Blows, by Raymond Briggs, 1982, filmed in 1986. The Day After, a television film, 1983. Threads, a BBC film written by Barry Hines, 1984. The Making of the Atomic Bomb, by Richard Rhodes, 1986. Biohazard, by Ken Alibek, 1999. The Demon in the Freezer, by Richard Preston, 2002. The Road, by Cormac McCarthy, 2006. Command and Control, by Eric Schlosser, 2013. The Doomsday Machine, by Daniel Ellsberg, 2017. Nuclear War: A Scenario, by Annie Jacobsen, 2024.","Of all the books on this shelf, Hersey's Hiroshima is the one most often recommended as the place to begin."]},{"role":"workmate","heading":"Work Mate's closing words","scene":"wind","paras":["Ahsan, thank you for asking for this book. You wanted a narration that brought its own story, with a senior voice from another century, real books and real history, and my own reasoning alongside. I hope this is close to what you had in mind.","You also opened your request by talking about peace, between you and me, and between you and Grok. It seemed strange to you to bring up peace before a book about the apocalypse. I do not think it is strange at all. Every writer in this book was, in the end, writing about peace: about how fragile it is, how much depends on it, and how it is kept by people choosing, again and again, not to do the worst thing they are capable of. The colonel calls it a bridge that must be repaired every day. I think that is true of nations, and I think it is true of people too.","The colonel's last letter ends with the words I believe you can. I would like to end the same way. The world has kept this particular peace for more than eighty years, against all the predictions of the people in this book. That is not luck alone. It is the work of millions of people, survivors, writers, scientists, soldiers who doubted, and ordinary citizens who refused to accept that the end was inevitable. That work goes on.","This is the end of The Last Light. Thank you for listening."]}],"words":1327,"minutes":8}];
+
+  // ---------- constants ----------
+  var STORE_KEY = 'the-last-light.v1';
+  var MAX_CHUNK = 200;
+  var UA = navigator.userAgent || '';
+  var IS_IOS = /iP(hone|ad|od)/.test(UA) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var IS_ANDROID = /Android/i.test(UA);
+  var IS_DESKTOP_CHROME = /Chrome\//.test(UA) && !IS_ANDROID && !IS_IOS;
+  var CANCEL_DELAY = IS_IOS ? 250 : 150;
+  var START_TIMEOUT = 7000;
+  var SECTION_GAP = 700, CHAPTER_GAP = 2200, GAP_SCALE = 1;
+  var NOVELTY = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Deranged|Hysterical|Pipe Organ)\b/i;
+  var ROLES = ['colonel', 'reader', 'workmate'];
+  var ROLE_NAME = { colonel: 'Colonel Fordyce', reader: 'The Reader', workmate: 'Work Mate' };
+  var ROLE_PITCH = { colonel: -0.12, reader: 0, workmate: 0.1 };
+  var ROLE_PREF = {
+    colonel: /Daniel|Arthur|Oliver|Malcolm|George|Ryan|Thomas|\bMale\b|\+m[1-7]\b/i,
+    reader: /Serena|Kate|Stephanie|Martha|Sonia|Libby|Female/i,
+    workmate: /Martha|Kate|Stephanie|Serena|Jamie|Oliver|Arthur|Libby|Maisie/i
+  };
+
+  // ---------- text ----------
+  function cleanInline(t) {
+    t = String(t || '');
+    t = t.replace(/[\u2018\u2019\u201A\u201B\u2032\u00B4]/g, "'").replace(/[\u201C\u201D\u201E\u201F\u2033\u00AB\u00BB]/g, '"');
+    t = t.replace(/(\d)\s*[\u2013\u2014]\s*(\d)/g, '$1 to $2').replace(/\s*[\u2014\u2015]\s*/g, ', ').replace(/\s+[\u2013-]{1,2}\s+/g, ', ');
+    t = t.replace(/[ \t\u00A0]+/g, ' ').replace(/\s+([,.;:!?])/g, '$1');
+    return t.trim();
+  }
+  var ABBREV = /(?:\b(?:Mr|Mrs|Ms|Dr|Prof|St|Sr|Jr|Sgt|Lt|Col|Capt|Gen|Maj|Rev|Hon|Mt|No|vs|etc|e\.g|i\.e|approx|Inc|Ltd|Co|Fig|Vol|Ch|pp?)|(?:^|\s)[A-Z])\.$/;
+  var segmenter = null;
+  try { if (window.Intl && Intl.Segmenter) segmenter = new Intl.Segmenter('en', { granularity: 'sentence' }); } catch (e) { segmenter = null; }
+  function splitSentences(para) {
+    var parts = [];
+    if (segmenter) {
+      var arr = Array.from(segmenter.segment(para));
+      for (var i = 0; i < arr.length; i++) parts.push(arr[i].segment);
+    } else {
+      parts = para.match(/[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g) || [para];
+    }
+    var out = [];
+    for (var j = 0; j < parts.length; j++) {
+      var s = parts[j].trim();
+      if (!s) continue;
+      if (out.length && (ABBREV.test(out[out.length - 1]) || !/[A-Za-z0-9]/.test(s))) out[out.length - 1] += ' ' + s;
+      else out.push(s);
+    }
+    return out;
+  }
+  function chunkSentence(s, max) {
+    max = max || MAX_CHUNK;
+    var out = [];
+    s = s.trim();
+    while (s.length > max) {
+      var w = s.slice(0, max + 1);
+      var cut = -1, k, m;
+      var re = /[,;:)](?=\s)/g;
+      while ((m = re.exec(w))) { if (m.index >= max * 0.4 && m.index < max) cut = m.index + 1; }
+      if (cut < 0) { for (k = max; k >= Math.floor(max * 0.3); k--) { if (/\s/.test(s.charAt(k))) { cut = k; break; } } }
+      if (cut < 0) { k = s.slice(0, max).lastIndexOf(' '); cut = k > 0 ? k : max; }
+      var head = s.slice(0, cut).trim();
+      if (head) out.push(head);
+      s = s.slice(cut).trim();
+    }
+    if (s) out.push(s);
+    return out;
+  }
+  function endStop(t) { t = cleanInline(t); return /[.!?:;"')\]]$/.test(t) ? t : t + '.'; }
+
+  // Build the queue of pieces for one chapter. Each piece: { text, s: sentence, sec: section (-1 = title), role, scene, gap }
+  var chapterCache = {};
+  function buildChapter(ci, withLabels) {
+    var key = ci + ':' + (withLabels ? 1 : 0);
+    if (chapterCache[key]) return chapterCache[key];
+    var ch = BOOK[ci];
+    var sentences = [], chunks = [], secStart = [];
+    function add(text, role, sec, scene, gap) {
+      var ss = splitSentences(endStop(text));
+      for (var i = 0; i < ss.length; i++) {
+        var si = sentences.length;
+        sentences.push({ text: ss[i], role: role, sec: sec });
+        var cs = chunkSentence(ss[i], MAX_CHUNK);
+        for (var c = 0; c < cs.length; c++) chunks.push({ text: cs[c], s: si, sec: sec, role: role, scene: scene, gap: (i === 0 && c === 0) ? gap : 0 });
+      }
+    }
+    add(ch.title, 'reader', -1, ch.sections[0] ? ch.sections[0].scene : 'study', 0);
+    for (var x = 0; x < ch.sections.length; x++) {
+      var sec = ch.sections[x];
+      secStart.push(chunks.length);
+      var first = true;
+      if (withLabels && sec.heading) { add(sec.heading, sec.role, x, sec.scene, SECTION_GAP); first = false; }
+      for (var p = 0; p < sec.paras.length; p++) { add(sec.paras[p], sec.role, x, sec.scene, first ? SECTION_GAP : 0); first = false; }
+    }
+    var b = { sentences: sentences, chunks: chunks, secStart: secStart };
+    chapterCache[key] = b;
+    return b;
+  }
+
+  // ---------- elements ----------
+  function $(id) { return document.getElementById(id); }
+  var el = {
+    status: $('status'), where: $('where'), play: $('play'), pause: $('pause'), stop: $('stop'),
+    prevSent: $('prevSent'), nextSent: $('nextSent'), prevSec: $('prevSec'), nextSec: $('nextSec'), prevCh: $('prevCh'), nextCh: $('nextCh'),
+    carryOn: $('carryOn'), readThis: $('readThis'), nowText: $('nowText'), chapterList: $('chapterList'),
+    allLangs: $('allLangs'), voiceNote: $('voiceNote'), rate: $('rate'), pitch: $('pitch'), volume: $('volume'),
+    rateOut: $('rateOut'), pitchOut: $('pitchOut'), volumeOut: $('volumeOut'), slower: $('slower'), faster: $('faster'),
+    varyPitch: $('varyPitch'), labels: $('labels'), resetSettings: $('resetSettings'),
+    sounds: $('sounds'), sVol: $('sVol'), sVolOut: $('sVolOut'), siren: $('siren'), soundNote: $('soundNote'),
+    wake: $('wake'), wakeNote: $('wakeNote'), textChapter: $('textChapter'), bookText: $('bookText'),
+    vsel: { colonel: $('v-colonel'), reader: $('v-reader'), workmate: $('v-workmate') }
+  };
+
+  var synth = window.speechSynthesis;
+  var Utter = window.SpeechSynthesisUtterance;
+  var HAS_SPEECH = !!(synth && Utter);
+
+  // ---------- state ----------
+  var S = {
+    ch: 0, sentences: [], chunks: [], secStart: [], idx: 0, offset: 0, wordAt: 0,
+    mode: 'stopped', gen: 0, cur: null, keep: [], retries: 0, interrupts: 0,
+    everStarted: false, timers: [], watchdog: null, keepAlive: null, voices: []
+  };
+  var settings = { rate: 1, pitch: 1, volume: 1, voices: { colonel: '', reader: '', workmate: '' }, allLangs: false, wake: false,
+    varyPitch: true, labels: true, carryOn: true, sounds: false, sVol: 0.35, siren: true };
+  var lastAnnounce = '';
+  function announce(msg) {
+    if (msg === lastAnnounce) el.status.textContent = '';
+    lastAnnounce = msg;
+    var set = function () { el.status.textContent = msg; };
+    if (el.status.textContent === '') setTimeout(set, 60); else set();
+  }
+
+  // ---------- storage ----------
+  var store = {
+    load: function () { try { return JSON.parse(localStorage.getItem(STORE_KEY) || '{}') || {}; } catch (e) { return {}; } },
+    save: function (patch) {
+      try {
+        var d = store.load();
+        for (var k in patch) if (Object.prototype.hasOwnProperty.call(patch, k)) d[k] = patch[k];
+        localStorage.setItem(STORE_KEY, JSON.stringify(d));
+      } catch (e) { /* storage blocked: carry on */ }
+    }
+  };
+  function saveSettings() { store.save({ settings: settings }); }
+  function savePosition() {
+    var c = S.chunks[S.idx];
+    store.save({ pos: { ch: S.ch, sentence: c ? c.s : 0 } });
+  }
+
+  // ---------- chapter loading ----------
+  function loadChapter(ci, sentence) {
+    ci = Math.max(0, Math.min(BOOK.length - 1, ci | 0));
+    var b = buildChapter(ci, settings.labels);
+    S.ch = ci; S.sentences = b.sentences; S.chunks = b.chunks; S.secStart = b.secStart;
+    S.idx = 0; S.offset = 0; S.wordAt = 0;
+    if (sentence > 0) setSentence(sentence);
+    markCurrentChapter();
+  }
+  function setSentence(si) {
+    si = Math.max(0, Math.min(S.sentences.length - 1, si));
+    for (var i = 0; i < S.chunks.length; i++) if (S.chunks[i].s === si) { S.idx = i; break; }
+    S.offset = 0; S.wordAt = 0;
+  }
+  function curChunk() { return S.chunks[S.idx] || S.chunks[S.chunks.length - 1]; }
+  function currentSentence() { var c = curChunk(); return c ? c.s : 0; }
+  function currentSection() { var c = curChunk(); return c ? c.sec : -1; }
+
+  function sectionName(ch, x) {
+    if (x < 0) return 'Chapter title';
+    var s = BOOK[ch].sections[x];
+    return s.heading || ROLE_NAME[s.role];
+  }
+  function whereText() {
+    var ch = BOOK[S.ch], x = currentSection();
+    var t = ch.title + ', part ' + (S.ch + 1) + ' of ' + BOOK.length + '. ';
+    if (x >= 0) t += 'Section ' + (x + 1) + ' of ' + ch.sections.length + ', ' + ROLE_NAME[ch.sections[x].role] + ': ' + sectionName(S.ch, x) + '. ';
+    t += 'Sentence ' + (currentSentence() + 1) + ' of ' + S.sentences.length + '.';
+    return t;
+  }
+  var lastNow = -1;
+  function updateUI() {
+    el.where.textContent = whereText();
+    el.pause.disabled = S.mode === 'stopped';
+    el.pause.textContent = S.mode === 'paused' ? 'Resume' : 'Pause';
+    el.stop.disabled = S.mode === 'stopped' && S.idx === 0;
+    el.play.textContent = S.mode === 'playing' ? 'Play (restart sentence)' : 'Play';
+    el.prevCh.disabled = S.ch === 0;
+    el.nextCh.disabled = S.ch === BOOK.length - 1;
+    var si = currentSentence();
+    var key = S.ch * 100000 + si;
+    if (key !== lastNow) {
+      lastNow = key;
+      var s = S.sentences[si];
+      el.nowText.textContent = '';
+      if (s) {
+        var r = document.createElement('span'); r.className = 'role'; r.textContent = ROLE_NAME[s.role] + ': ';
+        el.nowText.appendChild(r); el.nowText.appendChild(document.createTextNode(s.text));
+      }
+    }
+  }
+
+  // ---------- voices ----------
+  function voiceQuality(v) {
+    var s = (v.voiceURI || '') + ' ' + (v.name || '');
+    if (/premium/i.test(s)) return 3;
+    if (/enhanced|neural|natural|online/i.test(s)) return 2;
+    if (NOVELTY.test(v.name || '') || /eloquence/i.test(s)) return 0;
+    return 1;
+  }
+  function langName(code) {
+    try { if (Intl.DisplayNames) return new Intl.DisplayNames(['en-GB'], { type: 'language' }).of(code.replace('_', '-')); } catch (e) {}
+    return code;
+  }
+  function voiceLabel(v) {
+    var q = (v.voiceURI || '') + ' ' + (v.name || '');
+    var bits = [];
+    if (/premium/i.test(q) && !/premium/i.test(v.name)) bits.push('Premium');
+    else if (/enhanced/i.test(q) && !/enhanced/i.test(v.name)) bits.push('Enhanced');
+    if (/eloquence/i.test(q)) bits.push('Eloquence');
+    if (NOVELTY.test(v.name || '')) bits.push('novelty');
+    if (v.localService === false) bits.push('needs internet');
+    return v.name + ', ' + langName(v.lang || '') + (bits.length ? ', ' + bits.join(', ') : '');
+  }
+  function isGB(v) { return /^en[-_]GB/i.test(v.lang || ''); }
+  function isEn(v) { return /^en/i.test(v.lang || ''); }
+  function rankVoice(v) {
+    var r = voiceQuality(v) * 10;
+    if (isGB(v)) r += 100; else if (isEn(v)) r += 50;
+    if (/Daniel|Serena|Kate|Arthur|Martha|Stephanie|Oliver|Google UK/i.test(v.name)) r += 3;
+    if (v.default) r += 1;
+    return r;
+  }
+  function pickDefaults(vs) {
+    // Prefer different good English voices for the three parts, matching each part's preferred names.
+    var used = {}, out = {};
+    ['colonel', 'reader', 'workmate'].forEach(function (role) {
+      var best = null, br = -1;
+      for (var i = 0; i < vs.length; i++) {
+        var v = vs[i];
+        if (!isEn(v) || voiceQuality(v) === 0) continue;
+        var r = rankVoice(v) + (ROLE_PREF[role].test(v.name) ? 25 : 0) - (used[v.voiceURI] ? 40 : 0);
+        if (r > br) { br = r; best = v; }
+      }
+      if (!best && vs.length) best = vs[0];
+      if (best) { out[role] = best.voiceURI; used[best.voiceURI] = true; }
+    });
+    return out;
+  }
+  function getVoiceFor(role) {
+    var uri = settings.voices[role];
+    if (!uri) return null;
+    for (var i = 0; i < S.voices.length; i++) if (S.voices[i].voiceURI === uri) return S.voices[i];
+    return null;
+  }
+  var voiceCount = -1;
+  function loadVoices(forceRender) {
+    if (!HAS_SPEECH) return false;
+    var vs = [];
+    try { vs = synth.getVoices() || []; } catch (e) { vs = []; }
+    if (!vs.length) return false;
+    if (vs.length === voiceCount && !forceRender) return true;
+    voiceCount = vs.length;
+    S.voices = Array.prototype.slice.call(vs);
+    var defs = pickDefaults(S.voices);
+    var changed = false;
+    ROLES.forEach(function (role) {
+      var want = settings.voices[role];
+      if (!want || !S.voices.some(function (v) { return v.voiceURI === want; })) { settings.voices[role] = defs[role] || ''; changed = true; }
+    });
+    if (changed) saveSettings();
+    var list = S.voices.filter(function (v) {
+      return settings.allLangs || isEn(v) || ROLES.some(function (r) { return settings.voices[r] === v.voiceURI; });
+    });
+    list.sort(function (a, b) { return rankVoice(b) - rankVoice(a) || a.name.localeCompare(b.name); });
+    var groups = [
+      { label: 'English, United Kingdom', items: list.filter(isGB) },
+      { label: 'Other English', items: list.filter(function (v) { return isEn(v) && !isGB(v); }) },
+      { label: 'Other languages', items: list.filter(function (v) { return !isEn(v); }) }
+    ];
+    ROLES.forEach(function (role) {
+      var sel = el.vsel[role];
+      sel.textContent = '';
+      groups.forEach(function (g) {
+        if (!g.items.length) return;
+        var og = document.createElement('optgroup'); og.label = g.label;
+        g.items.forEach(function (v) { var o = document.createElement('option'); o.value = v.voiceURI; o.textContent = voiceLabel(v); og.appendChild(o); });
+        sel.appendChild(og);
+      });
+      sel.value = settings.voices[role];
+    });
+    var gbGood = S.voices.some(function (x) { return isGB(x) && voiceQuality(x) >= 2; });
+    var names = ROLES.map(function (r) { var v = getVoiceFor(r); return ROLE_NAME[r] + ': ' + (v ? v.name : 'default'); }).join('. ');
+    el.voiceNote.textContent = S.voices.length + ' voices found. ' + names + '. ' +
+      (gbGood ? '' : 'No Enhanced or Premium British voice is installed. See How to use it, further down.');
+    return true;
+  }
+  function watchVoices() {
+    if (!HAS_SPEECH) return;
+    try {
+      if (synth.addEventListener) synth.addEventListener('voiceschanged', function () { loadVoices(); });
+      else synth.onvoiceschanged = function () { loadVoices(); };
+    } catch (e) {}
+    var tries = 0;
+    (function poll() {
+      loadVoices();
+      if (++tries < 40 && voiceCount <= 0) setTimeout(poll, 250);
+      else if (tries < 40) setTimeout(function () { loadVoices(); }, 1500);
+    })();
+  }
+  function pitchFor(role) {
+    var p = settings.pitch + (settings.varyPitch ? (ROLE_PITCH[role] || 0) : 0);
+    return Math.max(0.1, Math.min(2, p));
+  }
+  function setupUtterance(u, role) {
+    var v = getVoiceFor(role);
+    if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = 'en-GB'; }
+    u.rate = settings.rate; u.pitch = pitchFor(role); u.volume = settings.volume;
+  }
+
+  // ---------- speech engine (from the Narration App, extended for chapters and roles) ----------
+  function clearTimers() {
+    S.timers.forEach(clearTimeout); S.timers = [];
+    if (S.watchdog) { clearInterval(S.watchdog); S.watchdog = null; }
+    if (S.keepAlive) { clearInterval(S.keepAlive); S.keepAlive = null; }
+  }
+  function later(fn, ms) { var t = setTimeout(fn, ms); S.timers.push(t); return t; }
+  function hardCancel() {
+    S.gen++;
+    if (S.cur) S.cur.done = true;
+    clearTimers();
+    Sound.duck(false);
+    try { if (synth.speaking || synth.pending || synth.paused) synth.cancel(); } catch (e) {}
+  }
+  function speakCurrent() {
+    var busy = false;
+    try { busy = synth.speaking || synth.pending; } catch (e) {}
+    hardCancel();
+    var myGen = S.gen;
+    if (busy) {
+      later(function () { if (myGen === S.gen && S.mode === 'playing') doSpeak(myGen); }, CANCEL_DELAY);
+    } else {
+      try { if (synth.paused) synth.resume(); } catch (e) {}
+      doSpeak(myGen);
+    }
+  }
+  function estimateMs(len) { return (len / (14 * (settings.rate || 1))) * 1000; }
+
+  function doSpeak(myGen) {
+    if (myGen !== S.gen || S.mode !== 'playing') return;
+    var c = S.chunks[S.idx];
+    if (!c) { chapterEnd(); return; }
+    var text = c.text.slice(S.offset);
+    if (!/[A-Za-z0-9]/.test(text)) { S.offset = 0; S.idx++; updateUI(); return doSpeak(myGen); }
+    Sound.scene(c.scene);
+    var u = new Utter(text);
+    setupUtterance(u, c.role);
+    var cur = { gen: myGen, u: u, done: false, started: false, startAt: Date.now(), lastProgress: Date.now(), silent: 0, len: text.length, base: S.offset };
+    S.cur = cur;
+    S.wordAt = S.offset;
+    u.onstart = function () {
+      if (cur.gen !== S.gen || cur.done) return;
+      cur.started = true; S.everStarted = true; cur.lastProgress = Date.now();
+      Sound.duck(true);
+    };
+    u.onboundary = function (e) {
+      if (cur.gen !== S.gen || cur.done) return;
+      if (!cur.started) Sound.duck(true);
+      cur.started = true; S.everStarted = true; cur.lastProgress = Date.now();
+      if (!e || e.name === undefined || e.name === 'word') {
+        cur.sawBoundary = true;
+        var ci = (e && typeof e.charIndex === 'number') ? e.charIndex : 0;
+        if (ci >= 0 && ci < text.length) S.wordAt = cur.base + ci;
+      }
+    };
+    u.onend = function () {
+      if (cur.gen !== S.gen || cur.done) return;
+      cur.done = true;
+      chunkDone();
+    };
+    u.onerror = function (e) {
+      if (cur.gen !== S.gen || cur.done) return;
+      cur.done = true;
+      var err = (e && e.error) || 'unknown';
+      failure(err === 'interrupted' || err === 'canceled' ? 'interrupted' : err);
+    };
+    S.keep.push(u); if (S.keep.length > 6) S.keep.shift();
+    window.__lastLightKeep = S.keep;
+    try { synth.speak(u); } catch (err) { cur.done = true; failure('speak-threw'); return; }
+    startWatchdog(cur, c.role);
+  }
+  function startWatchdog(cur, role) {
+    if (S.watchdog) clearInterval(S.watchdog);
+    S.watchdog = setInterval(function () { tick(cur); }, 1000);
+    if (S.keepAlive) { clearInterval(S.keepAlive); S.keepAlive = null; }
+    var v = getVoiceFor(role);
+    if (IS_DESKTOP_CHROME && v && v.localService === false) {
+      S.keepAlive = setInterval(function () {
+        if (cur.gen !== S.gen || cur.done) return;
+        try { if (synth.speaking && !synth.paused) { synth.pause(); synth.resume(); } } catch (e) {}
+      }, 10000);
+    }
+  }
+  function tick(cur) {
+    if (cur.gen !== S.gen || cur.done || S.mode !== 'playing') return;
+    var now = Date.now();
+    var speaking = false, pending = false;
+    try { speaking = synth.speaking; pending = synth.pending; } catch (e) {}
+    if (!cur.started) {
+      if (speaking && !pending && now - cur.startAt > 1500) { cur.started = true; cur.lastProgress = now; return; }
+      if (now - cur.startAt > START_TIMEOUT) { cur.done = true; failure('no-start'); }
+      return;
+    }
+    if (!speaking && !pending) {
+      if (++cur.silent >= 3) { cur.done = true; chunkDone(); }
+      return;
+    }
+    cur.silent = 0;
+    var tooLong = now - cur.startAt > estimateMs(cur.len) * 2.5 + 8000 && now - cur.lastProgress > 8000;
+    var stalledWords = cur.sawBoundary && now - cur.lastProgress > 10000;
+    if (tooLong || stalledWords) { cur.done = true; failure('stalled'); }
+  }
+  function chunkDone() {
+    S.retries = 0; S.interrupts = 0; S.offset = 0;
+    S.idx++;
+    savePosition();
+    updateUI();
+    Sound.duck(false);
+    if (S.idx >= S.chunks.length) { chapterEnd(); return; }
+    var gap = (S.chunks[S.idx].gap || 0) * GAP_SCALE;
+    var myGen = S.gen;
+    later(function () { if (myGen === S.gen && S.mode === 'playing') speakCurrent(); }, gap);
+  }
+  function failure(reason) {
+    if (S.mode !== 'playing') return;
+    var myGen;
+    if (reason === 'interrupted') {
+      if (S.interrupts < 3) {
+        S.interrupts++;
+        S.offset = S.wordAt;
+        hardCancel(); myGen = S.gen;
+        later(function () { if (myGen === S.gen && S.mode === 'playing') speakCurrent(); }, 700);
+        return;
+      }
+      pause('Speech was interrupted. Tap Resume to carry on.');
+      return;
+    }
+    if (reason === 'no-start' && !S.everStarted) {
+      if (S.retries < 1) { S.retries++; speakCurrent(); return; }
+      stop(true);
+      announce('The speech did not start. Tap Play again. If it stays silent, check the volume and the Ring/Silent switch, or choose another voice.');
+      return;
+    }
+    if (S.retries < 1) {
+      S.retries++;
+      S.offset = S.wordAt;
+      hardCancel(); myGen = S.gen;
+      later(function () { if (myGen === S.gen && S.mode === 'playing') speakCurrent(); }, 300);
+      return;
+    }
+    S.retries = 0; S.offset = 0; S.idx++;
+    updateUI(); savePosition();
+    if (S.idx >= S.chunks.length) { chapterEnd(); return; }
+    hardCancel(); myGen = S.gen;
+    later(function () { if (myGen === S.gen && S.mode === 'playing') speakCurrent(); }, 300);
+  }
+  function chapterEnd() {
+    hardCancel();
+    if (S.ch < BOOK.length - 1 && settings.carryOn) {
+      loadChapter(S.ch + 1, 0);
+      savePosition(); updateUI();
+      var myGen = S.gen;
+      later(function () { if (myGen === S.gen && S.mode === 'playing') speakCurrent(); }, CHAPTER_GAP * GAP_SCALE);
+      return;
+    }
+    S.mode = 'stopped';
+    Sound.setActive(false);
+    if (S.ch >= BOOK.length - 1) {
+      loadChapter(S.ch, 0); savePosition(); updateUI();
+      announce('The end of the book. Play will start the last chapter again. Choose a chapter from the list to hear another.');
+    } else {
+      loadChapter(S.ch + 1, 0); savePosition(); updateUI();
+      announce('End of the chapter. Play will start ' + BOOK[S.ch].title + '.');
+    }
+  }
+
+  // ---------- user actions ----------
+  function play() {
+    if (!HAS_SPEECH) { announce('Sorry, this browser cannot speak. Try Safari or Chrome.'); return; }
+    if (S.idx >= S.chunks.length) S.idx = 0;
+    var wasPaused = S.mode === 'paused', wasPlaying = S.mode === 'playing';
+    if (wasPlaying) S.offset = 0;
+    S.mode = 'playing'; S.retries = 0; S.interrupts = 0;
+    updateUI();
+    speakCurrent(); // first: synchronously inside the tap, so iOS allows speech
+    Sound.setActive(true); // after speech has been started
+    if (wasPaused) announce('Resumed.');
+    else if (wasPlaying) announce('Restarting this sentence.');
+    else announce('Playing ' + BOOK[S.ch].title + '.');
+  }
+  function pause(msg) {
+    if (S.mode !== 'playing') return;
+    S.offset = S.wordAt || 0;
+    hardCancel();
+    S.mode = 'paused';
+    Sound.setActive(false);
+    savePosition(); updateUI();
+    announce(msg || 'Paused.');
+  }
+  function togglePause() { if (S.mode === 'playing') pause(); else if (S.mode === 'paused') play(); }
+  function stop(quiet) {
+    hardCancel();
+    S.mode = 'stopped'; S.idx = 0; S.offset = 0; S.wordAt = 0;
+    Sound.setActive(false);
+    savePosition(); updateUI();
+    if (!quiet) announce('Stopped. Play will start this chapter from the beginning.');
+  }
+  function afterJump(msg) {
+    S.retries = 0; S.interrupts = 0;
+    savePosition(); updateUI();
+    if (S.mode === 'playing') speakCurrent();
+    else if (S.mode === 'paused') S.offset = 0;
+    if (msg) announce(msg);
+  }
+  function jumpSentence(delta) {
+    var si = currentSentence() + delta;
+    if (si < 0) { announce('This is the first sentence of the chapter.'); return; }
+    if (si >= S.sentences.length) { announce('This is the last sentence of the chapter.'); return; }
+    setSentence(si);
+    afterJump(S.mode === 'playing' ? '' : 'Sentence ' + (si + 1) + ' of ' + S.sentences.length + '.');
+  }
+  function jumpSection(delta) {
+    var x = currentSection();
+    var nx;
+    if (delta < 0) {
+      // Back to the start of this section, unless we are already at (or very near) its start.
+      var startIdx = x >= 0 ? S.secStart[x] : 0;
+      var startSent = S.chunks[startIdx] ? S.chunks[startIdx].s : 0;
+      nx = (x >= 0 && currentSentence() - startSent > 1) ? x : x - 1;
+      if (nx < -1) nx = -1;
+    } else {
+      nx = x + 1;
+      if (nx >= BOOK[S.ch].sections.length) {
+        if (S.ch < BOOK.length - 1) { jumpChapter(1); return; }
+        announce('This is the last section of the book.'); return;
+      }
+    }
+    S.idx = nx < 0 ? 0 : S.secStart[nx];
+    S.offset = 0; S.wordAt = 0;
+    afterJump(nx < 0 ? 'Start of ' + BOOK[S.ch].title + '.' : 'Section ' + (nx + 1) + ': ' + ROLE_NAME[BOOK[S.ch].sections[nx].role] + ', ' + sectionName(S.ch, nx) + '.');
+  }
+  function jumpChapter(delta) {
+    var n = S.ch + delta;
+    if (n < 0) { announce('This is the Prologue, the first part.'); return; }
+    if (n >= BOOK.length) { announce('This is the Epilogue, the last part.'); return; }
+    goChapter(n);
+  }
+  function goChapter(n) {
+    var wasPlaying = S.mode === 'playing';
+    hardCancel();
+    loadChapter(n, 0);
+    if (S.mode === 'paused') S.mode = 'stopped';
+    S.retries = 0; S.interrupts = 0;
+    savePosition(); updateUI();
+    if (wasPlaying) speakCurrent();
+    announce(BOOK[n].title + '.');
+  }
+  function playChapter(n) {
+    hardCancel();
+    loadChapter(n, 0);
+    S.mode = 'stopped';
+    play();
+  }
+
+  var applyTimer = null;
+  function applyLive() {
+    if (applyTimer) clearTimeout(applyTimer);
+    applyTimer = setTimeout(function () {
+      applyTimer = null;
+      if (S.mode === 'playing') { S.offset = S.wordAt || S.offset; speakCurrent(); }
+    }, 450);
+  }
+  function testVoice(role) {
+    if (!HAS_SPEECH) { announce('Sorry, this browser cannot speak.'); return; }
+    if (S.mode === 'playing') pause('Paused, so you can hear the voice test.');
+    hardCancel();
+    var lines = { colonel: 'Andrew Fordyce, Colonel, at your service. This is my voice.', reader: 'This is the Reader, who summarises the books.', workmate: 'Hello Ahsan. This is Work Mate, with the commentary.' };
+    var u = new Utter(lines[role]);
+    setupUtterance(u, role);
+    S.keep.push(u); if (S.keep.length > 6) S.keep.shift();
+    try { synth.speak(u); } catch (e) { announce('The voice test could not start.'); }
+  }
+
+  // ---------- ambient sound (all synthesised with Web Audio; no recordings) ----------
+  var Sound = (function () {
+    var AC = window.AudioContext || window.webkitAudioContext;
+    var ctx = null, master = null, noiseBuf = null, brownBuf = null;
+    var layers = {}, active = false, ducked = false, currentScene = '', sirenDone = {}, sched = null, failed = false;
+    var SCENES = {
+      study: { clock: 0.55, fire: 0.5 },
+      bombers: { drone: 0.6, wind: 0.25 },
+      'bombers-siren': { drone: 0.6, wind: 0.25, siren: 1 },
+      atoll: { sea: 0.55, geiger: 0.35 },
+      beach: { sea: 0.7, wind: 0.2 },
+      sea: { sea: 0.6 },
+      wind: { wind: 0.5 },
+      'siren-wind': { wind: 0.5, siren: 1 },
+      geiger: { geiger: 0.5, wind: 0.25 },
+      winter: { wind: 0.75 }
+    };
+    function makeNoise(brown) {
+      var len = ctx.sampleRate * 3, b = ctx.createBuffer(1, len, ctx.sampleRate), d = b.getChannelData(0), last = 0;
+      for (var i = 0; i < len; i++) {
+        var w = Math.random() * 2 - 1;
+        if (brown) { last = (last + 0.02 * w) / 1.02; d[i] = last * 3.5; } else d[i] = w;
+      }
+      return b;
+    }
+    function loopSrc(buf) { var s = ctx.createBufferSource(); s.buffer = buf; s.loop = true; s.start(0, Math.random() * 2); return s; }
+    function lfo(freq, depth, target, offsetVal) {
+      var o = ctx.createOscillator(), g = ctx.createGain();
+      o.frequency.value = freq; g.gain.value = depth; o.connect(g); g.connect(target); o.start();
+      if (offsetVal !== undefined) target.value = offsetVal;
+    }
+    function layerGain() { var g = ctx.createGain(); g.gain.value = 0; g.connect(master); return g; }
+    function build(name) {
+      var out = layerGain(), L = { out: out, level: 0 };
+      if (name === 'wind') {
+        var s = loopSrc(noiseBuf), bp = ctx.createBiquadFilter(), lp = ctx.createBiquadFilter(), g = ctx.createGain();
+        bp.type = 'bandpass'; bp.frequency.value = 420; bp.Q.value = 0.6; lp.type = 'lowpass'; lp.frequency.value = 1200;
+        s.connect(bp); bp.connect(lp); lp.connect(g); g.connect(out);
+        lfo(0.06, 0.35, g.gain, 0.5); lfo(0.11, 160, bp.frequency, 420);
+      } else if (name === 'sea') {
+        var s2 = loopSrc(noiseBuf), lp2 = ctx.createBiquadFilter(), g2 = ctx.createGain();
+        lp2.type = 'lowpass'; lp2.frequency.value = 700; s2.connect(lp2); lp2.connect(g2); g2.connect(out);
+        lfo(0.09, 0.45, g2.gain, 0.5); lfo(0.09, 350, lp2.frequency, 700);
+        var s3 = loopSrc(brownBuf), g3 = ctx.createGain(); g3.gain.value = 0.35; s3.connect(g3); g3.connect(out);
+      } else if (name === 'drone') {
+        var lpd = ctx.createBiquadFilter(), gd = ctx.createGain();
+        lpd.type = 'lowpass'; lpd.frequency.value = 260; lpd.connect(gd); gd.connect(out);
+        [55, 55.6, 82.5, 83.3, 110.4].forEach(function (f) {
+          var o = ctx.createOscillator(), og = ctx.createGain(); o.type = 'sawtooth'; o.frequency.value = f; og.gain.value = 0.08;
+          o.connect(og); og.connect(lpd); o.start();
+        });
+        lfo(0.025, 0.4, gd.gain, 0.55); // slow approach and retreat of the formation
+      } else if (name === 'fire') {
+        var sf = loopSrc(brownBuf), lpf = ctx.createBiquadFilter(), gf = ctx.createGain();
+        lpf.type = 'lowpass'; lpf.frequency.value = 500; gf.gain.value = 0.5; sf.connect(lpf); lpf.connect(gf); gf.connect(out);
+        L.clicks = { mean: 0.18, kind: 'crackle' };
+      } else if (name === 'clock') {
+        L.clicks = { period: 1, kind: 'tick', n: 0 };
+      } else if (name === 'geiger') {
+        L.clicks = { mean: 0.45, kind: 'geiger' };
+      }
+      L.next = ctx.currentTime + 0.1;
+      return L;
+    }
+    function click(L, t) {
+      var src = ctx.createBufferSource(), f = ctx.createBiquadFilter(), g = ctx.createGain();
+      src.buffer = noiseBuf; f.type = 'bandpass';
+      var k = L.clicks.kind, dur, peak;
+      if (k === 'tick') { f.frequency.value = (L.clicks.n++ % 2) ? 2300 : 1800; f.Q.value = 8; dur = 0.03; peak = 0.9; }
+      else if (k === 'geiger') { f.type = 'highpass'; f.frequency.value = 2500; dur = 0.004; peak = 0.8; }
+      else { f.frequency.value = 1500 + Math.random() * 2500; f.Q.value = 2; dur = 0.01 + Math.random() * 0.03; peak = 0.15 + Math.random() * 0.5; }
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + 0.001); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
+      src.connect(f); f.connect(g); g.connect(L.out);
+      src.start(t, Math.random() * 2, dur + 0.02);
+    }
+    function schedule() {
+      if (!ctx) return;
+      var horizon = ctx.currentTime + 0.3;
+      for (var n in layers) {
+        var L = layers[n];
+        if (!L.clicks) continue;
+        if (L.level <= 0 || !active) { L.next = Math.max(L.next, ctx.currentTime); continue; }
+        if (L.next < ctx.currentTime) L.next = ctx.currentTime + 0.02;
+        while (L.next < horizon) {
+          click(L, L.next);
+          L.next += L.clicks.period ? L.clicks.period : -Math.log(1 - Math.random()) * L.clicks.mean;
+        }
+      }
+    }
+    function siren() {
+      if (!settings.siren) return;
+      var t = ctx.currentTime + 0.5, o = ctx.createOscillator(), o2 = ctx.createOscillator(), g = ctx.createGain(), lp = ctx.createBiquadFilter();
+      o.type = 'sine'; o2.type = 'triangle'; lp.type = 'lowpass'; lp.frequency.value = 1400;
+      o.connect(g); o2.connect(g); g.connect(lp); lp.connect(master);
+      var f = [[0, 180], [5, 520], [9, 520], [13, 300], [16, 500], [20, 500], [26, 160]];
+      f.forEach(function (p, i) {
+        if (i === 0) { o.frequency.setValueAtTime(p[1], t); o2.frequency.setValueAtTime(p[1] * 1.5, t); }
+        else { o.frequency.linearRampToValueAtTime(p[1], t + p[0]); o2.frequency.linearRampToValueAtTime(p[1] * 1.5, t + p[0]); }
+      });
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.12, t + 3); g.gain.setValueAtTime(0.12, t + 21); g.gain.linearRampToValueAtTime(0, t + 26);
+      o.start(t); o2.start(t); o.stop(t + 26.5); o2.stop(t + 26.5);
+    }
+    function ensure() {
+      if (failed || !AC) return false;
+      try {
+        if (!ctx) {
+          ctx = new AC();
+          master = ctx.createGain(); master.gain.value = 0; master.connect(ctx.destination);
+          noiseBuf = makeNoise(false); brownBuf = makeNoise(true);
+          sched = setInterval(schedule, 100);
+        }
+        if (ctx.state === 'suspended') ctx.resume();
+        return true;
+      } catch (e) { failed = true; el.soundNote.textContent = 'Ambient sounds are not available in this browser. The narration is not affected.'; return false; }
+    }
+    function target() { return active && settings.sounds ? settings.sVol * (ducked ? 0.45 : 1) * 0.6 : 0; }
+    function applyMaster(fast) {
+      if (!ctx || !master) return;
+      try { master.gain.setTargetAtTime(target(), ctx.currentTime, fast ? 0.15 : 0.5); } catch (e) {}
+    }
+    function setScene(name) {
+      if (!settings.sounds || !ctx) { currentScene = name; return; }
+      if (name === currentScene && Object.keys(layers).length) return;
+      currentScene = name;
+      var sc = SCENES[name] || SCENES.wind;
+      try {
+        for (var n in sc) { if (n !== 'siren' && !layers[n]) layers[n] = build(n); }
+        for (var m in layers) {
+          var lv = sc[m] || 0;
+          layers[m].level = lv;
+          layers[m].out.gain.setTargetAtTime(lv, ctx.currentTime, 1.2);
+        }
+        var key = S.ch + ':' + name;
+        if (sc.siren && !sirenDone[key]) { sirenDone[key] = true; siren(); }
+      } catch (e) { /* never let sound disturb the narration */ }
+    }
+    return {
+      scene: function (name) { try { setScene(name); } catch (e) {} },
+      duck: function (on) { if (ducked === on) return; ducked = on; try { applyMaster(true); } catch (e) {} },
+      setActive: function (on) {
+        active = on;
+        try {
+          if (on && settings.sounds && ensure()) { var c = curChunk(); var sc = currentScene; currentScene = ''; setScene((c && c.scene) || sc || 'study'); }
+          applyMaster(false);
+        } catch (e) {}
+      },
+      refresh: function () {
+        try {
+          if (settings.sounds && ensure()) { var c = curChunk(); currentScene = ''; setScene((c && c.scene) || 'study'); }
+          applyMaster(false);
+        } catch (e) {}
+      },
+      preview: function () {
+        // Short sample when sounds are switched on while the book is not playing.
+        if (!settings.sounds || !ensure()) return;
+        var c = curChunk(); currentScene = ''; setScene((c && c.scene) || 'study');
+        active = true; ducked = false; applyMaster(false);
+        setTimeout(function () { if (S.mode !== 'playing') { active = false; applyMaster(false); } }, 6000);
+      },
+      suspend: function () { try { if (ctx && ctx.state === 'running') ctx.suspend(); } catch (e) {} },
+      resume: function () { try { if (ctx && ctx.state === 'suspended' && settings.sounds) ctx.resume(); } catch (e) {} },
+      info: function () { return { ctx: !!ctx, state: ctx && ctx.state, active: active, ducked: ducked, scene: currentScene, layers: Object.keys(layers), target: target() }; }
+    };
+  })();
+
+  // ---------- settings UI ----------
+  function fmt(n) { return (Math.round(n * 10) / 10).toFixed(1); }
+  function showSettings() {
+    el.rate.value = settings.rate; el.pitch.value = settings.pitch; el.volume.value = settings.volume; el.sVol.value = settings.sVol;
+    var rt = fmt(settings.rate) + ' times', pt = fmt(settings.pitch), vt = Math.round(settings.volume * 100) + ' percent', st = Math.round(settings.sVol * 100) + ' percent';
+    el.rateOut.textContent = rt; el.pitchOut.textContent = pt; el.volumeOut.textContent = vt; el.sVolOut.textContent = st;
+    el.rate.setAttribute('aria-valuetext', rt + ' normal speed');
+    el.pitch.setAttribute('aria-valuetext', pt + (settings.pitch === 1 ? ', normal' : ''));
+    el.volume.setAttribute('aria-valuetext', vt);
+    el.sVol.setAttribute('aria-valuetext', st);
+    el.allLangs.checked = !!settings.allLangs; el.wake.checked = !!settings.wake;
+    el.varyPitch.checked = !!settings.varyPitch; el.labels.checked = !!settings.labels; el.carryOn.checked = !!settings.carryOn;
+    el.sounds.checked = !!settings.sounds; el.siren.checked = !!settings.siren;
+  }
+  function clampNum(v, lo, hi, d) { v = parseFloat(v); if (!isFinite(v)) return d; return Math.min(hi, Math.max(lo, Math.round(v * 100) / 100)); }
+  function onSlider(name, lo, hi, live) {
+    return function () {
+      settings[name] = clampNum(el[name].value, lo, hi, 1);
+      if (name !== 'sVol') settings[name] = Math.round(settings[name] * 10) / 10;
+      showSettings(); saveSettings();
+      if (live) applyLive(); else Sound.refresh();
+    };
+  }
+
+  // ---------- wake lock ----------
+  var wakeLock = null;
+  function wakeSupported() { return 'wakeLock' in navigator && navigator.wakeLock && navigator.wakeLock.request; }
+  function requestWake() {
+    if (!settings.wake || !wakeSupported() || wakeLock || document.visibilityState !== 'visible') return;
+    navigator.wakeLock.request('screen').then(function (l) {
+      wakeLock = l;
+      l.addEventListener('release', function () { wakeLock = null; });
+    }).catch(function () {
+      el.wakeNote.textContent = 'The screen could not be kept on just now. On an iPhone, speech stops if the screen locks, so set Auto-Lock to Never while you listen.';
+    });
+  }
+  function releaseWake() { if (wakeLock) { try { wakeLock.release(); } catch (e) {} wakeLock = null; } }
+
+  // ---------- chapter list and text ----------
+  function fmtMin(m) { if (m < 60) return 'About ' + m + ' minutes.'; return 'About ' + Math.floor(m / 60) + ' hour ' + (m % 60) + ' minutes.'; }
+  function renderChapters() {
+    var frag = document.createDocumentFragment();
+    BOOK.forEach(function (ch, i) {
+      var d = document.createElement('div'); d.className = 'chapter'; d.id = 'chap-' + i;
+      var h = document.createElement('h3'); h.textContent = ch.title; h.id = 'chap-h-' + i;
+      var p = document.createElement('p'); p.textContent = ch.short + ' ' + fmtMin(ch.minutes);
+      var b = document.createElement('button'); b.type = 'button'; b.textContent = 'Play this chapter';
+      b.setAttribute('aria-label', 'Play ' + ch.title); b.setAttribute('data-ch', i);
+      b.addEventListener('click', function () { playChapter(i); });
+      var r = document.createElement('button'); r.type = 'button'; r.textContent = 'Read the text';
+      r.setAttribute('aria-label', 'Read the text of ' + ch.title);
+      r.addEventListener('click', function () { showText(i, true); });
+      var row = document.createElement('div'); row.className = 'row'; row.appendChild(b); row.appendChild(r);
+      d.appendChild(h); d.appendChild(p); d.appendChild(row);
+      frag.appendChild(d);
+      var o = document.createElement('option'); o.value = i; o.textContent = ch.title; el.textChapter.appendChild(o);
+    });
+    el.chapterList.appendChild(frag);
+  }
+  function markCurrentChapter() {
+    var cs = el.chapterList.querySelectorAll('.chapter');
+    for (var i = 0; i < cs.length; i++) cs[i].className = 'chapter' + (i === S.ch ? ' current' : '');
+  }
+  function showText(i, focus) {
+    var ch = BOOK[i];
+    el.textChapter.value = String(i);
+    var box = el.bookText; box.textContent = '';
+    var h = document.createElement('h3'); h.textContent = ch.title; h.tabIndex = -1; h.id = 'text-h'; box.appendChild(h);
+    ch.sections.forEach(function (s) {
+      var h4 = document.createElement('h4'); h4.textContent = ROLE_NAME[s.role] + (s.heading ? ': ' + s.heading : ''); box.appendChild(h4);
+      s.paras.forEach(function (t) { var p = document.createElement('p'); p.textContent = t; box.appendChild(p); });
+    });
+    if (focus) { try { h.focus(); } catch (e) {} }
+  }
+
+  // ---------- wiring ----------
+  function wire() {
+    el.play.addEventListener('click', play);
+    el.pause.addEventListener('click', togglePause);
+    el.stop.addEventListener('click', function () { stop(false); });
+    el.prevSent.addEventListener('click', function () { jumpSentence(-1); });
+    el.nextSent.addEventListener('click', function () { jumpSentence(1); });
+    el.prevSec.addEventListener('click', function () { jumpSection(-1); });
+    el.nextSec.addEventListener('click', function () { jumpSection(1); });
+    el.prevCh.addEventListener('click', function () { jumpChapter(-1); });
+    el.nextCh.addEventListener('click', function () { jumpChapter(1); });
+    el.readThis.addEventListener('click', function () { showText(S.ch, true); });
+    el.textChapter.addEventListener('change', function () { showText(parseInt(el.textChapter.value, 10) || 0, false); });
+    el.carryOn.addEventListener('change', function () { settings.carryOn = el.carryOn.checked; saveSettings(); announce(settings.carryOn ? 'The book will carry on into the next chapter.' : 'The book will stop at the end of each chapter.'); });
+    ROLES.forEach(function (role) {
+      el.vsel[role].addEventListener('change', function () {
+        settings.voices[role] = el.vsel[role].value; saveSettings(); loadVoices(true); applyLive();
+      });
+    });
+    var tbs = document.querySelectorAll('.testv');
+    for (var i = 0; i < tbs.length; i++) (function (b) { b.addEventListener('click', function () { testVoice(b.getAttribute('data-role')); }); })(tbs[i]);
+    el.allLangs.addEventListener('change', function () { settings.allLangs = el.allLangs.checked; saveSettings(); loadVoices(true); });
+    el.rate.addEventListener('input', onSlider('rate', 0.5, 2, true));
+    el.pitch.addEventListener('input', onSlider('pitch', 0.5, 2, true));
+    el.volume.addEventListener('input', onSlider('volume', 0, 1, true));
+    el.sVol.addEventListener('input', onSlider('sVol', 0, 1, false));
+    el.slower.addEventListener('click', function () { settings.rate = clampNum(settings.rate - 0.1, 0.5, 2, 1); settings.rate = Math.round(settings.rate * 10) / 10; showSettings(); saveSettings(); applyLive(); announce('Speed ' + fmt(settings.rate) + '.'); });
+    el.faster.addEventListener('click', function () { settings.rate = clampNum(settings.rate + 0.1, 0.5, 2, 1); settings.rate = Math.round(settings.rate * 10) / 10; showSettings(); saveSettings(); applyLive(); announce('Speed ' + fmt(settings.rate) + '.'); });
+    el.varyPitch.addEventListener('change', function () { settings.varyPitch = el.varyPitch.checked; saveSettings(); applyLive(); });
+    el.labels.addEventListener('change', function () {
+      settings.labels = el.labels.checked; saveSettings();
+      var si = currentSentence(), sec = currentSection(), wasPlaying = S.mode === 'playing';
+      hardCancel();
+      loadChapter(S.ch, 0);
+      // keep roughly the same place: the start of the same section
+      S.idx = sec >= 0 ? S.secStart[sec] : 0; S.offset = 0;
+      savePosition(); updateUI();
+      if (wasPlaying) speakCurrent();
+      announce(settings.labels ? 'Section headings will be spoken.' : 'Section headings will not be spoken.');
+    });
+    el.resetSettings.addEventListener('click', function () { settings.rate = 1; settings.pitch = 1; settings.volume = 1; showSettings(); saveSettings(); applyLive(); announce('Speed, pitch and volume are back to normal.'); });
+    el.sounds.addEventListener('change', function () {
+      settings.sounds = el.sounds.checked; saveSettings();
+      if (settings.sounds) {
+        if (S.mode === 'playing') Sound.setActive(true); else Sound.preview();
+        announce('Ambient sounds on.' + (S.mode === 'playing' ? '' : ' Here is a short sample.'));
+      } else { Sound.refresh(); announce('Ambient sounds off.'); }
+    });
+    el.siren.addEventListener('change', function () { settings.siren = el.siren.checked; saveSettings(); });
+    el.wake.addEventListener('change', function () {
+      settings.wake = el.wake.checked; saveSettings();
+      if (settings.wake) {
+        if (!wakeSupported()) { el.wakeNote.textContent = 'This browser cannot keep the screen on. On an iPhone, set Auto-Lock to Never in Settings, Display and Brightness, while you listen.'; announce('Keeping the screen on is not supported here.'); }
+        else { requestWake(); announce('The screen will stay on while this page is open.'); }
+      } else { releaseWake(); announce('The screen can lock again.'); }
+    });
+    document.addEventListener('visibilitychange', function () {
+      if (document.visibilityState !== 'visible') { Sound.suspend(); return; }
+      requestWake(); Sound.resume();
+      if (S.mode === 'playing') {
+        var speaking = false;
+        try { speaking = synth.speaking; } catch (e) {}
+        if (!speaking) { S.offset = S.wordAt || S.offset; speakCurrent(); }
+      }
+    });
+    window.addEventListener('pagehide', function () { if (S.mode === 'playing') pause(); });
+  }
+
+  // ---------- start ----------
+  function init() {
+    var saved = store.load();
+    if (saved.settings) {
+      var st = saved.settings;
+      settings.rate = clampNum(st.rate, 0.5, 2, 1); settings.pitch = clampNum(st.pitch, 0.5, 2, 1); settings.volume = clampNum(st.volume, 0, 1, 1);
+      settings.sVol = clampNum(st.sVol, 0, 1, 0.35);
+      if (st.voices && typeof st.voices === 'object') ROLES.forEach(function (r) { if (typeof st.voices[r] === 'string') settings.voices[r] = st.voices[r]; });
+      ['allLangs', 'wake', 'varyPitch', 'labels', 'carryOn', 'sounds', 'siren'].forEach(function (k) { if (typeof st[k] === 'boolean') settings[k] = st[k]; });
+    }
+    showSettings();
+    renderChapters();
+    var pos = saved.pos || {};
+    var ci = (typeof pos.ch === 'number' && pos.ch >= 0 && pos.ch < BOOK.length) ? pos.ch : 0;
+    loadChapter(ci, typeof pos.sentence === 'number' ? pos.sentence : 0);
+    showText(ci, false);
+    wire();
+    updateUI();
+    if (!wakeSupported()) el.wakeNote.textContent = 'This browser cannot keep the screen on. On an iPhone, speech stops if the screen locks or you switch apps, so set Auto-Lock to Never in Settings, Display and Brightness, while you listen.';
+    if (settings.wake) requestWake();
+    if (!(window.AudioContext || window.webkitAudioContext)) el.soundNote.textContent = 'Ambient sounds are not available in this browser. The narration is not affected.';
+    if (!HAS_SPEECH) { el.play.disabled = true; announce('Sorry, this browser cannot speak. Try Safari or Chrome.'); return; }
+    watchVoices();
+    if (S.ch > 0 || S.idx > 0) announce('Ready. Play will carry on from ' + BOOK[S.ch].title + '.');
+    else announce('Ready. Tap Play to begin the book.');
+  }
+
+  window.LastLight = {
+    BOOK: BOOK, splitSentences: splitSentences, chunkSentence: chunkSentence, buildChapter: buildChapter,
+    state: S, settings: settings, play: play, pause: pause, stop: stop, goChapter: goChapter, Sound: Sound, MAX_CHUNK: MAX_CHUNK,
+    setGapScale: function (x) { GAP_SCALE = x; }
+  };
+  init();
+  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+  }
+})();
+
+</script>
+</body>
+</html>

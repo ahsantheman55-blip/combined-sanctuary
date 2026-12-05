@@ -1,0 +1,679 @@
+{
+ "note": "Every sound is a real recording from Freesound, released under Creative Commons Zero (CC0, public domain). Each was trimmed, made mono, levelled and, for the background sounds, looped.",
+ "beds": {
+  "hall": {
+   "file": "hall.mp3",
+   "layer": "people",
+   "label": "a quiet lecture hall",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 60.5
+  },
+  "library": {
+   "file": "library.mp3",
+   "layer": "people",
+   "label": "a quiet university library",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 60.5
+  },
+  "rain": {
+   "file": "rain.mp3",
+   "layer": "nature",
+   "label": "rain on a window",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "fire": {
+   "file": "fire.mp3",
+   "layer": "fire",
+   "label": "a crackling fire",
+   "gain": 0.9,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "crowd": {
+   "file": "crowd.mp3",
+   "layer": "people",
+   "label": "an indoor crowd murmuring",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 30.5
+  },
+  "market": {
+   "file": "market.mp3",
+   "layer": "people",
+   "label": "a street market in Rome",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "bazaar": {
+   "file": "bazaar.mp3",
+   "layer": "people",
+   "label": "the Khan el-Khalili bazaar in Cairo",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "birds": {
+   "file": "birds.mp3",
+   "layer": "nature",
+   "label": "a dawn chorus of birds",
+   "gain": 0.7,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "sea": {
+   "file": "sea.mp3",
+   "layer": "nature",
+   "label": "ocean waves",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "wind": {
+   "file": "wind.mp3",
+   "layer": "nature",
+   "label": "desert wind",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "fountain": {
+   "file": "fountain.mp3",
+   "layer": "nature",
+   "label": "a courtyard fountain in Bury St Edmunds",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "night": {
+   "file": "night.mp3",
+   "layer": "nature",
+   "label": "crickets at night",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "street": {
+   "file": "street.mp3",
+   "layer": "people",
+   "label": "horses and carriages on cobblestones",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 40.5
+  },
+  "factory": {
+   "file": "factory.mp3",
+   "layer": "machines",
+   "label": "factory machinery",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 45.5
+  },
+  "classroom": {
+   "file": "classroom.mp3",
+   "layer": "people",
+   "label": "a classroom",
+   "gain": 0.6,
+   "ls": 0.5,
+   "le": 50.5
+  },
+  "thunder": {
+   "file": "thunder.mp3",
+   "layer": "nature",
+   "label": "thunder rolling",
+   "gain": 0.8,
+   "ls": 0.5,
+   "le": 60.5
+  },
+  "monastery": {
+   "file": "monastery.mp3",
+   "layer": "people",
+   "label": "a monastery courtyard in Nepal",
+   "gain": 1,
+   "ls": 0.5,
+   "le": 45.5
+  }
+ },
+ "cues": {
+  "bell": {
+   "file": "bell.mp3",
+   "layer": "bells",
+   "label": "a church bell",
+   "gain": 1
+  },
+  "bells": {
+   "file": "bells.mp3",
+   "layer": "bells",
+   "label": "cathedral bells",
+   "gain": 1
+  },
+  "handbell": {
+   "file": "handbell.mp3",
+   "layer": "bells",
+   "label": "a hand bell",
+   "gain": 1
+  },
+  "gong": {
+   "file": "gong.mp3",
+   "layer": "bells",
+   "label": "a gong",
+   "gain": 1
+  },
+  "clock": {
+   "file": "clock.mp3",
+   "layer": "bells",
+   "label": "a ticking clock",
+   "gain": 1
+  },
+  "organ": {
+   "file": "organ.mp3",
+   "layer": "bells",
+   "label": "a church organ",
+   "gain": 1
+  },
+  "steps": {
+   "file": "steps.mp3",
+   "layer": "people",
+   "label": "footsteps in a hall",
+   "gain": 1
+  },
+  "door": {
+   "file": "door.mp3",
+   "layer": "people",
+   "label": "a creaking wooden door",
+   "gain": 1
+  },
+  "applause": {
+   "file": "applause.mp3",
+   "layer": "people",
+   "label": "applause in an auditorium",
+   "gain": 1
+  },
+  "march": {
+   "file": "march.mp3",
+   "layer": "people",
+   "label": "marching feet",
+   "gain": 1
+  },
+  "horse": {
+   "file": "horse.mp3",
+   "layer": "people",
+   "label": "a horse and carriage",
+   "gain": 1
+  },
+  "coins": {
+   "file": "coins.mp3",
+   "layer": "people",
+   "label": "coins dropping",
+   "gain": 1
+  },
+  "quill": {
+   "file": "quill.mp3",
+   "layer": "writing",
+   "label": "a quill on parchment",
+   "gain": 1
+  },
+  "pages": {
+   "file": "pages.mp3",
+   "layer": "writing",
+   "label": "pages turning",
+   "gain": 1
+  },
+  "chalk": {
+   "file": "chalk.mp3",
+   "layer": "writing",
+   "label": "chalk on a blackboard",
+   "gain": 1
+  },
+  "brailler": {
+   "file": "brailler.mp3",
+   "layer": "writing",
+   "label": "a Perkins Brailler",
+   "gain": 1
+  },
+  "press": {
+   "file": "press.mp3",
+   "layer": "machines",
+   "label": "a Heidelberg platen press",
+   "gain": 1
+  },
+  "train": {
+   "file": "train.mp3",
+   "layer": "machines",
+   "label": "a steam train leaving Moor Street, Birmingham",
+   "gain": 1
+  },
+  "whistle": {
+   "file": "whistle.mp3",
+   "layer": "machines",
+   "label": "a distant steam whistle",
+   "gain": 1
+  },
+  "telegraph": {
+   "file": "telegraph.mp3",
+   "layer": "machines",
+   "label": "Morse code clicking",
+   "gain": 1
+  },
+  "radio": {
+   "file": "radio.mp3",
+   "layer": "machines",
+   "label": "an AM radio being tuned",
+   "gain": 1
+  },
+  "keys": {
+   "file": "keys.mp3",
+   "layer": "machines",
+   "label": "typing on a computer keyboard",
+   "gain": 1
+  },
+  "thunder": {
+   "file": "thunder.mp3",
+   "layer": "nature",
+   "label": "thunder rolling",
+   "gain": 0.9,
+   "max": 7
+  },
+  "crowd": {
+   "file": "crowd.mp3",
+   "layer": "people",
+   "label": "an indoor crowd murmuring",
+   "gain": 0.9,
+   "max": 7
+  },
+  "rain": {
+   "file": "rain.mp3",
+   "layer": "nature",
+   "label": "rain on a window",
+   "gain": 0.9,
+   "max": 7
+  },
+  "night": {
+   "file": "night.mp3",
+   "layer": "nature",
+   "label": "crickets at night",
+   "gain": 0.9,
+   "max": 7
+  },
+  "birds": {
+   "file": "birds.mp3",
+   "layer": "nature",
+   "label": "a dawn chorus of birds",
+   "gain": 0.9,
+   "max": 7
+  },
+  "street": {
+   "file": "street.mp3",
+   "layer": "people",
+   "label": "horses and carriages on cobblestones",
+   "gain": 0.9,
+   "max": 7
+  },
+  "fountain": {
+   "file": "fountain.mp3",
+   "layer": "nature",
+   "label": "a courtyard fountain in Bury St Edmunds",
+   "gain": 0.9,
+   "max": 7
+  },
+  "wind": {
+   "file": "wind.mp3",
+   "layer": "nature",
+   "label": "desert wind",
+   "gain": 0.9,
+   "max": 7
+  },
+  "sea": {
+   "file": "sea.mp3",
+   "layer": "nature",
+   "label": "ocean waves",
+   "gain": 0.9,
+   "max": 7
+  },
+  "fire": {
+   "file": "fire.mp3",
+   "layer": "fire",
+   "label": "a crackling fire",
+   "gain": 0.9,
+   "max": 7
+  },
+  "factory": {
+   "file": "factory.mp3",
+   "layer": "machines",
+   "label": "factory machinery",
+   "gain": 0.9,
+   "max": 7
+  },
+  "bazaar": {
+   "file": "bazaar.mp3",
+   "layer": "people",
+   "label": "the Khan el-Khalili bazaar in Cairo",
+   "gain": 0.9,
+   "max": 7
+  },
+  "classroom": {
+   "file": "classroom.mp3",
+   "layer": "people",
+   "label": "a classroom",
+   "gain": 0.9,
+   "max": 7
+  },
+  "market": {
+   "file": "market.mp3",
+   "layer": "people",
+   "label": "a street market in Rome",
+   "gain": 0.9,
+   "max": 7
+  }
+ },
+ "credits": [
+  {
+   "use": "Applause",
+   "title": "applause.wav",
+   "author": "thedapperdan",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/thedapperdan/sounds/26807/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Bazaar",
+   "title": "Khan El Khalili bazaar .wav",
+   "author": "3bagbrew",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/3bagbrew/sounds/511005/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Bell",
+   "title": "church_bell",
+   "author": "sinewave1kHz",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/sinewave1kHz/sounds/207355/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Bells",
+   "title": "Cathedral bells -binaural, 3 minutes",
+   "author": "apinsent",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/apinsent/sounds/263807/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Birds",
+   "title": "Dawn Chorus Birdsong",
+   "author": "squashy555",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/squashy555/sounds/573080/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Brailler",
+   "title": "Perkins Brailler Noises.mp3",
+   "author": "jonfelton",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/jonfelton/sounds/63126/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Chalk",
+   "title": "Writing with Chalk / Chalkboard",
+   "author": "digitale.de",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/digitale.de/sounds/178433/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Classroom",
+   "title": "Class room ambient - 1",
+   "author": "Dr. Macak",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Dr.%20Macak/sounds/506446/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Clock",
+   "title": "small clock in room",
+   "author": "Yuval",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Yuval/sounds/211192/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Coins",
+   "title": "Coins Being Dropped-Assorted",
+   "author": "TheWoodlandNomad",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/TheWoodlandNomad/sounds/363090/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Crowd",
+   "title": "G28-10-Indoor Crowd Murmur - Constant.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/438369/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Door",
+   "title": "Door Creak",
+   "author": "stib",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/stib/sounds/346267/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Factory",
+   "title": "Factory machine 03",
+   "author": "jmbphilmes",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/jmbphilmes/sounds/194490/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Fire",
+   "title": "Fireplace crackling wood little flame.wav",
+   "author": "BonnyOrbit",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/BonnyOrbit/sounds/484338/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Fountain",
+   "title": "fountain_ambience_2_courtyard_abbey_gardens_stereo.wav",
+   "author": "nickmaysoundmusic",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/nickmaysoundmusic/sounds/460559/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Gong",
+   "title": "Gong Brilliant Paiste 32\"",
+   "author": "JensZygar",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/JensZygar/sounds/486629/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Hall",
+   "title": "quietlecturehall",
+   "author": "klangfabrik",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/klangfabrik/sounds/182312/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Handbell",
+   "title": "Hand Bell",
+   "author": "SoundsExciting",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/SoundsExciting/sounds/204360/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Keys",
+   "title": "keyboarding2.wav",
+   "author": "keweldog",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/keweldog/sounds/181708/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Library",
+   "title": "Quiet library ambience",
+   "author": "xkeril",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/xkeril/sounds/620683/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "March",
+   "title": "squad march.wav",
+   "author": "martian",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/martian/sounds/333907/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Market",
+   "title": "Venditori Campo de fiori .L.wav",
+   "author": "lollosound",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/lollosound/sounds/159614/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Monastery",
+   "title": "AMB-LoManthang_Monastery Courtyard,Nepal.wav",
+   "author": "soundandmelodies",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/soundandmelodies/sounds/643514/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Night",
+   "title": "AMBIENCE NIGHT FIELD CRICKET 01.wav",
+   "author": "sengjinn",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/sengjinn/sounds/175020/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Organ",
+   "title": "Organ in church.wav",
+   "author": "BonnyOrbit",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/BonnyOrbit/sounds/442541/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Pages",
+   "title": "Turning Pages and Flipping through Pages",
+   "author": "El_Wilk",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/El_Wilk/sounds/220828/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Press",
+   "title": "Original Heidelberg Platen Press",
+   "author": "simongray",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/simongray/sounds/490547/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Quill",
+   "title": "Quill and Parchment.WAV",
+   "author": "Nickh69",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Nickh69/sounds/507864/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Radio",
+   "title": "Tuning radio.wav",
+   "author": "MPTSound",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/MPTSound/sounds/552482/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Rain",
+   "title": "Soft rain on roof window",
+   "author": "Metadex",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Metadex/sounds/235827/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Sea",
+   "title": "Ocean Waves.wav",
+   "author": "Noted451",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Noted451/sounds/531015/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Steps",
+   "title": "footsteps echo hall.wav",
+   "author": "letsmakemuffins",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/letsmakemuffins/sounds/536290/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Street, horse",
+   "title": "G18-12-Horses on Cobblestones.wav",
+   "author": "craigsmith",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/craigsmith/sounds/438190/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Telegraph",
+   "title": "CWclicking.mp3",
+   "author": "ok1has",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/ok1has/sounds/131030/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Thunder",
+   "title": "Thunder Clap OWB KY 441x16.wav",
+   "author": "Dave Welsh",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Dave%20Welsh/sounds/194364/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Train",
+   "title": "steam-train-leaving-moor-st-station.wav",
+   "author": "keithpeter",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/keithpeter/sounds/125211/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Whistle",
+   "title": "steam_locomotive_distant.aif",
+   "author": "Heigh-hoo",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/Heigh-hoo/sounds/9923/",
+   "changes": "Trimmed, made mono and levelled"
+  },
+  {
+   "use": "Wind",
+   "title": "desert_wind.wav",
+   "author": "DarkShroom",
+   "licence": "CC0 1.0 (public domain)",
+   "url": "https://freesound.org/people/DarkShroom/sounds/645305/",
+   "changes": "Trimmed, made mono and levelled"
+  }
+ ]
+}

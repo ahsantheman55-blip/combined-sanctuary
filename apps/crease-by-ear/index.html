@@ -1,0 +1,1893 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102925">
+<title>Crease by Ear</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#102925;color:#f9f5e8;line-height:1.5}*{box-sizing:border-box}body{margin:0}main{max-width:760px;margin:auto;padding:clamp(16px,5vw,48px)}h1{font:700 clamp(2.7rem,10vw,5.4rem)/1 Georgia,serif;margin:.25em 0;color:#f8db83}h2{margin:.1em 0 .5em}header p{color:#cee3d8}section,details{border:1px solid #5c8174;border-radius:18px;padding:clamp(14px,4vw,24px);margin:16px 0;background:#183931}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}button,select,input{font:inherit}button,select{min-height:48px;border:1px solid #9dc4b2;border-radius:10px;padding:9px 12px;background:#244e42;color:#fff}button{cursor:pointer;font-weight:700}button.primary{background:#f8db83;color:#172c22;border-color:#f8db83}button:disabled{opacity:.55;cursor:default}label,select{display:block;width:100%}input[type=checkbox]{width:22px;height:22px;vertical-align:middle}input[type=range]{width:100%;min-height:40px}summary{cursor:pointer;font-size:1.12rem;font-weight:700;min-height:44px}a{color:#f8db83}:focus-visible{outline:3px solid #fff5bb;outline-offset:4px}#score{font-size:1.2rem;font-weight:750;color:#f8db83}#status{min-height:3em}#action{min-height:72px;font-size:1.2rem}.muted{color:#cee3d8}li{margin:.4em 0}[hidden]{display:none!important}
+.range-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px}
+.range-row input{min-height:44px;margin:0}
+.range-row button{min-width:44px}
+.setting-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+#pitchWarning{margin:.5em 0}
+</style>
+</head>
+<body><main>
+<header><h1>Crease by Ear</h1><p>Hear the run-up. Read the ball. Find the middle of the bat.</p></header>
+<section id="upgradeNote" aria-labelledby="upgradeTitle" hidden>
+<h2 id="upgradeTitle">New difficulty and pitch settings</h2>
+<p>Difficulty is now a percentage slider. Try Wide spread and Hear all 5 lines under Difficulty and pitch contrast. Any saved off-stump pitch has been kept.</p>
+<button id="dismissUpgrade">Dismiss update note</button>
+</section>
+<section aria-labelledby="play-title">
+<h2 id="play-title">The pitch</h2>
+<div class="grid">
+<label>Game mode<select id="mode"><option value="coach">Batting training with coach</option><option value="practice">Batting practice</option><option value="bowl">Bowling practice</option><option value="bowlCoach">Bowling tutorial, outside off</option><option value="match">Two-innings match</option></select></label>
+<label>Overs per innings<select id="overs"><option>1</option><option selected>2</option><option>5</option><option>10</option><option>20</option><option>50</option></select></label>
+</div>
+<div class="grid">
+<label>Delivery progression<select id="progression"><option value="over">Auto-play one over at a time</option><option value="continuous">Continuous tutorial, including over breaks</option><option value="manual">Start every delivery manually</option></select></label>
+<label>Pause between automatic deliveries<select id="pace"><option value="750">Short (under a second)</option><option value="1700">Quick (about two seconds)</option><option value="3000" selected>Standard (three seconds)</option><option value="3500">Relaxed (about four seconds)</option><option value="6500">Long (about seven seconds)</option></select></label>
+<label>Automatic delivery scope<select id="scope"><option value="both">Batting and bowling</option><option value="bat">Batting only</option><option value="bowl">Bowling only</option></select></label>
+</div>
+<div id="training" hidden>
+<label>Batting drill<select id="drill"><option value="timing">Timing only, straight balls</option><option value="guided">Guided footwork and shot selection</option><option value="mixed">Mixed deliveries, read by ear</option><option value="orientation">Orientation, check my footwork and swing</option><option value="slow">Tutorial, slower ball</option><option value="pace">Tutorial, fast ball</option><option value="spin">Tutorial, spin ball</option><option value="seam">Tutorial, seam ball</option></select></label>
+<p>Practice for as many overs as you like. Use Hear score and last result to replay your coaching. Footwork reflects your in-game steps from buttons or calibrated phone tilts.</p>
+</div>
+<p id="score">Ready for batting practice</p>
+<p id="status" role="status" aria-live="off" aria-atomic="true">Start a session to play.</p>
+<div id="bat" class="grid" hidden>
+<label>Shot<select id="shot"><option value="auto">Read the ball for me</option><option value="defend">Defensive block</option><option value="drive">Straight drive</option><option value="cut">Cut to the off side</option><option value="pull">Pull to the leg side</option><option value="loft">Lofted drive</option></select></label>
+<label>Button swing power<select id="power"><option value=".34">Soft</option><option value=".62" selected>Controlled</option><option value=".88">Firm</option></select></label>
+</div>
+<div id="footwork" hidden>
+<p id="field"></p>
+<p id="position" role="status" aria-live="off">Batting position is middle stump.</p>
+<div class="grid"><button id="centerStep">Return to middle</button></div>
+</div>
+<div id="bowling" class="grid" hidden>
+<label>Bowler<select id="bowler"><option value="pace">Fast bowler</option><option value="seam">Medium pacer</option><option value="spin">Spin bowler</option></select></label>
+<label>Batter<select id="opponentHand"><option value="right">Right-handed</option><option value="left">Left-handed</option></select></label>
+<label>Line<select id="line"><option value="off">Off stump</option><option value="middle">Middle stump</option><option value="leg">Leg stump</option><option value="edge">Just outside off</option><option value="wide">Wide outside off</option></select></label>
+<label>Length<select id="length"><option value="good">Good length</option><option value="low">Yorker</option><option value="high">Bouncer</option></select></label>
+<label>Button release pace<select id="bowlPower"><option value=".34">Soft</option><option value=".62" selected>Controlled</option><option value=".88">Firm</option></select></label>
+</div>
+<p id="powerStatus" role="status" aria-live="off"></p>
+<p class="grid"><button id="action" class="primary">Start session</button><button id="repeat">Hear score and last result</button><button id="pause" hidden>Pause autoplay</button><button id="stop" disabled>Stop session</button></p>
+</section>
+<details>
+<summary>Camera footwork and swing</summary>
+<p>Prop the iPhone securely at about waist height, roughly two metres in front of you, in a clear space. Point the camera at yourself so it can see your feet and upper body. Keep the phone still and practise with an empty-handed swing.</p>
+<div class="grid"><button id="cameraEnable">Enable camera controls</button><button id="cameraCalibrate" disabled>Calibrate camera footwork</button><button id="cameraPractice" disabled>Practise finding middle stump</button><button id="cameraPosition" disabled>Hear my crease position</button></div>
+<p id="cameraStatus" role="status" aria-live="off">Camera is off. Camera frames are processed on this device.</p>
+<video id="cameraVideo" muted playsinline aria-hidden="true" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none"></video>
+</details>
+<section aria-labelledby="contrast-title">
+<h2 id="contrast-title">Difficulty and pitch contrast</h2>
+<label for="difficultyPercent">Difficulty <span id="difficultyPercentValue" aria-hidden="true">55%</span></label>
+<div class="range-row">
+<button type="button" data-slider="difficultyPercent" data-direction="-1" aria-label="Decrease difficulty by 5 percent">−</button>
+<input id="difficultyPercent" type="range" min="10" max="100" step="5" value="55">
+<button type="button" data-slider="difficultyPercent" data-direction="1" aria-label="Increase difficulty by 5 percent">+</button>
+</div>
+<div class="setting-actions">
+<button type="button" data-difficulty="25">Training 25%</button>
+<button type="button" data-difficulty="55">Club 55%</button>
+<button type="button" data-difficulty="85">County 85%</button>
+</div>
+<label for="legStumpPitch">Leg-stump pitch, 400 to 500 recommended <span id="legStumpPitchValue" aria-hidden="true">450 Hz</span></label>
+<div class="range-row">
+<button type="button" data-slider="legStumpPitch" data-direction="-1" aria-label="Decrease leg-stump pitch by 10 hertz">−</button>
+<input id="legStumpPitch" type="range" min="250" max="500" step="10" value="450">
+<button type="button" data-slider="legStumpPitch" data-direction="1" aria-label="Increase leg-stump pitch by 10 hertz">+</button>
+</div>
+<label for="offStumpPitch">Off-stump pitch, 1000 to 1200 recommended <span id="offStumpPitchValue" aria-hidden="true">1100 Hz</span></label>
+<div class="range-row">
+<button type="button" data-slider="offStumpPitch" data-direction="-1" aria-label="Decrease off-stump pitch by 10 hertz">−</button>
+<input id="offStumpPitch" type="range" min="600" max="1200" step="10" value="1100">
+<button type="button" data-slider="offStumpPitch" data-direction="1" aria-label="Increase off-stump pitch by 10 hertz">+</button>
+</div>
+<p id="pitchWarning" role="status"></p>
+<label>Speak stump names<select id="talkingStumps"><option value="off">Off</option><option value="on">On, say Off, Middle or Leg quietly with the line tone</option></select></label>
+<label for="stumpNameVolume">Stump name volume <span id="stumpNameVolumeValue" aria-hidden="true">45%</span></label>
+<div class="range-row">
+<button type="button" data-slider="stumpNameVolume" data-direction="-1" aria-label="Decrease stump name volume by 10 percent">−</button>
+<input id="stumpNameVolume" type="range" min="0" max="100" step="10" value="45">
+<button type="button" data-slider="stumpNameVolume" data-direction="1" aria-label="Increase stump name volume by 10 percent">+</button>
+</div>
+
+<div class="setting-actions">
+<button id="wideSpread">Wide spread</button>
+<button id="previewLines">Hear all 5 lines</button>
+</div>
+<p id="previewLinesStatus" role="status" aria-live="off"></p>
+</section>
+<details>
+<summary>Per-ball timing</summary>
+<p>Per-ball timing gives each ball a pause for the keeper cue, a longer run-up with distant approach footsteps, a decision pause after the swing, and a recovery pause before the next ball. Off keeps the quick timing used before.</p>
+<label>Per-ball timing segments<select id="timingSegments"><option value="off">Off, quick timing as before</option><option value="on">On, long run-up and pauses</option></select></label>
+<label for="preDeliveryGap">Pre-delivery gap <span id="preDeliveryGapValue" aria-hidden="true">2 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="preDeliveryGap" data-direction="-1" aria-label="Decrease pre-delivery gap by 0.1 seconds">−</button>
+<input id="preDeliveryGap" type="range" min="0.5" max="5" step="0.1" value="2">
+<button type="button" data-slider="preDeliveryGap" data-direction="1" aria-label="Increase pre-delivery gap by 0.1 seconds">+</button>
+</div>
+<label for="fastDeliverySpan">Fast run-up and delivery <span id="fastDeliverySpanValue" aria-hidden="true">7.5 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="fastDeliverySpan" data-direction="-1" aria-label="Decrease fast run-up and delivery by 0.5 seconds">−</button>
+<input id="fastDeliverySpan" type="range" min="4" max="12" step="0.5" value="7.5">
+<button type="button" data-slider="fastDeliverySpan" data-direction="1" aria-label="Increase fast run-up and delivery by 0.5 seconds">+</button>
+</div>
+<label for="slowDeliverySpan">Slow run-up and delivery <span id="slowDeliverySpanValue" aria-hidden="true">3.5 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="slowDeliverySpan" data-direction="-1" aria-label="Decrease slow run-up and delivery by 0.5 seconds">−</button>
+<input id="slowDeliverySpan" type="range" min="2" max="8" step="0.5" value="3.5">
+<button type="button" data-slider="slowDeliverySpan" data-direction="1" aria-label="Increase slow run-up and delivery by 0.5 seconds">+</button>
+</div>
+<label for="decisionWindow">Decision window <span id="decisionWindowValue" aria-hidden="true">2 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="decisionWindow" data-direction="-1" aria-label="Decrease decision window by 0.1 seconds">−</button>
+<input id="decisionWindow" type="range" min="0.5" max="5" step="0.1" value="2">
+<button type="button" data-slider="decisionWindow" data-direction="1" aria-label="Increase decision window by 0.1 seconds">+</button>
+</div>
+<label for="recoverySpan">Recovery <span id="recoverySpanValue" aria-hidden="true">4 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="recoverySpan" data-direction="-1" aria-label="Decrease recovery by 0.5 seconds">−</button>
+<input id="recoverySpan" type="range" min="1" max="10" step="0.5" value="4">
+<button type="button" data-slider="recoverySpan" data-direction="1" aria-label="Increase recovery by 0.5 seconds">+</button>
+</div>
+</details>
+<details>
+<summary>Motion and audio settings</summary>
+<div class="grid">
+<button id="motion">Enable motion controls</button><button id="calibrate" disabled>Calibrate a gentle swing</button><button id="advanced" disabled>Calibrate gentle and firm swings</button><button id="stance" disabled>Calibrate grip and footwork</button><button id="recalibrate">Recalibrate</button>
+<label>Motion footwork<select id="feet"><option value="off">Off</option><option value="on">On after calibration</option></select></label>
+<label>Swing sensitivity<select id="sensitivity"><option value="1.3">High</option><option value="1" selected>Normal</option><option value=".72">Low</option></select></label>
+<label>Motion bowling<select id="motionBowling"><option value="on">On, an arm swing releases the ball</option><option value="off">Off, use the Release ball button</option></select></label><label>Motion bowling in matches<select id="motionBowlingMatch"><option value="off">Off until tried on the iPhone</option><option value="on">On</option></select></label>
+<p>Power build-up for motion bowling. Each arm rotation adds power, from before the run-up until the release. A larger final swing, or the Release ball button, bowls the ball.</p>
+<label for="swingsToFull">Swings to full power <span id="swingsToFullValue" aria-hidden="true">8 swings</span></label>
+<div class="range-row">
+<button type="button" data-slider="swingsToFull" data-direction="-1" aria-label="Decrease swings to full power by 1 swing">−</button>
+<input id="swingsToFull" type="range" min="3" max="12" step="1" value="8">
+<button type="button" data-slider="swingsToFull" data-direction="1" aria-label="Increase swings to full power by 1 swing">+</button>
+</div>
+<label for="powerWindow">Power window <span id="powerWindowValue" aria-hidden="true">0.4 s</span></label>
+<div class="range-row">
+<button type="button" data-slider="powerWindow" data-direction="-1" aria-label="Decrease power window by 0.05 seconds">−</button>
+<input id="powerWindow" type="range" min="0.15" max="1" step="0.05" value="0.4">
+<button type="button" data-slider="powerWindow" data-direction="1" aria-label="Increase power window by 0.05 seconds">+</button>
+</div>
+<label for="powerDecay">Power decay <span id="powerDecayValue" aria-hidden="true">30%</span></label>
+<div class="range-row">
+<button type="button" data-slider="powerDecay" data-direction="-1" aria-label="Decrease power decay by 5 percent">−</button>
+<input id="powerDecay" type="range" min="0" max="100" step="5" value="30">
+<button type="button" data-slider="powerDecay" data-direction="1" aria-label="Increase power decay by 5 percent">+</button>
+</div>
+<label for="bowlReleaseMultiple">Release threshold <span id="bowlReleaseMultipleValue" aria-hidden="true">1.7 times</span></label>
+<div class="range-row">
+<button type="button" data-slider="bowlReleaseMultiple" data-direction="-1" aria-label="Decrease release threshold by 0.1 times">−</button>
+<input id="bowlReleaseMultiple" type="range" min="1.2" max="3" step="0.1" value="1.7">
+<button type="button" data-slider="bowlReleaseMultiple" data-direction="1" aria-label="Increase release threshold by 0.1 times">+</button>
+</div>
+<label for="bowlWhooshSensitivity">Whoosh sensitivity <span id="bowlWhooshSensitivityValue" aria-hidden="true">50%</span></label>
+<div class="range-row">
+<button type="button" data-slider="bowlWhooshSensitivity" data-direction="-1" aria-label="Decrease whoosh sensitivity by 5 percent">−</button>
+<input id="bowlWhooshSensitivity" type="range" min="0" max="100" step="5" value="50">
+<button type="button" data-slider="bowlWhooshSensitivity" data-direction="1" aria-label="Increase whoosh sensitivity by 5 percent">+</button>
+</div>
+<label for="bowlWhooshVolume">Whoosh level <span id="bowlWhooshVolumeValue" aria-hidden="true">80%</span></label>
+<div class="range-row">
+<button type="button" data-slider="bowlWhooshVolume" data-direction="-1" aria-label="Decrease whoosh level by 10 percent">−</button>
+<input id="bowlWhooshVolume" type="range" min="0" max="150" step="10" value="80">
+<button type="button" data-slider="bowlWhooshVolume" data-direction="1" aria-label="Increase whoosh level by 10 percent">+</button>
+</div>
+<label>Batting hand<select id="hand"><option value="right">Right-handed</option><option value="left">Left-handed</option></select></label>
+<label>Audio mix<select id="mix"><option value="stereo">Stereo positioning</option><option value="mono">Mono, works with one ear</option></select></label>
+<label>Timing cue<select id="timingCue"><option value="voice">Spoken release</option><option value="clap">Sharp clap</option></select></label>
+<label>Commentary<select id="speech"><option value="app">Game speech</option><option value="reader">Screen-reader announcements</option><option value="silent">On-screen text only</option></select></label>
+<label>Delivery and contact sounds<select id="soundStyle"><option value="layered">Thunder and wooden bat</option><option value="classic">Classic sounds</option></select></label>
+<label>Footstep sound<select id="footstepStyle"><option value="realistic">Realistic turf footsteps</option><option value="both">Realistic turf with classic footsteps</option><option value="classic">Classic footsteps</option></select></label>
+<label for="footstepVolume">Footstep loudness <span id="footstepVolumeValue" aria-hidden="true">100%</span></label>
+<div class="range-row">
+<button type="button" data-slider="footstepVolume" data-direction="-1" aria-label="Decrease footstep loudness by 10 percent">−</button>
+<input id="footstepVolume" type="range" min="0" max="150" step="10" value="100">
+<button type="button" data-slider="footstepVolume" data-direction="1" aria-label="Increase footstep loudness by 10 percent">+</button>
+</div>
+<label for="edgeVolume">Edge volume <span id="edgeVolumeValue" aria-hidden="true">100%</span></label>
+<div class="range-row">
+<button type="button" data-slider="edgeVolume" data-direction="-1" aria-label="Decrease edge volume by 10 percent">−</button>
+<input id="edgeVolume" type="range" min="0" max="150" step="10" value="100">
+<button type="button" data-slider="edgeVolume" data-direction="1" aria-label="Increase edge volume by 10 percent">+</button>
+</div>
+<label for="edgeSensitivity">Edge sensitivity <span id="edgeSensitivityValue" aria-hidden="true">40%</span></label>
+<div class="range-row">
+<button type="button" data-slider="edgeSensitivity" data-direction="-1" aria-label="Decrease edge sensitivity by 5 percent">−</button>
+<input id="edgeSensitivity" type="range" min="0" max="100" step="5" value="40">
+<button type="button" data-slider="edgeSensitivity" data-direction="1" aria-label="Increase edge sensitivity by 5 percent">+</button>
+</div>
+<label>Wicketkeeper cue<select id="keeperCue"><option value="on">On, before each ball</option><option value="off">Off</option></select></label>
+<label for="keeperVolume">Keeper volume <span id="keeperVolumeValue" aria-hidden="true">35%</span></label>
+<div class="range-row">
+<button type="button" data-slider="keeperVolume" data-direction="-1" aria-label="Decrease keeper volume by 10 percent">−</button>
+<input id="keeperVolume" type="range" min="0" max="150" step="10" value="35">
+<button type="button" data-slider="keeperVolume" data-direction="1" aria-label="Increase keeper volume by 10 percent">+</button>
+</div>
+<label for="keeperRate">Keeper taps <span id="keeperRateValue" aria-hidden="true">40%</span></label>
+<div class="range-row">
+<button type="button" data-slider="keeperRate" data-direction="-1" aria-label="Decrease keeper taps by 10 percent">−</button>
+<input id="keeperRate" type="range" min="0" max="100" step="10" value="40">
+<button type="button" data-slider="keeperRate" data-direction="1" aria-label="Increase keeper taps by 10 percent">+</button>
+</div>
+<label>Keep the keeper sound going<select id="keeperConstant"><option value="off">Off</option><option value="on">On, between balls, quieter during the run-up</option></select></label>
+<label>Crowd ambience<select id="crowd"><option value="off">Off</option><option value="on">Quiet crowd on boundaries</option></select></label>
+<label>Effects volume <input id="volume" type="range" min="0" max="100" value="75"></label>
+<label>Speech volume <input id="voiceVolume" type="range" min="0" max="100" value="90"></label>
+<label>Audio delay compensation<select id="latency"><option value="0">0 milliseconds</option><option value="80">80 milliseconds</option><option value="160">160 milliseconds</option><option value="240">240 milliseconds</option></select></label>
+</div>
+<p id="motionStatus" role="status">Motion is off. The main button works throughout the game.</p>
+</details>
+<details>
+<summary>Learn and replay the sounds</summary>
+<p>When batting, “Play” marks the release. Listen for the bounce, then two ticks. Swing on the second tick. When bowling, release on “Now.” Choose Sharp clap in settings for a clap at release instead of speech.</p>
+<p id="learnLinesStatus" role="status" aria-live="off"></p>
+<div id="examples" class="grid"><button id="learnLines">Hear all 5 lines</button></div>
+<ul>
+<li>Set leg stump from 250 to 500 Hz, with 400 to 500 Hz recommended, and off stump from 600 to 1200 Hz, with 1000 to 1200 Hz recommended. Middle stump is halfway between them. Wide spread sets leg to 300 Hz and off to 1200 Hz. Just outside off has a brighter tone 160 Hz above off stump. Wide outside off is 300 Hz above off stump and sounds twice. Stereo mirrors the sides with your batting hand. You can also use the pitches in mono.</li>
+<li>Speak stump names, when on, quietly says Off, Middle, Leg, Outside off or Wide with the line tone. It stays silent if it would run into the release cue or the swing ticks, so on a fast ball it may not speak.</li>
+<li>The wicketkeeper cue is a soft, low glove tap from behind the stumps just before each ball when you bat. On middle stump it is centred and steady. Toward off it moves to the off side and rises a little. Toward leg it moves to the leg side and falls a little. It stops before the first footstep. Keeper taps sets one to four taps. Keep the keeper sound going taps between balls too, and plays much quieter during the run-up and not at all from the release.</li>
+<li>An edge makes a thin, high, short click, unlike the fuller thump of a middled shot. A late or early contact inside the window, or a very soft one, can edge, especially outside off. Edge sensitivity sets how readily that happens. At higher difficulty more edges carry to the keeper or slip.</li>
+<li>When bowling with motion on, you can wind up before and during the run-up. Each arm rotation inside the power window adds power and plays a short rising whoosh, a little louder and brighter each time. About eight rotations, the Swings to full power setting, make a fast ball, and three or four a slower one. A long gap lets the power fade, set by Power decay. From the last footstep, a larger final swing, past the Release threshold, bowls the ball with a whoosh that is longer and brighter for more power. The whooshes keep out of the footsteps and stay silent around the release cue. Without any wind-up, one arm swing releases the ball, and a firmer swing gives a quicker, harder ball.</li>
+<li>Per-ball timing, when on, plays the keeper cue in the pre-delivery gap, then distant approach footsteps so a fast bowler takes about seven and a half seconds from the first step to the ball reaching you, and a slow bowler about three and a half. After the swing there is a decision pause before the result, then a recovery pause before the next ball. Each is a slider.</li>
+<li>When bowling with motion on, one arm swing releases the ball, and a firmer swing gives a quicker, harder ball. Without motion, the Release ball button uses Button release pace. Motion bowling in matches stays off until you turn it on.</li>
+<li>A yorker lands late with a low thump. A good-length ball makes a rounded bounce and a bouncer lands early with a sharp slap.</li>
+<li>Fast balls whistle past in short bursts. Medium balls have a softer swish. Spin adds a fluttering scrape after the bounce. Listen for the bowler’s footsteps on the turf before the ball is released. The gap between the first and second footstep is your swing window: swing after the first footstep, before the second lands. That gap is a quarter of a second for every bowler. A slow spin bowler has two footsteps, a soft gather step and then the delivery stride. A medium pacer has four and a fast bowler has eight. The footsteps after the second simply carry on the run-up to the release. Choose Realistic turf footsteps, Realistic turf with classic footsteps, or Classic footsteps, and set Footstep loudness, under Motion and audio settings.</li>
+<li>Motion and camera controls depend on browser support and permission. You can always play with the on-screen buttons. If Bluetooth makes the cues reach you late, try the audio delay compensation settings.</li>
+<li>For a motion swing, keep a firm grip and use a small, comfortable wrist movement. Calibrate using that same movement. With VoiceOver, you can leave focus on the main button and double-tap when you hear the cue.</li>
+<li>Autoplay delivers the rest of the over after you start it. You still swing or release each ball. The default pause is three seconds after the result. Use Pause autoplay for a break and Next over to continue after six legal deliveries.</li>
+<li>For a bat-style grip, point the top edge of the phone toward the floor, like the toe of the bat. Use your usual grip for both swing and footwork calibration. For footwork, move the top edge a little away from your body for off stump and toward your body for leg stump. Hold a tilt briefly for one step, then return to your starting angle before stepping again. Use Return to middle to come back to the middle of the crease. The position resets each delivery.</li>
+<li>A match starts with you batting. Switch to bowling after your innings and defend your total. Each innings has five wickets. A tied score at the end is a draw.</li>
+</ul>
+</details>
+<details>
+<summary>Sound credits</summary>
+<ul>
+<li>Bat strike and crowd excerpts from <a href="https://freesound.org/people/AmishRob/sounds/214989/">BaseballHitAndCrowdCheer.mp3 by AmishRob on Freesound</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The excerpts were trimmed, faded and mixed to mono.</li>
+<li>Turf footsteps from <a href="https://freesound.org/people/Fission9/sounds/521587/">Hiking Boot Footsteps on Grass by Fission9 on Freesound</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Individual steps were trimmed, high-pass filtered, brightened for small phone speakers and normalised. The delivery stride, the second footstep, layers two steps from the same recording to sound heavier. The slow bowler’s soft gather step is a quieter copy of the first footstep.</li>
+<li>Wicket timber excerpt from <a href="https://freesound.org/people/kwahmah_02/sounds/245297/">wood impact 20.wav by kwahmah_02 on Freesound</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The excerpt was trimmed, faded and mixed to mono.</li>
+</ul>
+</details>
+<details><summary>Ball-by-ball scorecard</summary><ol id="history"></ol></details>
+</main>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const clamp = (n, lo, hi) => Math.max(lo, Math.min(hi, n));
+const pick = list => list[Math.floor(Math.random() * list.length)];
+// steps: audible run-up footsteps (slow/spin 2, medium 4, fast 8).
+// runUp: seconds from the first footstep to the end of the run-up, unchanged from the earlier
+// 7 x 0.145 s (fast), 5 x 0.196 s (medium) and 3 x 0.25 s (spin) run-ups, so release and arrival keep their timing.
+// lastStepAt: time of the final footstep in that earlier run-up, where the final footstep still lands.
+const bowlers = {
+  pace:{name:'Fast bowler',steps:8,runUp:7*.145,lastStepAt:6*.145,flight:.94},
+  seam:{name:'Medium pacer',steps:4,runUp:5*.196,lastStepAt:4*.196,flight:1.18},
+  spin:{name:'Spin bowler',steps:2,runUp:3*.25,lastStepAt:2*.25,flight:1.50,slow:true}
+};
+// The swing window: the gap between the first and second footstep, the same for every bowler.
+const SWING_STEP_GAP = .25;
+function footstepSchedule(kind){
+  const b=bowlers[kind];
+  const times=[0];
+  if(b.steps>=2) times.push(SWING_STEP_GAP);
+  const later=b.steps-2;
+  for(let k=1;k<=later;k++) times.push(SWING_STEP_GAP+(b.lastStepAt-SWING_STEP_GAP)*k/later);
+  return times.map((offset,index)=>({
+    offset,
+    role:index===0?(b.slow?'gather':'first'):index===1?'second':'run',
+    alternate:index%2
+  }));
+}
+// Labels and stereo pans only. The tones come from the Off-stump and Leg-stump pitch sliders in lineSound().
+const lines = {off:['off stump',null,.86],edge:['just outside off stump',null,.96],middle:['middle stump',null,0],leg:['leg stump',null,-.9],wide:['outside off stump',null,1]};
+const lengths = {low:['yorker',111,'triangle'],good:['good length',210,'sine'],high:['bouncer',1040,'sine']};
+const difficultyAnchors = [
+  {percent:10,scale:1.50,window:.60,movement:.10},
+  {percent:25,scale:1.30,window:.49,movement:.25},
+  {percent:55,scale:1.00,window:.32,movement:.55},
+  {percent:85,scale:.83,window:.23,movement:.85},
+  {percent:100,scale:.75,window:.16,movement:1}
+];
+function readDifficulty(){
+  const percent=clamp(Number($('difficultyPercent').value),10,100);
+  const index=difficultyAnchors.findIndex(anchor=>anchor.percent>=percent);
+  const upper=difficultyAnchors[index];
+  if(upper.percent===percent) return upper;
+  const lower=difficultyAnchors[index-1];
+  const fraction=(percent-lower.percent)/(upper.percent-lower.percent);
+  return {
+    scale:lower.scale+(upper.scale-lower.scale)*fraction,
+    window:lower.window+(upper.window-lower.window)*fraction,
+    movement:lower.movement+(upper.movement-lower.movement)*fraction
+  };
+}
+const fields = [
+  ['slip', 'point', 'mid-off', 'mid-on', 'square leg', 'fine leg'],
+  ['third man', 'deep cover', 'mid-off', 'mid-on', 'deep square leg', 'fine leg'],
+  ['slip', 'cover', 'long-off', 'long-on', 'midwicket', 'deep fine leg']
+];
+const shotRoutes = {
+  cut:['point','cover','deep cover'], pull:['square leg','midwicket','deep square leg'],
+  drive:['mid-on','mid-off','long-on'], loft:['mid-off','cover','long-off']
+};
+const jokes = {
+  batSix:['The fielder’s only job there was to admire it.', 'That went into the stands with no intention of coming back.'],
+  batFour:['That gap looked considerably smaller before you found it.', 'The fielders can save their legs.'],
+  batCatch:['The ball spent rather too long taking in the view.', 'A generous gift, and gratefully received.'],
+  batBowled:['The stumps have filed a complaint.', 'The bat and ball appear to have been introduced too late.'],
+  batMiss:['The ambition was there. The timing is on its way.', 'A vigorous swing at some perfectly innocent air.'],
+  bowlWicket:['That delivery will do nicely in the highlights.', 'The batter may be asking for a second look at that one.'],
+  bowlSix:['The bowler may wish to have a quiet word with that length.', 'That one had rather too much hospitality on it.'],
+  bowlFour:['The batter found the gap with very little persuasion.', 'The chase was optimistic from the first step.']
+};
+let fieldIndex = 0;
+let commentaryHistory = {};
+const layered = () => $('soundStyle').value==='layered';
+function fieldReport(changed=false){
+  return (changed?'Field change. ':'Field set. ') + 'Keeper behind the stumps. '+fields[fieldIndex].join(', ')+'.';
+}
+function quip(result,bowling,hit){
+  const key=bowling
+    ? (result.wicket?'bowlWicket':result.runs===6?'bowlSix':result.runs===4?'bowlFour':null)
+    : (result.wicket?(result.call?'batCatch':'batBowled'):result.runs===6?'batSix':result.runs===4?'batFour':
+      result.runs===0 && hit && Math.abs(hit.error)>difficulty.window && Math.random()<.4?'batMiss':null);
+  if(!key) return '';
+  const previous=commentaryHistory[key];
+  const line=pick(jokes[key].filter(text=>text!==previous));
+  commentaryHistory[key]=line;
+  return ' '+line;
+}
+const emptyInnings = () => ({runs:0,wickets:0,balls:0});
+let speechSequence=0;
+const recordedEffects=new Map();
+let effectsLoading;
+let audio, bus, noise, nowSample, playSample, voiceLoading, activeAudio = new Set(), timers = new Set();
+let mode, innings, first, cap, difficulty, phase = 'idle', current, previousBowling, epoch = 0;
+let overCoaching = [];
+let last = 'No balls played.', score = 'Ready for batting practice';
+let motion = false, sample = 0, reference = 105, powerRange, lastSwing = 0, motionReading = 0, trial = null;
+let paused = false, resultSpeaking = false, nextDelivery, position = 0, stance, tiltSince, tiltDirection = 0, tiltHeld = false;
+const boxes = ['outside leg stump','leg stump','middle stump','off stump','outside off stump'];
+const ballBoxes = {leg:-1,middle:0,off:1,edge:2,wide:2};
+const coaching = () => mode==='coach';
+const bowlingTutorial = () => mode==='bowlCoach';
+const battingLessons = {
+  slow:'Keep your backswing small. Let the ball come to you and swing on the second tick.',
+  pace:'Get set during the run-up. Use a short swing on the second tick.',
+  spin:'Listen for the flutter after the bounce and follow the new line. Play a controlled shot on the second tick.',
+  seam:'Listen for the swish to shift sideways. Line up with the final sound and swing on the second tick.'
+};
+const shotNames = {defend:'a defensive block',drive:'a straight drive',cut:'a cut',pull:'a pull',loft:'a lofted drive'};
+function preferredShot(ball){
+  return ball.length==='low'?'defend':ball.length==='high'?'pull':['off','edge','wide'].includes(ball.line)?'cut':ball.line==='leg'?'pull':'drive';
+}
+function shotTip(ball){
+  if(ball.length==='low') return 'Get the bat down to block the yorker.';
+  if(ball.length==='high') return 'Try a pull on the bouncer.';
+  if(['off','edge','wide'].includes(ball.line)) return 'Try a cut on this off-side ball.';
+  if(ball.line==='leg') return 'Try a pull on this leg-side ball.';
+  return 'Try a straight drive on this middle-stump ball.';
+}
+function coachBall(ball,hit){
+  const target=ballBoxes[ball.line];
+  const feet=hit?.position ?? position;
+  const gap=Math.abs(target-feet);
+  const direction=target>feet?'off':'leg';
+  const step=feet!==0 && Math.sign(feet)!==Math.sign(target) && target!==0?'You moved the wrong way. ':'';
+  const footwork=gap
+    ? step+'You were '+gap+' '+(gap===1?'crease step':'crease steps')+' from the ball’s line, at '+boxes[feet+2]+'. '+(gap>2?'The ball was beyond reach. ':'')+(target===0?'Return to middle.':'Move toward '+direction+'.')
+    : 'Your in-game feet were lined up.';
+  const ms=hit?Math.round(Math.abs(hit.error)*1000):null;
+  const late=hit?.error>0;
+  const timingIssue=!hit || ms>45;
+  const timingText=!hit?'No swing registered. Swing on the second tick.':ms===0?'You swung right on the cue.':
+    'You swung '+ms+' milliseconds '+(late?'late':'early')+'. '+(Math.abs(hit.error)>difficulty.window?'That was outside the contact window.':ms<=45?'That was on time.':'That was inside the contact window. '+(late?'Swing a little sooner.':'Wait closer to the second tick.'));
+  const wrongShot=Boolean(hit && ball.shot!=='auto' && ball.shot!==preferredShot(ball));
+  const choice=!hit?'':ball.shot==='auto'?'The game selected '+shotNames[preferredShot(ball)]+'.':wrongShot?
+    'You played '+shotNames[ball.shot]+'. '+shotTip(ball):'Good shot choice.';
+  overCoaching.push({gap,timingIssue,late,missing:!hit,wrongShot});
+  return [timingText,footwork,choice].filter(Boolean).join(' ');
+}
+function overTip(){
+  const counts=key=>overCoaching.filter(ball=>ball[key]).length;
+  const missing=counts('missing');
+  const early=overCoaching.filter(ball=>ball.timingIssue && !ball.missing && !ball.late).length;
+  const late=overCoaching.filter(ball=>ball.timingIssue && ball.late).length;
+  const priorities=[
+    [missing,'Start with the swing button to practice registering a swing on the second tick.'],
+    [early,'Wait for the second tick before you swing.'],
+    [late,'Start your swing as the second tick begins.'],
+    [counts('gap'),'Use the guide or the line sounds to move onto the ball’s line before you swing.'],
+    [counts('wrongShot'),'Try a block for a yorker, a pull for a bouncer, or a straight drive on middle stump at good length.']
+  ];
+  priorities.sort((a,b)=>b[0]-a[0]);
+  const linedUp=overCoaching.length-counts('gap');
+  const onCue=overCoaching.length-counts('timingIssue');
+  const summary=' Over review. You lined up on '+linedUp+' of '+overCoaching.length+' deliveries and swung within 45 milliseconds of the cue on '+onCue+'. '+(priorities[0][0]?priorities[0][1]:'Try another over with the mixed deliveries drill when you’re ready.');
+  overCoaching=[];
+  return summary;
+}
+const activeBall = () => ['preparing','live','resolving'].includes(phase);
+const continuousTutorial = () => (coaching() || bowlingTutorial()) && $('progression').value === 'continuous';
+const autoEnabled = () => (continuousTutorial() || $('progression').value === 'over') &&
+  ($('scope').value === 'both' || $('scope').value === innings?.role);
+
+function showPosition(){
+  $('position').textContent='Batting position is '+boxes[position+2]+'.';
+}
+function movePosition(next){
+  if(innings?.role!=='bat' || !['ready','over','waiting','guiding','preparing','live'].includes(phase)) return;
+  const old=position;
+  position=clamp(next,-2,2);
+  showPosition();
+  if(old===position || !audio || audio.state!=='running') return;
+  if(coaching() && phase==='guiding' && !continuousTutorial() && $('drill').value!=='orientation' && $('speech').value==='app') say($('position').textContent);
+  const at=audio.currentTime+.01;
+  sound(310,at,.09,.12,'noise',position*.35);
+  sound(260+(position+2)*105,at+.06,.11,.12,'sine',position*.35);
+}
+function scheduleDelivery(){
+  cancelAfter(nextDelivery);
+  const guided=phase==='guiding' && continuousTutorial();
+  if((phase!=='waiting' && !guided) || paused || resultSpeaking || document.hidden || window.cameraSetupActive?.()) return;
+  const expected=phase;
+  nextDelivery=after(()=>{
+    if(phase!==expected || paused || document.hidden || trial || window.cameraSetupActive?.()) return;
+    if(guided){clearPlay();launchBall();}
+    else beginBall();
+  },recoveryDelay());
+}
+function pauseAutoplay(){
+  paused=true;
+  cancelAfter(nextDelivery);
+  update();
+}
+
+// The audio clock stops when the context is suspended or interrupted (screen lock, call, Siri on iOS).
+// A ball in flight can no longer be trusted to match what was heard, so it is cancelled and not counted.
+// Steps already queued for a finished ball just wait on the clock and carry on when audio resumes.
+function handleAudioState(){
+  if(!audio || audio.state==='running') return;
+  if(['preparing','live'].includes(phase)) cancelBall('Audio paused. Start the ball again.');
+}
+function resumeAudio(){
+  if(audio && audio.state!=='running') audio.resume().catch(()=>{});
+}
+async function unlock(){
+  try {
+    if(!audio){
+      const Context = window.AudioContext || window.webkitAudioContext;
+      audio = new Context();
+      audio.onstatechange=handleAudioState;
+      bus = audio.createGain(); bus.connect(audio.destination);
+      noise = audio.createBuffer(1, audio.sampleRate, audio.sampleRate);
+      const data = noise.getChannelData(0);
+      for(let i=0;i<data.length;i++) data[i]=Math.random()*2-1;
+    }
+    bus.gain.value = Number($('volume').value)/100 * .68;
+    if(audio.state !== 'running') await audio.resume();
+    startKeeperBed();
+    voiceLoading ??= Promise.allSettled([
+      loadSample('./now.wav').then(buffer=>{nowSample=buffer;}),
+      loadSample('./play.wav').then(buffer=>{playSample=buffer;})
+    ]).then(results=>{
+      if(results.some(result=>result.status==='rejected')) voiceLoading=undefined;
+    });
+    effectsLoading ??= Promise.allSettled(
+      [['bat','bat.wav'],['timber','timber.wav'],['crowd','crowd.mp3']].map(async ([name,file])=>{
+        recordedEffects.set(name,await loadSample('./audio/'+file));
+      })
+    );
+    loadFootsteps();
+    await voiceLoading;
+    return true;
+  } catch {
+    say('Audio could not start. Open the game directly in Safari and try again.');
+    return false;
+  }
+}
+// One audio timeline. Every step of a delivery (footsteps, release, bounce, arrival cue, swing window and
+// resolution) is placed on the AudioContext clock. Things that must happen "at" a moment are queued against
+// audio.currentTime and fired by pumpClock(), which compares that clock on every animation frame and on a short
+// interval. Nothing in a delivery waits on an independent wall-clock timeout, and nothing waits on speech 'end',
+// which iOS can fire early. If the context is suspended (for example the screen locks) the audio clock stops,
+// so queued steps simply wait and no ball can resolve ahead of what has actually been heard.
+const clockQueue=[];
+let clockTick=0, clockFrame=0;
+function pumpClock(){
+  if(!audio || audio.state!=='running') return;
+  const now=audio.currentTime;
+  const due=clockQueue.filter(entry=>entry.at<=now).sort((a,b)=>a.at-b.at);
+  for(const entry of due){
+    if(entry.cancelled) continue;
+    const index=clockQueue.indexOf(entry);
+    if(index>=0) clockQueue.splice(index,1);
+    timers.delete(entry);
+    try{entry.fn();}catch(error){queueMicrotask(()=>{throw error;});}
+  }
+  if(!clockQueue.length) clearInterval(clockTick), clockTick=0;
+}
+function startClock(){
+  if(!clockTick) clockTick=setInterval(pumpClock,15);
+  if(!clockFrame && window.requestAnimationFrame){
+    const frame=()=>{
+      clockFrame=0;
+      pumpClock();
+      if(clockQueue.length) clockFrame=requestAnimationFrame(frame);
+    };
+    clockFrame=requestAnimationFrame(frame);
+  }
+}
+function atAudioTime(fn,at,{persistent=false}={}){
+  const entry={fn,at,cancelled:false,persistent};
+  clockQueue.push(entry);
+  if(!persistent) timers.add(entry);
+  startClock();
+  return entry;
+}
+function cancelAfter(id){
+  if(!id) return;
+  if(typeof id==='object'){
+    id.cancelled=true;
+    const index=clockQueue.indexOf(id);
+    if(index>=0) clockQueue.splice(index,1);
+  }else clearTimeout(id);
+  timers.delete(id);
+}
+// Runs fn after ms of audio time. Only before the audio context exists (nothing is playing yet)
+// does it fall back to the wall clock.
+function after(fn,ms){
+  if(audio) return atAudioTime(fn,audio.currentTime+Math.max(0,ms)/1000);
+  const id = setTimeout(() => {timers.delete(id); fn();},Math.max(0,ms));
+  timers.add(id);
+  return id;
+}
+function clearPlay(){
+  epoch++;
+  resultSpeaking=false;
+  for(const id of [...timers]) cancelAfter(id);
+  timers.clear();
+  for(let i=clockQueue.length-1;i>=0;i--) if(!clockQueue[i].persistent) clockQueue.splice(i,1);
+  for(const node of activeAudio) {try{node.stop();}catch{}}
+  activeAudio.clear();
+  window.speechSynthesis?.cancel();
+}
+function sound(hz,at,duration,volume,type='sine',pan=0,end=hz){
+  if(!audio || !bus) return;
+  const node = type === 'noise' ? audio.createBufferSource() : audio.createOscillator();
+  const gain = audio.createGain();
+  if(type === 'noise'){
+    node.buffer=noise;
+    const filter=audio.createBiquadFilter();
+    filter.type='lowpass'; filter.frequency.value=hz;
+    node.connect(filter); filter.connect(gain);
+  } else {
+    node.type=type;
+    node.frequency.setValueAtTime(hz,at);
+    node.frequency.exponentialRampToValueAtTime(end,at+duration);
+    node.connect(gain);
+  }
+  gain.gain.setValueAtTime(.0001,at);
+  gain.gain.exponentialRampToValueAtTime(volume,at+Math.min(.012,duration/3));
+  gain.gain.exponentialRampToValueAtTime(.0001,at+duration);
+  if($('mix').value==='stereo' && audio.createStereoPanner){
+    const panner=audio.createStereoPanner();
+    panner.pan.value=pan*($('hand').value==='left'?-1:1);
+    gain.connect(panner); panner.connect(bus);
+    node.onended=()=>{activeAudio.delete(node);node.disconnect();gain.disconnect();panner.disconnect();};
+  }else{
+    gain.connect(bus);
+    node.onended=()=>{activeAudio.delete(node);node.disconnect();gain.disconnect();};
+  }
+  activeAudio.add(node);
+  node.start(at); node.stop(at+duration+.02);
+}
+const synthesis=window.speechSynthesis;
+let voiceListReady;
+function gameVoice(){
+  const british=(synthesis?.getVoices() ?? []).filter(voice=>/^en-GB(?:-|$)/i.test(voice.lang));
+  return british.find(voice=>/Daniel/i.test(voice.name))
+    ?? british.find(voice=>/UK English|English.*(?:UK|United Kingdom)|British English/i.test(voice.name))
+    ?? british[0];
+}
+function speakGameSpeech(message,{rate=1,finish,valid=()=>true,volume=1}={}){
+  if(!synthesis) return;
+  const speak=()=>{
+    if(!valid() || $('speech').value!=='app') return;
+    const utterance=new SpeechSynthesisUtterance(message);
+    utterance.voice=gameVoice() ?? null;
+    utterance.lang='en-GB';
+    utterance.rate=rate;
+    utterance.volume=Number($('voiceVolume').value)/100*volume;
+    if(finish) utterance.onend=utterance.onerror=finish;
+    synthesis.speak(utterance);
+  };
+  if(synthesis.getVoices().length){
+    speak();
+    return;
+  }
+  voiceListReady ??= new Promise(resolve=>{
+    const ready=()=>{
+      clearTimeout(timeout);
+      synthesis.removeEventListener('voiceschanged',changed);
+      resolve();
+    };
+    const changed=()=>{if(synthesis.getVoices().length) ready();};
+    const timeout=setTimeout(ready,600);
+    synthesis.addEventListener('voiceschanged',changed);
+  });
+  voiceListReady.then(speak);
+}
+function speechEstimate(message){return Math.max(.9,.45+message.length*.065);}
+function say(message,then,status=$('status')){
+  const sequence=++speechSequence;
+  const choice=$('speech').value;
+  status.setAttribute('aria-live',choice==='reader'?'polite':'off');
+  status.textContent=message;
+  if(choice!=='app' || !window.speechSynthesis){
+    if(then) after(()=>{if(sequence===speechSequence) then();},choice==='reader'?1350:0);
+    return;
+  }
+  const token=epoch;
+  window.speechSynthesis.cancel();
+  let done=false;
+  const finish=()=>{
+    if(done || token!==epoch || sequence!==speechSequence) return;
+    done=true;
+    if(then) then();
+  };
+  // Speech is best effort. What follows it is timed on the audio clock from an estimate of how long the
+  // message takes to say, never from the speech 'end' event, which iOS can fire early.
+  if(then) after(finish,1000*speechEstimate(message));
+  speakGameSpeech(message,{rate:1.06,valid:()=>token===epoch && sequence===speechSequence});
+}
+function lineSound(line,t,volume,pan=lines[line][2]){
+  const off = Number($('offStumpPitch').value);
+  const leg = Number($('legStumpPitch').value);
+  const pitchByLine = {leg, middle:(leg+off)/2, off, edge:off+160, wide:off+300};
+  const hz = pitchByLine[line];
+  sound(hz,t,.055,line==='edge'?volume*.82:volume,line==='edge'?'triangle':'sine',pan);
+  if(line==='wide') sound(hz,t+.061,.033,volume*.77,'sine',pan);
+}
+function lengthSound(length,t,volume,pan){
+  const frequency={low:410,good:1300,high:4650}[length];
+  sound(frequency,t,length==='high'?.041:.078,volume,'noise',pan);
+  sound(185,t,.085,volume*.8,'sine',pan,75);
+}
+// Talking stumps: an optional quiet spoken name with the line tone. Speech cannot be placed exactly on the
+// audio clock, so a name is only started at an audio-clock moment that leaves it clear of the release cue
+// and the swing ticks, and only if nothing else is being spoken.
+const stumpNames={off:'Off',middle:'Middle',leg:'Leg',edge:'Outside off',wide:'Wide'};
+const STUMP_NAME_SECONDS=.5;
+function stumpNameOn(){
+  return $('talkingStumps').value==='on' && $('speech').value==='app' && Number($('stumpNameVolume').value)>0;
+}
+function speakStumpName(line,at,clearBy=Infinity){
+  if(!stumpNameOn() || !audio || at+STUMP_NAME_SECONDS>clearBy) return false;
+  const token=epoch;
+  atAudioTime(()=>{
+    if(token!==epoch || !stumpNameOn() || synthesis?.speaking || synthesis?.pending) return;
+    if(audio.currentTime+STUMP_NAME_SECONDS>clearBy) return;
+    speakGameSpeech(stumpNames[line],{rate:1.25,volume:Number($('stumpNameVolume').value)/100,valid:()=>token===epoch});
+  },at);
+  return true;
+}
+// Edge: a thin, high, very short click, unlike the fuller, lower thump of a middled shot.
+function edgeClick(t){
+  const v=Number($('edgeVolume').value)/100;
+  if(v<=0) return;
+  sound(7800,t,.014,.34*v,'noise');
+  sound(4200,t,.022,.20*v,'triangle',0,3000);
+  sound(9500,t+.012,.010,.16*v,'noise');
+}
+// Wicketkeeper positioning cue: a soft, dull glove tap and a short low hum from behind the stumps,
+// panned and pitched by where the batter stands. Centred and steady on middle, toward the off side and a
+// little higher toward off, toward the leg side and a little lower toward leg. sound() applies the
+// left-handed mirror.
+const KEEPER_TAP_GAP=.18;
+function keeperOn(){
+  return $('keeperCue').value==='on' && innings?.role==='bat' && Number($('keeperVolume').value)>0;
+}
+function keeperTaps(){return 1+Math.round(Number($('keeperRate').value)/100*3);}
+function keeperTone(pos){return {hz:150*Math.pow(2,pos/6),pan:pos*.4};}
+function keeperTap(at,level=1,pos=position){
+  const v=Number($('keeperVolume').value)/100*level;
+  if(v<=0 || !audio) return;
+  const {hz,pan}=keeperTone(pos);
+  sound(700,at,.05,.16*v,'noise',pan);
+  sound(hz,at,.12,.20*v,'sine',pan,hz*.92);
+}
+// The keeper owns the gap before the run-up. Each tap reads the batter's position just before it sounds,
+// so stepping during the cue is heard at once. Returns the length of that gap.
+function keeperCue(from){
+  const taps=keeperTaps();
+  const token=epoch;
+  for(let i=0;i<taps;i++){
+    const at=from+i*KEEPER_TAP_GAP;
+    atAudioTime(()=>{if(token===epoch) keeperTap(at,1,position);},at-.04);
+  }
+  return taps*KEEPER_TAP_GAP+.30;
+}
+// Hook for the per-ball timing segments (brief step 10): the gap before the first footstep.
+// Today it is just long enough for the keeper cue when batting, and nothing when bowling.
+function preDeliveryGap(bowling){
+  const keeper=!bowling && keeperOn() ? keeperTaps()*KEEPER_TAP_GAP+.30 : 0;
+  return segmentsOn() ? Math.max(keeper,sliderNumber('preDeliveryGap')) : keeper;
+}
+// ---- Per-ball timing segments (brief step 10, section AL) ----
+// Order on the audio clock: pre-delivery gap (keeper cue, wind-up), approach footsteps, the existing run-up,
+// release, bounce, arrival and swing window, then the decision window, result speech and recovery.
+// Off keeps the quick timing used before. deliverySlowmo (section U) is not built; a later step can scale these.
+function sliderNumber(id){return Number($(id).value);}
+function segmentsOn(){return $('timingSegments').value==='on';}
+function deliverySpan(kind){
+  const fast=sliderNumber('fastDeliverySpan'), slow=sliderNumber('slowDeliverySpan');
+  return kind==='pace'?fast:kind==='spin'?slow:(fast+slow)/2;
+}
+// Extra approach time before the existing run-up, so that first footstep to arrival (batting) or to the
+// release (bowling) fills the span for that bowler. The run-up, release, flight and swing window are unchanged.
+function approachSpan(ball,bowling){
+  if(!segmentsOn()) return 0;
+  const b=bowlers[ball.kind];
+  const base=b.runUp+(bowling?.20:.095+(ball.flight ?? b.flight));
+  return Math.max(0,deliverySpan(ball.kind)-base);
+}
+const APPROACH_STRIDE={pace:.36,seam:.44,spin:.55};
+function approachSteps(kind,from,span){
+  const stride=APPROACH_STRIDE[kind], out=[];
+  for(let t=from;t<=from+span-stride+1e-6;t+=stride) out.push(t);
+  return out;
+}
+function decisionDelay(){return segmentsOn()?sliderNumber('decisionWindow'):0;}
+function recoveryDelay(){return segmentsOn()?sliderNumber('recoverySpan')*1000:Number($('pace').value);}
+// Optional constant keeper bed, default off. Full level between balls, ducked under the run-up,
+// silent from just before the release until the ball is over.
+let keeperBed=null;
+function keeperBedTick(){
+  keeperBed=null;
+  if(!audio || $('keeperConstant').value!=='on') return;
+  const now=audio.currentTime;
+  let level=0;
+  if(keeperOn()){
+    if(['ready','over','waiting','guiding'].includes(phase)) level=1;
+    else if(phase==='live' && current?.timeline){
+      const tl=current.timeline;
+      if(now>=tl.start && now<tl.release-.12) level=.15;
+    }
+  }
+  if(level) keeperTap(now+.02,level);
+  keeperBed=atAudioTime(keeperBedTick,now+1.6-Number($('keeperRate').value)/100*.9,{persistent:true});
+}
+function startKeeperBed(){
+  if(keeperBed || !audio || $('keeperConstant').value!=='on') return;
+  keeperBedTick();
+}
+async function loadSample(url){
+  const response=await fetch(url);
+  if(!response.ok) throw new Error('Audio sample unavailable');
+  return audio.decodeAudioData(await response.arrayBuffer());
+}
+function cue(t,sample=nowSample){
+  if($('timingCue').value==='clap' || !sample){
+    sound(6500,t,.046,.32,'noise');
+    sound(1350,t,.067,.23,'noise');
+    return;
+  }
+  const node=audio.createBufferSource();
+  const gain=audio.createGain();
+  node.buffer=sample;
+  node.playbackRate.value=1.18;
+  gain.gain.value=Number($('voiceVolume').value)/100;
+  node.connect(gain);
+  gain.connect(audio.destination);
+  activeAudio.add(node);
+  node.onended=()=>{activeAudio.delete(node);node.disconnect();gain.disconnect();};
+  node.start(t);
+}
+const footstepSamples=new Map();
+let footstepLoading;
+function loadFootsteps(){
+  footstepLoading ??= Promise.allSettled(
+    [['first','footstep-first.mp3'],['second','footstep-second.mp3'],['runA','footstep-run-a.mp3'],['runB','footstep-run-b.mp3'],['gather','footstep-gather.mp3']].map(async ([name,file])=>{
+      footstepSamples.set(name,await loadSample('./audio/'+file));
+    })
+  );
+  return footstepLoading;
+}
+function footstepStyle(){
+  const choice=$('footstepStyle')?.value ?? 'realistic';
+  return choice==='realistic' && !footstepSamples.size ? 'classic' : choice;
+}
+function footstepLevel(){
+  const slider=$('footstepVolume');
+  return slider ? Number(slider.value)/100 : 1;
+}
+// Recorded turf step. Realistic steps are normalised louder than the old synthesised step,
+// so they are scaled to sit at a similar level at 100 percent.
+const REALISTIC_FOOTSTEP_SCALE = .8;
+function realisticFootstep(at, volume, role='first', alternate=0){
+  const name=role==='run' ? (alternate?'runB':'runA') : role;
+  const buffer=footstepSamples.get(name) ?? footstepSamples.get('first');
+  if(!buffer || !audio || !bus) return false;
+  const node=audio.createBufferSource();
+  const gain=audio.createGain();
+  node.buffer=buffer;
+  gain.gain.value=volume*REALISTIC_FOOTSTEP_SCALE;
+  node.connect(gain);
+  gain.connect(bus);
+  activeAudio.add(node);
+  node.onended=()=>{activeAudio.delete(node);node.disconnect();gain.disconnect();};
+  node.start(at);
+  return true;
+}
+function runUpFootstep(at, volume, role='first', alternate=0){
+  const style=footstepStyle();
+  const level=footstepLevel();
+  if(level<=0) return;
+  if(style!=='classic' && realisticFootstep(at, volume*level, role, alternate)){
+    if(style==='realistic') return;
+  }
+  volume*=level;
+  classicFootstep(at, volume);
+}
+function classicFootstep(at, volume){
+  // A low heel strike followed by short bursts of grit under the shoe.
+  sound(410,at,.088,volume*.7,'noise');
+  sound(125,at,.071,volume*.75,'sine',0,62);
+  sound(3400,at+.006,.026,volume,'noise');
+  sound(2450,at+.023,.033,volume*.64,'noise');
+  sound(1700,at+.043,.045,volume*.38,'noise');
+}
+function swingTicks(arrival){
+  sound(2100,arrival-.14,.025,.28);
+  sound(2650,arrival,.03,.34);
+}
+// Seconds on the audio clock for one delivery, from the start of the run-up.
+// Batting: the bowler releases at runUp + 0.095 s, the ball bounces part way through its flight and arrives
+// (the second tick) flight seconds after release. Bowling: the release cue is the target, at runUp + 0.20 s.
+function flightTimes(ball,start,bowling=false){
+  const b=bowlers[ball.kind];
+  const release=start+b.runUp+(bowling?.20:.095);
+  if(bowling) return {release,bounce:release,arrival:release};
+  const flight=ball.flight ?? b.flight;
+  const bouncePoint=ball.length==='low'?.72:ball.length==='high'?.35:.55;
+  return {release,bounce:release+flight*bouncePoint,arrival:release+flight};
+}
+// The swing window never closes before the arrival cue has been heard plus a minimum reaction time.
+const MIN_REACTION_AFTER_ARRIVAL = .30;
+function deliveryTimeline(ball,start,bowling,{latency=0,outputLag=0}={}){
+  const {release,bounce,arrival}=flightTimes(ball,start,bowling);
+  const corrected=arrival+latency;
+  const wanted=corrected+(coaching()?Math.max(.85,difficulty.window):difficulty.window+(bowling?.10:0));
+  const earliestClose=arrival+outputLag+MIN_REACTION_AFTER_ARRIVAL;
+  const limit=Math.max(wanted,earliestClose);
+  return {
+    start,release,bounce,arrival,corrected,limit,
+    opens:bowling||coaching()?start:release,
+    resolveAt:limit+(coaching()?.1:0),
+    minimumClose:earliestClose,
+    lastStep:start+footstepSchedule(ball.kind).at(-1).offset
+  };
+}
+function pitch(ball,start){
+  const b=bowlers[ball.kind];
+  for(const [i,f] of footstepSchedule(ball.kind).entries()){
+    runUpFootstep(start+f.offset,.13+i*.012,f.role,f.alternate);
+  }
+  const {release,arrival,bounce}=flightTimes(ball,start,false);
+  cue(release,playSample ?? null);
+  const flight=ball.flight ?? b.flight;
+  const bouncePoint=ball.length==='low'?.72:ball.length==='high'?.35:.55;
+  const pan=lines[ball.line][2];
+  const air=ball.slow?900:ball.kind==='pace'?4500:ball.kind==='seam'?2450:1350;
+  for(const [i,point] of [.22,.42,.60,.74,.85,.93].entries()){
+    const t=release+flight*point;
+    const pathLine=ball.initial && point<(ball.kind==='spin'?bouncePoint:.54)?ball.initial:ball.line;
+    lineSound(pathLine,t,.125+i*.026);
+    if(i===0) speakStumpName(pathLine,Math.max(t,release+.25),arrival-.14-.08);
+    sound(air,t+.013,ball.kind==='pace'?.042:.062,.055+i*.013,'noise',lines[pathLine][2]);
+  }
+  lengthSound(ball.length,bounce,.25,pan);
+  if(ball.kind==='spin'){
+    for(let i=0;i<3;i++) sound(1700+i*500,bounce+.027+i*.035,.026,.14,'noise',pan);
+  }
+  swingTicks(arrival);
+  return {release,arrival,bounce};
+}
+function startingLine(kind,line){
+  if(kind==='pace' || line==='wide') return null;
+  if(kind==='seam') return line==='middle'?null:'middle';
+  return pick(['off','middle','leg'].filter(candidate=>candidate!==line));
+}
+function drawBall(){
+  const number=innings.balls;
+  const kind=mode==='practice'?['seam','pace','spin'][number%3]:['pace','seam','spin'][Math.floor(number/6)%3];
+  if(coaching()){
+    const drill=$('drill').value;
+    if(battingLessons[drill]){
+      const slow=drill==='slow';
+      const kind=slow?'seam':drill;
+      const line=slow || kind==='pace'?'middle':pick(['off','leg']);
+      return {kind,slow,line,length:'good',initial:slow?null:startingLine(kind,line),flight:(slow?1.84:bowlers[kind].flight)*difficulty.scale};
+    }
+    if(drill==='orientation'){
+      const line=['middle','off','leg'][number%3];
+      return {kind:'seam',line,length:'good',flight:1.48*difficulty.scale};
+    }
+    if(drill==='timing') return {kind:'seam',line:'middle',length:'good',flight:1.62*difficulty.scale};
+    const line=drill==='guided' || Math.random()<difficulty.movement?pick(['off','middle','leg']):'middle';
+    const initial=drill==='guided' || Math.random()<difficulty.movement?startingLine(kind,line):null;
+    const length=drill==='guided' || Math.random()<difficulty.movement?pick(['good','low','high']):'good';
+    return {kind,line,initial,length,flight:bowlers[kind].flight*difficulty.scale*(drill==='guided'?1.4:1)};
+  }
+  const line=Math.random()<difficulty.movement
+    ?pick(['off','middle','leg','edge','wide']):pick(['off','middle']);
+  const length=Math.random()<difficulty.movement?pick(['good','low','high']):'good';
+  const initial=Math.random()<difficulty.movement?startingLine(kind,line):null;
+  return {kind,line,length,initial,flight:bowlers[kind].flight*difficulty.scale*(.94+Math.random()*.12)};
+}
+function update(){
+  const playing=Boolean(innings);
+  const ballInProgress=['guiding','preparing','live'].includes(phase);
+  const bowling=playing && innings.role==='bowl';
+  const coachSelected=$('mode').value==='coach';
+  const tutorialSelected=coachSelected || $('mode').value==='bowlCoach';
+  $('training').hidden=!coachSelected;
+  $('overs').disabled=tutorialSelected || (phase!=='idle' && phase!=='finished');
+  $('drill').disabled=phase!=='idle' && phase!=='finished';
+  $('field').textContent=playing && !bowling ? fieldReport() : '';
+  $('bat').hidden=!playing || bowling || phase==='finished';
+  $('footwork').hidden=$('bat').hidden;
+  $('pause').hidden=!playing || !autoEnabled() || ['idle','finished','change','over'].includes(phase);
+  $('position').setAttribute('aria-live',$('speech').value==='reader'?'polite':'off');
+  $('pause').textContent=paused?'Resume autoplay':'Pause autoplay';
+  $('bowling').hidden=!bowling || phase==='finished';
+  $('action').textContent=({
+    idle:'Start session', guiding:'Start guided delivery', ready:bowling?'Start run-up':'Face next ball',
+    preparing:bowling?'Release ball':'Swing bat',live:bowling?'Release ball':'Swing bat',
+    waiting:bowling?'Start run-up now':'Face next ball now',over:'Next over',resolving:'Ball in play',change:'Begin bowling innings',finished:'Start another session'
+  })[phase];
+  $('stop').disabled=phase==='idle' || phase==='finished';
+  for(const id of ['mode','progression','scope']) $(id).disabled=phase!=='idle' && phase!=='finished';
+  for(const id of ['shot','power']) $(id).disabled=ballInProgress && phase!=='guiding';
+  for(const id of ['bowler','line','length','opponentHand','bowlPower']) $(id).disabled=ballInProgress;
+  $('score').textContent=score;
+}
+function inningsScore(){
+  const {runs,wickets,balls,role}=innings;
+  const overs=Math.floor(balls/6)+' overs and '+balls%6+' balls';
+  const who=role==='bat'?'You':'Opponent';
+  return who+' '+runs+' for '+wickets+', '+overs+(mode==='match'&&role==='bowl'?', target '+(first.runs+1):'')+'.';
+}
+function start(){
+  clearPlay();
+  resetWindup();
+  mode=$('mode').value;
+  cap=coaching()||bowlingTutorial()?Infinity:Number($('overs').value)*6;
+  overCoaching=[];
+  difficulty=readDifficulty();
+  first=null; previousBowling=null; fieldIndex=0; commentaryHistory={}; paused=false; position=0; showPosition();
+  innings={...emptyInnings(),role:mode==='bowl'||bowlingTutorial()?'bowl':'bat'};
+  $('history').replaceChildren();
+  phase='ready';
+  last=innings.role==='bat'?'You are batting. '+fieldReport():'You are bowling. Choose your delivery.';
+  score=inningsScore();
+  if(coaching()) last='Batting training. '+(battingLessons[$('drill').value] || ($('drill').value==='timing'?'All balls in this drill are straight. Stay at middle stump and swing on the second tick.':'Swing on the second tick.'));
+  if(bowlingTutorial()){
+    $('line').value='edge';
+    $('length').value='good';
+    last='Bowling tutorial. Aim for a good length just outside off stump. This line can draw a defensive shot or an edge. Listen to the run-up and release on the timing cue. With motion controls, you can use a small swing to release.';
+  }
+  if(continuousTutorial() && autoEnabled()){
+    phase='waiting';
+    resultSpeaking=true;
+    update();
+    say(last,()=>{resultSpeaking=false;scheduleDelivery();});
+    return;
+  }
+  update(); say(last);
+}
+function guidedPrompt(ball){
+  if(bowlingTutorial()){
+    const offSide=ball.hand==='left'?'left':'right';
+    return 'The batter is '+ball.hand+'-handed. In this drill, you’ll hear off stump on your '+offSide+'. Aim for a good length just outside off. This ball is set to '+lengths[ball.length][0]+' on '+lines[ball.line][0]+'. Release on the timing cue.';
+  }
+  if($('drill').value==='orientation'){
+    return 'This ball is aimed at '+lines[ball.line][0]+'. '+(window.cameraPositionPrompt?.() ||
+      'Your in-game position is '+boxes[position+2]+'.')+' Swing on the second tick.';
+  }
+  const lesson=battingLessons[$('drill').value];
+  if(lesson) return lesson;
+  return lengths[ball.length][0]+' on '+lines[ball.line][0]+'. '+shotTip(ball)+' Set your feet and choose a shot.';
+}
+function beginBall(){
+  if(trial) return;
+  clearPlay();
+  difficulty=readDifficulty();
+  const bowling=innings.role==='bowl';
+  const ball=bowling?{kind:$('bowler').value,line:$('line').value,length:$('length').value,hand:$('opponentHand').value}:drawBall();
+  current={...ball,shot:$('shot').value,power:Number($('power').value)};
+  if(!bowling) showPosition();
+  if(bowlingTutorial() || (coaching() && (['guided','orientation'].includes($('drill').value) || battingLessons[$('drill').value]))){
+    phase='guiding'; update();
+    if(continuousTutorial() && autoEnabled()){
+      resultSpeaking=true;
+      say(guidedPrompt(ball),()=>{resultSpeaking=false;scheduleDelivery();});
+    }else say(guidedPrompt(ball));
+    return;
+  }
+  launchBall();
+}
+function launchBall(){
+  const ball=current;
+  const bowling=innings.role==='bowl';
+  ball.shot=$('shot').value;
+  ball.power=Number($('power').value);
+  phase='preparing'; update();
+  const b=bowlers[ball.kind];
+  if(audio.state!=='running') {cancelBall('Audio paused. Start the ball again.'); return;}
+  if(bowling) ball.power=Number($('bowlPower').value);
+  const now=audio.currentTime;
+  if(bowling) holdWindup(now);
+  const gap=preDeliveryGap(bowling);
+  if(!bowling && keeperOn() && gap) keeperCue(now+.08);
+  const approachStart=now+.16+gap;
+  const approach=approachSpan(ball,bowling);
+  const startAt=approachStart+approach;
+  const delay=Number($('latency').value)/1000;
+  phase='live';
+  // Distant approach footsteps, quiet and growing nearer, ending a stride before the run-up.
+  const approachTimes=approach?approachSteps(ball.kind,approachStart,approach):[];
+  approachTimes.forEach((t,i)=>runUpFootstep(t,.035+.075*i/Math.max(1,approachTimes.length-1),'run',i%2));
+  if(bowling){
+    if(bowlingTutorial()){
+      const mirror=(ball.hand==='left'?-1:1)*($('hand').value==='left'?-1:1);
+      lineSound(ball.line,startAt,.22,lines[ball.line][2]*mirror);
+      speakStumpName(ball.line,startAt,flightTimes(ball,startAt,true).release-.1);
+    }
+    for(const [i,f] of footstepSchedule(ball.kind).entries()){
+      runUpFootstep(startAt+f.offset,.15+i*.014,f.role,f.alternate);
+    }
+    cue(flightTimes(ball,startAt,true).arrival);
+  }else pitch(ball,startAt);
+  const timeline=deliveryTimeline(ball,startAt,bowling,{latency:delay,outputLag:outputLag()});
+  timeline.gapStart=now+.08;
+  timeline.approachStart=approachStart;
+  timeline.footsteps=[...approachTimes,...footstepSchedule(ball.kind).map(f=>startAt+f.offset)];
+  current.timeline=timeline;
+  current.target=timeline.arrival;
+  current.opens=timeline.opens;
+  current.corrected=timeline.corrected;
+  current.limit=timeline.limit;
+  // Resolution is queued on the audio clock, never on a wall-clock timeout.
+  atAudioTime(()=>resolveByClock(ball),timeline.resolveAt);
+}
+function outputLag(){
+  return audio ? clamp(Number(audio.outputLatency)||0,0,.5) : 0;
+}
+// Called when the audio clock reaches the end of the swing window with no swing registered.
+// A motion swing that is still being measured gets to finish first, within a short grace.
+function resolveByClock(ball){
+  if(phase!=='live' || current!==ball) return;
+  if(stroke && audio.currentTime<ball.timeline.resolveAt+.2){
+    atAudioTime(()=>resolveByClock(ball),audio.currentTime+.05);
+    return;
+  }
+  finishBall(null);
+}
+function cancelBall(message){
+  resetWindup();
+  clearPlay(); phase='ready'; update(); say(message);
+}
+function swing(power,time=audio.currentTime){
+  if(phase!=='live' || !current || time<current.opens) return;
+  const error=time-current.corrected;
+  if(innings?.role==='bowl'){
+    const built=decayedCount(time);
+    if(built>0){
+      const builtPower=accumulatedPower(built);
+      finishBall({error,power:builtPower,position,source:'button',swings:Math.round(built)});
+      releaseWhoosh(builtPower);
+      return;
+    }
+  }
+  finishBall({error,power,position,source:'button'});
+}
+// Edges. Only contacts inside the window can edge; a miss outside it stays beaten.
+// The score grows with how far the swing was from the cue, relative to the window, with a soft swing,
+// with a ball at or outside off or a one-box gap to the line, and with very poor quality (the old slip path).
+// Edge sensitivity sets the threshold. A full-power, nearly on-time contact stays middled.
+function edgeScore({error,power,quality,line,gap}){
+  const timing=clamp(Math.abs(error)/difficulty.window,0,1);
+  return timing*.7+(power<.4?(.4-power)*.8:0)+(['off','edge','wide'].includes(line)||gap===1?.08:0)+(quality<.2?.3:0);
+}
+function isEdge(contact){
+  const threshold=Math.max(.15,1-Number($('edgeSensitivity').value)/100);
+  return edgeScore(contact)>threshold;
+}
+// How often an edge carries to a catcher. Rises along the difficulty slider, so a harder bowler punishes edges.
+function edgeCarry(){
+  const hard=(clamp(Number($('difficultyPercent').value),10,100)-10)/90;
+  return .20+.55*hard;
+}
+function edgeResult(){
+  const slip=fields[fieldIndex].includes('slip');
+  if(Math.random()<edgeCarry()){
+    return slip && Math.random()<.6
+      ? {runs:0,wicket:true,edge:true,call:'Edged to slip!',label:'Caught at slip. A wicket.',contact:true}
+      : {runs:0,wicket:true,edge:true,call:'Edged behind!',label:'Caught by the keeper. A wicket.',contact:true};
+  }
+  if(fields[fieldIndex].includes('third man')) return {runs:1,edge:true,label:'Edged down to third man. One run.',contact:true};
+  return Math.random()<.5
+    ? {runs:0,edge:true,label:'Edged into the ground. No run.',contact:true}
+    : {runs:2,edge:true,label:'A thick edge past the slips. Two runs.',contact:true};
+}
+function battingResult(ball,hit){
+  const straight=ball.line==='middle';
+  const fielded=label=>({runs:0,label});
+  const feet=hit?.position ?? position;
+  const gap=Math.abs(ballBoxes[ball.line]-feet);
+  const reachable=gap<=2;
+  if(!hit || !reachable || Math.abs(hit.error)>difficulty.window){
+    if(ball.line==='wide') return {extra:true,runs:1,label:'Wide. One extra.'};
+    if(ball.line==='edge') return fielded(hit?'Beaten outside off. No run.':'Left outside off. No run.');
+    if(straight || (ball.length==='low' && Math.random()<.43)) return {runs:0,wicket:true,label:'Bowled! The ball hits the stumps.'};
+    return fielded(hit && !reachable?'Out of reach from '+boxes[position+2]+'. No run.':'Beaten. The keeper takes it. No run.');
+  }
+  const goodShot=preferredShot(ball);
+  const auto=ball.shot==='auto';
+  const shot=auto?goodShot:ball.shot;
+  const power=hit.power;
+  const quality=1-Math.abs(hit.error)/difficulty.window
+    +(shot===goodShot?.17:shot==='defend'?.02:-.22)
+    -(ball.kind==='spin'?.10:0)-(auto?.07:0)+(feet===0?0:gap===0?.13:gap===1?-.10:-.26);
+  const attack=shot==='loft'||power>.78;
+  if(isEdge({error:hit.error,power,quality,line:ball.line,gap})) return edgeResult();
+  if(shot==='defend'){
+    return quality>.73 && ball.length!=='low'?{runs:1,label:'Soft hands. A quick single.'}:fielded('Blocked back down the pitch. No run.');
+  }
+  if(attack && ball.length!=='low' && quality<=.91){
+    const route=shotRoutes[shot];
+    const carry=clamp(quality,0,1)*.62+power*.38;
+    const fielder=route[carry>.66?2:carry>.42?1:0];
+    if(fields[fieldIndex].includes(fielder)){
+      const call='In the air! '+fielder[0].toUpperCase()+fielder.slice(1)+' underneath it.';
+      if(Math.random()<.82) return {runs:0,wicket:true,call,label:'Caught at '+fielder+'!',contact:true};
+      return {runs:1,call,label:'Dropped at '+fielder+'! One run.',contact:true};
+    }
+  }
+  if(quality<.42) return fielded('Stopped in the infield. No run.');
+  if(quality>.91 && attack && ball.length!=='low') return {runs:6,label:'Six! Over the rope.'};
+  if(quality>.74 && power>.47) return {runs:4,label:'Four! Away to the boundary.'};
+  if(quality>.65 && power>.54) return {runs:3,label:'Into the gap. Three runs.'};
+  if(quality>.53 && power>.40) return {runs:2,label:'Past the infield. Two runs.'};
+  return {runs:1,label:'Placed into the field. One run.'};
+}
+// Bowling power, from 0.17 to 1: the measured arm swing (swingPower) when motion released the ball,
+// otherwise the chosen Button release pace.
+function bowlingPower(hit){
+  return clamp(hit?.power ?? Number($('bowlPower').value),.17,1);
+}
+// A firmer, quicker ball is harder to score off: power shifts threat by up to about 0.14 either side of Controlled.
+function bowlingThreat(ball,error,power,varied){
+  const quality=1-Math.abs(error)/(difficulty.window+.10);
+  return quality+(varied?.18:-.14)+(ball.line==='middle'?.12:0)+(ball.length==='low'?.11:0)+(ball.line==='edge' && ball.length==='good'?.12:0)
+    +(power-.62)*.30;
+}
+function powerPhrase(hit){
+  if(!hit) return '';
+  const power=bowlingPower(hit);
+  if(hit.swings) return ' Built-up power '+Math.round(power*100)+' percent from '+hit.swings+(hit.swings===1?' swing':' swings')+(hit.source==='button'?', released with the button.':'.');
+  if(hit.source==='button') return ' Chosen pace: '+(power>.75?'firm':power>.48?'controlled':'soft')+'.';
+  return ' Arm swing power '+Math.round(power*100)+' percent.';
+}
+function bowlingResult(ball,hit){
+  const error=hit?.error ?? Infinity;
+  if(error< -difficulty.window-.06) return {extra:true,runs:1,label:'No ball. Released too early. One extra.'};
+  if(error>difficulty.window+.10) return {extra:true,runs:1,label:'Wide. Released too late. One extra.'};
+  const key=[ball.kind,ball.line,ball.length].join('/');
+  const varied=key!==previousBowling;
+  previousBowling=key;
+  const quality=1-Math.abs(error)/(difficulty.window+.10);
+  const threat=bowlingThreat(ball,error,bowlingPower(hit),varied);
+  const chance=Math.random();
+  if(ball.line==='wide' && (quality<.7 || chance<.14)) return {extra:true,runs:1,label:'Wide outside off. One extra.'};
+  if(threat>.91 && chance<.46){
+    return ball.line==='middle'
+      ? {runs:0,wicket:true,label:'Bowled! Middle stump.'}
+      : {runs:0,wicket:true,edge:true,call:'Edged!',label:'Caught! A wicket.'};
+  }
+  if(threat>.69 && chance<.81) return {runs:0,label:'The batter is tied down. Dot ball.'};
+  const runs=threat>.78?1:chance<.32?1:chance<.60?2:chance<.70?3:chance<.94?4:6;
+  return {runs,label:({1:'The batter takes a single.',2:'Two runs to the batter.',3:'The batter runs three.',4:'Four to the batter. Through the field.',6:'Six to the batter. Over the rope.'})[runs]};
+}
+function recordedEffect(name,at,volume){
+  const buffer=recordedEffects.get(name);
+  if(!buffer) return false;
+  const node=audio.createBufferSource();
+  const gain=audio.createGain();
+  node.buffer=buffer;
+  gain.gain.value=volume;
+  node.connect(gain);
+  gain.connect(bus);
+  activeAudio.add(node);
+  node.onended=()=>{activeAudio.delete(node);node.disconnect();gain.disconnect();};
+  node.start(at);
+  return true;
+}
+function outcomeSound(result,contact){
+  const t=audio.currentTime+.02;
+  if(result.edge && contact) edgeClick(t);
+  const recordedBat=!result.edge && layered() && contact && !result.extra && result.runs>0 && recordedEffect('bat',t,.57);
+  if(layered() && contact && !result.extra && !recordedBat && !result.edge){
+    sound(2900,t,.065,.35,'noise');
+    sound(245,t,.11,.20,'triangle',0,135);
+  }
+  if(result.wicket){
+    if(!layered() || result.call || !recordedEffect('timber',t,.55)){
+      for(let i=0;i<3;i++) sound(970-i*160,t+i*.065,.12,.32,'noise');
+      sound(126,t+.11,.22,.20,'triangle',0,70);
+    }
+  }else if(result.extra){
+    sound(760,t,.19,.13,'sine',0,420);
+  }else if(result.runs>=4){
+    if(!recordedBat && !result.edge) sound(1280,t,.08,.39,'noise');
+    if($('crowd').value==='on') recordedEffect('crowd',t+.10,.085);
+    for(let i=0;i<3;i++) sound([523,659,result.runs===6?1046:784][i],t+.10+i*.09,.19,.17,'triangle');
+  }else if(result.runs){
+    if(!recordedBat && !result.edge) sound(1200,t,.085,.30,'noise');
+    for(let i=0;i<result.runs;i++) sound(300,t+.11+i*.11,.10,.14,'noise');
+  }else{
+    if(!result.edge) sound(contact?820:260,t,.155,.19,'noise');
+  }
+}
+function finishBall(hit){
+  if(phase!=='live') return;
+  resetWindup();
+  const ball=current;
+  const bowling=innings.role==='bowl';
+  const result=bowling?bowlingResult(ball,hit):battingResult(ball,hit);
+  const details=bowling
+    ? 'Release '+timing(hit)+'.'+powerPhrase(hit)+(bowlingTutorial()
+      ? (ball.line==='edge' && ball.length==='good'?' You selected the target line and length.':' Aim a little outside off stump at a good length.')
+      : '')
+    : lengths[ball.length][0]+' on '+lines[ball.line][0]+'. '+(coaching()?coachBall(ball,hit):hit?'Swing '+timing(hit)+'.':'No swing.');
+  clearPlay();
+  phase='resolving'; update();
+  const contact=result.contact || (bowling
+    ? (!result.extra && !result.wicket)
+    : Boolean(hit && Math.abs(hit.error)<difficulty.window && Math.abs(ballBoxes[ball.line]-(hit.position??position))<=2));
+  if(result.call){
+    const t=audio.currentTime+.02;
+    if(result.edge) edgeClick(t);
+    else{
+      sound(layered()?2900:1280,t,.08,.32,'noise');
+      if(layered()) sound(245,t,.11,.20,'triangle',0,135);
+    }
+  }else outcomeSound(result,contact);
+  innings.runs+=result.runs;
+  innings.wickets+=Number(Boolean(result.wicket));
+  innings.balls+=Number(!result.extra);
+  last=result.label+' '+details;
+  score=inningsScore();
+  const row=document.createElement('li');
+  row.textContent=(bowling?'Bowling. ':'Batting. ')+last+' '+score;
+  $('history').append(row);
+  if($('history').children.length>500) $('history').firstChild.remove();
+  const over=innings.balls>=cap || (mode==='match' && innings.wickets>=5);
+  const chase=mode==='match' && bowling && innings.runs>first.runs;
+  let next='ready', announcement='';
+  if(mode==='match' && !bowling && over){
+    first={...innings}; next='change';
+    announcement=' Innings complete. The opponent needs '+(first.runs+1)+' to win.';
+  }else if(mode==='match' && bowling && (over||chase)){
+    next='finished';
+    const margin=first.runs-innings.runs;
+    announcement=chase?' The opponent wins by '+(5-innings.wickets)+' wickets.':margin===0?' The match is tied.':' You win by '+margin+' '+(margin===1?'run.':'runs.');
+  }
+  if(mode!=='match' && over){
+    next='finished';
+    announcement=' Practice complete.';
+  }else if(next==='ready' && !result.extra && innings.balls%6===0){
+    next=continuousTutorial() && autoEnabled()?'waiting':'over';
+    announcement=' End of over.'+(coaching()?overTip():'');
+    if(!bowling){
+      fieldIndex=(fieldIndex+1)%fields.length;
+      announcement+=' '+fieldReport(true);
+    }
+  }else if(next==='ready' && autoEnabled()){
+    next='waiting';
+  }
+  last+=announcement;
+  const conclude=()=>{
+    position=0; showPosition();
+    phase=next; update();
+    const message=result.label+(coaching()||bowlingTutorial()?' '+details:quip(result,bowling,hit))+announcement+(next==='waiting'?'':' '+score);
+    resultSpeaking=next==='waiting';
+    say(message,next==='waiting'?()=>{
+      resultSpeaking=false;
+      scheduleDelivery();
+    }:undefined);
+  };
+  // With per-ball timing on, the result is not spoken until the decision window has passed.
+  const decision=decisionDelay()*1000;
+  if(result.call) after(()=>say(result.call,()=>{
+    outcomeSound(result,false);
+    after(conclude,Math.max(350,decision-180-1000*speechEstimate(result.call)));
+  }),180);
+  else after(conclude,Math.max(475,decision));
+}
+function timing(hit){
+  if(!hit) return 'missed';
+  const ms=Math.abs(Math.round(hit.error*1000/10)*10);
+  return ms<=45?'on time':ms+' milliseconds '+(hit.error<0?'early':'late');
+}
+$('action').addEventListener('click',async()=>{
+  if(trial || window.cameraSetupActive?.()) return;
+  if(phase==='live'){swing(current.power);return;}
+  if(phase==='guiding'){if(await unlock() && phase==='guiding'){clearPlay();launchBall();}return;}
+  if(phase==='preparing'||phase==='resolving'){resumeAudio(); return;}
+  const token=epoch;
+  const opening=phase==='idle'||phase==='finished';
+  const ready=unlock();
+  if(opening){
+    if(await ready && token===epoch) start();
+    return;
+  }
+  if(!await ready||token!==epoch) return;
+  if(phase==='change'){
+    innings={...emptyInnings(),role:'bowl'}; phase='ready'; score=inningsScore(); update(); say('You are bowling. Choose your delivery. '+score);return;
+  }
+  if(phase==='over') paused=false;
+  if(['ready','over','waiting'].includes(phase)) beginBall();
+});
+$('pause').onclick=async()=>{
+  if(!paused){pauseAutoplay(); return;}
+  const token=epoch;
+  if(!await unlock() || token!==epoch) return;
+  paused=false;
+  update(); scheduleDelivery();
+};
+$('centerStep').onclick=()=>movePosition(0);
+$('stop').onclick=()=>{
+  clearPlay(); phase='idle'; innings=null; last='Session stopped.'; score='Ready for a new session.';
+  update(); say(last); $('action').focus();
+};
+$('repeat').onclick=async()=>{
+  if(['live','preparing','resolving'].includes(phase)) return;
+  await unlock();
+  if(activeBall()) return;
+  cancelAfter(nextDelivery);
+  resultSpeaking=phase==='waiting';
+  if(phase==='guiding'){
+    resultSpeaking=continuousTutorial() && autoEnabled();
+    say(guidedPrompt(current),resultSpeaking?()=>{resultSpeaking=false;scheduleDelivery();}:undefined);
+    return;
+  }
+  say(score+' '+last+(innings?.role==='bat' && phase!=='finished'?' '+fieldReport():''),resultSpeaking?()=>{
+    resultSpeaking=false;
+    scheduleDelivery();
+  }:undefined);
+};
+$('volume').oninput=()=>{if(bus) bus.gain.value=Number($('volume').value)/100*.68;};
+$('speech').onchange=()=>{
+  window.speechSynthesis?.cancel();
+  $('status').setAttribute('aria-live',$('speech').value==='reader'?'polite':'off');
+};
+$('mode').onchange=()=>{if(phase==='idle') score='Ready for '+$('mode').selectedOptions[0].textContent.toLowerCase(); update();};
+
+function motionStatus(text, speak=false){
+  $('motionStatus').textContent=text;
+  const token=epoch;
+  if(speak && $('speech').value==='app') speakGameSpeech(text,{valid:()=>token===epoch});
+}
+const dot = (a,b) => a.reduce((sum,n,i)=>sum+n*b[i],0);
+const difference = (a,b) => a.map((n,i)=>n-b[i]);
+let gravity, stroke;
+// Which parts of the saved motion calibration were restored on this page load.
+let savedCalibration={swing:false,power:false,grip:false};
+const finiteVector = v => Array.isArray(v) && v.length===3 && v.every(Number.isFinite);
+function validStance(v){
+  return Boolean(v) && finiteVector(v.neutral) && finiteVector(v.forward) && finiteVector(v.backward);
+}
+try{
+  const saved=JSON.parse(localStorage.getItem('crease-motion-v2'));
+  if(saved && typeof saved==='object'){
+    // Only restore values that look valid, so a damaged entry cannot break swing detection.
+    if(Number.isFinite(saved.reference) && saved.reference>0){reference=saved.reference; savedCalibration.swing=true;}
+    if(saved.powerRange && Number.isFinite(saved.powerRange.gentle) && Number.isFinite(saved.powerRange.firm) && saved.powerRange.firm>saved.powerRange.gentle){
+      powerRange=saved.powerRange; savedCalibration.power=true;
+    }
+    if(validStance(saved.stance)){stance=saved.stance; savedCalibration.grip=true;}
+  }
+}catch{}
+function hasSavedCalibration(){
+  return savedCalibration.swing || savedCalibration.power || savedCalibration.grip;
+}
+function savedCalibrationSummary(){
+  const parts=[];
+  if(savedCalibration.power) parts.push('gentle and firm swings');
+  else if(savedCalibration.swing) parts.push('gentle swing');
+  if(savedCalibration.grip) parts.push('grip and footwork');
+  return parts.join(', and ');
+}
+function saveCalibration(){
+  try{
+    localStorage.setItem('crease-motion-v2',JSON.stringify({reference,powerRange,stance,savedAt:new Date().toISOString()}));
+    savedCalibration={swing:true,power:Boolean(powerRange),grip:validStance(stance)};
+    return true;
+  }catch{
+    motionStatus('This calibration could not be saved on this device, so it will last only until you leave the game.');
+    return false;
+  }
+}
+function swingPower(peak){
+  if(!powerRange) return clamp(peak/reference*.61,.2,1);
+  const {gentle,firm}=powerRange;
+  return clamp(.30+(peak-gentle)*.61/(firm-gentle),.17,1);
+}
+function footworkAmount(){
+  if(!gravity || !stance || $('feet').value!=='on') return 0;
+  // An old calibration may belong to a different grip, including the opposite orientation.
+  if(dot(gravity,stance.neutral)<.80) return 0;
+  const delta=difference(gravity,stance.neutral);
+  const forward=dot(delta,stance.forward)/dot(stance.forward,stance.forward);
+  const backward=dot(delta,stance.backward)/dot(stance.backward,stance.backward);
+  return forward>=backward?forward:-backward;
+}
+function readFootwork(amount,now){
+  if(Math.abs(amount)<.28){tiltHeld=false; tiltSince=undefined; return;}
+  if(tiltHeld || Math.abs(amount)<.52) {tiltSince=undefined; return;}
+  const direction=Math.sign(amount);
+  if(tiltSince===undefined || direction!==tiltDirection){tiltSince=now; tiltDirection=direction;}
+  if(now-tiltSince>=190){
+    tiltHeld=true;
+    movePosition(position+direction);
+  }
+}
+// ---- Power build-up (brief step 3, section Z) ----
+// Each counted arm rotation (a threshold crossing) adds one to the total, if it comes within the power
+// window of the last one. After a longer gap the total fades according to Power decay: at 0 it resets,
+// at 100 it fades over about two windows. Times are audio-clock times, so a suspended context pauses it.
+// Once the run-up starts the total is held, so it carries into the run-up and he can add a last rotation or two.
+const windup={count:0,lastAt:-Infinity,held:false};
+function accumulatedPower(n){return clamp(.17+.83*n/sliderNumber('swingsToFull'),.17,1);}
+function decayedCount(now){
+  if(!windup.count) return 0;
+  if(windup.held) return windup.count;
+  const window=sliderNumber('powerWindow');
+  const excess=now-windup.lastAt-window;
+  if(excess<=0) return windup.count;
+  const decay=sliderNumber('powerDecay')/100;
+  if(decay<=0) return 0;
+  return windup.count*Math.max(0,1-excess/(window*2*decay));
+}
+function updatePowerStatus(){
+  const status=$('powerStatus');
+  if(!status) return;
+  const n=windup.count?Math.round(windup.count):0;
+  status.textContent=n?'Power build-up: '+n+' of '+sliderNumber('swingsToFull')+' swings, '+Math.round(accumulatedPower(windup.count)*100)+' percent.':'';
+}
+function addWindup(at){
+  windup.count=decayedCount(at)+1;
+  windup.lastAt=at;
+  updatePowerStatus();
+  return windup.count;
+}
+function resetWindup(){windup.count=0; windup.lastAt=-Infinity; windup.held=false; updatePowerStatus();}
+function holdWindup(now){windup.count=decayedCount(now); windup.held=true; updatePowerStatus();}
+function windupThreshold(base){return base*(1.5-sliderNumber('bowlWhooshSensitivity')/100);}
+function releaseWindowOpen(delivery,time){
+  const tl=delivery?.timeline;
+  return Boolean(tl) && time>=tl.lastStep-.02 && time<=tl.limit;
+}
+// ---- Bowling whoosh (brief step 2) ----
+// Synthesised: looping noise through a band-pass filter that sweeps up and back, with a swell and fade.
+// More power means louder, brighter and longer.
+const whooshHistory=[];
+function whoosh(at,{duration,level,brightness}){
+  const v=sliderNumber('bowlWhooshVolume')/100*level;
+  if(!audio || !bus || v<=0 || duration<=0) return null;
+  const node=audio.createBufferSource();
+  node.buffer=noise; node.loop=true;
+  const filter=audio.createBiquadFilter();
+  filter.type='bandpass'; filter.Q.value=1.4;
+  const low=300+brightness*500, high=900+brightness*3200;
+  filter.frequency.setValueAtTime(low,at);
+  filter.frequency.exponentialRampToValueAtTime(high,at+duration*.7);
+  filter.frequency.exponentialRampToValueAtTime(low*1.2,at+duration);
+  const gain=audio.createGain();
+  gain.gain.setValueAtTime(.0001,at);
+  gain.gain.exponentialRampToValueAtTime(.22*v,at+duration*.6);
+  gain.gain.exponentialRampToValueAtTime(.0001,at+duration);
+  node.connect(filter); filter.connect(gain); gain.connect(bus);
+  activeAudio.add(node);
+  node.onended=()=>{activeAudio.delete(node);node.disconnect();filter.disconnect();gain.disconnect();};
+  node.start(at); node.stop(at+duration+.02);
+  const entry={at,duration,level:v,brightness,high};
+  whooshHistory.push(entry);
+  if(whooshHistory.length>60) whooshHistory.shift();
+  return entry;
+}
+// Keep wind-up whooshes in the gaps between footsteps, and silent from just before the release cue
+// until it has sounded. Returns the start time, or null if there is no clear gap.
+function clearWhooshStart(t,duration){
+  const tl=phase==='live'?current?.timeline:null;
+  if(!tl) return t;
+  const cue=innings?.role==='bowl'?tl.release:null;
+  for(let tries=0;tries<12;tries++){
+    const step=(tl.footsteps||[]).find(f=>f>=t-.03 && f<=t+duration+.02);
+    if(cue!==null && t+duration>cue-.08 && t<cue+.30) return null;
+    if(step===undefined) return t;
+    t=step+.07;
+  }
+  return null;
+}
+function windupWhoosh(time,power){
+  const duration=.12+.10*power;
+  const at=clearWhooshStart(Math.max(time,audio.currentTime+.005),duration);
+  if(at===null) return null;
+  return whoosh(at,{duration,level:.35+.65*power,brightness:power});
+}
+// The release whoosh is scaled to the final total and plays once the ball has been bowled.
+function releaseWhoosh(power){
+  if(!audio) return null;
+  return whoosh(audio.currentTime+.01,{duration:.20+.40*power,level:.5+.5*power,brightness:power});
+}
+// Motion bowling: on in bowling practice and the tutorial when the Motion bowling switch is on,
+// and in a match only when Motion bowling in matches is also on. The button always works.
+function motionBowlingOn(){
+  if(innings?.role!=='bowl' || $('motionBowling').value!=='on') return false;
+  return mode!=='match' || $('motionBowlingMatch').value==='on';
+}
+function handleMotion(event){
+  if(!motion || window.cameraBattingActive?.()) return;
+  const r=event.rotationRate||{};
+  const a=event.acceleration||{};
+  const g=event.accelerationIncludingGravity||{};
+  const values=[r.alpha,r.beta,r.gamma,a.x,a.y,a.z];
+  const raw=[g.x,g.y,g.z];
+  const magnitude=Math.hypot(...raw);
+  if(raw.every(Number.isFinite) && magnitude>5 && magnitude<15){
+    const unit=raw.map(n=>n/magnitude);
+    gravity=gravity?gravity.map((n,i)=>n*.78+unit[i]*.22):unit;
+  }
+  if(!values.some(Number.isFinite) && !gravity) return;
+  motionReading=performance.now();
+  const turn=Math.hypot(r.alpha||0,r.beta||0,r.gamma||0);
+  const force=Math.max(turn,Math.hypot(a.x||0,a.y||0,a.z||0)*15);
+  if(trial){
+    trial.peak=Math.max(trial.peak,force);
+    return;
+  }
+  const threshold=powerRange
+    ? Math.max(5,powerRange.gentle*.46/Number($('sensitivity').value))
+    : Math.max(10,reference*.38/Number($('sensitivity').value));
+  const previous=sample;
+  sample=force;
+  const batting=innings?.role==='bat';
+  if(!batting && !motionBowlingOn()) return;
+  const amount=batting?footworkAmount():0;
+  if(batting && (!stroke || motionReading-lastSwing>120)) readFootwork(amount,motionReading);
+  if(stroke){stroke.peak=Math.max(stroke.peak,force); return;}
+  if(!batting){bowlingCrossing(force,previous,threshold); return;}
+  if(phase!=='live' || audio.currentTime<current.opens || force<threshold ||
+    previous>=threshold || motionReading-lastSwing<220) return;
+  const delivery=current;
+  const time=audio.currentTime;
+  const swingSample={peak:force,amount,position};
+  stroke=swingSample;
+  lastSwing=motionReading;
+  // The 90 millisecond peak window runs on the audio clock, like the rest of the delivery.
+  atAudioTime(()=>{
+    if(stroke!==swingSample) return;
+    stroke=null;
+    if(!motion || phase!=='live' || current!==delivery) return;
+    const tiltChange=batting?Math.abs(footworkAmount()-swingSample.amount):0;
+    if(tiltChange>.20 && swingSample.peak<threshold*2.2) return;
+    finishBall({error:time-delivery.corrected,power:swingPower(swingSample.peak),position:coaching()?swingSample.position:position,source:'motion'});
+  },time+.09,{persistent:true});
+}
+// A bowling threshold crossing. Wind-up crossings only add power and play a whoosh; they never bowl.
+// A crossing bowls the ball only inside the release window (last footstep to the window limit) and only
+// when its 90 ms peak clears the Release threshold, or the calibrated firm swing.
+const ARMED_PHASES=['ready','waiting','over','guiding','live'];
+function bowlingCrossing(force,previous,threshold){
+  const wind=windupThreshold(threshold);
+  if(!audio || !ARMED_PHASES.includes(phase) || force<wind || previous>=wind || motionReading-lastSwing<220) return;
+  const time=audio.currentTime;
+  const delivery=phase==='live'?current:null;
+  const swingSample={peak:force};
+  stroke=swingSample;
+  lastSwing=motionReading;
+  // The whoosh starts at the crossing and swells through the 90 ms peak.
+  const projected=accumulatedPower(decayedCount(time)+1);
+  windupWhoosh(time,projected);
+  atAudioTime(()=>{
+    if(stroke!==swingSample) return;
+    stroke=null;
+    if(!motion || !motionBowlingOn()) return;
+    const releaseLevel=wind*sliderNumber('bowlReleaseMultiple');
+    const firm=powerRange?Math.min(releaseLevel,powerRange.firm*.9):releaseLevel;
+    if(delivery && phase==='live' && current===delivery && releaseWindowOpen(delivery,time) && swingSample.peak>=firm){
+      const built=decayedCount(time);
+      const power=built>0?accumulatedPower(built+1):swingPower(swingSample.peak);
+      finishBall({error:time-delivery.corrected,power,position,source:'motion',swings:built>0?Math.round(built)+1:0});
+      releaseWhoosh(power);
+      return;
+    }
+    if(delivery && (phase!=='live' || current!==delivery || time>delivery.timeline.limit)) return;
+    if(!ARMED_PHASES.includes(phase)) return;
+    addWindup(time);
+  },time+.09,{persistent:true});
+}
+$('motion').onclick=async()=>{
+  if(motion){
+    motion=false; sample=0; stroke=null; trial=null;
+    $('motion').textContent='Enable motion controls';
+    for(const id of ['calibrate','advanced','stance']) $(id).disabled=true;
+    motionStatus('Motion is off.'); return;
+  }
+  try{
+    if(!window.isSecureContext || !window.DeviceMotionEvent) throw Error();
+    if(typeof DeviceMotionEvent.requestPermission==='function' && await DeviceMotionEvent.requestPermission()!=='granted') throw Error();
+    motion=true; motionReading=0; gravity=null;
+    $('motion').textContent='Disable motion controls';
+    for(const id of ['calibrate','advanced','stance']) $(id).disabled=false;
+    if(stance) $('feet').value='on';
+    if(hasSavedCalibration()) motionStatus('Motion enabled. Your saved calibration is loaded: '+savedCalibrationSummary()+'. You do not need to calibrate again unless you want to.',true);
+    else motionStatus('Motion enabled. Calibrate your swings and footwork before playing.');
+    setTimeout(()=>{if(motion&&!motionReading) motionStatus('No motion readings received. Open the HTTPS game in Safari and check motion permissions. The main button and Return to middle are available.');},1900);
+  }catch{ motionStatus('Motion is unavailable or permission was declined. Use the main button and Return to middle, or open the HTTPS game directly in Safari and try again.'); }
+};
+window.addEventListener('devicemotion',handleMotion,{passive:true});
+async function calibrate(steps,complete){
+  if(!motion || trial || activeBall()){
+    motionStatus('Finish the delivery before calibrating.'); return;
+  }
+  if(phase==='waiting') pauseAutoplay();
+  const session={peak:0};
+  trial=session;
+  for(const id of ['calibrate','advanced','stance']) $(id).disabled=true;
+  if(!await unlock() || trial!==session){
+    if(trial===session){trial=null; for(const id of ['calibrate','advanced','stance']) $(id).disabled=!motion;}
+    return;
+  }
+  const results=[];
+  function next(){
+    if(trial!==session) return;
+    if(results.length===steps.length){
+      trial=null; sample=0;
+      for(const id of ['calibrate','advanced','stance']) $(id).disabled=false;
+      complete(results);
+      return;
+    }
+    const instruction=steps[results.length];
+    motionStatus(instruction,true);
+    setTimeout(()=>{
+      if(trial!==session) return;
+      session.peak=0;
+      cue(audio.currentTime+.02);
+      setTimeout(()=>{
+        if(trial!==session) return;
+        results.push({peak:session.peak,gravity:gravity?.slice()});
+        next();
+      },3400);
+    },Math.max(2150,instruction.length*56));
+  }
+  next();
+}
+$('calibrate').onclick=()=>calibrate(['Take your usual batting grip. On the timing cue, make one gentle swing.'],([gentle])=>{
+  if(gentle.peak<9){motionStatus('No clear swing detected. Try again.',true); return;}
+  reference=clamp(gentle.peak,20,280);
+  powerRange=null;
+  saveCalibration();
+  motionStatus('Gentle swing calibrated.',true);
+});
+$('advanced').onclick=()=>calibrate([
+  'Take your usual batting grip, with the top edge toward the floor for a bat-style grip. On the timing cue, make one very gentle swing.',
+  'Keep that same grip. On the timing cue, make one firm, comfortable swing.'
+],([gentle,firm])=>{
+  if(gentle.peak<9 || firm.peak<gentle.peak+Math.max(8,gentle.peak*.20)){
+    motionStatus('Try again with more difference between the two swings. Make the gentle swing smaller.',true); return;
+  }
+  powerRange={gentle:gentle.peak,firm:firm.peak};
+  saveCalibration();
+  motionStatus('Power calibrated. Your gentle swing plays softly and your firm swing plays at high power.',true);
+});
+$('stance').onclick=()=>calibrate([
+  'Take your usual batting grip. For a bat-style grip, point the top edge of the phone toward the floor. Stay still through the timing cue.',
+  'On the timing cue, move the top edge a little away from your body, about 20 to 30 degrees from your starting grip. Hold that angle.',
+  'Return to your starting grip. On the timing cue, move the top edge a little toward your body, about 20 to 30 degrees, and hold that angle.'
+],([center,off,leg])=>{
+  if(!center.gravity || !off.gravity || !leg.gravity){
+    motionStatus('No grip readings received. Use Return to middle or try Safari.',true); return;
+  }
+  const neutral=center.gravity;
+  const forward=difference(off.gravity,neutral);
+  const backward=difference(leg.gravity,neutral);
+  if(Math.hypot(...forward)<.06 || Math.hypot(...backward)<.06 || dot(forward,backward)>=0){
+    motionStatus('The two tilts need to go in opposite directions. Return to your starting angle between them.',true); return;
+  }
+  stance={neutral,forward,backward};
+  tiltSince=undefined; tiltDirection=0; tiltHeld=false;
+  $('feet').value='on';
+  saveCalibration();
+  motionStatus('Grip calibrated. Move the top edge away from you for off stump and toward you for leg stump. Return to your starting angle between steps.',true);
+});
+$('recalibrate').onclick=()=>{
+  // Clear the saved motion calibration, then ask for a fresh one. Motion permission is separate.
+  try{localStorage.removeItem('crease-motion-v2');}catch{}
+  reference=105; powerRange=null; stance=undefined;
+  savedCalibration={swing:false,power:false,grip:false};
+  $('feet').value='off';
+  if(!motion){
+    motionStatus('Saved calibration cleared. Tap Enable motion controls, allow motion if asked, then use Calibrate a gentle swing.',true);
+    return;
+  }
+  motionStatus('Saved calibration cleared. Starting a new gentle swing calibration.',true);
+  $('calibrate').click();
+};
+if(hasSavedCalibration()) $('motionStatus').textContent='Motion is off. A saved calibration is stored on this device: '+savedCalibrationSummary()+'. Tap Enable motion controls to use it.';
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden){resumeAudio(); return;}
+  if(autoEnabled() && innings && phase!=='finished') pauseAutoplay();
+  if(['preparing','live'].includes(phase)) cancelBall('Delivery paused. Play the ball again when ready.');
+});
+function readSetting(key){
+  try{return localStorage.getItem(key);}catch{return null;}
+}
+function saveSetting(key,value){
+  try{localStorage.setItem(key,value);}catch{}
+}
+const sliders = {
+  difficultyPercent:{key:'crease-difficulty-percent',unit:' percent difficulty',display:'%'},
+  legStumpPitch:{key:'crease-leg-stump-pitch',unit:' hertz',display:' Hz'},
+  offStumpPitch:{key:'crease-off-stump-pitch',unit:' hertz',display:' Hz'},
+  footstepVolume:{key:'crease-footstep-volume',unit:' percent',display:'%'},
+  stumpNameVolume:{key:'crease-stump-name-volume',unit:' percent',display:'%'},
+  edgeVolume:{key:'crease-edge-volume',unit:' percent',display:'%'},
+  edgeSensitivity:{key:'crease-edge-sensitivity',unit:' percent',display:'%'},
+  keeperVolume:{key:'crease-keeper-volume',unit:' percent',display:'%'},
+  swingsToFull:{key:'crease-swings-to-full',unit:' swings',display:' swings'},
+  powerWindow:{key:'crease-power-window',unit:' seconds',display:' s'},
+  powerDecay:{key:'crease-power-decay',unit:' percent',display:'%'},
+  bowlReleaseMultiple:{key:'crease-bowl-release-multiple',unit:' times the wind-up threshold',display:' times'},
+  bowlWhooshSensitivity:{key:'crease-bowl-whoosh-sensitivity',unit:' percent',display:'%'},
+  bowlWhooshVolume:{key:'crease-bowl-whoosh-volume',unit:' percent',display:'%'},
+  preDeliveryGap:{key:'crease-pre-delivery-gap',unit:' seconds',display:' s'},
+  fastDeliverySpan:{key:'crease-fast-delivery-span',unit:' seconds',display:' s'},
+  slowDeliverySpan:{key:'crease-slow-delivery-span',unit:' seconds',display:' s'},
+  decisionWindow:{key:'crease-decision-window',unit:' seconds',display:' s'},
+  recoverySpan:{key:'crease-recovery-span',unit:' seconds',display:' s'},
+  keeperRate:{key:'crease-keeper-rate',unit:' percent',display:'%',describe:v=>{const n=1+Math.round(v/100*3);return v+' percent, '+n+(n===1?' tap':' taps');}}
+};
+// Remembered switches.
+const switches = {
+  motionBowling:'crease-motion-bowling', motionBowlingMatch:'crease-motion-bowling-match',
+  keeperCue:'crease-keeper-cue', keeperConstant:'crease-keeper-constant', talkingStumps:'crease-talking-stumps',
+  bowlPower:'crease-bowl-power', timingSegments:'crease-timing-segments'
+};
+function updateSlider(id,save=false){
+  const input=$(id);
+  const {key,unit,display,describe}=sliders[id];
+  input.setAttribute('aria-valuetext',describe?describe(Number(input.value)):input.value+unit);
+  $(id+'Value').textContent=input.value+display;
+  if(save) saveSetting(key,input.value);
+}
+function updatePitchWarning(){
+  const gap=(Number($('offStumpPitch').value)-Number($('legStumpPitch').value))/2;
+  const warning=gap<100?'The stumps are less than 100 hertz apart. Try Wide spread for clearer separation.':'';
+  if($('pitchWarning').textContent!==warning) $('pitchWarning').textContent=warning;
+}
+for(const [id,{key}] of Object.entries(sliders)){
+  const input=$(id);
+  const saved=readSetting(key);
+  if(saved!==null && saved.trim() && Number.isFinite(Number(saved))) input.value=saved;
+  updateSlider(id);
+  input.addEventListener('input',()=>{
+    updateSlider(id,true);
+    if(id==='legStumpPitch' || id==='offStumpPitch') updatePitchWarning();
+  });
+}
+updatePitchWarning();
+for(const [id,key] of Object.entries(switches)){
+  const select=$(id);
+  const saved=readSetting(key);
+  if(saved!==null && [...select.options].some(option=>option.value===saved)) select.value=saved;
+  select.addEventListener('change',()=>{
+    saveSetting(key,select.value);
+    if(id==='keeperConstant') startKeeperBed();
+  });
+}
+{
+  const savedStyle=readSetting('crease-footstep-style');
+  if(['realistic','both','classic'].includes(savedStyle)) $('footstepStyle').value=savedStyle;
+  $('footstepStyle').addEventListener('change',()=>saveSetting('crease-footstep-style',$('footstepStyle').value));
+}
+for(const button of document.querySelectorAll('[data-slider]')){
+  button.onclick=()=>{
+    const input=$(button.dataset.slider);
+    input.stepUp(Number(button.dataset.direction));
+    input.dispatchEvent(new Event('input'));
+  };
+}
+for(const button of document.querySelectorAll('[data-difficulty]')){
+  button.onclick=()=>{
+    $('difficultyPercent').value=button.dataset.difficulty;
+    updateSlider('difficultyPercent',true);
+  };
+}
+$('wideSpread').onclick=()=>{
+  $('legStumpPitch').value=300;
+  $('offStumpPitch').value=1200;
+  updateSlider('legStumpPitch',true);
+  updateSlider('offStumpPitch',true);
+  updatePitchWarning();
+};
+$('upgradeNote').hidden=readSetting('crease-upgrade-note-dismissed')==='yes';
+$('dismissUpgrade').onclick=()=>{
+  saveSetting('crease-upgrade-note-dismissed','yes');
+  $('upgradeNote').hidden=true;
+  $('action').focus();
+};
+const previewLineLabels=[
+  ['leg','Leg stump'],['middle','Middle stump'],['off','Off stump'],
+  ['edge','Just outside off'],['wide','Wide outside off']
+];
+async function previewLines(event){
+  const status=$(event.currentTarget.id+'Status');
+  status.setAttribute('aria-live',$('speech').value==='reader'?'polite':'off');
+  if(activeBall() || phase==='guiding' || trial || window.cameraSetupActive?.()) return;
+  if(phase==='waiting') pauseAutoplay();
+  const token=epoch;
+  if(!await unlock() || token!==epoch || activeBall() || phase==='guiding' || trial || window.cameraSetupActive?.()) return;
+  clearPlay();
+  function next(index){
+    const [line,label]=previewLineLabels[index];
+    say(label,()=>{
+      lineSound(line,audio.currentTime+.07,.24);
+      if(index+1<previewLineLabels.length) after(()=>next(index+1),500);
+    },status);
+  }
+  next(0);
+}
+$('previewLines').onclick=previewLines;
+$('learnLines').onclick=previewLines;
+const samples=[
+  ['Left side',t=>lineSound($('hand').value==='left'?'off':'leg',t,.24)],
+  ['Right side',t=>lineSound($('hand').value==='left'?'leg':'off',t,.24)],
+  ['Off stump',t=>lineSound('off',t,.22)],['Middle stump',t=>lineSound('middle',t,.22)],
+  ['Leg stump',t=>lineSound('leg',t,.22)],['Just outside off',t=>lineSound('edge',t,.22)],['Wide outside off',t=>lineSound('wide',t,.22)],
+  ['Yorker',t=>lengthSound('low',t,.25,0)],['Good length',t=>lengthSound('good',t,.25,0)],
+  ['Bouncer',t=>lengthSound('high',t,.25,0)],['Batting release',t=>cue(t,playSample ?? null)],
+  ['Batting swing ticks',t=>swingTicks(t+.14)],['Bowling release',cue],
+  ['Run-up footstep',t=>runUpFootstep(t,.17)],
+  ['Full fast delivery',t=>pitch({kind:'pace',line:'middle',length:'low'},t)],
+  ['Full medium delivery',t=>pitch({kind:'seam',initial:'middle',line:'leg',length:'good'},t)],
+  ['Full spin delivery',t=>pitch({kind:'spin',initial:'middle',line:'off',length:'good'},t)]
+];
+for(const [name,play] of samples){
+  const button=document.createElement('button'); button.textContent='Hear '+name;
+  button.onclick=async()=>{
+    if(activeBall() || trial) return;
+    if(phase==='waiting') pauseAutoplay();
+    if(await unlock() && !activeBall()){
+      clearPlay();
+      play(audio.currentTime+.08);
+    }
+  };
+  $('examples').append(button);
+}
+update();
+</script><script src="./camera.js"></script></body></html>
