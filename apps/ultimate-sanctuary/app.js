@@ -21,7 +21,7 @@ const EQUAL_IN=new Float32Array(32), EQUAL_OUT=new Float32Array(32); for(let i=0
 /* ---------- settings ---------- */
 let MAN=null, LAY={}, WORLD={};
 const SOLF=[[100,'100 hertz, low and soft'],[136.1,'136.1 hertz, the Om or Earth-year tone'],[174,'174 hertz solfeggio'],[285,'285 hertz solfeggio'],[396,'396 hertz solfeggio'],[417,'417 hertz solfeggio'],[432,'432 hertz'],[528,'528 hertz solfeggio'],[639,'639 hertz solfeggio'],[741,'741 hertz solfeggio'],[852,'852 hertz solfeggio'],[963,'963 hertz solfeggio']];
-const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,drift:true,driftHz:0.3,driftMin:8,iso:false,isoVol:30,solf:0,solfVol:20};
+const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,drift:true,driftHz:0.3,driftMin:8,carrierDrift:true,iso:false,isoVol:30,solf:0,solfVol:20};
 const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:120,style:'lowpass'},breath:{on:false,depth:15,bpm:6}};
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
   layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},open:{},presets:[]};
@@ -198,6 +198,8 @@ class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfe
   this.oL=N(c.createOscillator()); this.oR=N(c.createOscillator()); this.oL.frequency.value=B.carrier; this.oR.frequency.value=B.carrier; nhalf.connect(this.oL.frequency); half.connect(this.oR.frequency);
   const m=N(c.createChannelMerger(2)); this.binG=N(c.createGain()); this.binG.gain.value=0.22; this.oL.connect(m,0,0); this.oR.connect(m,0,1); m.connect(this.binG); this.binG.connect(this.out);
   this.iso=N(c.createOscillator()); this.iso.frequency.value=B.carrier; this.am=N(c.createGain()); this.am.gain.value=0.5; this.pulse=N(c.createOscillator()); this.pulse.frequency.value=0; this.beat.connect(this.pulse.frequency);
+  const cAmt0=(B.carrierDrift!==false)?(30/100)*0.025*B.carrier:0; this.carDrift=[];
+  [[127,0.55],[53,0.3],[23,0.15]].forEach(([per,w])=>{ const x=lfo(c,per,cAmt0*w,null); N(x.o); x.g.connect(this.oL.frequency); x.g.connect(this.oR.frequency); x.g.connect(this.iso.frequency); this.carDrift.push(x); });
   const pg=N(c.createGain()); pg.gain.value=0.5; this.pulse.connect(pg); pg.connect(this.am.gain); this.iso.connect(this.am); this.isoG=N(c.createGain()); this.isoG.gain.value=B.iso?g2(B.isoVol,0.35):0; this.am.connect(this.isoG); this.isoG.connect(this.out);
   this.solf=N(c.createOscillator()); this.solf.frequency.value=B.solf||432; this.solfG=N(c.createGain()); this.solfG.gain.value=B.solf?g2(B.solfVol,0.12):0; const sw=lfo(c,23,0.3,null); N(sw.o); const swG=N(c.createGain()); swG.gain.value=0.7; sw.g.connect(swG.gain); this.solf.connect(swG); swG.connect(this.solfG); this.solfG.connect(this.out);
   [this.oL,this.oR,this.iso,this.pulse,this.solf].forEach(o=>o.start(t)); this.t0=t; this.journey(0); }
@@ -205,6 +207,7 @@ class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfe
   const cur=B.beatStart+(B.beatEnd-B.beatStart)*(e/J); p.setValueAtTime(cur,now); if(e<J) p.linearRampToValueAtTime(B.beatEnd,now+(J-e)); }
  elapsed(){ return this.c.currentTime-this.t0; }
  apply(){ const c=this.c, B=S.bw; [this.oL,this.oR,this.iso].forEach(o=>setG(o.frequency,B.carrier,c,0.5)); setG(this.drift.g.gain,B.drift?B.driftHz:0,c,0.5); this.drift.o.frequency.setValueAtTime(1/Math.max(60,B.driftMin*60),c.currentTime);
+  const cAmt=(B.carrierDrift!==false)?(30/100)*0.025*B.carrier:0; this.carDrift.forEach((x,i)=>setG(x.g.gain,cAmt*[0.55,0.3,0.15][i],c,0.5));
   setG(this.isoG.gain,B.iso?g2(B.isoVol,0.35):0,c,0.3); if(B.solf) setG(this.solf.frequency,B.solf,c,0.3); setG(this.solfG.gain,B.solf?g2(B.solfVol,0.12):0,c,0.5); }
  beatNow(){ const B=S.bw, J=Math.max(1,B.journey)*60, e=clamp(this.elapsed(),0,J); return B.beatStart+(B.beatEnd-B.beatStart)*(e/J); }
  load(){ return Promise.resolve(); } schedule(){}
@@ -360,7 +363,7 @@ function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',i
    slider('ensChimeVol','Chime volume',0,100,1,()=>S.ens.chimeVol,v=>{ S.ens.chimeVol=v; ensUp(); },volTxt),
    slider('ensRoom','Room echo around the clocks',0,100,5,()=>S.ens.room,v=>{ S.ens.room=v; ensUp(); },v=>v==0?'dry':pct(v))); }
  kids.push(st,ask); return el('div',{class:'layer',id:'layer-'+id},kids); }
-function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(k==='brainwave'){ CTL.bwOn&&CTL.bwOn.refresh(); CTL.bwVol&&CTL.bwVol.refresh(); } stateText(k); }
+function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(k==='brainwave'){ CTL.bwOn&&CTL.bwOn.refresh(); CTL.bwVol&&CTL.bwVol.refresh(); CTL.bwCarrierDrift&&CTL.bwCarrierDrift.refresh(); } stateText(k); }
 function refreshAllLayers(){ MAN.layers.forEach(l=>refreshLayer(l.key)); refreshLayer('brainwave'); }
 function stateText(k){ const id=sid(k), st=$('st-'+id), ask=$('ask-'+id); if(!st) return; const on=k==='brainwave'?S.bw.on:S.layers[k].on, d=room.present.get(k);
  st.textContent=!on?'Not invited.':!playing?'Invited. Comes in when you press Start.':d?(d.failed?'In the room, but its sound could not be downloaded.':d.loaded?'In the room.':'Coming in, downloading.'):'Invited, waiting outside for a turn.'; if(ask) ask.hidden=!on; }
@@ -429,6 +432,7 @@ function build(){ const host=$('app'); host.innerHTML='';
   checkbox('bwDrift','Beat drift, a slow wandering around the glide',()=>S.bw.drift,v=>{ S.bw.drift=v; bwA(); }),
   slider('bwDriftHz','How far the beat drifts',0.05,1.5,0.05,()=>S.bw.driftHz,v=>{ S.bw.driftHz=v; bwA(); },v=>'up and down by '+(Math.round(v*100)/100)+' hertz'),
   slider('bwDriftMin','How slowly it drifts',2,30,1,()=>S.bw.driftMin,v=>{ S.bw.driftMin=v; bwA(); },v=>'one wander every '+minsWords(v)),
+  checkbox('bwCarrierDrift','Let the carrier tone drift slightly too',()=>S.bw.carrierDrift!==false,v=>{ S.bw.carrierDrift=v; bwA(); }),
   checkbox('bwIso','Isochronic pulse underneath',()=>S.bw.iso,v=>{ S.bw.iso=v; bwA(); }),
   slider('bwIsoVol','Isochronic pulse volume',0,100,1,()=>S.bw.isoVol,v=>{ S.bw.isoVol=v; bwA(); },volTxt),
   select('bwSolf','Extra solfeggio tone, softly swelling',[[0,'None']].concat(SOLF.filter(x=>x[0]>=174)),()=>S.bw.solf,v=>{ S.bw.solf=+v; bwA(); }),
