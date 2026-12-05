@@ -18,18 +18,20 @@
   /* ---- Text ---- */
   var ABBR = /\b(Mr|Mrs|Ms|Dr|St|Prof|Sr|Jr|Mt|vs|etc|e\.g|i\.e|c|ca|cf|No|Vol|pp|ch|fig)\.$/i;
   function splitSentences(text) {
-    var parts = text.match(/[^.!?…]+(?:[.!?…]+["'”’)\]]*|$)/g) || [text], out = [], buf = '';
+    var held = [];
+    var masked = String(text).replace(/https?:\/\/[^\s]+/gi, function (m) { held.push(m); return '\u241f' + (held.length - 1) + '\u241f'; })
+      .replace(/\d+\.\d+/g, function (m) { held.push(m); return '\u241f' + (held.length - 1) + '\u241f'; });
+    var parts = masked.match(/[^.!?…]+(?:[.!?…]+["'”’)\]]*|$)/g) || [masked], out = [], buf = '';
     parts.forEach(function (p) {
       buf += p;
-      var t = buf.trim(), next = '';
+      var t = buf.trim();
       if (ABBR.test(t) || /\b[A-Z]\.$/.test(t)) return;         // Dr. Smith, J. S. Bach
       if (t) out.push(t); buf = '';
     });
     if (buf.trim()) out.push(buf.trim());
-    // merge pieces that start lower case (decimal points, quotations)
     var merged = [];
     out.forEach(function (s) { if (merged.length && /^[a-z0-9,;:)]/.test(s)) merged[merged.length - 1] += ' ' + s; else merged.push(s); });
-    return merged;
+    return merged.map(function (s) { return s.replace(/\u241f(\d+)\u241f/g, function (_, i) { return held[Number(i)]; }); });
   }
   var FOLLOW = /^(however|but|except|yet|nevertheless|nonetheless|although|though|still|instead|otherwise|conversely|even so|on the other hand|and so|so|thus|therefore|hence|whereas)\b/i;
   function words(s) { return (s.match(/\S+/g) || []).length; }
@@ -231,6 +233,11 @@
     if (cur && cur.series === S.series && cur.lecture === S.lecture) go(); else prepare().then(go);
   }
   window.CombinedReader = {
+    selectSeries: function (id) {
+      if (!index.some(function (x) { return x.id === id; })) return false;
+      if (S.series !== id) { S.series = id; S.lecture = 0; S.sentence = 0; save(); fillSeries(); fillLectures(); prepare(); }
+      return true;
+    },
     isActive: function () { return active; },
     stopForOtherVoice: function (name) { if (active) finish('Reading stopped because ' + name + ' opened. Your place is saved.'); },
     state: function () { return JSON.parse(JSON.stringify(S)); },
@@ -261,7 +268,7 @@
       r.checked = r.value === S.mode;
       r.addEventListener('change', function () { if (!r.checked) return; S.mode = r.value; save(); if (playing) start(); });
     });
-    $('r-series').addEventListener('change', function () { S.series = this.value; S.lecture = 0; S.sentence = 0; save(); fillLectures(); prepare(); if (playing) start(); });
+    $('r-series').addEventListener('change', function () { S.series = this.value; S.lecture = 0; S.sentence = 0; save(); fillLectures(); prepare(); if (location.hash.indexOf('#reader') === 0 && location.hash !== '#reader/' + S.series) location.hash = 'reader/' + S.series; if (playing) start(); });
     $('r-lecture').addEventListener('change', function () { S.lecture = +this.value; S.sentence = 0; save(); prepare(); if (playing) start(); });
     $('r-play').addEventListener('click', function () {
       if (paused && playing) { paused = false; status('Resumed.'); token++; var my = token; if (S.mode === 'long') stepLong(my); else playBite(my); return; }
@@ -282,7 +289,10 @@
       prepare().then(function () { biteNo = Math.floor(Math.random() * cur.bites.length); S.sentence = cur.bites[biteNo][0]; start(true); });
     });
     fetch('data/lectures/index.json').then(function (r) { return r.json(); }).then(function (ix) {
-      index = ix; if (!index.some(function (x) { return x.id === S.series; })) S.series = index[0].id;
+      index = ix;
+      var h = decodeURIComponent((location.hash||'').slice(1));
+      if (h.indexOf('reader/') === 0 && index.some(function (x) { return x.id === h.slice(7); }) && S.series !== h.slice(7)) { S.series = h.slice(7); S.lecture = 0; S.sentence = 0; save(); }
+      if (!index.some(function (x) { return x.id === S.series; })) S.series = index[0].id;
       fillSeries(); fillLectures(); prepare();
     });
   }

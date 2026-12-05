@@ -56,9 +56,12 @@ check('a11y: every control has a label', unlabelled.length === 0, unlabelled.joi
 /* ---- Lists of merged apps ---- */
 const apps = await page.evaluate(() => window.COMBINED_APPS);
 check('apps: 8 sanctuary apps listed', await page.locator('#list-nature a').count() === 8);
-check('apps: 9 lecture apps listed', await page.locator('#list-lecture a').count() === 9);
+check('apps: 12 lecture apps listed, including The Sealed Letter and both Famous Blind People entries', await page.locator('#list-lecture a').count() === 12);
 check('apps: Crease by Ear listed', await page.locator('#list-game a').count() === 1);
-for (const a of apps) check(`apps: ${a.id} index exists`, fs.existsSync(path.join(root, 'apps', a.id, 'index.html')));
+for (const a of apps) {
+  if (a.kind === 'reader') { check(`apps: ${a.id} is in the lecture catalogue`, fs.existsSync(path.join(root, 'data/lectures', (a.series||a.id)+'.json'))); continue; }
+  check(`apps: ${a.id} index exists`, fs.existsSync(path.join(root, 'apps', a.id, 'index.html')));
+}
 const creaseHead = fs.readFileSync(path.join(root, 'apps/crease-by-ear/index.html'), 'utf8');
 check('apps: Crease is the 68a40c3 build (per-ball timing present)', /Per-ball timing/i.test(creaseHead));
 
@@ -81,7 +84,7 @@ check('volume: nature remembered after reload', await page.getByLabel('Nature an
 // Files an app requests that are absent from its own original source too (checked in the cloned repo), so not lost in the merge.
 const KNOWN_MISSING = { 'on-war-by-ear': ['what-is-war.mp3', 'friction.mp3', 'modern.mp3'] };
 const frameFor = async id => { await until(() => page.frames().some(f => f.url().includes(`/apps/${id}/`)), 8000); return page.frames().find(f => f.url().includes(`/apps/${id}/`)); };
-for (const a of apps) {
+for (const a of apps.filter(a => a.kind !== 'reader')) {
   const before = missing.length;
   await page.goto(base + 'index.html#app/' + a.id);
   const f = await frameFor(a.id);
@@ -129,8 +132,30 @@ check('together: close removes only the lecture frame', await page.evaluate(() =
 await page.goto(base + 'index.html');
 await page.evaluate(() => { localStorage.removeItem('combined.reader.v1'); });
 await page.goto(base + 'index.html#reader');
-await until(() => page.evaluate(() => document.getElementById('r-series').options.length === 7));
-check('reader: seven series in the list', await page.locator('#r-series option').count() === 7);
+await until(() => page.evaluate(() => document.getElementById('r-series').options.length === 10));
+check('reader: ten series in the list, including The Sealed Letter and both Famous Blind People series', await page.locator('#r-series option').count() === 10);
+
+const fbp1 = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/famous-blind-part1.json'), 'utf8'));
+check('famous-blind-part1: 13 chapters in the catalogue', fbp1.lectures.length === 13);
+check('famous-blind-part1: first chapter title matches the built app', fbp1.lectures[0].title === 'Why This History Needs Telling Honestly');
+check('famous-blind-part1: last chapter title matches the built app', fbp1.lectures[12].title === 'Rights, Tools and Leadership, and the Cliffhanger');
+check('famous-blind-part1: opening words match the built chapter file', fbp1.lectures[0].blocks[0].t.startsWith('Tamsin Ashworth-Reid opens the seminar.'));
+const fbpc = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/famous-blind-codex.json'), 'utf8'));
+check('famous-blind-codex: 35 pieces from the two recovered emails', fbpc.lectures.length === 35);
+check('famous-blind-codex: includes Homer among the 29 short lives', fbpc.lectures.some(l => l.title.startsWith('Homer')));
+check('famous-blind-codex: includes John Metcalf from the three longer lives', fbpc.lectures.some(l => l.title.startsWith('John Metcalf')));
+
+
+const sealed = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/sealed.json'), 'utf8'));
+check('sealed: 45 lectures in the catalogue', sealed.lectures.length === 45);
+check('sealed: first lecture title matches the public site', sealed.lectures[0].title === 'What a Code Is, and What a Cipher Is');
+check('sealed: expanded lecture In Time is lecture 39', sealed.lectures[38].title === 'In Time');
+check('sealed: last lecture title matches the public site', sealed.lectures[44].title === 'The Lock, the Ratchet, and the Machine That Does Not Yet Exist');
+check('sealed: opening words match the public site', sealed.lectures[0].blocks[0].t.startsWith('Ordinary speech uses one word for every way of hiding a message.'));
+await page.goto(base + 'index.html#lectures');
+await page.getByRole('link', { name: 'The Sealed Letter: Codes and Ciphers by Ear, Part 1' }).click();
+check('sealed: Lectures list opens the reader on this series', await until(async () => (await page.locator('#r-series').inputValue()) === 'sealed' && await page.getByRole('heading', { level: 2, name: 'Long Passage and Fun' }).isVisible()));
+
 await page.getByLabel('Series', { exact: true }).selectOption('cs');
 await until(() => page.evaluate(() => document.getElementById('r-lecture').options.length > 40));
 const csData = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/cs.json'), 'utf8'));

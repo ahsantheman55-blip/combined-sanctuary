@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<script src="../../shared/volume-bridge.js" data-cat="lecture"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#192c3a">
+<meta name="description" content="A chronological audiobook and essay course on blind lives and the changing history of blindness.">
+<title>Famous Blind People Through History | Part 1: A Complete Little History</title>
+<link rel="stylesheet" href="./style.css">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="frame masthead-inner">
+    <div>
+      <h1>Famous Blind People<br class="wide"> Through History</h1>
+      <p class="subtitle">Part 1: A Complete Little History</p>
+    </div>
+    <figure>
+      <img src="./assets/meketre.jpg" alt="Painted wooden boat from Meketre’s tomb, with a cabin and seated figures among the rowers." width="800" height="300">
+      <figcaption>Meketre’s model boat · The Metropolitan Museum of Art</figcaption>
+    </figure>
+  </div>
+</header>
+<main class="frame">
+  <p id="load-error" hidden>The course could not load. Reopen this page online and try again.</p>
+  <div class="layout">
+    <div class="primary">
+      <section class="card listening" aria-labelledby="now">
+        <h2 id="now">Now playing</h2>
+        <p class="era" id="era"></p>
+        <p class="chapter-title" id="chapter-title"></p>
+        <progress id="progress-bar" aria-label="Progress through the chapter" max="100" value="0"></progress>
+        <p id="progress"></p>
+        <p id="status" aria-live="polite" aria-atomic="true"></p>
+      </section>
+      <section class="card playback" aria-labelledby="playback">
+        <h2 id="playback">Playback</h2>
+        <div class="row">
+          <button id="previous">Previous chapter</button>
+          <button class="accent" id="play">Play</button>
+          <button id="next">Next chapter</button>
+        </div>
+        <div class="row secondary">
+          <button id="back">Back 30 seconds</button>
+          <button id="forward">Forward 30 seconds</button>
+          <button id="restart">Restart chapter</button>
+        </div>
+        <div class="row"><button id="resume" hidden>Resume where I left off</button></div>
+        <label class="check"><input id="continue" type="checkbox" checked> Continue to next chapter automatically</label>
+        <div class="range-line">
+          <label for="speech-volume">Speech volume</label>
+          <input id="speech-volume" type="range" min="0" max="100" value="100">
+          <output for="speech-volume" id="speech-volume-value">100%</output>
+        </div>
+      </section>
+      <section class="card transcript" aria-labelledby="transcript">
+        <h2 id="transcript">Transcript</h2>
+        <button id="essay-button" aria-expanded="false" aria-controls="essay">Read the essay</button>
+        <div id="essay" hidden>
+          <button id="copy">Copy this chapter’s text</button>
+          <div id="essay-text"></div>
+        </div>
+      </section>
+    </div>
+    <div class="side">
+      <section class="card" aria-labelledby="chapters">
+        <h2 id="chapters">Chapters</h2>
+        <form id="jump-form">
+          <label for="jump">Choose a chapter</label>
+          <select id="jump"></select>
+          <button class="quiet" type="submit">Go</button>
+        </form>
+        <div id="chapter-list"></div>
+      </section>
+      <section class="card" aria-labelledby="speed">
+        <h2 id="speed">Reading speed</h2>
+        <div class="range-line">
+          <label for="rate">Speed</label>
+          <input id="rate" type="range" min="0.7" max="1.6" step="0.1" value="1">
+          <output id="rate-value" for="rate">1×</output>
+        </div>
+        <div class="row secondary">
+          <button id="slower">− Slower</button>
+          <button id="faster">+ Faster</button>
+          <button id="reset-rate">Reset speed</button>
+        </div>
+      </section>
+      <section class="card" aria-labelledby="voice">
+        <h2 id="voice">Voice</h2>
+        <label for="voices">Reading voice</label>
+        <select id="voices"><option>Finding device voices…</option></select>
+        <p id="voice-status">Finding device voices…</p>
+      </section>
+      <section class="card" aria-labelledby="sleep">
+        <h2 id="sleep">Sleep timer</h2>
+        <label for="timer">Pause playback after</label>
+        <select id="timer">
+          <option value="off">Timer off</option>
+          <option value="15">15 minutes</option><option value="30">30 minutes</option>
+          <option value="45">45 minutes</option><option value="60">60 minutes</option>
+          <option value="chapter">End of chapter</option>
+        </select>
+        <p id="timer-status">Timer off.</p>
+      </section>
+    </div>
+  </div>
+  <section class="card" aria-labelledby="sounds">
+    <h2 id="sounds">Sounds</h2>
+    <div class="row">
+      <button id="mute-all" aria-pressed="false">Sounds off</button>
+      <label class="check"><input id="cues" type="checkbox" checked> Chapter sound cues</label>
+    </div>
+    <div id="layers" class="layers"></div>
+    <p>The optional tone bed is a relaxation sound best heard on headphones. Keep it off when walking outdoors or near traffic.</p>
+  </section>
+  <section class="card closing" aria-labelledby="sources">
+    <h2 id="sources">Sources, credits and roadmap</h2>
+    <p>Tamsin Ashworth-Reid, Aurelian Pryce, Priya Nandakumar and Tobias Wren are fictional seminar narrators, voiced by the same device voice.</p>
+    <details><summary>Series roadmap</summary>
+      <ol>
+        <li><strong>A Complete Little History.</strong> This introductory course runs from antiquity to the present.</li>
+        <li><strong>Antiquity to the fifteenth century.</strong> Tombs, texts, law, Didymus, al-Ma’arri, al-Safadi, hospices, guilds and Landini.</li>
+        <li><strong>The sixteenth to eighteenth centuries.</strong> Milton, Saunderson, Euler, Metcalf, Paradis, the philosophers and the first schools.</li>
+        <li><strong>The nineteenth century.</strong> Tactile literacy, the War of the Dots, education, employment and early blind organisations.</li>
+        <li><strong>The twentieth century to the present.</strong> Keller re-read, rehabilitation, organised movements, maths, music, rights and technology.</li>
+      </ol>
+    </details>
+    <details><summary>Historical sources</summary><div id="source-list"></div></details>
+    <details><summary>Sound and image credits</summary>
+      <ul id="audio-credits"></ul>
+      <p><a href="https://www.metmuseum.org/art/collection/search/544214">Travelling Boat being Rowed</a>, The Metropolitan Museum of Art, public domain.</p>
+    </details>
+    <details><summary>Listening offline and with the screen locked</summary>
+      <p>On iPhone Safari, device speech may pause when the screen locks. For the most reliable listening on iPhone, keep Safari open and the screen awake. Android Chrome usually keeps going with the screen off when the device permits background speech. Lock-screen and earbud controls depend on the browser and speech service.</p>
+      <p>Once this page has finished saving its files, the essays and player are available offline. For offline speech, select a voice already installed on the device. You can add this page to the Home Screen from Safari’s Share menu or install it from Chrome’s menu when offered.</p>
+      <p id="offline-status"></p>
+    </details>
+  </section>
+</main>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a65406844f2dc62a',t:'MTc5NjQ4MzkyNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a65406844f2dc62a',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

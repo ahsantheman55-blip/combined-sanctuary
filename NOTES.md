@@ -36,3 +36,10 @@ Game: cricket-footsteps/crease-by-ear at 68a40c3 (git archive, byte for byte).
     (cd apps/crease-by-ear && for t in tests/*.spec.mjs; do node $t; done)
 Original lecture suites were run against these copies from /tmp/combined-orig-tests (Chromium only: WebKit needs system
 libraries the box lacks).
+
+## The Sealed Letter (added 5 December 2026, local only)
+45 lectures from the public site https://rapid-crisp-ivory-yarrow.grok.me/ listed in the Codex academic library email of the same day. They play in Long Passage and Fun, and appear in the Lectures list. Text is word for word, including In Time as lecture 39. Famous Blind People is not included. This change was not pushed.
+
+## Famous Blind People (added 5 December 2026)
+- Part 1, the already built 13-chapter app (A Complete Little History), copied from https://famous-blind-people.sproutingperch8.chatgpt.site into apps/famous-blind-people-part-1. Also in Long Passage and Fun.
+- Codex version: no separate Codex-built app was found. The collected essays from the 30 November 2026 emails (29 short biographies and three longer lives of Metcalf, Holman and Wilson) are in Long Passage and Fun as Famous Blind People: collected essays from the Codex library. The two Codex build briefs hold plans only and were not added as lectures.

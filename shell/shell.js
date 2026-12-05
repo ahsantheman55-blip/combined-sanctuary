@@ -49,6 +49,7 @@
   var ALLOW = 'autoplay; camera; microphone; accelerometer; gyroscope; magnetometer; fullscreen; screen-wake-lock';
   function openApp(id) {
     var a = byId[id]; if (!a) return show('home');
+    if (a.kind === 'reader') { location.hash = '#reader/' + (a.series || a.id); return; }
     if (a.cat === 'lecture' && window.CombinedReader) window.CombinedReader.stopForOtherVoice(a.name);
     var s = slots[a.cat];
     if (!s || s.app.id !== a.id) {
@@ -105,6 +106,11 @@
   function route() {
     var h = decodeURIComponent(location.hash.slice(1)) || 'home';
     if (h.indexOf('app/') === 0) openApp(h.slice(4));
+    else if (h.indexOf('reader') === 0) {
+      var series = h.indexOf('reader/') === 0 ? h.slice(7) : '';
+      if (series && window.CombinedReader && window.CombinedReader.selectSeries) window.CombinedReader.selectSeries(series);
+      show('reader');
+    }
     else show(VIEWS.indexOf(h) >= 0 && h !== 'app' ? h : 'home');
     route.moved = true;
   }

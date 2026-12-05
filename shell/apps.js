@@ -17,5 +17,8 @@ window.COMBINED_APPS = [
   { id: 'the-last-light', cat: 'lecture', name: 'The Last Light: Nuclear Apocalypse by Ear', desc: 'Literary and historical survey.' },
   { id: 'on-war-by-ear', cat: 'lecture', name: 'On War by Ear', desc: 'Lectures on Clausewitz.' },
   { id: 'famous-trials', cat: 'lecture', name: 'Famous Trials Audiobook', desc: 'Landmark trials with historical commentary.' },
+  { id: 'sealed-letter', cat: 'lecture', kind: 'reader', series: 'sealed', name: 'The Sealed Letter: Codes and Ciphers by Ear, Part 1', desc: '45 lectures, from the public Grok site listed in the Codex academic library email. Opens in Long Passage and Fun.' },
+  { id: 'famous-blind-people-part-1', cat: 'lecture', name: 'Famous Blind People Through History, Part 1', desc: 'The already built 13-chapter audiobook app, A Complete Little History.' },
+  { id: 'famous-blind-codex', cat: 'lecture', kind: 'reader', series: 'famous-blind-codex', name: 'Famous Blind People: collected essays from the Codex library', desc: '29 short biographies and three longer lives, recovered from the original emails. Opens in Long Passage and Fun. No separate Codex-built app was found.' },
   { id: 'crease-by-ear', cat: 'game', name: 'Crease by Ear 2.1', desc: 'The cricket game. Motion and camera may work better on its own page.' }
 ];
