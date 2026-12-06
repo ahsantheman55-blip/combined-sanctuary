@@ -1,7 +1,7 @@
-/* Ultimate Sanctuary, version 1. Made for Ahsan Ali. One page, sound packs loaded per world, offline per world.
+/* Ultimate Sanctuary, version 2. Made for Ahsan Ali. Version 2 adds the Sound Sanctuary controls: session fade in, natural drift, bass warmth and the breathing guide. One page, sound packs loaded per world, offline per world.
    Every sound layer is a "doctor". The room holds a set number of doctors; extra invited doctors wait and can take turns. */
 'use strict';
-const VERSION=1, SKEY='ultimate-sanctuary-v1', SESS='ultimate-sanctuary-session-v1';
+const VERSION=2, SKEY='ultimate-sanctuary-v1', SESS='ultimate-sanctuary-session-v1';
 const $=id=>document.getElementById(id);
 /* clamp(v,a,b) comes from conductor.js */
 const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -24,7 +24,7 @@ const SOLF=[[100,'100 hertz, low and soft'],[136.1,'136.1 hertz, the Om or Earth
 const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,drift:true,driftHz:0.3,driftMin:8,carrierDrift:true,iso:false,isoVol:30,solf:0,solfVol:20};
 const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:120,style:'lowpass'},breath:{on:false,depth:15,bpm:6}};
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
-  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},open:{},presets:[]};
+  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
  if(MAN) for(const l of MAN.layers) s.layers[l.key]=layerDefault(l); return s; }
 function layerDefault(l){ const o={on:!!l.on&&l.world==='clockfire',vol:l.vol==null?40:l.vol}; if(l.type==='event') o.interval=l.interval||600; return o; }
 function merge(base,o){ if(!o||typeof o!=='object') return base; for(const k in base){ if(!(k in o)) continue; const b=base[k], v=o[k];
@@ -65,7 +65,7 @@ class Engine{
   this.pk=c.createBiquadFilter(); this.pk.type='peaking'; this.pk.Q.value=0.8; this.pk.frequency.value=900; this.pk.gain.value=0;
   this.lpA=lfo(c,120,0,this.lp.detune); this.lpB=lfo(c,120*1.618,0,this.lp.detune); this.pkA=lfo(c,97,0,this.pk.detune); this.pkB=lfo(c,97*1.618,0,this.pk.detune);
   this.mix.connect(this.lp); this.lp.connect(this.pk);
-  this.split=c.createChannelSplitter(2); this.merge=c.createChannelMerger(2); const pre=st(c.createGain()); this.pk.connect(pre); pre.connect(this.split);
+  this.split=c.createChannelSplitter(2); this.merge=c.createChannelMerger(2); const pre=st(c.createGain()); this.warm=c.createBiquadFilter(); this.warm.type='lowshelf'; this.warm.frequency.value=140; this.warm.gain.value=0; this.pk.connect(this.warm); this.warm.connect(pre); pre.connect(this.split);
   const G=()=>c.createGain(); this.gLL=G(); this.gRR=G(); this.gRL=G(); this.gLR=G();
   this.split.connect(this.gLL,0); this.gLL.connect(this.merge,0,0); this.split.connect(this.gRL,1); this.gRL.connect(this.merge,0,0);
   this.split.connect(this.gRR,1); this.gRR.connect(this.merge,0,1); this.split.connect(this.gLR,0); this.gLR.connect(this.merge,0,1);
@@ -73,14 +73,28 @@ class Engine{
   this.xB=lfo(c,90*1.37,0,this.gLR.gain); this.xBi=c.createGain(); this.xBi.gain.value=-1; this.xB.g.connect(this.xBi); this.xBi.connect(this.gRR.gain);
   this.breath=st(c.createGain()); this.merge.connect(this.breath); this.br=lfo(c,10,0,this.breath.gain);
   this.timerG=st(c.createGain()); this.breath.connect(this.timerG);
-  this.masterG=st(c.createGain()); this.timerG.connect(this.masterG);
+  this.fadeG=st(c.createGain()); this.timerG.connect(this.fadeG);
+  this.bgG=c.createGain(); this.bgG.gain.value=0; this.bgG.connect(this.timerG); this.nextBreath=0;
+  this.masterG=st(c.createGain()); this.fadeG.connect(this.masterG);
   this.comp=c.createDynamicsCompressor(); this.comp.threshold.value=-10; this.comp.knee.value=8; this.comp.ratio.value=4; this.comp.attack.value=0.01; this.comp.release.value=0.4;
   this.safe=c.createWaveShaper(); this.safe.curve=SAFETY; this.masterG.connect(this.comp); this.comp.connect(this.safe);
   this.stG=c.createGain(); this.monoG=c.createGain(); this.safe.connect(this.stG);
   const ms=c.createChannelSplitter(2), sum=c.createGain(), mm=c.createChannelMerger(2); sum.gain.value=0.5; this.safe.connect(ms); ms.connect(sum,0); ms.connect(sum,1); sum.connect(mm,0,0); sum.connect(mm,0,1); mm.connect(this.monoG);
   this.output=st(c.createGain()); this.stG.connect(this.output); this.monoG.connect(this.output);
   this.applyAll(); }
- applyAll(){ this.applyMaster(); this.applyOut(); this.applyHyp(); }
+ applyAll(){ this.applyMaster(); this.applyOut(); this.applyHyp(); this.applyWarm(); this.applyGuide(); }
+ applyWarm(){ setG(this.warm.gain,clamp(+S.warmth||0,0,9),this.ctx,0.3); }
+ applyGuide(){ setG(this.bgG.gain,g2(S.guide.vol,0.6),this.ctx,0.2); }
+ startFade(sec){ const p=this.fadeG.gain, t=this.ctx.currentTime; hold(p,t); p.setValueAtTime(0,t); p.linearRampToValueAtTime(1,t+Math.max(0.05,sec)); this.nextBreath=0; }
+ schedGuide(until){ const c=this.ctx, G=S.guide, r=+G.rate; if(!r||c.state!=='running'){ this.nextBreath=0; return; }
+  if(this.nextBreath<c.currentTime+0.1) this.nextBreath=c.currentTime+0.3;
+  while(this.nextBreath<until){ const t=this.nextBreath, cyc=60/r, inn=cyc*clamp(+G.ratio||0.5,0.3,0.6), out=cyc-inn;
+   this.guideTone(t,inn,true); this.guideTone(t+inn,out,false);
+   if(G.speak&&'speechSynthesis' in window){ const now=c.currentTime; const sp=(w,at)=>setTimeout(()=>{ try{ const u=new SpeechSynthesisUtterance(w); u.rate=0.7; u.volume=0.6; speechSynthesis.speak(u); }catch(e){} },Math.max(0,(at-now)*1000)); sp('in',t); sp('out',t+inn); }
+   this.nextBreath=t+cyc; } }
+ guideTone(t,d,up){ const c=this.ctx, f0=up?185:247, f1=up?247:165, g=c.createGain(); g.gain.setValueAtTime(0,t); const N=48, cv=new Float32Array(N); for(let i=0;i<N;i++){ const x=i/(N-1); cv[i]=Math.pow(Math.sin(Math.PI*x),1.4)*0.9; }
+  g.gain.setValueCurveAtTime(cv,t+0.001,Math.max(0.2,d-0.05)); g.connect(this.bgG);
+  for(const [m,a] of [[1,1],[2,0.18],[3,0.05]]){ const o=c.createOscillator(); o.frequency.setValueAtTime(f0*m,t); o.frequency.linearRampToValueAtTime(f1*m,t+d); const og=c.createGain(); og.gain.value=a*0.5; o.connect(og); og.connect(g); o.start(t); o.stop(t+d+0.1); } }
  applyMaster(){ setG(this.masterG.gain,g2(S.master,1.5),this.ctx,0.2); }
  applyOut(){ const m=S.out==='mono'; S.device=m?'phone':''; setG(this.stG.gain,m?0:1,this.ctx,0.25); setG(this.monoG.gain,m?1:0,this.ctx,0.25); }
  applyHyp(){ const c=this.ctx, H=S.hyp, T=0.6;
@@ -99,8 +113,8 @@ class Engine{
 /* ---------- a doctor's channel strip: input -> gentle limiter (or bypass) -> volume -> presence -> mix ---------- */
 class Strip{
  constructor(eng){ const c=eng.ctx; this.c=c; this.in=c.createGain(); this.comp=c.createDynamicsCompressor(); this.byp=c.createGain(); this.lim=c.createGain();
-  this.vol=c.createGain(); this.pres=c.createGain(); this.pres.gain.value=0;
-  this.in.connect(this.comp); this.comp.connect(this.lim); this.in.connect(this.byp); this.lim.connect(this.vol); this.byp.connect(this.vol); this.vol.connect(this.pres); this.pres.connect(eng.mix);
+  this.vol=c.createGain(); this.pres=c.createGain(); this.pres.gain.value=0; this.dg=c.createGain(); this.pan=c.createStereoPanner?c.createStereoPanner():null; this.nextDrift=0; this.drift='full';
+  this.in.connect(this.comp); this.comp.connect(this.lim); this.in.connect(this.byp); this.lim.connect(this.vol); this.byp.connect(this.vol); this.vol.connect(this.pres); this.pres.connect(this.dg); if(this.pan){ this.dg.connect(this.pan); this.pan.connect(eng.mix); } else this.dg.connect(eng.mix);
   this.comp.knee.value=10; this.comp.ratio.value=6; this.comp.attack.value=0.02; this.comp.release.value=0.9; this.applyLimiter(true); }
  applyLimiter(init){ const on=S.doctors.limiter, th=-30+clamp(S.doctors.limit,0,100)*0.24;
   this.comp.threshold.value=th; const mk=on?Math.pow(10,(-th*0.25)/20):1;
@@ -108,7 +122,12 @@ class Strip{
  setVol(v,init){ const g=g2(v,2); if(init) this.vol.gain.value=g; else setG(this.vol.gain,g,this.c,0.2); }
  fadeIn(sec){ rampTo(this.pres.gain,1,this.c,sec); }
  fadeOut(sec){ rampTo(this.pres.gain,0,this.c,sec); }
- disconnect(){ try{ this.pres.disconnect(); }catch(e){} }
+ disconnect(){ try{ this.pres.disconnect(); }catch(e){} try{ this.dg.disconnect(); }catch(e){} try{ if(this.pan) this.pan.disconnect(); }catch(e){} }
+ /* natural drift: the doctor slowly swells, fades and moves from side to side, on the audio clock. settle=true glides back to the middle. */
+ driftStep(settle){ const c=this.c, t=c.currentTime, N=S.nat, amt=(N.on&&!settle)?clamp(N.amount,0,100)/100:0, seg=settle?3:rnd(12,35);
+  hold(this.dg.gain,t); const gt=this.drift==='none'?1:1-amt*rnd(0.1,0.6); this.dg.gain.linearRampToValueAtTime(gt,t+seg);
+  if(this.pan&&this.drift==='full'){ hold(this.pan.pan,t); this.pan.pan.linearRampToValueAtTime(amt?rnd(-1,1)*0.7*amt:0,t+seg); }
+  this.nextDrift=t+seg; }
 }
 
 /* ---------- players ---------- */
@@ -223,7 +242,7 @@ function invitedKeys(){ const k=MAN.layers.filter(l=>S.layers[l.key].on).map(l=>
 function layerVol(key){ return key==='brainwave'?S.bw.vol:S.layers[key].vol; }
 function admit(key,fade){ if(room.present.has(key)) return; const L=lay(key); const strip=new Strip(engine); strip.setVol(layerVol(key),true);
  const P=L.type==='bed'?BedPlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
- const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
+ strip.drift=key==='brainwave'?'none':L.type==='ensemble'?'gain':'full'; const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
  pl.load().then(()=>{ d.loaded=true; renderRoomSoon(); }).catch(()=>{ d.failed=true; renderRoomSoon(); if(room.present.get(key)===d) say(L.name+' could not be downloaded. If you are offline, save '+(WORLD[L.world]?WORLD[L.world].name:'this world')+' for offline the next time you have internet.'); });
  strip.fadeIn(fade==null?6:fade); room.log.push(['in',key,Math.round(ctx.currentTime)]); if(room.log.length>60) room.log.shift(); }
 function dismiss(key,fade,stayInvited){ const d=room.present.get(key); if(!d) return; room.present.delete(key); const f=fade==null?8:fade; d.strip.fadeOut(f); d.player.stop(ctx.currentTime+f+0.2);
@@ -269,7 +288,7 @@ async function routeOutput(){ const out=$('liveOut'); try{ engine.output.disconn
 
 /* ---------- start, stop, the one-second loop ---------- */
 async function start(R){ ensureCtx(); if(playing) return; playing=true; sessionStart=ctx.currentTime-(R&&R.session||0); room.present.clear(); room.waitSince.clear(); room.lastTurn=Date.now();
- engine.applyAll(); reconcile(); if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
+ engine.applyAll(); engine.startFade(R?3:S.fadeIn); reconcile(); if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
  setTimer(R&&R.timerLeft); clearInterval(loopT); loopT=setInterval(loop,1000); loop(); mediaSession(true); renderPlay(); hideResume();
  say(room.present.size?'Started. '+roomWords():'Started, but no doctors are invited yet. Open a world below and invite some, and they will come straight in.'); }
 function stop(msg){ if(!playing) return; playing=false; clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
@@ -278,6 +297,7 @@ function loop(){ if(!playing) return;
  if(ctx.state!=='running'){ if(ctx.state!=='closed') ctx.resume().catch(()=>{}); if(!interrupted){ interrupted=true; notRunningSince=Date.now(); saveSession(); } if(!document.hidden&&Date.now()-notRunningSince>4000) showResume(); return; }
  if(interrupted) onCtxState();
  const until=ctx.currentTime+LOOKAHEAD; for(const d of room.present.values()){ try{ d.player.schedule(until); }catch(e){ console.error('schedule',d.key,e); } }
+ for(const d of room.present.values()) if(ctx.currentTime>=d.strip.nextDrift) d.strip.driftStep(); try{ engine.schedGuide(until); }catch(e){ console.error('guide',e); }
  turnTaking(); if(Date.now()-lastSaveAt>5000) saveSession();
  if(timerEnd&&ctx.currentTime>=timerEnd){ stop('The sleep timer has finished. Goodnight.'); return; }
  if(Date.now()-lastTimerRender>15000){ lastTimerRender=Date.now(); renderTimerLeft(); } }
@@ -454,6 +474,21 @@ function build(){ const host=$('app'); host.innerHTML='';
   checkbox('bOn','Breathing: the whole mix swells and settles like slow breaths',()=>S.hyp.breath.on,v=>{ S.hyp.breath.on=v; H(); say(v?'Breathing on.':'Breathing off.'); }),
   slider('bDepth','Breathing depth',0,100,5,()=>S.hyp.breath.depth,v=>{ S.hyp.breath.depth=v; H(); },v=>pct(v)+(v<=30?', subtle':', noticeable')),
   slider('bBpm','Breaths per minute',2,12,1,()=>S.hyp.breath.bpm,v=>{ S.hyp.breath.bpm=v; H(); },v=>v+' breaths a minute')],false));
+ const natGo=()=>{ for(const d of room.present.values()){ d.strip.nextDrift=0; if(!S.nat.on) d.strip.driftStep(true); } };
+ const breathPace=[0,4,5,5.5,6,7,8,10].map(v=>[v,v?(v===5.5?'5 and a half':v)+' breaths a minute'+(v===4?' (very slow)':v===6?', a well-known calming pace':''):'Off']);
+ host.appendChild(section('feel','Fade in, natural drift and bass warmth',[
+  el('p',{class:'hint',text:'Controls from Sound Sanctuary, now here. All of them are sliders and tick boxes that you can change while it plays.'}),
+  slider('fadeIn','Fade in at the start',0,180,5,()=>S.fadeIn,v=>{ S.fadeIn=v; },v=>v==0?'no fade, starts at once':secsWords(v)),
+  checkbox('natOn','Natural drift: sounds swell, fade and move from side to side, like the soundtrack of a nature film',()=>S.nat.on,v=>{ S.nat.on=v; natGo(); say(v?'Natural drift on.':'Natural drift off. The sounds settle back to the middle.'); }),
+  slider('natAmount','Drift amount',0,100,5,()=>S.nat.amount,v=>{ S.nat.amount=v; natGo(); },v=>v==0?'none':pct(v)+(v<=30?', subtle':v<=60?', gentle':', wide')),
+  slider('warmth','Bass warmth',0,9,1,()=>S.warmth,v=>{ S.warmth=v; if(engine) engine.applyWarm(); },v=>v==0?'off':'plus '+v+' decibels'),
+  el('p',{class:'hint',text:'Bass warmth adds a gentle boost to the low end, for good speakers. The binaural tones, brainwave layer and clocks keep their own steady positions. Natural drift never moves the binaural beat from side to side.'})],false));
+ host.appendChild(section('guide','Breathing guide',[
+  el('p',{class:'hint',text:'A soft tone rises while you breathe in and falls while you breathe out. This is separate from the Breathing option in Hypnotic modules, which makes the whole mix swell and settle.'}),
+  select('guideRate','Breathing pace',breathPace,()=>S.guide.rate,v=>{ S.guide.rate=+v; if(engine) engine.nextBreath=0; say(+v?'Breathing guide: '+v+' breaths a minute.':'Breathing guide off.'); }),
+  select('guideRatio','Breathing pattern',[[0.5,'Equal in and out'],[0.4,'Longer out-breath, more calming'],[0.33,'Out-breath twice as long']],()=>S.guide.ratio,v=>{ S.guide.ratio=+v; if(engine) engine.nextBreath=0; }),
+  slider('guideVol','Breathing tone volume',0,100,5,()=>S.guide.vol,v=>{ S.guide.vol=v; if(engine) engine.applyGuide(); },v=>v==0?'silent':pct(v)),
+  checkbox('guideSpeak','Also say in and out with a voice',()=>S.guide.speak,v=>{ S.guide.speak=v; })],false));
  host.appendChild(section('output','Sound output and sleep timer',[
   select('outMode','Output',[['stereo','Stereo, for the living room or headphones'],['mono','Mono, for one bedroom speaker']],()=>S.out,v=>{ S.out=v; if(engine) engine.applyOut(); say(v==='mono'?'Mono, bedroom. Both sides are blended into one. Binaural beats need stereo, so add the isochronic pulse if you want the beat.':'Stereo, living room or headphones.'); }),
   slider('master','Master volume',0,100,1,()=>S.master,v=>{ S.master=v; if(engine) engine.applyMaster(); },volTxt),
@@ -472,7 +507,7 @@ function creditsList(){ const out=[]; for(const W of MAN.worlds){ const ul=el('u
   l.credits.forEach(c=>ul.appendChild(el('li',{},[l.name+': ',el('a',{href:c.url,text:'\u201c'+c.title+'\u201d by '+c.author}),', ',el('a',{href:c.licenceUrl,text:c.licence}),'.']))); }); out.push(el('h3',{text:W.name}),ul); } return out; }
 
 /* ---------- boot ---------- */
-async function boot(){ say('Ultimate Sanctuary version 1. Loading.');
+async function boot(){ say('Ultimate Sanctuary version 2. Loading.');
  try{ const r=await fetch('manifest.json'); MAN=await r.json(); }catch(e){ say('Sorry, the list of sounds could not be loaded. Check the internet connection and reload.'); return; }
  const bases=window.US_BASES||{}; MAN.worlds.forEach(w=>{ w.base=bases[w.id]||('packs/'+w.id+'/'); WORLD[w.id]=w; }); MAN.layers.forEach(l=>LAY[l.key]=l);
  S=load(); build(); offerResumeLast();
@@ -481,7 +516,7 @@ async function boot(){ say('Ultimate Sanctuary version 1. Loading.');
  $('resumeBtn').addEventListener('click',resumeNow); $('resumeLastBtn').addEventListener('click',()=>{ const R=readSession(); if(R) resumeFrom(R); else { $('resumeLast').hidden=true; say('Nothing to resume.'); } });
  $('describeBtn').addEventListener('click',()=>say(roomWords()+(timerEnd?' '+$('timerLeft').textContent:'')));
  if('serviceWorker' in navigator&&location.protocol!=='file:'){ try{ await navigator.serviceWorker.register('sw.js'); }catch(e){ console.warn('service worker not registered',e&&e.message); } }
- const n=invitedKeys().length; say('Ultimate Sanctuary version 1. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
+ const n=invitedKeys().length; say('Ultimate Sanctuary version 2. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
 window.__us={get S(){return S;},get MAN(){return MAN;},room,get engine(){return engine;},get ctx(){return ctx;},get playing(){return playing;},start,stop,invite,askToLeave,reconcile,applyPreset,BUILTIN,saveWorld,removeWorld,worldCached,loadErrors,RAW,ENS_BUF,
  layerInfo:()=>{ const o={}; for(const [k,d] of room.present) o[k]=Object.assign({loaded:d.loaded,failed:d.failed,pres:+d.strip.pres.gain.value.toFixed(3)},d.player.info()); return o; },waiting:()=>[...room.waitSince.keys()],timerLeft,setTimer,save,refreshAll,turnTaking};
 document.addEventListener('DOMContentLoaded',boot);

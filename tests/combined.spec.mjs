@@ -56,6 +56,11 @@ check('a11y: every control has a label', unlabelled.length === 0, unlabelled.joi
 /* ---- Lists of merged apps ---- */
 const apps = await page.evaluate(() => window.COMBINED_APPS);
 check('apps: 8 sanctuary apps listed', await page.locator('#list-nature a').count() === 8);
+check('menu: Ultimate Sanctuary version 2 is the first sanctuary entry and labelled as the main sanctuary', /Ultimate Sanctuary version 2: the main sanctuary/.test(await page.locator('#list-nature a').first().innerText()));
+check('menu: the main sanctuary entry links to the Ultimate Sanctuary app', (await page.locator('#list-nature a').first().getAttribute('href')) === '#app/ultimate-sanctuary');
+check('menu: all eight sanctuary apps are still listed, none removed', ['sound-sanctuary','sound-sanctuary-night-fire','ultimate-sanctuary','city-sanctuary','clock-sanctuary','water-cycle-sanctuary','cosmic-sanctuary-v2','night-fire-clock-ensemble'].every(id => apps.some(a => a.id === id && a.cat === 'nature')));
+check('menu: the main sanctuary explanation is on the Sanctuary screen', /Ultimate Sanctuary version 2 is the main sanctuary/.test(await page.locator('#view-sanctuary').innerText()) || /Ultimate Sanctuary version 2 is the main sanctuary/.test(fs.readFileSync(path.join(root, 'index.html'), 'utf8')));
+check('ultimate: version 2 files present with the cache name bumped', /us2-shell-v2/.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/sw.js'), 'utf8')) && /version 2/i.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/index.html'), 'utf8')));
 check('apps: 12 lecture apps listed, including The Sealed Letter and both Famous Blind People entries', await page.locator('#list-lecture a').count() === 12);
 check('apps: Crease by Ear listed', await page.locator('#list-game a').count() === 1);
 for (const a of apps) {

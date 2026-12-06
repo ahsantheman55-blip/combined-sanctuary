@@ -1,8 +1,8 @@
 /* The apps merged into Combined Sanctuary. path is relative to the site root; cat chooses the volume slider. */
 window.COMBINED_APPS = [
+  { id: 'ultimate-sanctuary', cat: 'nature', name: 'Ultimate Sanctuary version 2: the main sanctuary', desc: 'Start here. Six sound worlds with a conductor, brainwave tones, fade in, natural drift, bass warmth, breathing guide and sleep timer.' },
   { id: 'sound-sanctuary', cat: 'nature', name: 'Sound Sanctuary', desc: 'Brainwave tones and nature sounds.' },
   { id: 'sound-sanctuary-night-fire', cat: 'nature', name: 'Sound Sanctuary Night Fire', desc: 'Fire, crickets, cicadas, wind and tones.' },
-  { id: 'ultimate-sanctuary', cat: 'nature', name: 'Ultimate Sanctuary', desc: 'Many sound worlds with a conductor.' },
   { id: 'city-sanctuary', cat: 'nature', name: 'City Sanctuary: London', desc: 'London sounds and tones.' },
   { id: 'clock-sanctuary', cat: 'nature', name: 'Clock Sanctuary', desc: 'Ticking clocks, chimes, tones and a journey mode.' },
   { id: 'water-cycle-sanctuary', cat: 'nature', name: 'Water Cycle Sanctuary', desc: 'Water, weather, journeys and tones.' },
