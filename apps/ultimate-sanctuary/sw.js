@@ -1,6 +1,6 @@
 /* Ultimate Sanctuary service worker: keeps the app itself for offline use, and answers sound files from the world caches
    that "Save for offline" fills. Sounds that were not saved are fetched from the internet as usual and not stored. */
-const SHELL='us3-shell-v3-lectures';
+const SHELL='us3-shell-v3-voice';
 const FILES=['./','index.html','app.js','imports.js','lectures.js','conductor.js','ens.js','manifest.json','credits.html'];
 self.addEventListener('install',e=>{ e.waitUntil(caches.open(SHELL).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())); });
 self.addEventListener('activate',e=>{ e.waitUntil(self.clients.claim()); });

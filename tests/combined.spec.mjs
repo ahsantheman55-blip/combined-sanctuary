@@ -20,11 +20,17 @@ async function until(fn, ms = 4000) { const t = Date.now(); while (Date.now() - 
 
 const mockSpeech = () => {
   window.__spoken = [];
-  const ss = { speaking: false, pending: false, paused: false, _q: [], getVoices: () => [{ name: 'Test GB', lang: 'en-GB', default: true }],
-    speak(u) { window.__spoken.push({ text: u.text, volume: u.volume, rate: u.rate }); const t = setTimeout(() => { u.onend && u.onend({}); }, 4); this._q.push(t); },
-    cancel() { this._q.forEach(clearTimeout); this._q = []; }, pause() {}, resume() {}, addEventListener() {}, onvoiceschanged: null };
+  window.__voiceList = [
+    { name: 'Eddy (English (UK))', lang: 'en-GB', voiceURI: 'com.apple.eloquence.en-GB.Eddy' },
+    { name: 'Daniel', lang: 'en-GB', voiceURI: 'com.apple.ttsbundle.Daniel-compact' },
+    { name: 'Daniel Enhanced', lang: 'en-GB', voiceURI: 'com.apple.ttsbundle.siri_daniel_en-GB_premium' },
+    { name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha' }
+  ];
+  const ss = { speaking: false, pending: false, paused: false, _q: [], getVoices: () => window.__voiceList,
+    speak(u) { window.__spoken.push({ text: u.text, volume: u.volume, rate: u.rate, voice: (u.voice && u.voice.name) || null, lang: u.lang }); const t = setTimeout(() => { u.onend && u.onend({}); }, 4); this._q.push(t); },
+    cancel() { this._q.forEach(clearTimeout); this._q = []; }, pause() {}, resume() {}, addEventListener() {}, removeEventListener() {}, onvoiceschanged: null };
   Object.defineProperty(window, 'speechSynthesis', { value: ss, configurable: true });
-  window.SpeechSynthesisUtterance = function (t) { this.text = t; this.volume = 1; this.rate = 1; this.pitch = 1; };
+  window.SpeechSynthesisUtterance = function (t) { this.text = t; this.volume = 1; this.rate = 1; this.pitch = 1; this.voice = null; this.lang = ''; };
 };
 
 const browser = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
@@ -172,6 +178,7 @@ await page.evaluate(() => { window.__spoken.length = 0; });
 await page.getByRole('button', { name: 'Play', exact: true }).click();
 check('reader: Long Passage speaks', await until(() => page.evaluate(() => window.__spoken.length > 5)));
 await page.getByRole('button', { name: 'Pause' }).click();
+check('reader: Daniel Enhanced is chosen over compact and Eloquence', await page.evaluate(() => window.__spoken.every(s => s.voice === 'Daniel Enhanced') && window.__spoken.length > 0));
 const spoken1 = await page.evaluate(() => window.__spoken.map(s => s.text));
 check('reader: first sentence is the lecture opening', textCs.startsWith(spoken1[0]));
 check('reader: sentences are spoken in order, word for word', textCs.startsWith(spoken1.join(' ')));
@@ -270,13 +277,31 @@ await page.getByLabel('Playfulness').fill('0');
 await page.evaluate(() => { window.__spoken.length = 0; });
 await page.getByRole('button', { name: 'Shuffle bites' }).click();
 check('fun: Shuffle bites plays a whole bite from the series', await until(() => page.evaluate(() => window.__spoken.length > 0 && window.CombinedReader.bites().some(b => b.startsWith(window.__spoken[0].text))), 4000));
-check('fun: Keep going plays further bites', await until(() => page.evaluate(() => { const st = window.CombinedReader.state(); return /Bite \d+ of/.test(document.getElementById('r-status').textContent) && window.__spoken.length > 3; }), 8000));
+check('fun: Keep going plays further bites', await until(() => page.evaluate(() => { const st = window.CombinedReader.state(); return /Bite \d+ of/.test(document.getElementById('r-status').textContent) && window.__spoken.length > 3; }), 12000));
 await page.getByRole('button', { name: 'Stop' }).click();
 for (const [label, v, want] of [['Bite length', '15', '15 seconds'], ['Jingle volume', '0', 'silent'], ['Reading speed', '1.2', '1.2 times']]) {
   await page.getByLabel(label).fill(v);
   check(`fun: ${label} slider reads "${want}"`, (await page.getByLabel(label).getAttribute('aria-valuetext')) === want);
 }
 check('reader: settings remembered', await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('combined.reader.v1')); return s.bite === 15 && s.jingle === 0 && s.rate === 1.2 && s.keep === true; }));
+
+/* ---- Daniel only: compact fallback, no other voice, alert ---- */
+await page.getByRole('button', { name: 'Stop' }).click();
+await page.evaluate(() => { window.__voiceList = [{ name: 'Eddy (English (UK))', lang: 'en-GB', voiceURI: 'com.apple.eloquence.en-GB.Eddy' }, { name: 'Daniel', lang: 'en-GB', voiceURI: 'com.apple.ttsbundle.Daniel-compact' }]; window.__spoken.length = 0; });
+await page.getByRole('button', { name: 'Play', exact: true }).click();
+check('reader: compact Daniel is used when it is the only Daniel', await until(() => page.evaluate(() => window.__spoken.length > 0 && window.__spoken[0].voice === 'Daniel'), 4000));
+await page.getByRole('button', { name: 'Stop' }).click();
+const missingMsg = 'Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it.';
+await page.evaluate(() => { window.__voiceList = [{ name: 'Eddy (English (UK))', lang: 'en-GB', voiceURI: 'com.apple.eloquence.en-GB.Eddy' }, { name: 'Test GB', lang: 'en-GB', voiceURI: 'test' }, { name: 'Samantha', lang: 'en-US', voiceURI: 'Samantha' }]; window.__spoken.length = 0; });
+await page.getByRole('button', { name: 'Play', exact: true }).click();
+check('reader: with no Daniel, speak is not called', await until(async () => { await new Promise(r => setTimeout(r, 100)); return await page.evaluate(() => window.__spoken.length === 0); }, 2500) && await page.evaluate(() => window.__spoken.length === 0));
+await sleep(1800);
+check('reader: with no Daniel, still nothing spoken after the retry', await page.evaluate(() => window.__spoken.length === 0));
+check('reader: missing Daniel alert is shown near the controls', await until(async () => (await page.locator('#r-voiceAlert').textContent()) === missingMsg, 2500));
+check('reader: missing Daniel alert is assertive', await page.locator('#r-voiceAlert').getAttribute('role') === 'alert' && await page.locator('#r-voiceAlert').getAttribute('aria-live') === 'assertive');
+check('reader: missing Daniel status is also announced', (await page.locator('#r-status').textContent()).includes('Daniel voice not found'));
+check('reader: missing Daniel does not leave the reader active', await page.evaluate(() => !window.CombinedReader.isActive()));
+
 const shellErrors = errors.filter(e => !/AudioContext|play\(\)|NotAllowed|decode/i.test(e));
 check('no script errors in the home shell', shellErrors.length === 0, shellErrors.slice(0, 3).join(' | '));
 console.log(`\nCombined Sanctuary checks: ${pass} passed, ${fail} failed`);

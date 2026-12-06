@@ -141,14 +141,28 @@
 
   /* ---- Speech ---- */
   var voice = null;
+  var MISSING = window.DANIEL_MISSING || 'Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it.';
+  function voicesNow() { try { return (window.speechSynthesis && speechSynthesis.getVoices()) || []; } catch (e) { return []; } }
   function pickVoice() {
-    var vs = (window.speechSynthesis && speechSynthesis.getVoices()) || [];
-    voice = vs.filter(function (v) { return /en[-_]GB/i.test(v.lang); })[0] || vs.filter(function (v) { return /^en/i.test(v.lang); })[0] || null;
+    var pick = window.pickDanielVoice;
+    voice = pick ? pick(voicesNow()) : voicesNow().filter(function (v) { return /daniel/i.test(v.name || '') && /^en[-_]GB/i.test(v.lang || ''); })[0] || null;
+    return voice;
+  }
+  function showMissing() { var el = $('r-voiceAlert'); if (window.setDanielAlert) window.setDanielAlert(el, true); else if (el) el.textContent = MISSING; status(MISSING); }
+  function hideMissing() { var el = $('r-voiceAlert'); if (window.setDanielAlert) window.setDanielAlert(el, false); else if (el) el.textContent = ''; }
+  function waitForDaniel(done) {
+    var w = window.whenDanielReady;
+    if (w) { w(window.speechSynthesis, function (v) { voice = v || null; if (v) hideMissing(); else showMissing(); done(!!v); }); return; }
+    pickVoice(); if (voice) { hideMissing(); done(true); } else { showMissing(); done(false); }
   }
   if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
   function say(text, my, done) {
     if (!window.speechSynthesis) { status('This browser has no speech.'); return; }
-    var u = new SpeechSynthesisUtterance(text); u.lang = 'en-GB'; if (voice) u.voice = voice;
+    var v = pickVoice();
+    if (!v) { showMissing(); return; }
+    hideMissing();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = v.lang || 'en-GB'; try { u.voice = v; } catch (e) {}
     u.rate = S.rate; u.volume = Math.min(1, vol('lecture'));
     var fired = false, fin = function () { if (fired || my !== token) return; fired = true; clearTimeout(wd); done(); };
     u.onend = fin; u.onerror = function (e) { if (e && (e.error === 'interrupted' || e.error === 'canceled')) return; fin(); };
@@ -215,13 +229,18 @@
     var closed = window.CombinedShell && window.CombinedShell.closeLectureApp();
     token++; var my = token; clearTimeout(gapTimer);
     if (window.speechSynthesis) speechSynthesis.cancel();
-    playing = true; paused = false; ac(); setActive(true);
-    if (!sleepAt) armSleep();
-    return prepare().then(function () {
-      startBed();
-      var pre = closed ? 'Closed ' + closed + ' so two voices do not overlap. ' : '';
-      if (S.mode === 'long') { status(pre + 'Long Passage: ' + cur.title + '.'); stepLong(my); }
-      else { if (!fromBite) biteNo = biteAt(S.sentence); status(pre + 'Fun mode: ' + cur.title + ', bite ' + (biteNo + 1) + ' of ' + cur.bites.length + '.'); playBite(my); }
+    waitForDaniel(function (ok) {
+      if (my !== token) return;
+      if (!ok) { playing = false; paused = false; setActive(false); return; }
+      playing = true; paused = false; ac(); setActive(true);
+      if (!sleepAt) armSleep();
+      prepare().then(function () {
+        if (my !== token) return;
+        startBed();
+        var pre = closed ? 'Closed ' + closed + ' so two voices do not overlap. ' : '';
+        if (S.mode === 'long') { status(pre + 'Long Passage: ' + cur.title + '.'); stepLong(my); }
+        else { if (!fromBite) biteNo = biteAt(S.sentence); status(pre + 'Fun mode: ' + cur.title + ', bite ' + (biteNo + 1) + ' of ' + cur.bites.length + '.'); playBite(my); }
+      });
     });
   }
   function where() {

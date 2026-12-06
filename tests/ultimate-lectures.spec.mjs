@@ -18,10 +18,18 @@ async function run(kind){
   const cx=await b.newContext();
   await cx.addInitScript(()=>{
     window.__spoken=[];
-    const ss={ _q:[], cancel(){ this._q.forEach(clearTimeout); this._q=[]; }, getVoices(){ return [{lang:'en-GB',name:'Daniel'}]; },
-      speak(u){ window.__spoken.push({text:u.text,volume:u.volume,rate:u.rate}); const t=setTimeout(()=>{ u.onend&&u.onend({}); },4); this._q.push(t); },
-      paused:false, pending:false, speaking:false };
+    window.__voiceList=[
+      {lang:'en-GB',name:'Eddy (English (UK))',voiceURI:'com.apple.eloquence.en-GB.Eddy'},
+      {lang:'en-GB',name:'Daniel',voiceURI:'com.apple.ttsbundle.Daniel-compact'},
+      {lang:'en-GB',name:'Daniel Enhanced',voiceURI:'com.apple.ttsbundle.siri_daniel_en-GB_premium'},
+      {lang:'en-US',name:'Samantha',voiceURI:'Samantha'}
+    ];
+    const ss={ _q:[], cancel(){ this._q.forEach(clearTimeout); this._q=[]; }, getVoices(){ return window.__voiceList; },
+      speak(u){ window.__spoken.push({text:u.text,volume:u.volume,rate:u.rate,voice:(u.voice&&u.voice.name)||null,lang:u.lang}); const t=setTimeout(()=>{ u.onend&&u.onend({}); },4); this._q.push(t); },
+      paused:false, pending:false, speaking:false, addEventListener(){}, removeEventListener(){} };
     Object.defineProperty(window,'speechSynthesis',{value:ss,configurable:true});
+    const Prev=window.SpeechSynthesisUtterance;
+    window.SpeechSynthesisUtterance=function(t){ this.text=t; this.volume=1; this.rate=1; this.pitch=1; this.voice=null; this.lang=''; };
   });
   const p=await cx.newPage();
   const errs=[];
@@ -76,6 +84,7 @@ async function run(kind){
   const spoken=await p.evaluate(()=>window.__spoken.map(s=>s.text));
   ok(firstSent.startsWith(spoken[0])||spoken[0].startsWith(firstSent.slice(0,40)),'speaks the opening of the first lecture',spoken[0]);
   ok(await until(()=>p.evaluate(()=>/Long Passage/.test(document.getElementById('lecStatus').textContent))),'status announces Long Passage');
+  ok(await p.evaluate(()=>window.__spoken.length>0&&window.__spoken.every(s=>s.voice==='Daniel Enhanced')),'Daniel Enhanced is chosen over compact and Eloquence');
 
   await p.evaluate(()=>{ window.__spoken.length=0; });
   await p.click('#stopBtn');
@@ -87,6 +96,62 @@ async function run(kind){
   ok(await until(()=>p.evaluate(()=>window.__spoken.length>0&&/Fun mode/.test(document.getElementById('lecStatus').textContent)),8000),'Fun mode plays and is announced');
   await p.click('#lecStop');
   ok(await until(()=>p.evaluate(()=>!window.USLectures.isActive()),4000),'Stop in the Lectures section stops reading');
+
+  const pick=await p.evaluate(()=>{
+    const pick=window.pickDanielVoice;
+    const compact={lang:'en-GB',name:'Daniel',voiceURI:'com.apple.ttsbundle.Daniel-compact'};
+    const enh={lang:'en-GB',name:'Daniel Enhanced',voiceURI:'com.apple.voice.enhanced.en-GB.Daniel'};
+    const prem={lang:'en-GB',name:'Daniel',voiceURI:'com.apple.ttsbundle.siri_daniel_en-GB_premium'};
+    const elo={lang:'en-GB',name:'Reed',voiceURI:'com.apple.eloquence.en-GB.Reed'};
+    const us={lang:'en-US',name:'Samantha',voiceURI:'Samantha'};
+    return {
+      enh: pick([elo,compact,enh])&&pick([elo,compact,enh]).name,
+      prem: pick([elo,compact,prem])&&pick([elo,compact,prem]).voiceURI,
+      compactOnly: pick([elo,compact])&&pick([elo,compact]).name,
+      none: pick([elo,us,{lang:'en-GB',name:'Serena'}])
+    };
+  });
+  ok(pick.enh==='Daniel Enhanced','picker: Enhanced Daniel beats compact');
+  ok(/premium/i.test(pick.prem),'picker: Premium Daniel beats compact');
+  ok(pick.compactOnly==='Daniel','picker: compact Daniel is used when it is the only Daniel');
+  ok(pick.none===null,'picker: with no Daniel, returns null and not another English voice');
+
+  await p.evaluate(()=>{ const S=window.__us.S; S.fadeIn=0; S.nat.on=false; S.bw.on=false; for(const k in S.layers) S.layers[k].on=false; S.layers['clockfire.fire'].on=true; S.layers['clockfire.clocks'].on=true; });
+  await p.click('#startBtn');
+  ok(await until(()=>p.evaluate(()=>window.__us.playing&&window.__us.ctx&&window.__us.ctx.state==='running'),8000),'sanctuary starts fire and clocks for the together check');
+  const bg=()=>p.evaluate(()=>{ const u=window.__us, L=u.S.layers; return {playing:u.playing,ctx:u.ctx&&u.ctx.state,fire:!!(L['clockfire.fire']&&L['clockfire.fire'].on),clocks:!!(L['clockfire.clocks']&&L['clockfire.clocks'].on)}; });
+
+  await p.evaluate(()=>{ window.__spoken.length=0; });
+  await p.click('#lecPlay');
+  ok(await until(()=>p.evaluate(()=>window.__spoken.length>0&&window.__spoken[0].voice==='Daniel Enhanced'),8000),'lecture still speaks Daniel Enhanced while the sanctuary runs');
+  let bgNow=await bg();
+  ok(bgNow.playing&&bgNow.ctx==='running'&&bgNow.fire&&bgNow.clocks,'background fire and clocks keep running under a lecture',bgNow);
+  await p.click('#lecStop');
+  ok(await until(()=>p.evaluate(()=>!window.USLectures.isActive()),4000),'lecture stop leaves the sanctuary alone');
+  bgNow=await bg();
+  ok(bgNow.playing&&bgNow.ctx==='running'&&bgNow.fire&&bgNow.clocks,'background still running after the lecture stops',bgNow);
+
+  await p.evaluate(()=>{ window.__voiceList=[{lang:'en-GB',name:'Eddy (English (UK))',voiceURI:'com.apple.eloquence.en-GB.Eddy'},{lang:'en-GB',name:'Daniel',voiceURI:'com.apple.ttsbundle.Daniel-compact'}]; window.__spoken.length=0; });
+  await p.click('#lecPlay');
+  ok(await until(()=>p.evaluate(()=>window.__spoken.length>0&&window.__spoken[0].voice==='Daniel'),8000),'compact Daniel is used when it is the only Daniel');
+  bgNow=await bg();
+  ok(bgNow.playing&&bgNow.ctx==='running'&&bgNow.fire&&bgNow.clocks,'background keeps running with compact Daniel',bgNow);
+  await p.click('#lecStop');
+  await until(()=>p.evaluate(()=>!window.USLectures.isActive()),4000);
+
+  const missing='Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it.';
+  await p.evaluate(()=>{ window.__voiceList=[{lang:'en-GB',name:'Eddy (English (UK))',voiceURI:'com.apple.eloquence.en-GB.Eddy'},{lang:'en-GB',name:'Serena',voiceURI:'Serena'},{lang:'en-US',name:'Samantha',voiceURI:'Samantha'}]; window.__spoken.length=0; });
+  await p.click('#lecPlay');
+  ok(await until(async()=>{ await sleep(100); return await p.evaluate(()=>window.__spoken.length===0); },2500),'with no Daniel, speak is not called');
+  await sleep(1800);
+  ok(await p.evaluate(()=>window.__spoken.length===0),'with no Daniel, nothing is spoken after the retry');
+  ok(await until(()=>p.evaluate(m=>document.getElementById('lecVoiceAlert')&&document.getElementById('lecVoiceAlert').textContent===m,missing),2500),'missing Daniel alert is shown near the lecture controls');
+  const alertAttr=await p.evaluate(()=>{ const el=document.getElementById('lecVoiceAlert'); return {role:el.getAttribute('role'),live:el.getAttribute('aria-live')}; });
+  ok(alertAttr.role==='alert'&&alertAttr.live==='assertive','missing Daniel alert is assertive for the screen reader',alertAttr);
+  ok(await p.evaluate(m=>document.getElementById('lecStatus').textContent===m,missing),'missing Daniel status is also announced near the controls');
+  ok(await p.evaluate(()=>!window.USLectures.isActive()),'with no Daniel, the lecture does not start');
+  bgNow=await bg();
+  ok(bgNow.playing&&bgNow.ctx==='running'&&bgNow.fire&&bgNow.clocks,'background keeps running when Daniel is missing',bgNow);
 
   // v3 controls still present
   ok(await p.locator('#startBtn').count()===1&&await p.locator('#btn-import').count()===1&&await p.locator('#btn-together').count()===1,'Start, Import sounds and the together section are still present');

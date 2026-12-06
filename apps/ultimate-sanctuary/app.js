@@ -93,7 +93,7 @@ class Engine{
   if(this.nextBreath<c.currentTime+0.1) this.nextBreath=c.currentTime+0.3;
   while(this.nextBreath<until){ const t=this.nextBreath, cyc=60/r, inn=cyc*clamp(+G.ratio||0.5,0.3,0.6), out=cyc-inn;
    this.guideTone(t,inn,true); this.guideTone(t+inn,out,false);
-   if(G.speak&&'speechSynthesis' in window){ const now=c.currentTime; const sp=(w,at)=>setTimeout(()=>{ try{ const u=new SpeechSynthesisUtterance(w); u.rate=0.7; u.volume=0.6; speechSynthesis.speak(u); }catch(e){} },Math.max(0,(at-now)*1000)); sp('in',t); sp('out',t+inn); }
+   if(G.speak&&'speechSynthesis' in window){ const now=c.currentTime; const sp=(w,at)=>setTimeout(()=>{ try{ const pick=window.pickDanielVoice; const v=pick?pick((speechSynthesis.getVoices&&speechSynthesis.getVoices())||[]):null; if(!v) return; const u=new SpeechSynthesisUtterance(w); u.rate=0.7; u.volume=0.6; u.lang=v.lang||'en-GB'; try{ u.voice=v; }catch(e){} speechSynthesis.speak(u); }catch(e){} },Math.max(0,(at-now)*1000)); sp('in',t); sp('out',t+inn); }
    this.nextBreath=t+cyc; } }
  guideTone(t,d,up){ const c=this.ctx, f0=up?185:247, f1=up?247:165, g=c.createGain(); g.gain.setValueAtTime(0,t); const N=48, cv=new Float32Array(N); for(let i=0;i<N;i++){ const x=i/(N-1); cv[i]=Math.pow(Math.sin(Math.PI*x),1.4)*0.9; }
   g.gain.setValueCurveAtTime(cv,t+0.001,Math.max(0.2,d-0.05)); g.connect(this.bgG);

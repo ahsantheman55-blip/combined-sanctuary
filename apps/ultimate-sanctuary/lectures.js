@@ -82,12 +82,21 @@ function fillLectures(){
   sel.value=String(S.lecture);
 }
 
-function pickVoice(){ const vs=(window.speechSynthesis&&speechSynthesis.getVoices())||[]; voice=vs.filter(v=>/en[-_]GB/i.test(v.lang))[0]||vs.filter(v=>/^en/i.test(v.lang))[0]||null; }
+const MISSING=window.DANIEL_MISSING||'Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it.';
+function voicesNow(){ try{ return (window.speechSynthesis&&speechSynthesis.getVoices())||[]; }catch(e){ return []; } }
+function pickVoice(){ const pick=window.pickDanielVoice; voice=pick?pick(voicesNow()):voicesNow().filter(v=>/daniel/i.test(v.name||'')&&/^en[-_]GB/i.test(v.lang||''))[0]||null; return voice; }
+function showMissing(){ const el=$('lecVoiceAlert'); if(window.setDanielAlert) window.setDanielAlert(el,true); else if(el) el.textContent=MISSING; status(MISSING); }
+function hideMissing(){ const el=$('lecVoiceAlert'); if(window.setDanielAlert) window.setDanielAlert(el,false); else if(el) el.textContent=''; }
+function waitForDaniel(done){ const w=window.whenDanielReady; if(w){ w(window.speechSynthesis,function(v){ voice=v||null; if(v) hideMissing(); else showMissing(); done(!!v); }); return; } pickVoice(); if(voice){ hideMissing(); done(true); } else { showMissing(); done(false); } }
 if(window.speechSynthesis){ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }
 function say(text,my,done){
   if(!window.speechSynthesis){ status('This browser has no speech.'); return; }
-  const u=new SpeechSynthesisUtterance(text); u.lang='en-GB';
-  if(voice){ try{ u.voice=voice; }catch(e){} }
+  const v=pickVoice();
+  if(!v){ showMissing(); return; }
+  hideMissing();
+  const u=new SpeechSynthesisUtterance(text);
+  u.lang=v.lang||'en-GB';
+  try{ u.voice=v; }catch(e){}
   u.rate=S.rate; u.volume=speechVol();
   let fired=false; const fin=()=>{ if(fired||my!==token) return; fired=true; clearTimeout(wd); done(); };
   u.onend=fin; u.onerror=e=>{ if(e&&(e.error==='interrupted'||e.error==='canceled')) return; fin(); };
@@ -136,11 +145,18 @@ function finish(msg){ token++; playing=false; paused=false; active=false; clearT
 function start(fromBite){
   token++; const my=token; clearTimeout(gapTimer);
   if(window.speechSynthesis) speechSynthesis.cancel();
-  playing=true; paused=false; active=true;
-  return prepare().then(()=>{
-    if(S.mode==='long'){ status('Long Passage: '+cur.title+'.'); stepLong(my); }
-    else { if(!fromBite) biteNo=biteAt(S.sentence); status('Fun mode: '+cur.title+', bite '+(biteNo+1)+' of '+cur.bites.length+'.'); playBite(my); }
-  }).catch(()=>{ playing=false; active=false; });
+  return new Promise(function(res){
+    waitForDaniel(function(ok){
+      if(my!==token){ res(); return; }
+      if(!ok){ playing=false; paused=false; active=false; res(); return; }
+      playing=true; paused=false; active=true;
+      prepare().then(()=>{
+        if(my!==token) return;
+        if(S.mode==='long'){ status('Long Passage: '+cur.title+'.'); stepLong(my); }
+        else { if(!fromBite) biteNo=biteAt(S.sentence); status('Fun mode: '+cur.title+', bite '+(biteNo+1)+' of '+cur.bites.length+'.'); playBite(my); }
+      }).catch(()=>{ playing=false; active=false; }).then(res);
+    });
+  });
 }
 function where(){
   const go=()=>{
@@ -234,6 +250,7 @@ function section(helpers){
     mode,
     el('h3',{text:'Play'}),
     el('p',{},[B('lecPlay','Play'),' ',B('lecPause','Pause'),' ',B('lecStop','Stop'),' ',B('lecWhere','Where was I')]),
+    el('p',{id:'lecVoiceAlert',role:'alert','aria-live':'assertive','aria-atomic':'true',class:'hint',text:''}),
     el('p',{},[B('lecPrev','Previous lecture'),' ',B('lecNext','Next lecture')]),
     checkField('lecAuto','Auto-advance to the next lecture'),
     checkField('lecAcross','Continue across series'),
@@ -266,6 +283,6 @@ window.USLectures={
   current(){ return cur; },
   bites(){ return cur?cur.bites.map(b=>cur.sentences.slice(b[0],b[1]).map(s=>s.t).join(' ')): []; },
   ready(){ return ready; },
-  start, prepare
+  start, prepare, pickVoice, get voice(){ return voice; }
 };
 })();
