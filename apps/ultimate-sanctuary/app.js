@@ -339,7 +339,7 @@ async function start(R){ ensureCtx(); if(playing) return; playing=true; sessionS
  engine.applyAll(); engine.startFade(R?3:S.fadeIn); reconcile(); if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
  setTimer(R&&R.timerLeft); clearInterval(loopT); loopT=setInterval(loop,1000); loop(); mediaSession(true); renderPlay(); hideResume();
  say(room.present.size?'Started. '+roomWords():'Started, but no doctors are invited yet. Open a world below and invite some, and they will come straight in.'); }
-function stop(msg){ if(!playing) return; playing=false; IMP.stopPreview(); if(engine&&engine.ext) engine.ext.silence(); clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
+function stop(msg){ if(!playing) return; playing=false; if(window.USLectures) window.USLectures.stopAll(); IMP.stopPreview(); if(engine&&engine.ext) engine.ext.silence(); clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
 let lastSaveAt=0, interrupted=false, notRunningSince=0, lastTimerRender=0;
 function loop(){ if(!playing) return;
  if(ctx.state!=='running'){ if(ctx.state!=='closed') ctx.resume().catch(()=>{}); if(!interrupted){ interrupted=true; notRunningSince=Date.now(); saveSession(); } if(!document.hidden&&Date.now()-notRunningSince>4000) showResume(); return; }
@@ -353,7 +353,7 @@ function setTimer(leftSec){ if(!engine) return; const c=ctx, p=engine.timerG.gai
  const m=+S.timer.min; if(!m||!playing){ timerEnd=0; renderTimerLeft(); return; } const len=leftSec!=null?leftSec:m*60, fade=Math.min(len,S.timer.fade*60);
  timerEnd=c.currentTime+len; const fa=Math.max(c.currentTime+1.5,timerEnd-fade); p.setValueAtTime(1,fa); p.linearRampToValueAtTime(0.0001,Math.max(fa+0.1,timerEnd)); renderTimerLeft(); }
 function timerLeft(){ return timerEnd&&ctx?Math.max(0,timerEnd-ctx.currentTime):0; }
-function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Ultimate Sanctuary',artist:[...room.present.keys()].slice(0,3).map(k=>lay(k).name).join(', ')||'Meditation'});
+function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Combined Sanctuary',artist:[...room.present.keys()].slice(0,3).map(k=>lay(k).name).join(', ')||'Meditation'});
  navigator.mediaSession.playbackState=on?'playing':'paused'; navigator.mediaSession.setActionHandler('pause',()=>stop()); navigator.mediaSession.setActionHandler('play',()=>{ if(!playing) start(); }); }catch(e){} }
 
 /* ---------- phone calls and other interruptions: pause, then carry on where it was ---------- */
@@ -582,22 +582,23 @@ function build(){ const host=$('app'); host.innerHTML='';
   el('button',{type:'button',id:'saveAll',text:'Save every world for offline, about '+mb(MAN.worlds.reduce((a,w)=>a+w.bytes,0)),onclick:async()=>{ for(const w of MAN.worlds) await saveWorld(w.id); }})],false));
  host.appendChild(section('credits','Credits and licences',[el('p',{},['Every recording is Creative Commons: CC0 (public domain) or CC BY (attribution). The same list is on the ',el('a',{href:'credits.html',text:'credits page'}),'.'])].concat(creditsList()),false));
  IMP.sections().reverse().forEach(sec=>host.insertBefore(sec,host.children[1]||null));
+ if(window.USLectures) host.insertBefore(window.USLectures.section({section,el,slider,checkbox,select}), host.children[1]||null);
  renderRoom(); renderPresets(); renderTimerLeft(); refreshAllLayers(); MAN.worlds.forEach(w=>renderOffline(w.id)); renderStorage(); IMP.afterBuild(); }
 function creditsList(){ const out=[]; for(const W of MAN.worlds){ const ul=el('ul',{}); MAN.layers.filter(l=>l.world===W.id).forEach(l=>{ if(l.imported){ ul.appendChild(el('li',{text:l.name+': imported by you.'})); return; } if(!l.credits.length){ ul.appendChild(el('li',{text:l.name+': synthesised in the app, no recording.'})); return; }
   l.credits.forEach(c=>ul.appendChild(el('li',{},[l.name+': ',el('a',{href:c.url,text:'\u201c'+c.title+'\u201d by '+c.author}),', ',el('a',{href:c.licenceUrl,text:c.licence}),'.']))); }); out.push(el('h3',{text:W.name}),ul); } return out; }
 
 /* ---------- boot ---------- */
-async function boot(){ say('Ultimate Sanctuary version 3. Loading.');
+async function boot(){ say('Combined Sanctuary version 3. Loading.');
  try{ const r=await fetch('manifest.json'); MAN=await r.json(); }catch(e){ say('Sorry, the list of sounds could not be loaded. Check the internet connection and reload.'); return; }
  const bases=window.US_BASES||{}; MAN.worlds.forEach(w=>{ w.base=bases[w.id]||('packs/'+w.id+'/'); WORLD[w.id]=w; }); MAN.layers.forEach(l=>LAY[l.key]=l);
  IMP.hooks.rebuild=()=>build(); IMP.hooks.refreshAll=()=>refreshAll(); await IMP.init();
  S=load(); IMP.applyWorlds(); build(); offerResumeLast();
  $('startBtn').addEventListener('click',()=>{ if(!playing) start(); else say('Already playing. '+roomWords()); });
- $('stopBtn').addEventListener('click',()=>{ if(playing) stop(); else say('Nothing is playing.'); });
+ $('stopBtn').addEventListener('click',()=>{ const lec=window.USLectures&&window.USLectures.isActive(); if(playing) stop(); else if(lec){ window.USLectures.stopAll(); say('Stopped the lecture.'); } else say('Nothing is playing.'); });
  $('resumeBtn').addEventListener('click',resumeNow); $('resumeLastBtn').addEventListener('click',()=>{ const R=readSession(); if(R) resumeFrom(R); else { $('resumeLast').hidden=true; say('Nothing to resume.'); } });
  $('describeBtn').addEventListener('click',()=>say(roomWords()+(timerEnd?' '+$('timerLeft').textContent:'')));
  if('serviceWorker' in navigator&&location.protocol!=='file:'){ try{ await navigator.serviceWorker.register('sw.js'); }catch(e){ console.warn('service worker not registered',e&&e.message); } }
- const n=invitedKeys().length; say('Ultimate Sanctuary version 3. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
+ const n=invitedKeys().length; say('Combined Sanctuary version 3. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
 window.__us={get S(){return S;},get MAN(){return MAN;},room,get engine(){return engine;},get ctx(){return ctx;},get playing(){return playing;},start,stop,invite,askToLeave,reconcile,applyPreset,BUILTIN,saveWorld,removeWorld,worldCached,loadErrors,RAW,ENS_BUF,
  layerInfo:()=>{ const o={}; for(const [k,d] of room.present) o[k]=Object.assign({loaded:d.loaded,failed:d.failed,pres:+d.strip.pres.gain.value.toFixed(3)},d.player.info()); return o; },waiting:()=>[...room.waitSince.keys()],timerLeft,setTimer,save,refreshAll,turnTaking};
 document.addEventListener('DOMContentLoaded',boot);

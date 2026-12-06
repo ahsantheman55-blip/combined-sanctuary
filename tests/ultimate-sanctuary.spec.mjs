@@ -15,7 +15,7 @@ async function run(kind){
  p.on('pageerror',e=>errs.push('pageerror '+e.message)); p.on('console',m=>{ const t=m.text(); if(m.type()==='error') errs.push('console '+t); });
  if(kind==='webkit') await p.addInitScript(()=>{ window.__noStream=true; });
  await p.goto(URL0); await p.waitForFunction(()=>window.__us&&window.__us.MAN&&document.getElementById('btn-doctors'),null,{timeout:30000});
- const st=await p.textContent('#status'); ok(/Ultimate Sanctuary version 3/.test(st),'announces Ultimate Sanctuary version 3',st);
+ const st=await p.textContent('#status'); ok(/Combined Sanctuary version 3/.test(st),'announces Combined Sanctuary version 3',st);
  // structure and accessibility
  const a11y=await p.evaluate(()=>{ const ids=[...document.querySelectorAll('[id]')].map(e=>e.id); const dup=ids.filter((x,i)=>ids.indexOf(x)!==i);
   const unl=[...document.querySelectorAll('input,select')].filter(i=>!(i.labels&&i.labels.length)&&!i.getAttribute('aria-label')).map(i=>i.id);

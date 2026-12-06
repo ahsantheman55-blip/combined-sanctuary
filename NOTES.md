@@ -1,7 +1,7 @@
-# Combined Sanctuary (local only)
+# Combined Sanctuary
 
 One web app that merges Ahsan's sanctuary apps, lecture apps and Crease by Ear. Built 5 December 2026.
-Local only: not pushed, not published, no live site changed. Not yet tried on an iPhone 11 with VoiceOver.
+Published at https://ahsantheman55-blip.github.io/combined-sanctuary/. The main sanctuary app (folder apps/ultimate-sanctuary/, same address as before) is named Combined Sanctuary in the page itself. Not yet tried on an iPhone 11 with VoiceOver.
 
 ## Open it
     cd /workspace/combined-sanctuary && python3 -m http.server 8080
@@ -49,8 +49,8 @@ Ultimate Sanctuary is now the main sanctuary, listed first in the Sanctuary menu
 Not ported on purpose: the other apps' world-specific sound content and journeys (singing bowls, gong, crystal bowls, didgeridoo, train and boat journeys, London day drift, water journey, wake-up sessions, cosmic library), because they are separate sound design and would add size; the other seven sanctuary apps are untouched and still in the menu.
 Checks: node tests/combined.spec.mjs; node tests/ultimate-sanctuary.spec.mjs chromium|webkit (serve the folder on port 8977 first: python3 -m http.server 8977); crease suites as above.
 
-## Version 3 (local, not published)
-Ultimate Sanctuary v3 builds on v2 (all v2 behaviour kept). SW cache `us3-shell-v3`.
+## Version 3 (published)
+Combined Sanctuary v3 (the app in apps/ultimate-sanctuary/) builds on v2 (all v2 behaviour kept). SW cache `us3-shell-v3-lectures` (still matches the earlier us3-shell-v3 name).
 - Added from other sanctuaries, app-synthesised: noise bed, singing bowl, gong, crystal bowl, didgeridoo, strikes (section "Extras"); bass warmth; stereo balance; presets Gong bath and Bowls and rain.
 - `apps/ultimate-sanctuary/imports.js` (new): Import sounds.
   - File picker (multi-select) and optional web address (CORS limits stated in the UI). IndexedDB storage. 100 MB per file (`IMPORT_MAX_MB`), no batch cap, `navigator.storage.estimate` warning.
@@ -62,3 +62,6 @@ Ultimate Sanctuary v3 builds on v2 (all v2 behaviour kept). SW cache `us3-shell-
   - Section "Lectures, fire and clocks together" links the existing lectures in the Combined shell and the fire and clock layers.
 - Not present anywhere, so not invented: baby-training tones, a separate crystal-bowl-healing world. Not ported: Sound Sanctuary world journeys and wake-up sessions.
 - Tests: `tests/ultimate-import.spec.mjs` (synthetic WAV fixtures), `tests/ultimate-sanctuary.spec.mjs`, `tests/combined.spec.mjs`.
+
+## Lectures in the main sanctuary (6 December 2026, published)
+The lecture series from data/lectures/ (432 lectures in 10 series, text read aloud with the phone's speech, Long Passage and Fun modes) now play inside the main sanctuary app, in a Lectures section on the same page. The existing Combined Sanctuary home, lecture apps, Long Passage and Fun reader, and all version 3 sanctuary features are unchanged. The Lectures section reuses the same JSON files and the same listening-mode logic as shell/reader.js. There is no second ambient bed in this section: press Start so the sanctuary worlds can play under the voice. Stop all sound also stops the lecture. The app's user-facing name is Combined Sanctuary (page title, heading, welcome, spoken status, media session and home-screen title). The folder and URL stay apps/ultimate-sanctuary/.
