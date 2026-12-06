@@ -1,7 +1,7 @@
-/* Ultimate Sanctuary, version 2. Made for Ahsan Ali. Version 2 adds the Sound Sanctuary controls: session fade in, natural drift, bass warmth and the breathing guide. One page, sound packs loaded per world, offline per world.
+/* Ultimate Sanctuary, version 3. Made for Ahsan Ali. Version 2 adds the Sound Sanctuary controls: session fade in, natural drift, bass warmth and the breathing guide. One page, sound packs loaded per world, offline per world.
    Every sound layer is a "doctor". The room holds a set number of doctors; extra invited doctors wait and can take turns. */
 'use strict';
-const VERSION=2, SKEY='ultimate-sanctuary-v1', SESS='ultimate-sanctuary-session-v1';
+const VERSION=3, SKEY='ultimate-sanctuary-v1', SESS='ultimate-sanctuary-session-v1';
 const $=id=>document.getElementById(id);
 /* clamp(v,a,b) comes from conductor.js */
 const rnd=(a,b)=>a+Math.random()*(b-a);
@@ -22,14 +22,15 @@ const EQUAL_IN=new Float32Array(32), EQUAL_OUT=new Float32Array(32); for(let i=0
 let MAN=null, LAY={}, WORLD={};
 const SOLF=[[100,'100 hertz, low and soft'],[136.1,'136.1 hertz, the Om or Earth-year tone'],[174,'174 hertz solfeggio'],[285,'285 hertz solfeggio'],[396,'396 hertz solfeggio'],[417,'417 hertz solfeggio'],[432,'432 hertz'],[528,'528 hertz solfeggio'],[639,'639 hertz solfeggio'],[741,'741 hertz solfeggio'],[852,'852 hertz solfeggio'],[963,'963 hertz solfeggio']];
 const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,drift:true,driftHz:0.3,driftMin:8,carrierDrift:true,iso:false,isoVol:30,solf:0,solfVol:20};
+const EXT_DEF={noise:{type:'brown',vol:0},bowl:{vol:0,pitch:87,every:60},gong:{vol:0,size:58,every:45},crystal:{vol:0,pitch:130.8,every:50},didg:{vol:0,pitch:73.4}};
 const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:120,style:'lowpass'},breath:{on:false,depth:15,bpm:6}};
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
-  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
+  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,balance:0,imp:{},impOpts:{autoTrim:false,scanMin:20},extras:JSON.parse(JSON.stringify(EXT_DEF)),nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
  if(MAN) for(const l of MAN.layers) s.layers[l.key]=layerDefault(l); return s; }
 function layerDefault(l){ const o={on:!!l.on&&l.world==='clockfire',vol:l.vol==null?40:l.vol}; if(l.type==='event') o.interval=l.interval||600; return o; }
 function merge(base,o){ if(!o||typeof o!=='object') return base; for(const k in base){ if(!(k in o)) continue; const b=base[k], v=o[k];
   if(b&&typeof b==='object'&&!Array.isArray(b)) base[k]=merge(b,v); else if(typeof v===typeof b||b==null) base[k]=v; } return base; }
-function normS(o){ const s=defaults(); merge(s,o||{}); if(o&&o.layers) for(const k in s.layers) if(o.layers[k]) merge(s.layers[k],o.layers[k]); s.ens=normEns(o&&o.ens||{}); if(o&&Array.isArray(o.presets)) s.presets=o.presets.slice(0,30); s.doctors.cap=clamp(+s.doctors.cap||6,1,12); return s; }
+function normS(o){ const s=defaults(); merge(s,o||{}); if(o&&o.layers) for(const k in s.layers) if(o.layers[k]) merge(s.layers[k],o.layers[k]); s.ens=normEns(o&&o.ens||{}); if(o&&o.imp&&typeof o.imp==='object') s.imp=JSON.parse(JSON.stringify(o.imp)); if(o&&Array.isArray(o.presets)) s.presets=o.presets.slice(0,30); s.doctors.cap=clamp(+s.doctors.cap||6,1,12); return s; }
 let S={ens:normEns({}),device:'',out:'stereo'};
 function load(){ try{ return normS(JSON.parse(localStorage.getItem(SKEY))); }catch(e){ return normS(null); } }
 function save(){ try{ localStorage.setItem(SKEY,JSON.stringify(S)); }catch(e){} }
@@ -49,6 +50,7 @@ function noiseBuf(ctx,kind){ if(NOISE[kind]) return NOISE[kind]; const sr=ctx.sa
  for(let c=0;c<2;c++){ const d=b.getChannelData(c); let b0=0,b1=0,b2=0,b3=0,b4=0,b5=0,b6=0,br=0;
   for(let i=0;i<n;i++){ const w=Math.random()*2-1;
    if(kind==='brown'){ br=(br+0.02*w)/1.02; d[i]=br*3.5; }
+   else if(kind==='white'){ d[i]=w*0.35; }
    else { b0=0.99886*b0+w*0.0555179; b1=0.99332*b1+w*0.0750759; b2=0.969*b2+w*0.153852; b3=0.8665*b3+w*0.3104856; b4=0.55*b4+w*0.5329522; b5=-0.7616*b5-w*0.016898; d[i]=(b0+b1+b2+b3+b4+b5+b6+w*0.5362)*0.11; b6=w*0.115926; } }
   const F=Math.floor(sr*0.5); for(let i=0;i<F;i++){ const a=i/F; d[n-F+i]=d[n-F+i]*Math.cos(a*Math.PI/2)+d[i]*Math.sin(a*Math.PI/2); }
  }
@@ -77,12 +79,13 @@ class Engine{
   this.bgG=c.createGain(); this.bgG.gain.value=0; this.bgG.connect(this.timerG); this.nextBreath=0;
   this.masterG=st(c.createGain()); this.fadeG.connect(this.masterG);
   this.comp=c.createDynamicsCompressor(); this.comp.threshold.value=-10; this.comp.knee.value=8; this.comp.ratio.value=4; this.comp.attack.value=0.01; this.comp.release.value=0.4;
-  this.safe=c.createWaveShaper(); this.safe.curve=SAFETY; this.masterG.connect(this.comp); this.comp.connect(this.safe);
+  this.safe=c.createWaveShaper(); this.safe.curve=SAFETY; this.balance=c.createStereoPanner?c.createStereoPanner():null; if(this.balance){ this.masterG.connect(this.balance); this.balance.connect(this.comp); } else this.masterG.connect(this.comp); this.comp.connect(this.safe);
   this.stG=c.createGain(); this.monoG=c.createGain(); this.safe.connect(this.stG);
   const ms=c.createChannelSplitter(2), sum=c.createGain(), mm=c.createChannelMerger(2); sum.gain.value=0.5; this.safe.connect(ms); ms.connect(sum,0); ms.connect(sum,1); sum.connect(mm,0,0); sum.connect(mm,0,1); mm.connect(this.monoG);
   this.output=st(c.createGain()); this.stG.connect(this.output); this.monoG.connect(this.output);
-  this.applyAll(); }
- applyAll(){ this.applyMaster(); this.applyOut(); this.applyHyp(); this.applyWarm(); this.applyGuide(); }
+  this.ext=new Extras(this); this.applyAll(); }
+ applyAll(){ this.applyMaster(); this.applyOut(); this.applyHyp(); this.applyWarm(); this.applyGuide(); this.applyBalance(); if(this.ext) this.ext.apply(); }
+ applyBalance(){ if(this.balance) setG(this.balance.pan,clamp((+S.balance||0)/100,-1,1),this.ctx,0.2); }
  applyWarm(){ setG(this.warm.gain,clamp(+S.warmth||0,0,9),this.ctx,0.3); }
  applyGuide(){ setG(this.bgG.gain,g2(S.guide.vol,0.6),this.ctx,0.2); }
  startFade(sec){ const p=this.fadeG.gain, t=this.ctx.currentTime; hold(p,t); p.setValueAtTime(0,t); p.linearRampToValueAtTime(1,t+Math.max(0.05,sec)); this.nextBreath=0; }
@@ -110,6 +113,51 @@ class Engine{
  set(p,v,init){ if(init) p.setValueAtTime(v,this.ctx.currentTime); else setG(p,v,this.ctx); }
 }
 
+/* ---------- extras from Sound Sanctuary, all synthesised in the app: noise bed, singing bowl, gong bath, crystal bowl, didgeridoo drone ---------- */
+class Extras{
+ constructor(eng){ const c=this.c=eng.ctx; this.bus=c.createGain(); this.bus.connect(eng.mix);
+  const G=()=>{ const g=c.createGain(); g.gain.value=0; g.connect(this.bus); return g; };
+  this.bowlG=G(); this.gongG=G(); this.crysG=G(); this.didgG=G(); this.noiseG=G(); this.next={bowl:0,gong:0,crys:0}; this.noise=null; this.noiseType=null; this.didg=null;
+  const sr=c.sampleRate, n=Math.floor(sr*0.05); this.click=c.createBuffer(1,n,sr); const d=this.click.getChannelData(0); for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.exp(-i/(n/6)); }
+ apply(){ if(!playing) return; const X=S.extras, c=this.c, M=IMP.mult('brainwave'); setG(this.bowlG.gain,g2(X.bowl.vol*M,1),c,0.2); setG(this.gongG.gain,g2(X.gong.vol*M,1),c,0.2); setG(this.crysG.gain,g2(X.crystal.vol*M,1),c,0.2); setG(this.didgG.gain,g2(X.didg.vol*M,0.5),c,0.3); setG(this.noiseG.gain,g2(X.noise.vol*M,0.6),c,0.3); this.setNoise(); this.setDidg(); }
+ silence(){ const c=this.c, t=c.currentTime; for(const g of [this.bowlG,this.gongG,this.crysG,this.didgG,this.noiseG]) setG(g.gain,0,c,0.4); this.next={bowl:0,gong:0,crys:0};
+  if(this.noise){ try{ this.noise.stop(t+2.5); }catch(e){} this.noise=null; this.noiseType=null; } if(this.didg){ const o=this.didg; this.didg=null; setTimeout(()=>{ [o.o,o.sub,...o.lfos].forEach(x=>{ try{x.stop();}catch(e){} }); },2500); } }
+ setNoise(){ const c=this.c, X=S.extras.noise;
+  if(X.vol>0&&(!this.noise||this.noiseType!==X.type)){ if(this.noise){ try{ this.noise.stop(c.currentTime+1); }catch(e){} }
+   const src=c.createBufferSource(); src.buffer=noiseBuf(c,X.type); src.loop=true; src.connect(this.noiseG); src.start(); this.noise=src; this.noiseType=X.type; }
+  else if(!(X.vol>0)&&this.noise){ try{ this.noise.stop(c.currentTime+1.5); }catch(e){} this.noise=null; this.noiseType=null; } }
+ setDidg(){ const c=this.c, now=c.currentTime, X=S.extras.didg, f=parseFloat(X.pitch)||73.4;
+  if(X.vol>0&&!this.didg){ const o=c.createOscillator(); o.type='sawtooth'; o.frequency.value=f; const lp=c.createBiquadFilter(); lp.type='lowpass'; lp.frequency.value=700; lp.Q.value=0.8;
+   const amp=c.createGain(); amp.gain.value=0.8; o.connect(lp); lp.connect(amp); const mix=c.createGain(); amp.connect(mix); const lfos=[];
+   [[380,0.07,140],[1100,0.045,350],[2200,0.11,500]].forEach(([fc,rate,dep],k)=>{ const bp=c.createBiquadFilter(); bp.type='bandpass'; bp.frequency.value=fc; bp.Q.value=6; const bg=c.createGain(); bg.gain.value=k?0.9:1.4; amp.connect(bp); bp.connect(bg); bg.connect(mix);
+    const l=c.createOscillator(); l.frequency.value=rate; const lg=c.createGain(); lg.gain.value=dep; l.connect(lg); lg.connect(bp.frequency); lfos.push(l); });
+   const al=c.createOscillator(); al.frequency.value=0.09; const ag=c.createGain(); ag.gain.value=0.2; al.connect(ag); ag.connect(amp.gain); lfos.push(al);
+   const pl=c.createOscillator(); pl.frequency.value=1.25; const pg=c.createGain(); pg.gain.value=0.06; pl.connect(pg); pg.connect(amp.gain); lfos.push(pl);
+   const sub=c.createOscillator(); sub.frequency.value=f; const sg=c.createGain(); sg.gain.value=0.25; sub.connect(sg); sg.connect(mix);
+   const g=c.createGain(); g.gain.setValueAtTime(0,now); g.gain.linearRampToValueAtTime(1,now+4); mix.connect(g); g.connect(this.didgG); [o,sub,...lfos].forEach(x=>x.start(now)); this.didg={o,sub,g,lfos}; }
+  if(this.didg&&!(X.vol>0)){ const o=this.didg; this.didg=null; setTimeout(()=>{ [o.o,o.sub,...o.lfos].forEach(x=>{ try{x.stop();}catch(e){} }); },2500); }
+  if(this.didg){ const fq=this.didg.o.frequency; if(Math.abs(fq.value-f)>0.01){ hold(fq,now); fq.linearRampToValueAtTime(f,now+1.5); hold(this.didg.sub.frequency,now); this.didg.sub.frequency.linearRampToValueAtTime(f,now+1.5); } } }
+ out(bus,pw){ const c=this.c, out=c.createGain(); out.gain.value=rnd(0.7,1); if(c.createStereoPanner){ const pn=c.createStereoPanner(); pn.pan.value=rnd(-pw,pw); out.connect(pn); pn.connect(bus); } else out.connect(bus); return out; }
+ strikeBowl(t){ const c=this.c; let p=parseFloat(S.extras.bowl.pitch)||87; if(Math.random()<0.25) p*=1.5; const out=this.out(this.bowlG,0.45);
+  const R=[1,2.76,5.4,8.9], A=[0.55,0.3,0.12,0.05], T=[24,13,7,3.5], B=[0.7,1.3,2.1,3.1], k=p<120?1.3:1;
+  for(let i=0;i<4;i++){ const f=p*R[i]; if(f>6000) continue; for(const d of [-B[i]/2,B[i]/2]){ const o=c.createOscillator(); o.frequency.value=f+d; const g=c.createGain(); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(A[i]*0.5,t+0.012); g.gain.setTargetAtTime(0,t+0.012,T[i]*k*rnd(0.85,1.15)); o.connect(g); g.connect(out); o.start(t); o.stop(t+T[i]*k*6); } }
+  const sc=c.createBufferSource(); sc.buffer=this.click; sc.playbackRate.value=0.6; const g=c.createGain(); g.gain.value=0.08; sc.connect(g); g.connect(out); sc.start(t); }
+ strikeGong(t){ const c=this.c, base=(parseFloat(S.extras.gong.size)||58)*rnd(0.97,1.03), swell=Math.random()<0.3, out=this.out(this.gongG,0.3); let r=1;
+  for(let i=0;i<26;i++){ const f=base*r; if(f>5000) break; const a=0.32/Math.pow(1+i,0.75), tau=Math.max(3,32*Math.pow(base/f,0.55))*rnd(0.8,1.2), bloom=Math.min(7,0.02+0.9*Math.log2(f/base+1)*rnd(0.5,1.2)), att=swell?rnd(5,9):bloom, pairs=i<5?[-rnd(0.2,0.9),rnd(0.2,0.9)]:[0];
+   for(const d of pairs){ const o=c.createOscillator(); o.frequency.value=f+d; const g=c.createGain(), amp=a/pairs.length; g.gain.setValueAtTime(0,t);
+    if(i<3&&!swell){ g.gain.linearRampToValueAtTime(amp*0.6,t+0.03); g.gain.linearRampToValueAtTime(amp,t+0.03+att); } else g.gain.linearRampToValueAtTime(amp,t+0.03+att);
+    g.gain.setTargetAtTime(0,t+0.03+att,tau); o.connect(g); g.connect(out); o.start(t); o.stop(t+0.03+att+tau*4.5); }
+   r*=rnd(1.10,1.32); }
+  if(!swell){ const sc=c.createBufferSource(); sc.buffer=this.click; sc.playbackRate.value=0.35; const g=c.createGain(); g.gain.value=0.25; sc.connect(g); g.connect(out); sc.start(t); } }
+ strikeCrystal(t){ const c=this.c; let p=parseFloat(S.extras.crystal.pitch)||130.8; if(Math.random()<0.25) p*=1.5; const out=this.out(this.crysG,0.5), att=rnd(0.4,2.5);
+  for(const [m,a,tau,d] of [[1,1,rnd(35,55),rnd(0.15,0.5)],[3,0.06,15,0.8],[5.02,0.015,7,1.2]]) for(const dd of [-d/2,d/2]){ const o=c.createOscillator(); o.frequency.value=p*m+dd; const g=c.createGain(); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(a*0.5,t+att); g.gain.setTargetAtTime(0,t+att,tau); o.connect(g); g.connect(out); o.start(t); o.stop(t+att+tau*5); } }
+ now(kind){ const t=this.c.currentTime+0.05; if(kind==='bowl') this.strikeBowl(t); else if(kind==='gong') this.strikeGong(t); else this.strikeCrystal(t); }
+ schedule(until){ const c=this.c, X=S.extras, now=c.currentTime;
+  for(const [k,key,fn] of [['bowl','bowl','strikeBowl'],['gong','gong','strikeGong'],['crys','crystal','strikeCrystal']]){ const x=X[key];
+   if(!(x.vol>0)){ this.next[k]=0; continue; } if(!this.next[k]||this.next[k]<now) this.next[k]=now+rnd(3,8);
+   while(this.next[k]<until){ this[fn](this.next[k]); this.next[k]+=x.every*rnd(0.6,1.4); } } }
+}
+
 /* ---------- a doctor's channel strip: input -> gentle limiter (or bypass) -> volume -> presence -> mix ---------- */
 class Strip{
  constructor(eng){ const c=eng.ctx; this.c=c; this.in=c.createGain(); this.comp=c.createDynamicsCompressor(); this.byp=c.createGain(); this.lim=c.createGain();
@@ -124,10 +172,10 @@ class Strip{
  fadeOut(sec){ rampTo(this.pres.gain,0,this.c,sec); }
  disconnect(){ try{ this.pres.disconnect(); }catch(e){} try{ this.dg.disconnect(); }catch(e){} try{ if(this.pan) this.pan.disconnect(); }catch(e){} }
  /* natural drift: the doctor slowly swells, fades and moves from side to side, on the audio clock. settle=true glides back to the middle. */
- driftStep(settle){ const c=this.c, t=c.currentTime, N=S.nat, amt=(N.on&&!settle)?clamp(N.amount,0,100)/100:0, seg=settle?3:rnd(12,35);
+ driftStep(settle){ if(this.drift==='none') return; const c=this.c, t=c.currentTime, N=S.nat, amt=(N.on&&!settle)?clamp(N.amount,0,100)/100:0, seg=settle?3:rnd(12,35);
   hold(this.dg.gain,t); const gt=this.drift==='none'?1:1-amt*rnd(0.1,0.6); this.dg.gain.linearRampToValueAtTime(gt,t+seg);
   if(this.pan&&this.drift==='full'){ hold(this.pan.pan,t); this.pan.pan.linearRampToValueAtTime(amt?rnd(-1,1)*0.7*amt:0,t+seg); }
-  this.nextDrift=t+seg; }
+  this.nextDrift=t+seg; (this.hist=this.hist||[]).push([+t.toFixed(1),this.drift,+gt.toFixed(2),settle?1:0]); if(this.hist.length>6) this.hist.shift(); }
 }
 
 /* ---------- players ---------- */
@@ -239,9 +287,9 @@ const BW_LAYER={key:'brainwave',world:'',name:'The brainwave doctor',type:'brain
 const room={present:new Map(),leaving:new Map(),waitSince:new Map(),lastTurn:0,turnJit:1,log:[]};
 function lay(key){ return key==='brainwave'?BW_LAYER:LAY[key]; }
 function invitedKeys(){ const k=MAN.layers.filter(l=>S.layers[l.key].on).map(l=>l.key); if(S.bw.on) k.push('brainwave'); return k; }
-function layerVol(key){ return key==='brainwave'?S.bw.vol:S.layers[key].vol; }
+function layerVol(key){ const v=key==='brainwave'?S.bw.vol:S.layers[key].vol; return v*(window.IMP?IMP.mult(key):1); }
 function admit(key,fade){ if(room.present.has(key)) return; const L=lay(key); const strip=new Strip(engine); strip.setVol(layerVol(key),true);
- const P=L.type==='bed'?BedPlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
+ const P=L.type==='import'?ImportPlayer:L.type==='bed'?BedPlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
  strip.drift=key==='brainwave'?'none':L.type==='ensemble'?'gain':'full'; const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
  pl.load().then(()=>{ d.loaded=true; renderRoomSoon(); }).catch(()=>{ d.failed=true; renderRoomSoon(); if(room.present.get(key)===d) say(L.name+' could not be downloaded. If you are offline, save '+(WORLD[L.world]?WORLD[L.world].name:'this world')+' for offline the next time you have internet.'); });
  strip.fadeIn(fade==null?6:fade); room.log.push(['in',key,Math.round(ctx.currentTime)]); if(room.log.length>60) room.log.shift(); }
@@ -291,13 +339,13 @@ async function start(R){ ensureCtx(); if(playing) return; playing=true; sessionS
  engine.applyAll(); engine.startFade(R?3:S.fadeIn); reconcile(); if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
  setTimer(R&&R.timerLeft); clearInterval(loopT); loopT=setInterval(loop,1000); loop(); mediaSession(true); renderPlay(); hideResume();
  say(room.present.size?'Started. '+roomWords():'Started, but no doctors are invited yet. Open a world below and invite some, and they will come straight in.'); }
-function stop(msg){ if(!playing) return; playing=false; clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
+function stop(msg){ if(!playing) return; playing=false; IMP.stopPreview(); if(engine&&engine.ext) engine.ext.silence(); clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
 let lastSaveAt=0, interrupted=false, notRunningSince=0, lastTimerRender=0;
 function loop(){ if(!playing) return;
  if(ctx.state!=='running'){ if(ctx.state!=='closed') ctx.resume().catch(()=>{}); if(!interrupted){ interrupted=true; notRunningSince=Date.now(); saveSession(); } if(!document.hidden&&Date.now()-notRunningSince>4000) showResume(); return; }
  if(interrupted) onCtxState();
  const until=ctx.currentTime+LOOKAHEAD; for(const d of room.present.values()){ try{ d.player.schedule(until); }catch(e){ console.error('schedule',d.key,e); } }
- for(const d of room.present.values()) if(ctx.currentTime>=d.strip.nextDrift) d.strip.driftStep(); try{ engine.schedGuide(until); }catch(e){ console.error('guide',e); }
+ for(const d of room.present.values()) if(d.strip.drift!=='none'&&ctx.currentTime>=d.strip.nextDrift) d.strip.driftStep(); try{ engine.schedGuide(until); engine.ext.schedule(until); }catch(e){ console.error('guide',e); }
  turnTaking(); if(Date.now()-lastSaveAt>5000) saveSession();
  if(timerEnd&&ctx.currentTime>=timerEnd){ stop('The sleep timer has finished. Goodnight.'); return; }
  if(Date.now()-lastTimerRender>15000){ lastTimerRender=Date.now(); renderTimerLeft(); } }
@@ -374,7 +422,7 @@ function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',i
  const ask=el('button',{type:'button',class:'ask',id:'ask-'+id,text:'Ask '+L.name+' to leave'}); ask.addEventListener('click',()=>askToLeave(k));
  const kids=[el('h3',{text:L.name}),el('p',{class:'about',text:L.about}),
   checkbox('inv-'+id,'Invite '+L.name,()=>S.layers[k].on,v=>invite(k,v)),
-  slider('vol-'+id,L.name+' volume',0,100,1,()=>S.layers[k].vol,v=>{ S.layers[k].vol=v; const d=room.present.get(k); if(d) d.strip.setVol(v); },volTxt)];
+  slider('vol-'+id,L.name+' volume',0,100,1,()=>S.layers[k].vol,v=>{ S.layers[k].vol=v; const d=room.present.get(k); if(d) d.strip.setVol(layerVol(k)); },volTxt)];
  if(L.type==='event') kids.push(slider('iv-'+id,'How often '+L.name+' comes',30,3600,30,()=>S.layers[k].interval,v=>{ S.layers[k].interval=v; const d=room.present.get(k); if(d) d.player.reschedule(); },ivTxt));
  if(L.type==='ensemble'){ const ensUp=(re)=>{ const d=room.present.get(k); if(d){ d.player.ens.update(); if(re) d.player.ens.replanSoon(); } };
   kids.push(select('ensPreset','Clock conversation style',[['','Natural, as the clocks like it']].concat(ENS_PRESETS.map(p=>[p.id,p.name])),()=>S.ensPreset,v=>{ S.ensPreset=v; const p=ENS_PRESETS.find(x=>x.id===v); const keep={chimes:S.ens.chimes,chimeVol:S.ens.chimeVol};
@@ -413,11 +461,15 @@ const BUILTIN=[
   on:{'primordial.volcano':35,'primordial.ancientwind':40,'primordial.rumble':30,'primordial.mud':25,'primordial.sea':25,'primordial.eruption':20},bw:{on:true,carrier:100,beatStart:5,beatEnd:2.5,journey:45}},
  {id:'everything',name:'The whole sanctuary, taking turns',desc:'Doctors from every world invited at once. Six are in the room at a time and they take turns about every 15 minutes, so the night travels between fire, sea, rivers, London, the countryside and the young Earth.',
   on:{'clockfire.fire':55,'clockfire.clocks':50,'clockfire.crickets':30,'ocean.deep':50,'ocean.dolphins':30,'river.stream':35,'river.rain':40,'london.night':45,'country.owls':30,'country.woodland':35,'primordial.ancientwind':30,'primordial.volcano':25},bw:{on:true,carrier:136.1,beatStart:6,beatEnd:3,journey:60},doctors:{cap:6,turns:true,turnMin:15}},
+ ,{id:'gongbath',name:'Gong bath',desc:'Deep tam-tam strikes swelling and fading, a crystal bowl on low C and a soft didgeridoo drone, over a theta beat. Every level is still a slider.',
+  on:{},bw:{on:true,carrier:60,beatStart:4.5,beatEnd:3,journey:40},extras:{gong:{vol:70,size:58,every:35},crystal:{vol:35,pitch:130.8,every:55},didg:{vol:18,pitch:65.4},noise:{type:'brown',vol:6}}}
+ ,{id:'bowlsrain',name:'Singing bowls and river',desc:'A deep singing bowl now and then over a mountain stream and rain, with a very gentle brown noise bed and a slow beat.',
+  on:{'river.stream':35,'river.rain':35},bw:{on:true,carrier:87,beatStart:6,beatEnd:4,journey:40},extras:{bowl:{vol:55,pitch:87,every:75},noise:{type:'brown',vol:8}}}
 ];
-function applyPreset(p,user){ if(user){ const keep={presets:S.presets,open:S.open}; S=normS(Object.assign(JSON.parse(JSON.stringify(p.s)),keep)); }
+function applyPreset(p,user){ if(user){ const keep={presets:S.presets,open:S.open}; S=normS(Object.assign(JSON.parse(JSON.stringify(p.s)),keep)); IMP.applyWorlds(); }
  else { for(const k in S.layers) S.layers[k].on=false; for(const k in p.on){ if(S.layers[k]){ S.layers[k].on=true; S.layers[k].vol=p.on[k]; } } for(const k in (p.iv||{})) if(S.layers[k]) S.layers[k].interval=p.iv[k];
-  S.bw=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.bw||{}); if(p.doctors) Object.assign(S.doctors,p.doctors); }
- save(); refreshAll(); refreshAllLayers(); if(playing){ reconcile(); const d=room.present.get('brainwave'); if(d){ d.player.apply(); d.player.journey(0); } }
+  S.bw=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.bw||{}); S.extras=merge(JSON.parse(JSON.stringify(EXT_DEF)),p.extras||{}); if(p.doctors) Object.assign(S.doctors,p.doctors); }
+ save(); if(user) build(); refreshAll(); refreshAllLayers(); if(playing){ engine.ext.apply(); reconcile(); const d=room.present.get('brainwave'); if(d){ d.player.apply(); d.player.journey(0); } }
  say((p.name||'Preset')+' loaded. '+(p.desc||'')+(playing?'':' Press Start to hear it.')); }
 function renderPresets(){ const ul=$('userPresets'); ul.innerHTML=''; if(!S.presets.length) ul.appendChild(el('li',{text:'No saved presets yet.'}));
  S.presets.forEach((p,i)=>{ const lb=el('button',{type:'button',text:'Load '+p.name}); lb.addEventListener('click',()=>applyPreset(p,true)); const db=el('button',{type:'button',text:'Delete '+p.name}); db.addEventListener('click',()=>{ S.presets.splice(i,1); save(); renderPresets(); say(p.name+' deleted.'); }); ul.appendChild(el('li',{},[lb,' ',db])); }); }
@@ -444,7 +496,7 @@ function build(){ const host=$('app'); host.innerHTML='';
  host.appendChild(section('brainwave','Brainwave tones',[
   el('p',{class:'hint',text:'Binaural beats: a slightly different tone in each ear, so wear stereo headphones and keep the output on Stereo. The beat glides from a start rate to an end rate and drifts a little around it. An isochronic pulse can be added underneath; it also works on a speaker. The brainwave doctor counts as one doctor and never takes turns.'}),
   checkbox('bwOn','Invite the brainwave doctor',()=>S.bw.on,v=>invite('brainwave',v)),
-  slider('bwVol','Brainwave volume',0,100,1,()=>S.bw.vol,v=>{ S.bw.vol=v; const d=room.present.get('brainwave'); if(d) d.strip.setVol(v); },volTxt),
+  slider('bwVol','Brainwave volume',0,100,1,()=>S.bw.vol,v=>{ S.bw.vol=v; const d=room.present.get('brainwave'); if(d) d.strip.setVol(layerVol('brainwave')); },volTxt),
   select('bwCarrier','Carrier tone',SOLF,()=>S.bw.carrier,v=>{ S.bw.carrier=+v; bwA(); if(+v>500) say('Binaural beats are clearest on carriers under about 500 hertz; high carriers suit the isochronic pulse better.'); }),
   slider('bwStart','Beat at the start',0.5,14,0.5,()=>S.bw.beatStart,v=>{ S.bw.beatStart=v; bwJ(); },hzTxt),
   slider('bwEnd','Beat at the end of the glide',0.5,14,0.5,()=>S.bw.beatEnd,v=>{ S.bw.beatEnd=v; bwJ(); },hzTxt),
@@ -489,9 +541,36 @@ function build(){ const host=$('app'); host.innerHTML='';
   select('guideRatio','Breathing pattern',[[0.5,'Equal in and out'],[0.4,'Longer out-breath, more calming'],[0.33,'Out-breath twice as long']],()=>S.guide.ratio,v=>{ S.guide.ratio=+v; if(engine) engine.nextBreath=0; }),
   slider('guideVol','Breathing tone volume',0,100,5,()=>S.guide.vol,v=>{ S.guide.vol=v; if(engine) engine.applyGuide(); },v=>v==0?'silent':pct(v)),
   checkbox('guideSpeak','Also say in and out with a voice',()=>S.guide.speak,v=>{ S.guide.speak=v; })],false));
+ const ex=(key,field,v)=>{ S.extras[key][field]=v; if(engine&&engine.ext) engine.ext.apply(); };
+ const everyTxt=v=>'about every '+secsWords(v), vTxt=v=>v==0?'off':pct(v);
+ const strikeBtn=(id,label,kind,vol)=>el('button',{type:'button',id,text:label,onclick:()=>{ if(!playing){ say('Press Start first.'); return; } if(!(S.extras[vol].vol>0)){ say('Raise its volume above off first.'); return; } engine.ext.now(kind); say(label+'.'); }});
+ host.appendChild(section('extras','Noise, singing bowl, gong bath, crystal bowl and didgeridoo',[
+  el('p',{class:'hint',text:'More from Sound Sanctuary, all made inside the app so they need no download. Each is off until you raise its volume, and each volume is a slider.'}),
+  el('h3',{text:'Noise bed'}),
+  select('noiseType','Noise colour',[['brown','Brown noise: deep, like a distant waterfall'],['pink','Pink noise: softer, like steady rain'],['white','White noise: bright hiss']],()=>S.extras.noise.type,v=>ex('noise','type',v)),
+  slider('noiseVol','Noise volume',0,100,1,()=>S.extras.noise.vol,v=>ex('noise','vol',v),vTxt),
+  el('h3',{text:'Singing bowl'}),
+  select('bowlPitch','Bowl pitch',[[55,'Very deep, 55 hertz'],[65,'Deep, 65 hertz'],[87,'Deep, 87 hertz, an octave below 174'],[110,'Low, 110 hertz'],[136.1,'Om tone, 136.1 hertz'],[142.5,'142.5 hertz, an octave below 285'],[174,'174 hertz'],[285,'285 hertz'],[528,'528 hertz']],()=>S.extras.bowl.pitch,v=>ex('bowl','pitch',+v)),
+  slider('bowlEvery','Bowl rings about every',15,240,5,()=>S.extras.bowl.every,v=>ex('bowl','every',v),everyTxt),
+  slider('bowlVol','Singing bowl volume',0,100,1,()=>S.extras.bowl.vol,v=>ex('bowl','vol',v),vTxt),
+  strikeBtn('bowlNow','Strike a bowl now','bowl','bowl'),
+  el('h3',{text:'Gong bath'}),
+  select('gongSize','Gong type',[[45,'Huge planet gong, very deep'],[58,'Large tam-tam, deep'],[75,'Medium tam-tam'],[100,'Smaller gong, brighter']],()=>S.extras.gong.size,v=>ex('gong','size',+v)),
+  slider('gongEvery','Gong strikes about every',15,240,5,()=>S.extras.gong.every,v=>ex('gong','every',v),everyTxt),
+  slider('gongVol','Gong volume',0,100,1,()=>S.extras.gong.vol,v=>ex('gong','vol',v),vTxt),
+  strikeBtn('gongNow','Strike a gong now','gong','gong'),
+  el('h3',{text:'Crystal bowl'}),
+  select('crystalPitch','Crystal bowl note',[[65.4,'C, very low, 65 hertz'],[87.3,'F, low, 87 hertz'],[110,'A, low, 110 hertz'],[130.8,'C, 131 hertz'],[174,'174 hertz'],[261.6,'Middle C, 262 hertz'],[285,'285 hertz'],[528,'528 hertz']],()=>S.extras.crystal.pitch,v=>ex('crystal','pitch',+v)),
+  slider('crystalEvery','Crystal bowl rings about every',15,240,5,()=>S.extras.crystal.every,v=>ex('crystal','every',v),everyTxt),
+  slider('crystalVol','Crystal bowl volume',0,100,1,()=>S.extras.crystal.vol,v=>ex('crystal','vol',v),vTxt),
+  strikeBtn('crystalNow','Ring the crystal bowl now','crystal','crystal'),
+  el('h3',{text:'Didgeridoo drone'}),
+  select('didgPitch','Drone pitch',[[55,'A, very deep, 55 hertz'],[65.4,'C, deep, 65 hertz'],[73.4,'D, classic didgeridoo, 73 hertz'],[87.3,'F, 87 hertz']],()=>S.extras.didg.pitch,v=>ex('didg','pitch',+v)),
+  slider('didgVol','Didgeridoo drone volume',0,100,1,()=>S.extras.didg.vol,v=>ex('didg','vol',v),vTxt)],false));
  host.appendChild(section('output','Sound output and sleep timer',[
   select('outMode','Output',[['stereo','Stereo, for the living room or headphones'],['mono','Mono, for one bedroom speaker']],()=>S.out,v=>{ S.out=v; if(engine) engine.applyOut(); say(v==='mono'?'Mono, bedroom. Both sides are blended into one. Binaural beats need stereo, so add the isochronic pulse if you want the beat.':'Stereo, living room or headphones.'); }),
   slider('master','Master volume',0,100,1,()=>S.master,v=>{ S.master=v; if(engine) engine.applyMaster(); },volTxt),
+  slider('balance','Balance between the two ears',-100,100,5,()=>S.balance,v=>{ S.balance=v; if(engine) engine.applyBalance(); },v=>v==0?'centred':(v<0?'left, ':'right, ')+Math.abs(v)+' percent'),
   select('audioMode','When the phone is locked',[['background','Keep playing when the screen locks (recommended)'],['playback','Standard playback'],['mix','Mix with other apps, quieter']],()=>S.audioMode,v=>{ S.audioMode=v; if(ctx){ setAudioSession(); routeOutput(); } }),
   select('timerMin','Sleep timer',[[0,'Off, play until I stop it']].concat([15,30,45,60,90,120,180,240,300,360,420,480,600].map(m=>[m,minsWords(m)])),()=>S.timer.min,v=>{ S.timer.min=+v; setTimer(); say(+v?'Sleep timer: '+minsWords(+v)+(playing?', starting now.':', starting when you press Start.'):'Sleep timer off.'); }),
   select('timerFade','Fade out over the last',[1,5,10,15,20,30].map(m=>[m,minsWords(m)]),()=>S.timer.fade,v=>{ S.timer.fade=+v; setTimer(timerEnd?timerLeft():null); }),
@@ -502,21 +581,23 @@ function build(){ const host=$('app'); host.innerHTML='';
  host.appendChild(section('offline','Offline and storage',[el('p',{class:'hint',text:'Each world can be saved on the phone so it plays in Airplane Mode. Save the worlds you love; you do not need all of them. The app itself is saved the first time it opens.'}),el('p',{id:'storageInfo'}),
   el('button',{type:'button',id:'saveAll',text:'Save every world for offline, about '+mb(MAN.worlds.reduce((a,w)=>a+w.bytes,0)),onclick:async()=>{ for(const w of MAN.worlds) await saveWorld(w.id); }})],false));
  host.appendChild(section('credits','Credits and licences',[el('p',{},['Every recording is Creative Commons: CC0 (public domain) or CC BY (attribution). The same list is on the ',el('a',{href:'credits.html',text:'credits page'}),'.'])].concat(creditsList()),false));
- renderRoom(); renderPresets(); renderTimerLeft(); refreshAllLayers(); MAN.worlds.forEach(w=>renderOffline(w.id)); renderStorage(); }
-function creditsList(){ const out=[]; for(const W of MAN.worlds){ const ul=el('ul',{}); MAN.layers.filter(l=>l.world===W.id).forEach(l=>{ if(!l.credits.length){ ul.appendChild(el('li',{text:l.name+': synthesised in the app, no recording.'})); return; }
+ IMP.sections().reverse().forEach(sec=>host.insertBefore(sec,host.children[1]||null));
+ renderRoom(); renderPresets(); renderTimerLeft(); refreshAllLayers(); MAN.worlds.forEach(w=>renderOffline(w.id)); renderStorage(); IMP.afterBuild(); }
+function creditsList(){ const out=[]; for(const W of MAN.worlds){ const ul=el('ul',{}); MAN.layers.filter(l=>l.world===W.id).forEach(l=>{ if(l.imported){ ul.appendChild(el('li',{text:l.name+': imported by you.'})); return; } if(!l.credits.length){ ul.appendChild(el('li',{text:l.name+': synthesised in the app, no recording.'})); return; }
   l.credits.forEach(c=>ul.appendChild(el('li',{},[l.name+': ',el('a',{href:c.url,text:'\u201c'+c.title+'\u201d by '+c.author}),', ',el('a',{href:c.licenceUrl,text:c.licence}),'.']))); }); out.push(el('h3',{text:W.name}),ul); } return out; }
 
 /* ---------- boot ---------- */
-async function boot(){ say('Ultimate Sanctuary version 2. Loading.');
+async function boot(){ say('Ultimate Sanctuary version 3. Loading.');
  try{ const r=await fetch('manifest.json'); MAN=await r.json(); }catch(e){ say('Sorry, the list of sounds could not be loaded. Check the internet connection and reload.'); return; }
  const bases=window.US_BASES||{}; MAN.worlds.forEach(w=>{ w.base=bases[w.id]||('packs/'+w.id+'/'); WORLD[w.id]=w; }); MAN.layers.forEach(l=>LAY[l.key]=l);
- S=load(); build(); offerResumeLast();
+ IMP.hooks.rebuild=()=>build(); IMP.hooks.refreshAll=()=>refreshAll(); await IMP.init();
+ S=load(); IMP.applyWorlds(); build(); offerResumeLast();
  $('startBtn').addEventListener('click',()=>{ if(!playing) start(); else say('Already playing. '+roomWords()); });
  $('stopBtn').addEventListener('click',()=>{ if(playing) stop(); else say('Nothing is playing.'); });
  $('resumeBtn').addEventListener('click',resumeNow); $('resumeLastBtn').addEventListener('click',()=>{ const R=readSession(); if(R) resumeFrom(R); else { $('resumeLast').hidden=true; say('Nothing to resume.'); } });
  $('describeBtn').addEventListener('click',()=>say(roomWords()+(timerEnd?' '+$('timerLeft').textContent:'')));
  if('serviceWorker' in navigator&&location.protocol!=='file:'){ try{ await navigator.serviceWorker.register('sw.js'); }catch(e){ console.warn('service worker not registered',e&&e.message); } }
- const n=invitedKeys().length; say('Ultimate Sanctuary version 2. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
+ const n=invitedKeys().length; say('Ultimate Sanctuary version 3. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
 window.__us={get S(){return S;},get MAN(){return MAN;},room,get engine(){return engine;},get ctx(){return ctx;},get playing(){return playing;},start,stop,invite,askToLeave,reconcile,applyPreset,BUILTIN,saveWorld,removeWorld,worldCached,loadErrors,RAW,ENS_BUF,
  layerInfo:()=>{ const o={}; for(const [k,d] of room.present) o[k]=Object.assign({loaded:d.loaded,failed:d.failed,pres:+d.strip.pres.gain.value.toFixed(3)},d.player.info()); return o; },waiting:()=>[...room.waitSince.keys()],timerLeft,setTimer,save,refreshAll,turnTaking};
 document.addEventListener('DOMContentLoaded',boot);

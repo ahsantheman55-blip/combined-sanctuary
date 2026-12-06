@@ -48,3 +48,17 @@ libraries the box lacks).
 Ultimate Sanctuary is now the main sanctuary, listed first in the Sanctuary menu. All six worlds and the carrier drift tick box are unchanged. Ported from Sound Sanctuary: Fade in at the start (slider, 0 to 180 seconds, default 10), Natural drift (tick box on by default plus Drift amount slider, default 40 percent; the binaural brainwave layer is never moved), Bass warmth (slider, 0 to 9 decibels, default off) and a Breathing guide (pace, pattern, tone volume, optional spoken in and out). The Stop button reads Stop all sound. Service worker cache is us2-shell-v2. Version 1 saved settings still load.
 Not ported on purpose: the other apps' world-specific sound content and journeys (singing bowls, gong, crystal bowls, didgeridoo, train and boat journeys, London day drift, water journey, wake-up sessions, cosmic library), because they are separate sound design and would add size; the other seven sanctuary apps are untouched and still in the menu.
 Checks: node tests/combined.spec.mjs; node tests/ultimate-sanctuary.spec.mjs chromium|webkit (serve the folder on port 8977 first: python3 -m http.server 8977); crease suites as above.
+
+## Version 3 (local, not published)
+Ultimate Sanctuary v3 builds on v2 (all v2 behaviour kept). SW cache `us3-shell-v3`.
+- Added from other sanctuaries, app-synthesised: noise bed, singing bowl, gong, crystal bowl, didgeridoo, strikes (section "Extras"); bass warmth; stereo balance; presets Gong bath and Bowls and rain.
+- `apps/ultimate-sanctuary/imports.js` (new): Import sounds.
+  - File picker (multi-select) and optional web address (CORS limits stated in the UI). IndexedDB storage. 100 MB per file (`IMPORT_MAX_MB`), no batch cap, `navigator.storage.estimate` warning.
+  - Auto-name, auto-category (fire, clock, lecture, nature, other), aria-live announcements (`#impLive`).
+  - Loop scan: scan window slider 1-60 min (default 20); WAV exact and MP3 estimated byte-slice decoding in 120 s chunks (fully decoded up to 240 s); FFT autocorrelation, loops 1-45 s; quality scoring rejects clipping, dropouts, silence, loud events, hiss, low level; early stop on a seamless candidate; background continuation with polite progress; candidates spoken in words; zero-crossing aligned equal-power crossfade; join-click flag.
+  - Choices: Use trimmed loop (default, focused), Delete repeats (full-decode files only), Keep original; undo. "Auto-trim repeated loops without asking" off by default.
+  - Over 20 minutes goes to Lectures unscanned, with Scan anyway.
+  - Add to world: any world or the tone group; Balance 0-100 (default 50), own volume, Remove from world. Obeys fade-in, master volume, Stop all sound. My mixes save/rename/delete.
+  - Section "Lectures, fire and clocks together" links the existing lectures in the Combined shell and the fire and clock layers.
+- Not present anywhere, so not invented: baby-training tones, a separate crystal-bowl-healing world. Not ported: Sound Sanctuary world journeys and wake-up sessions.
+- Tests: `tests/ultimate-import.spec.mjs` (synthetic WAV fixtures), `tests/ultimate-sanctuary.spec.mjs`, `tests/combined.spec.mjs`.

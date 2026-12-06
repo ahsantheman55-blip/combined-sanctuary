@@ -15,7 +15,7 @@ async function run(kind){
  p.on('pageerror',e=>errs.push('pageerror '+e.message)); p.on('console',m=>{ const t=m.text(); if(m.type()==='error') errs.push('console '+t); });
  if(kind==='webkit') await p.addInitScript(()=>{ window.__noStream=true; });
  await p.goto(URL0); await p.waitForFunction(()=>window.__us&&window.__us.MAN&&document.getElementById('btn-doctors'),null,{timeout:30000});
- const st=await p.textContent('#status'); ok(/Ultimate Sanctuary version 2/.test(st),'announces Ultimate Sanctuary version 2',st);
+ const st=await p.textContent('#status'); ok(/Ultimate Sanctuary version 3/.test(st),'announces Ultimate Sanctuary version 3',st);
  // structure and accessibility
  const a11y=await p.evaluate(()=>{ const ids=[...document.querySelectorAll('[id]')].map(e=>e.id); const dup=ids.filter((x,i)=>ids.indexOf(x)!==i);
   const unl=[...document.querySelectorAll('input,select')].filter(i=>!(i.labels&&i.labels.length)&&!i.getAttribute('aria-label')).map(i=>i.id);
@@ -83,7 +83,7 @@ async function run(kind){
  // mono / stereo
  await p.evaluate(()=>{ const u=window.__us; u.S.doctors.full='swap'; u.S.bw.carrier=136.1; u.invite('brainwave',true); }); await sleep(7000);
  await p.click('#btn-output'); await p.selectOption('#outMode','stereo'); await sleep(1200); const ms=await meter(p,1500);
- await p.selectOption('#outMode','mono'); await sleep(1500); const mm=await meter(p,1500); h=await p.evaluate(()=>window.__us.engine.hypState());
+ await p.selectOption('#outMode','mono'); await sleep(1500); await p.waitForFunction(()=>window.__us.engine.hypState().stereo<0.0005,null,{timeout:15000}).catch(()=>{}); const mm=await meter(p,1500); h=await p.evaluate(()=>window.__us.engine.hypState());
  ok(h.mono>0.99&&h.stereo<0.01,'mono switch routes through the mono path',h); ok(mm.diff<mm.l-40,'mono: left and right are identical',{mono:mm,stereo:ms}); ok(ms.diff>ms.l-25,'stereo: left and right differ',ms);
  await p.selectOption('#outMode','stereo');
  // brainwave
@@ -114,7 +114,7 @@ async function run(kind){
  // natural drift
  await p.evaluate(()=>{ const i=document.getElementById('natAmount'); i.value='100'; i.dispatchEvent(new Event('input')); }); await p.evaluate(()=>{ const c=document.getElementById('natOn'); c.checked=false; c.click(); });
  ok(await p.evaluate(()=>window.__us.S.nat.on),'v2: natural drift tick box turns it on'); await sleep(8500);
- r=await p.evaluate(()=>{ const o=[]; for(const [k,d] of window.__us.room.present) o.push({k,g:d.strip.dg.gain.value,pan:d.strip.pan?d.strip.pan.pan.value:0,mode:d.strip.drift}); return o; });
+ r=await p.evaluate(()=>{ const o=[]; for(const [k,d] of window.__us.room.present) o.push({k,g:d.strip.dg.gain.value,pan:d.strip.pan?d.strip.pan.pan.value:0,mode:d.strip.drift,hist:d.strip.hist,since:d.since,now:window.__us.ctx.currentTime}); return o; });
  const moving=r.filter(x=>x.mode==='full'); ok(moving.length>0&&moving.some(x=>x.g<0.99)&&moving.some(x=>Math.abs(x.pan)>0.005),'v2: with natural drift on, doctors swell, fade and move from side to side',r);
  const bwd=r.find(x=>x.k==='brainwave'); ok(bwd&&bwd.mode==='none'&&bwd.g===1&&bwd.pan===0,'v2: natural drift leaves the binaural brainwave layer steady in both ears',bwd);
  await p.evaluate(()=>{ const c=document.getElementById('natOn'); if(c.checked) c.click(); }); await sleep(5000);
@@ -125,13 +125,42 @@ async function run(kind){
  ok(await p.evaluate(()=>window.__us.engine.bgG.gain.value)>0.05,'v2: breathing tone volume feeds the guide path');
  await p.selectOption('#guideRate','6'); await sleep(2500); r=await p.evaluate(()=>({n:window.__us.engine.nextBreath,t:window.__us.ctx.currentTime,rate:window.__us.S.guide.rate})); ok(r.rate===6&&r.n>r.t,'v2: breathing guide at 6 breaths a minute schedules its tones',r);
  await p.selectOption('#guideRate','0'); await sleep(1800); ok(await p.evaluate(()=>window.__us.engine.nextBreath)===0,'v2: breathing guide off stops scheduling');
+
+ // ---- version 3: noise bed, singing bowl, gong bath, crystal bowl, didgeridoo, balance, calm presets ----
+ await p.click('#btn-extras'); if(await p.getAttribute('#btn-extras','aria-expanded')!=='true') await p.click('#btn-extras');
+ const x3=['noiseType','noiseVol','bowlPitch','bowlEvery','bowlVol','bowlNow','gongSize','gongEvery','gongVol','gongNow','crystalPitch','crystalEvery','crystalVol','crystalNow','didgPitch','didgVol'];
+ const xc=await p.evaluate(ids=>ids.map(id=>{ const e=document.getElementById(id); const nm=e.tagName==='BUTTON'?e.textContent:(e.labels[0]||{}).textContent; return {id,nm:!!nm,vt:e.type==='range'?e.getAttribute('aria-valuetext'):'n/a'}; }),x3);
+ ok(xc.every(x=>x.nm&&x.vt),'v3: every new extras control is labelled and each slider has aria-valuetext',xc);
+ ok(xc.filter(x=>x.vt!=='n/a').every(x=>/off|percent|about every/.test(x.vt)),'v3: extras sliders speak in words (off, percent, about every)',xc);
+ ok(await p.evaluate(()=>['noiseVol','bowlVol','gongVol','crystalVol','didgVol'].every(i=>+document.getElementById(i).value===0)),'v3: every extra is off by default');
+ const setR=(id,v)=>p.evaluate(([id,v])=>{ const i=document.getElementById(id); i.value=String(v); i.dispatchEvent(new Event('input')); },[id,v]);
+ await setR('noiseVol',40); await p.selectOption('#noiseType','pink'); await sleep(400); r=await p.evaluate(()=>({n:!!window.__us.engine.ext.noise,t:window.__us.engine.ext.noiseType})); ok(r.n&&r.t==='pink','v3: noise bed plays pink noise',r);
+ await p.selectOption('#noiseType','white'); await sleep(300); ok(await p.evaluate(()=>window.__us.engine.ext.noiseType)==='white','v3: noise bed switches to white');
+ await setR('noiseVol',0); await sleep(300); ok(await p.evaluate(()=>window.__us.engine.ext.noise)===null,'v3: noise bed stops when its volume is off');
+ await setR('didgVol',30); await sleep(300); ok(await p.evaluate(()=>!!window.__us.engine.ext.didg),'v3: didgeridoo drone starts when raised'); await setR('didgVol',0); await sleep(300); ok(await p.evaluate(()=>window.__us.engine.ext.didg)===null,'v3: didgeridoo drone stops when off');
+ await p.click('#gongNow'); ok(/Raise its volume/.test(await p.textContent('#status')),'v3: Strike a gong now explains when its volume is off');
+ await setR('bowlVol',60); await setR('gongVol',60); await setR('crystalVol',60); await sleep(400);
+ for(const [id,w] of [['bowlNow','bowl'],['gongNow','gong'],['crystalNow','crystal']]){ await p.click('#'+id); ok(/now\./.test(await p.textContent('#status')),'v3: '+w+' strike button works and is announced'); }
+ r=await p.evaluate(()=>{ window.__us.engine.ext.schedule(window.__us.ctx.currentTime+30); const n=window.__us.engine.ext.next; return n; }); ok(r.bowl>0&&r.gong>0&&r.crys>0,'v3: bowl, gong and crystal bowl strikes are scheduled by their sliders',r);
+ await setR('bowlVol',100); await setR('gongVol',100); await setR('crystalVol',100); await setR('didgVol',100); await setR('noiseVol',100); await sleep(800);
+ await p.click('#gongNow'); await p.click('#bowlNow'); await p.click('#crystalNow'); const mx=await meter(p,2500); ok(mx.l>-60&&mx.pk<0.95,'v3: every extra at full volume stays below the safety ceiling',mx);
+ for(const id of ['bowlVol','gongVol','crystalVol','didgVol','noiseVol']) await setR(id,0); await sleep(400);
+ await p.click('#btn-output'); if(await p.getAttribute('#btn-output','aria-expanded')!=='true') await p.click('#btn-output');
+ ok(await p.evaluate(()=>!!document.getElementById('balance')&&document.getElementById('balance').labels[0].textContent.includes('Balance between the two ears')),'v3: balance slider is labelled'); ok(await p.getAttribute('#balance','aria-valuetext')==='centred','v3: balance speaks "centred"');
+ await setR('balance',-100); await sleep(800); r=await p.evaluate(()=>({p:window.__us.engine.balance.pan.value,vt:document.getElementById('balance').getAttribute('aria-valuetext')})); ok(r.p<-0.9&&r.vt==='left, 100 percent','v3: balance slider moves the sound left and speaks it',r);
+ await setR('balance',0); await sleep(800); ok(Math.abs(await p.evaluate(()=>window.__us.engine.balance.pan.value))<0.05,'v3: balance back to centre');
+ await p.click('#btn-presets'); if(await p.getAttribute('#btn-presets','aria-expanded')!=='true') await p.click('#btn-presets');
+ await p.click('#preset-gongbath'); await sleep(500); r=await p.evaluate(()=>({g:window.__us.S.extras.gong.vol,c:window.__us.S.extras.crystal.vol,d:window.__us.S.extras.didg.vol,bw:window.__us.S.bw.on,ui:+document.getElementById('gongVol').value,dd:!!window.__us.engine.ext.didg})); ok(r.g===70&&r.c===35&&r.d===18&&r.bw&&r.ui===70&&r.dd,'v3: calm preset Gong bath sets the sliders and starts the drone',r);
+ await p.click('#preset-bowlsrain'); await sleep(500); r=await p.evaluate(()=>({b:window.__us.S.extras.bowl.vol,g:window.__us.S.extras.gong.vol,d:window.__us.engine.ext.didg})); ok(r.b===55&&r.g===0&&r.d===null,'v3: calm preset Singing bowls and river replaces the extras',r);
+ await p.click('#preset-undersea'); await sleep(300); ok(await p.evaluate(()=>window.__us.S.extras.bowl.vol===0&&window.__us.S.extras.noise.vol===0),'v3: older presets switch the extras off');
+ await p.click('#btn-presets');
  // presets
  await p.click('#btn-presets'); await p.click('#preset-undersea'); await sleep(600); r=await p.evaluate(()=>({on:Object.keys(window.__us.S.layers).filter(k=>window.__us.S.layers[k].on),iv:window.__us.S.layers['ocean.dolphins'].interval}));
  ok(r.on.includes('ocean.deep')&&r.on.includes('ocean.dolphins')&&r.iv===420,'ready-made preset: eight hours under the sea, dolphins about every 7 minutes',r);
  await p.fill('#presetName','Test night'); await p.click('#presetSave'); await p.click('#preset-primordial'); await sleep(300); await p.click('text=Load Test night'); await sleep(300);
  r=await p.evaluate(()=>Object.keys(window.__us.S.layers).filter(k=>window.__us.S.layers[k].on)); ok(r.includes('ocean.deep')&&!r.includes('primordial.volcano'),'save and load your own preset',r);
  // sleep timer
- await p.selectOption('#timerMin','15'); r=await p.evaluate(()=>window.__us.timerLeft()); ok(r>890&&r<=900.5,'sleep timer set to 15 minutes',r);
+ await p.evaluate(()=>{ const h=document.getElementById('timerMin').closest('section,div[id]'); const b=[...document.querySelectorAll('h2 button')].find(x=>document.getElementById(x.getAttribute('aria-controls'))&&document.getElementById(x.getAttribute('aria-controls')).contains(document.getElementById('timerMin'))); if(b&&b.getAttribute('aria-expanded')!=='true') b.click(); }); await p.selectOption('#timerMin','15'); r=await p.evaluate(()=>window.__us.timerLeft()); ok(r>890&&r<=900.5,'sleep timer set to 15 minutes',r);
  await p.evaluate(()=>window.__us.setTimer(3)); await sleep(4500); r=await p.evaluate(()=>({playing:window.__us.playing,st:document.getElementById('status').textContent})); ok(!r.playing&&/Goodnight/.test(r.st),'sleep timer fades out and stops',r);
  await p.selectOption('#timerMin','0');
  // interruption (like a phone call): suspend the audio, then resume
@@ -148,6 +177,11 @@ async function run(kind){
  await p.evaluate(()=>{ const i=document.getElementById('fadeIn'); i.value='0'; i.dispatchEvent(new Event('input')); }); ok(/no fade/.test(await p.getAttribute('#fadeIn','aria-valuetext')),'v2: fade in of zero is described as no fade');
  await p.click('#startBtn'); await sleep(900); r=await p.evaluate(()=>window.__us.engine.fadeG.gain.value); ok(r>0.95,'v2: with no fade in, the session starts at full level',r);
  await p.click('#stopBtn'); await sleep(500);
+
+ await p.evaluate(()=>{ window.__us.S.extras.noise.vol=40; window.__us.S.extras.didg.vol=30; });
+ await p.click('#startBtn'); await sleep(900); ok(await p.evaluate(()=>!!window.__us.engine.ext.noise&&!!window.__us.engine.ext.didg),'v3: extras that are switched on play when the session starts');
+ await p.click('#stopBtn'); await sleep(800); ok(await p.evaluate(()=>window.__us.engine.ext.noise===null&&window.__us.engine.ext.didg===null),'v3: Stop all sound also stops the noise bed and drone');
+ await p.evaluate(()=>{ window.__us.S.extras.noise.vol=0; window.__us.S.extras.didg.vol=0; });
  // offline: save one world, go offline, reload, play it
  const sw=await p.evaluate(async()=>!!(navigator.serviceWorker&&await navigator.serviceWorker.getRegistration()));
  ok(sw||kind==='webkit','service worker registered',sw);
@@ -168,10 +202,10 @@ async function run(kind){
  await p.evaluate(()=>window.__us.removeWorld('country')); await p.evaluate(()=>window.__us.removeWorld('primordial')); await sleep(500); ok(/Not saved/.test(await p.textContent('#off-primordial')),'remove the offline copy');
 
  // v2: settings saved by version 1 still load, and the new settings get their defaults
- await p.evaluate(()=>{ const s=JSON.parse(localStorage.getItem('ultimate-sanctuary-v1')); delete s.fadeIn; delete s.nat; delete s.warmth; delete s.guide; s.master=55; localStorage.setItem('ultimate-sanctuary-v1',JSON.stringify(s)); });
+ await p.evaluate(()=>{ const s=JSON.parse(localStorage.getItem('ultimate-sanctuary-v1')); delete s.fadeIn; delete s.nat; delete s.warmth; delete s.guide; delete s.extras; delete s.balance; s.master=55; localStorage.setItem('ultimate-sanctuary-v1',JSON.stringify(s)); });
  await p.reload(); await p.waitForFunction(()=>window.__us&&window.__us.MAN&&document.getElementById('btn-doctors'),null,{timeout:30000});
- r=await p.evaluate(()=>({m:window.__us.S.master,f:window.__us.S.fadeIn,n:window.__us.S.nat,w:window.__us.S.warmth,g:window.__us.S.guide,cd:window.__us.S.bw.carrierDrift})); ok(r.m===55&&r.f===10&&r.n.on===true&&r.n.amount===40&&r.w===0&&r.g.rate===0&&r.cd===true,'v2: version 1 saved settings load, new controls take their defaults, carrier drift stays on',r);
- ok(await p.evaluate(async()=>{ const t=await (await fetch('sw.js')).text(); return /us2-shell-v2/.test(t); }),'v2: service worker cache name bumped to us2-shell-v2');
+ r=await p.evaluate(()=>({m:window.__us.S.master,f:window.__us.S.fadeIn,n:window.__us.S.nat,w:window.__us.S.warmth,g:window.__us.S.guide,cd:window.__us.S.bw.carrierDrift,ex:window.__us.S.extras,bal:window.__us.S.balance})); ok(r.m===55&&r.f===10&&r.n.on===true&&r.n.amount===40&&r.w===0&&r.g.rate===0&&r.cd===true&&r.ex.noise.vol===0&&r.ex.gong.size===58&&r.bal===0,'v2: version 1 saved settings load, new controls take their defaults, carrier drift stays on',r);
+ ok(await p.evaluate(async()=>{ const t=await (await fetch('sw.js')).text(); return /us3-shell-v3/.test(t); }),'v2: service worker cache name bumped to us3-shell-v3');
  const finalErr=errs.filter(e=>!/Failed to load resource|net::ERR_INTERNET_DISCONNECTED|Load failed|could not connect|NetworkError|network connection was lost/i.test(e)); ok(finalErr.length===0,'no console errors in the whole run',finalErr);
  await b.close(); }
 for(const k of (which==='all'?['chromium','webkit']:[which])) await run(k);
