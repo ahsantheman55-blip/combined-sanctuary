@@ -1,0 +1,98 @@
+[
+ {
+  "id": "q016",
+  "teacher": "bohr",
+  "title": "Brussels, October nineteen twenty-seven: the most famous photograph in physics",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: the fifth Solvay Conference on Electrons and Photons, Brussels, 24 to 29 October 1927; twenty-nine participants, seventeen of whom won or went on to win a Nobel Prize; Marie Curie the only woman; Lorentz in the chair; de Broglie presented pilot waves and was criticised by Pauli; Bohr's 1949 account of his debates with Einstein; the horseshoe story is a story told about Bohr, not verified.",
+  "body": "Look at the photograph, if someone will describe it to you. Twenty-nine people, in three rows, in dark suits and one black dress, standing outdoors in Brussels in October of nineteen twenty-seven. Seventeen of them won, or would win, a Nobel Prize. In the front row sits Madame Curie, the only woman in the picture, with prizes in two different sciences. Beside her, Planck, and Einstein, and the old Dutchman Lorentz, who chaired the meeting. Somewhere at the back is Heisenberg, who was twenty-five, and Schrödinger, and Pauli, and Dirac, the quietest man in the room. And me, in the middle row, trying to look as if I had explained everything.\n\nThe subject was electrons and photons. The question was what the new quantum mechanics meant. In the lecture hall it was civil. The real argument happened at breakfast, in the hotel, and I will try to describe it.\n\nEinstein would come down in the morning with a thought experiment, a little machine of slits and shutters and screens, designed to show that the new theory was contradictory. He is a master of this. He would lay it out over the coffee, in his gentle manner. We would discuss it, and by the evening, usually, we had found the flaw, which was often in his reasoning about what could be measured. Then the next morning he would arrive with another.\n\nI do not say this to boast. It was, and I mean it, the greatest pleasure of my scientific life. Einstein was not an obstacle. He was the whetstone on which our understanding was sharpened. If an argument survived him, it was a good argument. What troubled me was that we were using the same words and meaning different things. He wished the theory to tell you what the electron is doing, whether or not you look. I thought the theory was telling us what we can say about the electron, given what we do.\n\nOthers took sides. Ehrenfest, a dear friend of both, was said to be more distressed than anyone, being fond of both camps. De Broglie presented a clever idea of guiding waves, which met sharp criticism from Pauli, and he put it aside for twenty-five years. The young men, Heisenberg and Born, stood with me. Schrödinger, who disliked the whole direction of the thing, stood somewhere of his own.\n\nI am told a story about myself, which I cannot verify. A visitor to my country cottage noticed a horseshoe nailed over the door. He said, surely you do not believe in that, you a man of science. And I am supposed to have replied: of course not, but I am told it works even if you do not believe in it.\n\nI will say that this is a perfect description of quantum mechanics. Einstein never fully believed in it. It worked anyway, exactly as the horseshoe is supposed to work, and ever since, every experiment has agreed.",
+  "opens": "history",
+  "bridgeIn": "Let me ask you to imagine a photograph taken outdoors in Brussels in the autumn of nineteen twenty-seven.",
+  "closes": "philosophy",
+  "bridgeOut": "We disagreed about what the theory meant, but we never disagreed about whether it worked."
+ },
+ {
+  "id": "q017",
+  "teacher": "einstein",
+  "title": "Dice, and what I actually wrote to Max Born",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: in a letter to Max Born in December 1926 Einstein wrote that quantum theory was impressive but did not bring him closer to the secret of the Old One and that he was convinced that He does not throw dice; the short slogan is a polished version of that letter; Born's English translation is in copyright so the letter is paraphrased; radioactive decay is random for each atom but regular for a large number; Einstein's regard for Born remained warm.",
+  "body": "Everyone knows what I said about dice. Nobody knows what I actually wrote. Let me put that right, because the real thing is more interesting than the slogan.\n\nIt was December of nineteen twenty-six, and I was writing to my friend Max Born, who had just done something clever: he had told us how to read Schrödinger's waves. The wave, said Born, tells you the odds of finding the electron at each place. In my letter I praised the theory warmly. It was impressive, I said, but an inner voice told me that it was not yet the real thing. The theory says a great deal, I said, but it does not bring us any closer to the secret of the Old One. And I added that I was sure He does not throw dice. That is it. A private letter to a friend, not a pronouncement.\n\nWhat troubled me was this. Think of a lump of radioactive material. Each atom in it, at some moment, goes off. You can say that of a billion atoms, half will have gone in an hour. You cannot say which. And the theory insists there is no hidden reason why this atom goes now, and that one an hour later. The chance is all there is.\n\nThink of popcorn in a pan. You know roughly how many kernels will pop each second. You do not know which. But with popcorn I am quite sure there is a reason. This kernel has a little more moisture, that one a tiny crack in its husk. The unpredictability is only ignorance. I could not shake the belief that the atom was the same. There must be a tiny crack, a bit of moisture, some detail we cannot yet see.\n\nAnd to this day, I wonder. Later experiments have gone against the sort of hidden crack I imagined. But I was not being stubborn for the sake of it. I wanted a world in which things happened for a reason, and I still think that is a fine thing to want, even when the world declines.\n\nOne more word about Born. He kept my letter, and in later years he and I disagreed on this, loudly and in print, and yet we stayed friends to the end. Our letters, which he published, are full of quarrels and of affection. I suggest you read them. If you want to learn how to disagree about the deepest things, there is no better course.",
+  "opens": "history",
+  "bridgeIn": "Let me correct a famous quotation by going back to the letter.",
+  "closes": "philosophy",
+  "bridgeOut": "I wanted a world in which things happen for a reason, and the world has not obliged."
+ },
+ {
+  "id": "q018",
+  "teacher": "einstein",
+  "title": "The box of light, and the night Bohr could not sleep",
+  "mood": "rueful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: at the sixth Solvay Conference in 1930 Einstein proposed a box with a shutter controlled by a clock, weighed before and after releasing a photon, to defeat the energy-time uncertainty relation; Bohr's reply used the gravitational redshift from general relativity; Léon Rosenfeld described Bohr's distress that evening; Bohr's account is in his 1949 essay; mass and energy are equivalent.",
+  "body": "I must confess that I lost this argument, and that I lost it with my own weapon. It is the best memory I have of an argument that I lost.\n\nBrussels again, nineteen thirty, three years after the famous photograph. I had been brooding on Heisenberg's uncertainty principle. Among other things it says that you cannot know precisely both the energy of something and the exact moment at which it happens. I did not like this. I thought, there must be a way round it. So I designed a box.\n\nPicture a box, a sealed one, full of light. In one wall is a small shutter, controlled by a clock inside the box. The clock opens the shutter for a brief instant, at a time we know exactly, and lets one packet of light escape. Now, weigh the box before and after. Mass and energy are the same currency, as I showed long ago, so the loss in weight tells you exactly how much energy the packet carried. And there, I said, are the two things you were told you could not have together: the exact time, from the clock, and the exact energy, from the scales.\n\nI presented it, and Bohr went pale. Léon Rosenfeld, who was there, said that Bohr spent the evening going from one colleague to another, saying again and again that if I were right it would be the end of physics. He could not think what was wrong with it.\n\nBohr did not sleep that night. By morning he had it. And the flaw lay in my own work.\n\nHere is what he saw. To weigh the box, you must hang it from a spring and see how far it rises when the light leaves. But the box then moves up or down in the Earth's gravity. And, as my general theory of relativity says, a clock at a different height in a gravitational field ticks at a slightly different rate. So when the box rises, the clock inside runs at a different pace, and you can no longer say exactly when the shutter opened. The very act of weighing blurs the time by just the amount the uncertainty principle needs.\n\nI had been hoist by my own petard. I checked it, and it held. I have rarely been so pleased to be defeated, because it showed that the theory was more tightly knit than I had realised.\n\nBut I did not change my mind about the larger question. I accepted the theory was consistent. I was still unhappy about whether it was complete. Five years later, with two younger colleagues in Princeton, I tried a different approach, which did not rely on weighing anything at all.",
+  "opens": "history",
+  "bridgeIn": "Here is an account of an argument I lost, and have always been glad to have lost.",
+  "closes": "philosophy",
+  "bridgeOut": "The theory had survived my cleverest attack, but I was not yet content."
+ },
+ {
+  "id": "q019",
+  "teacher": "schrodinger",
+  "title": "The cat writes to the Society for the Protection of Cats",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "law",
+   "science"
+  ],
+  "source": "Original satire. Facts: Schrödinger proposed the cat in his 1935 paper on the present situation in quantum mechanics, describing a cat, a flask of poison, a Geiger counter and a radioactive atom in a closed steel chamber, and called such cases ridiculous; Einstein's 1935 letter described a barrel of gunpowder; later experiments have placed larger and larger objects in superpositions, though never a cat.",
+  "body": "A letter has reached me in Dublin. It is on thick cream paper, and it smells slightly of fish. It is addressed to the Society for the Protection of Cats, with a copy to me, and I have been asked to read it out.\n\nDear Sir or Madam. I write about the box. I understand I was placed in it in nineteen thirty-five, by a physicist, with no prior consultation. I should like to make a few complaints.\n\nOne. The box is made of steel, has no windows, and I am told it contains a flask of poison, a hammer, and a Geiger counter, all connected to a lump of radioactive material. If one atom in the lump decays within the hour, the counter clicks, the hammer drops, the flask breaks, and I die. If it does not, I live. This is, I think we can agree, no way to treat a tenant.\n\nTwo. The professor claims that until somebody opens the lid I am neither alive nor dead, but a sort of blend of the two. I would like it noted that I have a considered opinion on whether I am alive. I have, with respect, been inside the box throughout, and I have been present for the entire proceedings. If anyone is in a position to observe a cat, it is a cat.\n\nThree. The original paper describes my situation as, I quote the spirit of it, quite ridiculous. I take comfort in that. It appears I was never meant to be real. I was invented, as a reductio, to show how absurd it would be if the strange rules of the atom applied unchanged to creatures of fur and opinion. I have read the paper. I am not the question. I am the punchline.\n\nFour. I understand that Professor Einstein, the instigator of the correspondence, first proposed a barrel of gunpowder, which at least is a more dignified end, and that I was a later improvement. I do not know whether to feel flattered.\n\nFive. The professor has said the point is that the atom, which has two possible fates, tangles its own fate with mine, so that the whole box must be described as one. I follow that. What I do not follow is why this has been taken to mean that the world is split between animals.\n\nI should add that I have not complained about the lack of Wi-Fi.\n\nYours faithfully, A Cat.\n\nNow, I should answer. The cat has understood the problem perfectly. My complaint, in nineteen thirty-five, was exactly hers. The rules for atoms must somewhere stop applying to cats, and nobody had said where. The answer that physicists eventually gave is a story for another day. For now I can report that they have put larger and larger things into such blends, molecules of thousands of atoms among them, and that no one has yet managed a cat.",
+  "opens": "literature",
+  "bridgeIn": "A letter has arrived from an unusual correspondent.",
+  "closes": "science",
+  "bridgeOut": "The cat had understood the problem better than most of the physicists."
+ },
+ {
+  "id": "q020",
+  "teacher": "feynman",
+  "title": "The transistor: a quantum idea in every pocket",
+  "mood": "blunt",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman; not his words. Facts: the first transistor was demonstrated at Bell Laboratories, Murray Hill, in December 1947 by John Bardeen and Walter Brattain, with William Shockley; they shared the 1956 Nobel Prize in Physics; the ENIAC computer of 1945 used about eighteen thousand vacuum tubes; energy bands and doping in crystals come from quantum mechanics; a modern phone chip holds billions of transistors.",
+  "body": "People like to say that quantum mechanics is useless, a game for people with chalk on their sleeves. Nonsense. You are carrying a few billion quantum devices in your pocket.\n\nHere is the story. Before nineteen forty-seven, a computer was a room full of vacuum tubes, glass bottles with glowing wires inside, each one a switch. The first big electronic computer, in nineteen forty-five, had about eighteen thousand of them. They got hot, they burned out, and any one failure could stop the whole thing.\n\nThen in December nineteen forty-seven, at Bell Laboratories in New Jersey, John Bardeen and Walter Brattain pressed two thin gold contacts onto a crystal of germanium and found that a faint signal on one contact controlled a much stronger current at the other. They called the device a transistor, and their colleague William Shockley soon worked out a better kind. All three shared the Nobel Prize in nineteen fifty-six.\n\nWhy does it work? Here is the picture. In a single atom, electrons live on a staircase of allowed levels. Put countless atoms together in a crystal, and the staircases smear into broad bands, allowed bands, with forbidden gaps between them. That is because the electrons are waves, and a wave in a repeating pattern can ring at some notes and not at others, like a bell. If the lower band is full and the gap above it is wide, no current can flow. That is an insulator. If the gap is narrow, a little heat or a little tweak lets some electrons across, and that is a semiconductor.\n\nNow add a pinch of another element, a few atoms in a million, and you supply spare electrons, or leave holes that act like positive charges. Squeeze two such regions together and a tiny voltage can open or close the flow. A switch, with no moving parts, no glowing wire, and the size of a speck of dust.\n\nThe wise thing here is the scale of the surprise. The people who found the bands of electrons in crystals, in the nineteen thirties, were not trying to build computers. They were trying to understand why copper conducts and glass does not. Nobody ordering a vacuum tube in nineteen thirty-nine could have guessed that the answer to a puzzle about glass would end up replacing every tube in the world, and fitting a billion times more switches into a handful.",
+  "opens": "science",
+  "bridgeIn": "The quantum is not only a puzzle for philosophers, because you carry it around all day.",
+  "closes": "engineering",
+  "bridgeOut": "A puzzle about why glass does not conduct ended up replacing every vacuum tube in the world."
+ }
+]

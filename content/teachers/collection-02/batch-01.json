@@ -1,0 +1,101 @@
+[
+ {
+  "id": "q001",
+  "teacher": "planck",
+  "title": "Berlin, nineteen hundred: a desperate man and a glowing oven",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: black-body radiation measured at the Physikalisch-Technische Reichsanstalt, Charlottenburg; Rubens and Kurlbaum's October 1900 far-infrared measurements; Planck's formula of 19 October 1900 and derivation presented 14 December 1900; Planck later called the step an act of desperation (letter to R. W. Wood, 1931); the name ultraviolet catastrophe is Ehrenfest's, 1911.",
+  "body": "Picture a man of forty-two, neat and careful, a professor of physics who plays the piano beautifully and distrusts anything that smells of fashion. That is me, in Berlin, in the autumn of nineteen hundred. I am about to do something I very much do not want to do.\n\nThe problem looks almost childish. Why does a hot thing glow the colour it does? A poker in the fire goes dull red, then orange, then a yellowish white. Heat it more and the colour climbs the rainbow towards blue. Every blacksmith knows it. Nobody could explain it, and in Germany it mattered for money. The electric lamp makers wanted to know how much light a filament gives for how much heat. So the state laboratory at Charlottenburg measured it with beautiful patience, using a hollow oven with a tiny hole, so that the light leaking out was the purest glow that heat can make.\n\nThe measurements were clear. The glow rises to a peak at one colour, then falls away on both sides. Hotter oven, and the peak slides towards blue. But the old theory of heat and waves said something absurd. It said an oven should pour out more and more light at ever shorter wavelengths, without limit. Every oven would blaze with infinite violet. Later physicists gave this a dramatic name, the ultraviolet catastrophe, though nobody used that name in my day. The oven obviously does not do it. So the theory was wrong somewhere, and nobody knew where.\n\nIn October, two experimenters, Rubens and Kurlbaum, measured the long infrared waves and found that the best formula going, a rule by my colleague Wien, failed there. By that same evening I had guessed a new formula that fitted every number. A guess, I must be honest. It worked beautifully, and that was exactly the trouble. A formula that works but cannot be explained is a lock with no door.\n\nSo I spent some weeks trying to build the door. The only way I could do it was by something I had always resisted. I had to count the oven's energy in small separate lumps, as you count coins rather than pour water. And each lump had to be proportional to the frequency of the light, the number of wiggles per second. Slow red wiggles, small lumps. Fast violet wiggles, large lumps.\n\nHere is the intuition, and it is the whole thing. Imagine every colour has its own shop, and each shop sells only for one size of coin. The red shop takes pennies. The violet shop takes only a gold sovereign. An oven that is not very hot has mostly pennies to spend. So it shops happily in red, rarely in blue, and almost never in violet. The catastrophe is cancelled, because the expensive end of the rainbow is starved of money.\n\nOn the fourteenth of December, nineteen hundred, I presented this to the German Physical Society. Many years later, in a letter, I described it as an act of desperation. I did not believe light itself came in lumps. I thought it was a bookkeeping rule for how the oven walls swapped energy with the light. It was a young clerk in Bern who first took the lumps seriously, and I shall leave him to tell you that story.\n\nOne last thing. The size of the smallest lump for a given colour is set by a number that now carries my name. It is tiny beyond imagining: a decimal point, then thirty-three zeros, and only then the first digit. That is why you never noticed. Ordinary life is an ocean so full of lumps that it looks like smooth water.",
+  "opens": "history",
+  "bridgeIn": "Let the past open in Berlin, in the last weeks of the year nineteen hundred.",
+  "closes": "science",
+  "bridgeOut": "A desperate guess about an oven was about to become the first crack in the old physics."
+ },
+ {
+  "id": "q002",
+  "teacher": "planck",
+  "title": "Planck fills in a funding application",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original satire. Facts: Planck's 1900 work grew from the practical problem of lamp-filament measurement at the Reichsanstalt; his remark, in his scientific autobiography, that new truths win as opponents die and a new generation grows up familiar with them is paraphrased, not quoted.",
+  "body": "I have been asked to fill in a form. Not the physics kind. The other kind, which is longer.\n\nIt is a funding application, and I am told that in your century every discovery must begin as one. Section one: project title. Very well. Why Glowing Ovens Disagree With Theory. Section two: expected outcomes. Here I must stop. The form asks me to state my findings in advance, in no more than two hundred words, with a timeline and a risk register.\n\nLet me attempt it honestly. Expected outcome: I shall be forced, in December of nineteen hundred, to suppose that energy comes in small separate lumps, an idea I dislike and expect to be wrong. Timeline: six weeks, of which the first five will be spent failing. Risk: I may disturb the foundations of physics. Mitigation: none.\n\nSection three: impact. The form wants three bullet points, to be delivered within the funding period. I can offer one. The lamp makers of Berlin will be no better off by Christmas. The impact will arrive over the next hundred years, in the form of much of the electronic age, though I cannot say which part.\n\nSection four: deliverables. I confess I deliver one formula, which I guessed, and one explanation, which I did not want. The reviewer's comment has just arrived. It says the proposal lacks a clear hypothesis, and that the principal investigator expresses undue doubt about his own result.\n\nNow let me be fair to the form-fillers, because I was once one of them. A university needs money to keep the lights on, and the lights need to be measured. The real difficulty is not the form. It is that the most important thing I ever did was a repair job on a different problem. I was trying to help the lamp industry measure a filament. I came out of the other end with the quantum. Nobody could have written that in section two.\n\nI once observed, with some sadness, that a new scientific idea seldom wins by persuading its opponents. It wins because the opponents grow old, and the young grow up with the idea as something ordinary. No funding body has yet found a way to budget for that either.\n\nSo I shall tick the box marked Other, and write: curiosity, with a small quantity of desperation. Please advise whether the committee accepts payment in lumps.",
+  "opens": "economics",
+  "bridgeIn": "Science is paid for by people who like to know what they are buying.",
+  "closes": "history",
+  "bridgeOut": "The quantum, in the end, was a surprise that no budget line could hold."
+ },
+ {
+  "id": "q003",
+  "teacher": "einstein",
+  "title": "Bern, nineteen hundred and five: the patent clerk and the packets of light",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "engineering"
+  ],
+  "source": "Original paraphrase. Facts: Einstein, technical expert third class at the Bern patent office; his March 1905 paper on light quanta and the photoelectric effect, which he told Conrad Habicht was very revolutionary; Lenard's 1902 findings; Millikan's tests, 1914 to 1916; the name photon coined by Gilbert Lewis in 1926; the 1921 Nobel Prize citing the photoelectric effect.",
+  "body": "I am twenty-six. I am a technical expert, third class, at the Swiss patent office, which means that from eight in the morning I read other people's inventions and decide whether they work. It is a splendid job for a physicist, because it teaches you to ask the only question that matters. How, exactly, does the thing do what it claims?\n\nI take that habit home with me. And that spring I turn it on light.\n\nThe trouble goes like this. A century of experiments had shown that light is a wave. It spreads, it bends round corners, it makes stripes of dark and bright. Fine. But there was an odd effect, found by Heinrich Hertz and studied by Philipp Lenard. Shine ultraviolet light on a clean metal plate and the plate spits out electrons. Now, what would you expect? A brighter light is a bigger wave, shaking harder, so it should kick the electrons out harder. Bright light, fast electrons.\n\nThat is not what happens. Brighter light gives you more electrons, yes, but each one leaves at the same speed. What changes the speed is the colour. Move from red towards violet and the electrons come out faster. And below a certain colour, nothing comes out at all, however brilliant the lamp. A blazing red lamp does nothing. A faint ultraviolet glow does the job.\n\nThink of a cork floating at the beach. A big slow wave lifts it gently, however large the wave. But a single stone, thrown hard, knocks it clean off the water. Now say that brightness is how many stones you throw each second, and colour is how hard each stone is thrown. Suddenly it all fits. Violet is a hard throw. Red is a soft one. Many soft stones never add up, because the cork meets them one at a time and cannot save up the effort. A few hard stones send it flying.\n\nIn March I wrote this up, and I told a friend in a letter that it was very revolutionary. I was not boasting. I was warning him. I suggested that light, when it deals with matter, behaves as if it came in separate packets, each with an energy set by its colour, in just the proportion that Planck had needed for his glowing oven. Planck thought the lumps belonged to the walls of the oven. I said no, I think they belong to the light itself.\n\nNobody believed me, for about twenty years. The American Robert Millikan spent years in Chicago testing my prediction, hoping to disprove it. He ended by confirming my rule exactly, while still doubting the packets. The word photon arrived only in nineteen twenty-six, from a chemist, Gilbert Lewis, and he meant something rather different, but the word stuck. And when the Nobel committee finally honoured me, they named this, the photoelectric effect, and not relativity, which some of them still doubted.\n\nHere is my small tangent. The camera in your pocket is a patent clerk's idea at work. Each tiny pixel is a trap for electrons, and every packet of light that arrives frees one. Count the electrons and you have counted the light, one stone at a time. The wave is still true. The packet is also true. I never found a way to make them sit comfortably together, and I am not certain anyone has.",
+  "opens": "history",
+  "bridgeIn": "Now meet a young man in a patent office in Bern, in the spring of nineteen hundred and five.",
+  "closes": "engineering",
+  "bridgeOut": "Every camera in every pocket is a small museum of that one idea."
+ },
+ {
+  "id": "q004",
+  "teacher": "faraday",
+  "with": [
+   "einstein"
+  ],
+  "title": "Faraday imagines light as a pluck on lines of force",
+  "mood": "wondering",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original writing. Facts: Faraday's discovery in September 1845 that magnetism rotates the plane of polarised light; his Friday Evening Discourse of April 1846, given after Wheatstone withdrew, from which came Thoughts on Ray-Vibrations; Einstein's debt to the field idea of Faraday and Maxwell, and his portraits of them.",
+  "body": "Let me tell you about the evening a lecturer lost his nerve, and what it led to.\n\nIt was April of eighteen forty-six, at the Royal Institution, in London, on a Friday, when the great and the curious gather in evening dress to hear something new. The speaker that night was to be Charles Wheatstone. Minutes before he was due on, he panicked, and fled into the street. Someone had to stand up. I was the man the Institution had, a former bookbinder's apprentice, and so I stood up and talked about something I had been turning over for months, though I had never dared to say it out loud.\n\nThe year before, I had found that a strong magnet can twist a beam of light. Light and magnetism, it seemed, were not strangers. And I had long believed that the space around a magnet is not empty, but threaded with invisible lines of force, like stretched elastic. So I asked the audience a question. What if light is nothing more than a shiver running along those lines? Pluck a guitar string and a ripple runs down it. Pluck a line of force and perhaps the ripple is light. No mysterious jelly filling space, as everyone then supposed. Just the lines themselves, trembling.\n\nI was not able to prove it. I had no mathematics worth the name. A Scotsman, James Clerk Maxwell, supplied it nearly twenty years afterwards, and showed that such trembling would travel at precisely the speed of light.\n\nNow here is what delights me. The young physicist Albert Einstein, who came after me by a lifetime, thought that Maxwell and I had given physics something it could not do without: the idea of the field, space itself holding the force. He kept our portraits in his study, I am told, which is the sort of company a man likes to keep.\n\nAnd when Einstein, in nineteen hundred and five, said that light arrives in separate packets, he did not throw the field away. He asked a harder question. If light is a pluck on the field, why does it land like a stone? Later physicists answered by making the field itself the fundamental thing, and saying that a packet of light is simply the smallest pluck the field allows. A guitar string with only whole plucks, no half ones.\n\nI find this very satisfying. A lecturer's panic in eighteen forty-six, a guess about elastic lines, and a hundred years later the whole of the physics of the small is written in that language. The lesson I take is modest. When you are asked to stand up unprepared, say what you have been secretly wondering. It may be the most useful lecture you ever give.",
+  "opens": "history",
+  "bridgeIn": "One Friday evening in eighteen forty-six, a lecturer fled and a bookbinder took his place.",
+  "closes": "philosophy",
+  "bridgeOut": "Perhaps the world is made not of things at all, but of what fields do when they are plucked."
+ },
+ {
+  "id": "q005",
+  "teacher": "einstein",
+  "title": "Stimulated emission: the laser that waited forty-three years",
+  "mood": "wondering",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: Einstein's 1916 and 1917 papers on the quantum theory of radiation introduced stimulated emission; Charles Townes demonstrated the maser in 1953 and 1954; Theodore Maiman operated the first laser, a ruby laser, at Hughes Research Laboratories in May 1960; later uses include fibre-optic communication, barcode scanners, compact disc players and eye surgery.",
+  "body": "Let me describe an idea of mine that sat on a shelf for forty-three years, and then lit up the world.\n\nIn nineteen sixteen and seventeen, I was thinking about how atoms and light talk to each other. An atom can hold extra energy, like a ball held up on a shelf. It can let that energy go, in a flash of light, in its own time, with no warning. That I knew. But when I did the accounting, the books would not balance unless there was a third thing. A passing packet of light, of exactly the right colour, can nudge a waiting atom into letting go. And the atom's flash comes out as a perfect twin of the packet that nudged it: same colour, same direction, marching in step.\n\nThat is stimulated emission. One packet in, two identical packets out. And if those two meet two more waiting atoms, you have four. Then eight. A chain reaction of perfectly matched light, instead of a scatter of different flashes.\n\nNotice what I did not do. I did not build anything. I did not think it was practical. It was a point of bookkeeping, to be sure the sums came out right.\n\nThe sums had to wait. To make the chain reaction run, you need more atoms waiting on the shelf than resting on the floor, and nature does not arrange that for you. It took the cleverness of the nineteen fifties, first with microwaves, then in May of nineteen sixty, when Theodore Maiman in California fired a flash lamp round a rod of pink ruby, and out came a beam so tidy that it barely spread.\n\nPeople first called it a solution looking for a problem. Now it reads the barcode on your tin of beans, carries your telephone call through glass thread under the ocean, and mends a retina in a few seconds.\n\nMy wise thing is this. A discovery may be finished in the head and still have to wait, not for a new idea, but for a new craft. The idea of the laser was complete in nineteen seventeen. What it lacked was the patience of engineers, and about four decades of better glass, better lamps and better mirrors.",
+  "opens": "science",
+  "bridgeIn": "Some ideas are finished long before the world is ready to build them.",
+  "closes": "engineering",
+  "bridgeOut": "The idea was ready in nineteen seventeen, and the craft caught up in nineteen sixty."
+ }
+]

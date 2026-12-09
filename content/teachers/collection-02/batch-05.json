@@ -1,0 +1,97 @@
+[
+ {
+  "id": "q021",
+  "teacher": "einstein",
+  "title": "Princeton, nineteen thirty-five: two gloves and the paper that was buried in formulas",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "natural philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Einstein, Podolsky and Rosen, Physical Review, 15 May 1935; the New York Times report of 4 May 1935; Podolsky wrote the text and Einstein complained in a letter to Schrödinger that the essential point was smothered by formalism; Bohr's reply appeared later in 1935; Schrödinger coined the word entanglement in 1935; Einstein's phrase about spooky action at a distance is from a 1947 letter to Born.",
+  "body": "In May of nineteen thirty-five, the New York Times ran a headline saying that Einstein attacks quantum theory. I had not even seen the paper in print. A journalist had heard about it from a colleague. That should tell you something about how things go in my life.\n\nThe paper had three authors. Boris Podolsky, Nathan Rosen and myself, all at the Institute at Princeton. Podolsky wrote it, because his English was better than mine, and when I read his draft I was not happy. I told Schrödinger in a letter that the essential point had been smothered in formulas. So let me tell you what I actually meant, without the formulas.\n\nTake two gloves, a left and a right, and put each in its own sealed box without looking. Mail one box to your friend on Mars. When you open yours and find a left glove, you instantly know that the one on Mars is a right glove. Is that spooky? Of course not. The gloves were a pair all along. Nothing travelled from your box to Mars. You merely learned something that was already true.\n\nNow here is my argument. Quantum theory describes pairs of particles that are linked a bit like the gloves. They interact, fly apart, and now sit far from each other, perhaps at opposite ends of the galaxy. According to the theory, you can choose to measure one particle in either of two ways, say one that gives its position and one that gives its speed. And whichever you choose, you then know the corresponding fact about its distant partner, without going anywhere near it.\n\nI made one assumption, which seemed to me too obvious to need defending. Whatever you do here cannot instantly change anything there. If so, the answer you learned about the distant particle must have been settled in advance, just as the glove was. And since you could have asked either question, both answers must have been settled in advance. But the theory cannot supply both. So, I concluded, the theory is incomplete. Some part of reality is missing from it.\n\nBohr replied the same year, with the same title as ours. I read his answer many times, as did everyone, and I found it very hard to follow. The gist, as I understood it, was that my phrase, without disturbing, was not as innocent as I thought. What you can say about the distant particle depends on the whole arrangement you choose here.\n\nSchrödinger gave the strange linkage a name that year, entanglement. And some years later, in a letter to Born, I called it spooky action at a distance. I want to be clear that I meant it as a complaint, not a description. I did not think the spookiness was real. I thought it showed the theory was unfinished.\n\nIt would be thirty years before someone found a way to test who was right. I did not live to see it. But I am told it was worth the wait, and that the answer was a surprise to everybody, including me.",
+  "opens": "history",
+  "bridgeIn": "Our next scene is Princeton, in the spring of nineteen thirty-five, and a newspaper headline that surprised its own subject.",
+  "closes": "philosophy",
+  "bridgeOut": "The argument was sound, but it rested on an assumption that nobody could yet test."
+ },
+ {
+  "id": "q022",
+  "teacher": "bell",
+  "title": "Geneva, nineteen sixty-four: Bell's theorem, told with a referee",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: John Bell, an accelerator physicist at CERN who pursued quantum foundations in his spare time, wrote his paper during a leave at Stanford in 1963 and 1964, published in the short-lived journal Physics in 1964; it was prompted by Bohm's 1952 pilot-wave theory; the CHSH game: the best classical strategy wins three rounds in four and entangled particles can win about 85.4 percent; no message can be sent by entanglement.",
+  "body": "I will begin with a confession. I was not employed to think about this. I was a physicist at CERN, near Geneva, whose job was to help design particle accelerators. The foundations of quantum mechanics were my hobby, and I did it in the evenings, and I kept it rather quiet. People who worried about such things in the sixties were thought to be wasting their talents.\n\nIn nineteen sixty-three I took a year's leave in California, and there, with time on my hands, I wrote a short paper. It appeared in nineteen sixty-four in a journal called Physics, which folded soon after. It is about the argument of Einstein, Podolsky and Rosen. Einstein had said that if distant particles show correlations, the answers must have been decided in advance, like gloves in boxes. I asked a precise question. Suppose that is true. What limit does it put on the correlations you can possibly see?\n\nLet me explain it as a game, because a game is easier to hear than a proof.\n\nTwo players, Alice and Bob, are put in separate rooms, far apart, with no way to communicate. A referee gives each a question, either the first kind or the second kind, chosen at random. Each must answer with a yes or a no. They win if their answers are the same, in every case except one. If both were given the second kind of question, they must give opposite answers. The players may agree a strategy beforehand, and may have anything they like in their pockets, but they may not talk once the game starts.\n\nWhat is the best they can do? If they simply always say yes, they win three rounds in four. Try as you will, however clever your plan, with every answer fixed beforehand, you cannot do better than three in four. That is the heart of the limit I found, though the game form was tidied up a few years later by Clauser, Horne, Shimony and Holt, and I have borrowed it. It is a plain fact of counting, not a fact of physics.\n\nNow give Alice and Bob each one of a pair of entangled particles, and let each measure their own particle in a way that depends on the question. The prediction of quantum mechanics is that they will win about eighty-five rounds in a hundred. That is higher than three in four, and no pre-agreed plan can reach it.\n\nSo the choices are stark. Either the answers are not settled in advance, or something here influences something there, or both. Einstein's two assumptions cannot both be kept. Notice that I have not told you which is false. That is a matter for experiment, and later experiments have found that quantum mechanics wins.\n\nTwo cautions. First, this does not let anyone send a message faster than light. Alice's answers, taken by themselves, look entirely random. Only when you bring both lists together, afterwards, does the pattern appear. Second, I did not set out to prove Einstein wrong. I wanted him to be right. I wanted a world in which things were decided in advance. I think the world has declined to oblige.",
+  "opens": "history",
+  "bridgeIn": "The next scene is Geneva, in the middle of the nineteen sixties, with a physicist working in his spare time.",
+  "closes": "science",
+  "bridgeOut": "The limit is a fact of counting, and nature has stepped over it."
+ },
+ {
+  "id": "q023",
+  "teacher": "bell",
+  "title": "Bertlmann's socks",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "literature",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Bell wrote the paper Bertlmann's socks and the nature of reality in 1980, about his CERN colleague Reinhold Bertlmann, who habitually wore socks of different colours; seeing one sock tells you about the other, which is an ordinary correlation, unlike the quantum case.",
+  "body": "Let me introduce a friend of mine, Reinhold Bertlmann, a physicist from Vienna who worked with us at CERN. Dr Bertlmann is known for many things, but chiefly for his socks. He never wears a matching pair. One is pink and the other is some other colour, and which foot gets the pink is entirely up to his morning mood.\n\nNow suppose you glimpse his left foot, and it is pink. You know at once, without even looking at the right foot, that his right sock is not pink. Is that a mystery? Of course not. You would not telephone a journalist to say that information has travelled from one foot to the other. Dr Bertlmann put on both socks at breakfast, and the colours were settled then.\n\nI wrote a paper about this, many years after my first one, and gave it his name. My point was that this sort of correlation is entirely ordinary. Pairs of things that were prepared together are alike, or opposite, and nobody is surprised.\n\nAnd the quantum correlations, I argued, are different. Not because they are stronger in some boring way. They are different in kind. In his socks, every outcome was decided at breakfast. In the quantum case, as my theorem showed, no scheme of decisions made in advance can reproduce what is seen.\n\nIt is a tribute to Dr Bertlmann that he took the whole thing in good part. I am glad to say that he took it all in good part.",
+  "opens": "literature",
+  "bridgeIn": "A paper's title can make a very good joke, and mine did.",
+  "closes": "science",
+  "bridgeOut": "Socks are decided at breakfast, but entangled particles are something else."
+ },
+ {
+  "id": "q024",
+  "teacher": "feynman",
+  "title": "Young's stripes and the clockwork arrows: the one mystery",
+  "mood": "impish",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "mathematics",
+   "science"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman; not his words. Facts: Thomas Young's double-slit experiment with light, 1801 to 1803, and his early steps on the Rosetta Stone; electron interference one electron at a time, Merli, Missiroli and Pozzi (Bologna, 1974) and Tonomura's group at Hitachi (1989); the Feynman Lectures, volume three, 1965, call the double slit the only mystery; Feynman's little-arrows account in his 1985 book QED; his advice in the 1964 Messenger Lectures not to keep asking how can it be like that.",
+  "body": "Start in London, about eighteen hundred and one, with a doctor called Thomas Young. Young was a prodigy and an irritating one. He practised medicine, explained how the eye focuses, and made the first real progress on the Rosetta Stone. In his spare time he did an experiment that proved light is a wave.\n\nHe let sunlight through a tiny hole, and then through two close slits in a card, and onto a wall. If light were a stream of tiny bullets, you would see two bright patches, one behind each slit. Instead he saw a row of bright and dark stripes. The waves from the two slits overlap. Where crests meet crests the light is doubled, and where crests meet troughs it cancels to darkness. Ripples on a pond do the same.\n\nNow do it with electrons. Fire them one at a time at two slits, and put a screen behind. Each electron arrives as a single dot, a single click, like a little bullet. So you expect two heaps of dots. But as the dots build up, one at a time, over hours, they gather into stripes. Bright bands where many land, bands of nothing where none do.\n\nThink what that means. A single electron, alone, with nothing to interfere with, somehow knows about both slits. The stripes appear even when the electrons are sent so slowly that only one is ever in the apparatus. If you place a detector at one slit to see which way each electron went, the stripes vanish and you get two heaps. Look, and it behaves like a bullet. Do not look, and it behaves like a wave.\n\nI used to say that this one experiment contains the only mystery in quantum mechanics. Everything else is a consequence.\n\nHow do we calculate the stripes? Here is my picture, and it requires no equations. For each possible route the electron might take, imagine a tiny clock hand, a little arrow. The arrow turns as the electron travels, a certain number of turns for each bit of the journey. At the screen, add up the arrows from every route, head to tail. If they mostly point the same way, the total is long and you get a bright band. If they point in different directions and cancel, the total is short and you get a dark one. And the chance of a landing is the square of the length of the total.\n\nThat is it. Add up the clockwork arrows of every route, and the stripes appear.\n\nI should add what I said once to a class, which I will paraphrase rather than pretend I recall the exact words. I said that I think I can safely say nobody understands quantum mechanics, and that you should avoid, if you possibly can, asking yourself how can it be like that. That was not an invitation to stop thinking. It was a warning that nature may refuse to be like anything you have seen before.",
+  "opens": "history",
+  "bridgeIn": "We begin in London around eighteen hundred and one, with a doctor who liked to experiment with sunlight.",
+  "closes": "science",
+  "bridgeOut": "Add up the clockwork arrows of every possible route, and the stripes appear."
+ },
+ {
+  "id": "q025",
+  "teacher": "faraday",
+  "title": "The clock that counts atoms",
+  "mood": "wondering",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: pendulum clocks, then quartz clocks (Bell Laboratories, 1927); the first accurate caesium atomic clock was built by Louis Essen and Jack Parry at the National Physical Laboratory in Teddington in 1955; since 1967 the second has been defined as a fixed number of cycles of radiation from caesium atoms, 9,192,631,770; the international prototype kilogram, a metal cylinder in Paris, defined the kilogram until 2019; satellite navigation depends on atomic clocks.",
+  "body": "A measurement means nothing unless two people, in two cities, can agree what a pound or a yard or an hour is. And the great difficulty of all standards is that the standard is a thing, and things change.\n\nIn my day the standard yard was a bar of metal kept in London, and in eighteen thirty-four it was destroyed in the fire that burned down the Houses of Parliament. In Paris, I am told, the standard kilogram of your day, a cylinder of platinum alloy, was locked away under bell jars, so carefully that it needed three keys. Even so, it was found over the years to have wandered very slightly from its own copies. A standard that drifts is a standard of nothing.\n\nTime was worse. The turning of the Earth is not perfectly steady. Pendulums respond to the weather. A quartz crystal, which was a great invention of the nineteen twenties, hums at a steady rate, but it ages and varies from one crystal to the next.\n\nThen came a thought from the quantum people which, in my day, I should have found magical. All atoms of the same kind are exactly alike. Not nearly alike, but identical, because the staircase of energy steps is fixed by nature. A caesium atom, in Teddington or Tokyo or on a satellite, has precisely the same step, and a precisely fixed rate at which its light vibrates. Every atom is a perfect copy of the master, with no vault needed.\n\nIn nineteen fifty-five two Englishmen, Louis Essen and Jack Parry, at the National Physical Laboratory, built the first reliable clock that counts the vibrations of caesium. Since nineteen sixty-seven, the second has not been defined by the turning of the Earth, but as a particular enormous number of vibrations of that atom, a little over nine billion of them. The best such clocks would not lose a second in about a hundred million years.\n\nAnd what is the practical use? It is not in a laboratory. Every aeroplane and every phone that finds its place on a map listens to a constellation of satellites, each carrying an atomic clock. A billionth of a second's error in a clock is thirty centimetres of error in your position. Your road is found by atoms that cannot lie about the time.\n\nMy wise thing is this. When you are looking for a standard that never drifts, do not search among the things that people make. Search among the things that nature makes in unlimited copies.",
+  "opens": "science",
+  "bridgeIn": "A good standard of measurement is one that nobody can tamper with and nothing can wear out.",
+  "closes": "engineering",
+  "bridgeOut": "The best standard of time is something that nature makes in unlimited identical copies."
+ }
+]

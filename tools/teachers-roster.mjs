@@ -22,7 +22,15 @@ export const TEACHERS = {
   feynman:     { name: 'Richard Feynman', short: 'Feynman', era: '1918 to 1988', modernOnly: true, pron: 'his',
                  why: 'His writing is in copyright, so every piece is an original paraphrase, never his words.' },
   gates:       { name: 'Bill Gates', short: 'Bill Gates', era: 'born 1955, living', modernOnly: true, pron: 'his',
-                 why: 'A living author, so every piece is an original paraphrase, never his words.' }
+                 why: 'A living author, so every piece is an original paraphrase, never his words.' },
+  planck:      { name: 'Max Planck, German physicist', short: 'Planck', era: '1858 to 1947', modernOnly: true, pron: 'his', added: true, why: 'Translations of his writing are largely in copyright, so every piece is an original paraphrase.' },
+  einstein:    { name: 'Albert Einstein', short: 'Einstein', era: '1879 to 1955', modernOnly: true, pron: 'his', added: true, why: 'Most English translations of his writing are in copyright, so every piece is an original paraphrase, never his words.' },
+  bohr:        { name: 'Niels Bohr of Copenhagen', short: 'Bohr', era: '1885 to 1962', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  debroglie:   { name: 'Louis de Broglie, French physicist', short: 'de Broglie', era: '1892 to 1987', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  heisenberg: { name: 'Werner Heisenberg', short: 'Heisenberg', era: '1901 to 1976', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  schrodinger: { name: 'Erwin Schr\u00f6dinger', short: 'Schr\u00f6dinger', era: '1887 to 1961', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  everett:     { name: 'Hugh Everett the Third', short: 'Everett', era: '1930 to 1982', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  bell:        { name: 'John Stewart Bell of CERN', short: 'Bell', era: '1928 to 1990', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' }
 };
 export const THREADS = ['core', 'wise-things', 'cross-commentary'];
 export const SUBJECTS = LINK.SUBJECTS;

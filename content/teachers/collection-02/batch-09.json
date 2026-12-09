@@ -1,0 +1,21 @@
+[
+ {
+  "id": "q041",
+  "teacher": "everett",
+  "title": "Wigner's friend, and the friend who splits",
+  "mood": "laconic",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "natural philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Eugene Wigner, Hungarian-born Princeton physicist, posed the friend thought experiment in 1961; he first read it as showing that consciousness plays a role in collapse and later moved away from that view after decoherence was understood; in a many-worlds reading the friend and then Wigner each split; a 2019 experiment at Heriot-Watt University used photons to mimic the scenario and its meaning is still debated.",
+  "body": "Eugene Wigner was a Hungarian physicist at Princeton, kind, formal, a future Nobel prizewinner, and he had a way of making a joke sound like a warning. In nineteen sixty-one he asked us to imagine a friend in a laboratory.\n\nHere is the story. Wigner's friend sits in a sealed room with a single quantum particle in a blend of two states, and a detector. The friend measures it. Quantum theory, as usually taught, says that when the friend looks, the blend collapses, and she sees one result, say a flash. But Wigner is outside, with the door shut. Wigner has not looked. To Wigner, the particle, the detector and the friend herself are one big physical system, and the same theory says that the whole room should be in a blend: a friend who has seen the flash, and a friend who has not. So what is the state of the room? Has the collapse happened, as the friend says, or not, as Wigner's equations say?\n\nWigner took it, at first, as a sign that consciousness has a special role. A mind, he thought, is what ends the blend. I did not agree, and in my version there is nothing to resolve.\n\nThink of the forking river. When the friend looks, the room splits into two branches. In one the friend sees a flash. In the other she sees none. Each friend is perfectly certain of her own result. Now Wigner opens the door and asks. He splits too. In one branch he meets the friend who saw the flash, and in the other, the friend who did not. Each Wigner finds his friend's report agrees with the detector's record. There is no contradiction, because there was never a single collapse. There are only conversations, each with a consistent story.\n\nI should add that the story did not end in nineteen sixty-one. Wigner himself, in later years, turned away from the idea that consciousness is needed, after others had shown how the surroundings spoil the blend without any help from a mind.\n\nAnd in two thousand and nineteen, a team in Edinburgh built a tiny version, with photons playing the part of the friends. Their results are being argued over, and they suggest that we may have to give up one of several comfortable assumptions about facts that hold for everybody at once. Which assumption is a matter of lively debate. I find it cheering that a problem I thought about as a student can still start a quarrel.",
+  "opens": "history",
+  "bridgeIn": "A Hungarian professor at Princeton once put a friend in a box, and it was a joke with a serious edge.",
+  "closes": "science",
+  "bridgeOut": "A thought experiment about a friend in a box has become an experiment on a laboratory bench."
+ }
+]

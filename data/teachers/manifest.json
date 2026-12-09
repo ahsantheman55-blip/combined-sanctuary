@@ -32,6 +32,37 @@
     "cross-commentary": 33,
     "contest": 29
    }
+  },
+  {
+   "id": "c02",
+   "name": "Imaginative Teachers, collection 2: the Quantum series, from a glowing oven to the 2022 Nobel Prize",
+   "date": "2026-12-09",
+   "description": "The first Quantum collection: intuition over equations, from Planck's desperate guess in 1900 and Einstein's photon to Heligoland, Solvay, the cat, the EPR paradox, Bell's theorem, Aspect's experiments, decoherence, many worlds, pilot waves and quantum computing, with a wise-things thread on quantum inventions, cross-commentary between teachers, Philosophers versus Historians rounds, and a handful of satires.",
+   "file": "c02.json",
+   "pieces": 46,
+   "minutes": 142,
+   "teachers": [
+    "planck",
+    "einstein",
+    "faraday",
+    "bohr",
+    "debroglie",
+    "heisenberg",
+    "schrodinger",
+    "johnson",
+    "feynman",
+    "bell",
+    "everett",
+    "euclid",
+    "herodotus",
+    "socrates"
+   ],
+   "threads": {
+    "core": 32,
+    "cross-commentary": 4,
+    "wise-things": 6,
+    "contest": 4
+   }
   }
  ]
 }

@@ -1,0 +1,113 @@
+[
+ {
+  "id": "q011",
+  "teacher": "heisenberg",
+  "title": "The uncertainty principle is a note, not a clumsy hand",
+  "mood": "earnest",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "mathematics",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: Heisenberg wrote his uncertainty paper in Copenhagen in February and March 1927 while Bohr was on a skiing holiday in Norway; Bohr objected on his return that the disturbance picture of the gamma-ray microscope was not the heart of it, and the dispute was heated, with Heisenberg reportedly in tears; Heisenberg added a note acknowledging Bohr; a short pulse has a spread of frequencies and a pure tone needs time, a property of all waves.",
+  "body": "Copenhagen, February of nineteen twenty-seven. Niels Bohr has gone skiing in Norway for a holiday. For weeks I have been alone in the attic of his institute, wrestling with a question. How can an electron have a position, and a speed, and obey our new rules? And in his absence, I wrote the paper that made my name. It is about uncertainty. And, as Bohr was shortly to tell me, I had explained it wrongly.\n\nHere is my first explanation, which many books still repeat. To see an electron, you must shine light on it. Light is made of packets, and a packet bumps the electron. So the more precisely you pin down where it is, with a short sharp flash, the harder you kick it, and the less you know about its speed. A clumsy hand disturbing a delicate thing. It sounds sensible, and it is part of the story.\n\nWhen Bohr came back, he said it was not the heart of the matter. The real reason, he said, is that the electron is a wave, and waves cannot be pinned in two ways at once. We argued for weeks. I am told I ended up in tears. I put a note at the end of my paper to thank him, and he was right.\n\nHere is the picture that makes it clear. Think of music. Suppose I want to play you a note of a single pure pitch. I need to hold it for a good while. A long steady note has a definite pitch. Now suppose I want to say precisely when something happens, and I give you a sharp clap. A clap has no pitch at all. It is a smear of every pitch at once. A short sound cannot have a sharp pitch, and a sharp pitch cannot be short. That is not clumsiness. That is simply what a wave is.\n\nNow apply it to the electron. Its position is where the wave is concentrated. Its speed is the pitch of the wave. A wave squeezed into a tiny space is a clap, a mix of many speeds. A wave with one clean speed is a long steady tone, spread over a great distance. The trade-off is built into having a wave at all.\n\nTwo warnings. First, this is not about our instruments being poor. Even a perfect instrument would meet the same limit, because the limit lies in what an electron is. Second, the numbers are tiny. For a cricket ball or a car, the trade-off is far too small to matter anywhere in the universe.\n\nSo the next time you hear that quantum theory says nothing can be known for sure, I would gently correct it. It says there are pairs of questions that cannot both be sharp, in the way a clap cannot have a pitch. Everything else can be known as well as you please.",
+  "opens": "history",
+  "bridgeIn": "Back to Copenhagen, in the winter of nineteen twenty-seven, while the great man was away on skis.",
+  "closes": "philosophy",
+  "bridgeOut": "Some pairs of questions simply cannot both be sharp, and that is a fact about waves."
+ },
+ {
+  "id": "q012",
+  "teacher": "schrodinger",
+  "title": "Arosa, Christmas nineteen twenty-five: a holiday and a wave equation",
+  "mood": "elegant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "mathematics",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Schrödinger, at Zürich, was asked by Peter Debye to present de Broglie's thesis and replied with wave mechanics; he spent Christmas 1925 at the Villa Herwig, Arosa, with a companion other than his wife, whose identity is unknown to historians; his first wave-mechanics paper was submitted in January 1926; Chladni's sand figures on vibrating plates, 1787; Born proposed the probability interpretation in mid-1926; his reported remark to Bohr about quantum jumping is as Heisenberg later reported it.",
+  "body": "Let me begin with a mystery that my biographers have never solved. At Christmas of nineteen twenty-five, I left my wife in Zürich and went to a villa in the Swiss mountains, at Arosa, with a lady friend. Who she was, I will not say. Historians have searched for her for a century, and so far they have found nothing. I mention it only so that you know that it was not a dull holiday.\n\nI came home having found something, and what I found was a wave equation for the electron.\n\nHere is how it began. A colleague, Peter Debye, had asked me a few weeks earlier to give a talk about the young Frenchman de Broglie, who said that the electron is a wave. Debye added, rather pointedly, that a wave ought to have a wave equation. I was in my late thirties, past the age at which physicists are supposed to do their great work, so I took it as a challenge.\n\nNow picture a metal plate, and sand scattered on it. Draw a violin bow across the edge. The plate sings, and the sand dances away from the shaking parts and gathers along the places that stay still. You see patterns, stars and rings and crosses, and each note has its own pattern. A German, Ernst Chladni, showed that in seventeen eighty-seven. The plate does not allow every pattern. Only certain ones fit its shape, and each belongs to one particular note.\n\nThat, in essence, is what my equation does for an atom. The electron's wave surrounds the nucleus, and only certain patterns fit, each with its own energy. Those are the steps of Bohr's staircase, but now they were not declared. They fell out of the mathematics, the way notes fall out of a violin plate. And the patterns have shapes: a round ball, a figure of eight, a four-petalled flower. Those shapes are the reason the chemistry in your body works as it does.\n\nI was delighted, because I thought this had got rid of what I disliked: the sudden jumps of Bohr's atom. I imagined the electron to be a smeared-out cloud of real stuff. Then Max Born explained, correctly I now admit, that the wave is not a cloud of electron. It tells you the chance of finding the electron at each place. Where the wave is high, an electron is likely to turn up.\n\nI did not like this, and I said so. When I visited Bohr in Copenhagen, the argument went on for days. According to Heisenberg's later account, I told Bohr that if all this damned jumping was here to stay, I was sorry I ever had anything to do with the subject. I do not remember using precisely those words, but it was my feeling.\n\nAnd so I became the strangest of figures: the author of the central equation of quantum mechanics, who spent much of his life searching for a way to believe it differently.",
+  "opens": "history",
+  "bridgeIn": "Our next scene is a mountain villa in Switzerland, at Christmas in nineteen twenty-five.",
+  "closes": "science",
+  "bridgeOut": "A holiday, a violin plate and a wave equation gave us the shapes of the atom."
+ },
+ {
+  "id": "q013",
+  "teacher": "johnson",
+  "title": "I refute it thus: why a stone pushes back",
+  "mood": "robust",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "philosophy",
+   "natural philosophy",
+   "science"
+  ],
+  "quotes": [
+   {
+    "text": "I refute it thus",
+    "source": "James Boswell, The Life of Samuel Johnson, 1791 (public domain; Boswell died 1795)",
+    "of": "johnson"
+   }
+  ],
+  "source": "Quotation from Boswell (public domain). Facts: Boswell recorded Johnson kicking a large stone in reply to Berkeley's immaterialism, in 1763; atoms are mostly empty space; the Pauli exclusion principle (1925) keeps electrons out of the same state, which with the uncertainty principle gives matter its resistance to compression; Freeman Dyson and Andrew Lenard proved in 1967 that the exclusion principle is what keeps bulk matter stable.",
+  "body": "Mr Boswell tells a story about me which I cannot deny. We had just left church, and he and I were discussing a clever argument of the Bishop of Cloyne, Doctor Berkeley, who held that nothing exists except as it is perceived by a mind. Boswell observed that, though we are satisfied the doctrine is not true, it is impossible to refute it. I answered by striking my foot with great force against a large stone, until I rebounded from it, and saying, \"I refute it thus.\"\n\nI was pleased with this at the time. I am more pleased with it now, because I have been informed what my foot actually did.\n\nThe stone, you see, is not what I believed. An atom, I am told, is almost entirely empty space. If its centre were a pea, the atom would be a stadium. So when my boot met the stone, nothing met nothing, across gaps as vast as the ones between parishes. Why, then, did I bounce?\n\nHere is the answer, and I give it as it was explained to me. The electrons in the stone, and in my boot, obey a rule which a young Austrian called Wolfgang Pauli discovered: no two electrons may occupy exactly the same state. Imagine a theatre in which every seat can hold one person only. The first arrivals take the best seats, near the stage. Latecomers must go to the gallery, where they have a higher climb and, in the case of an electron, a higher energy. Every seat close to the nucleus is taken, and any attempt to squeeze more in forces electrons up to the gallery, which costs a great deal of energy.\n\nNow push your boot at the stone. You are not bumping solid things together. You are trying to cram the electrons of my boot into the same seats as those of the stone, and the theatre will not allow it. The push you feel is the refusal of a crowd to sit in the same chair. Solidity is a rule of etiquette.\n\nAnd there is a moral which I find congenial. Mr Boswell was right that a mere argument cannot refute Berkeley. But the foot does not argue. It simply meets the world, and the world pushes back, in a manner that does not depend on whether any mind is looking. The stone would resist my boot whether the Bishop approved or not.\n\nLet me end with a confession, for I am an honest man. I never knew why the stone pushed back, and I believed it was because it was full. It is not full at all. What fills it is a rule. I find that I like the real answer much better than my own.",
+  "opens": "literature",
+  "bridgeIn": "Mr Boswell records a day on which I kicked a stone, and I have since learned what the stone was doing.",
+  "closes": "science",
+  "bridgeOut": "Solidity, it turns out, is a rule of etiquette among electrons."
+ },
+ {
+  "id": "q014",
+  "teacher": "johnson",
+  "title": "Doctor Johnson defines a quantum leap",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "linguistics",
+   "science",
+   "economics"
+  ],
+  "quotes": [
+   {
+    "text": "a harmless drudge",
+    "source": "Samuel Johnson, A Dictionary of the English Language, 1755 (public domain; Johnson died 1784)",
+    "of": "johnson"
+   }
+  ],
+  "source": "Quotation from Johnson's Dictionary (public domain); the new entries are invented satire. Facts: in physics a quantum jump is the smallest allowed change in an atom's energy, and it is abrupt; quantum is Latin for how much; Quantum of Solace is the title of a short story by Ian Fleming and a later film.",
+  "body": "I am invited to complete my Dictionary with a new entry. Lexicographer, as I once defined him, is a writer of dictionaries, a harmless drudge. I accept the drudgery. Let us proceed.\n\nQuantum, noun. From the Latin, meaning how much. A definite amount, and in particular the smallest amount into which a thing can be divided.\n\nLeap, verb. To jump suddenly.\n\nQuantum leap, noun phrase. In the language of the atomists, the step of an atom from one level of energy to another. It is the smallest change that can occur. It is sudden, and nobody can say when it will happen, only how often. In the language of the advertiser, it is the largest change imaginable, and is sold in the form of a new mattress.\n\nI have collected the following specimens from the age. A quantum leap in customer satisfaction, which is to say, the smallest possible increase. A quantum leap forward for the company, which means the company has moved a very short distance, suddenly, at a time nobody predicted. I am told there is a film called Quantum of Solace, which promises, with admirable honesty, the smallest quantity of comfort that is physically allowed.\n\nAnd there is quantum healing, quantum wellness, quantum water. I looked into the last of them, and found it to be water.\n\nLet me be a fair-minded critic, which is the only kind worth being. The advertisers have not entirely blundered. The jump of an atom is indeed abrupt and unpredictable, and the metaphor of suddenness is a sound one. It is only the metaphor of size that is upside down. If you wish to describe an enormous change, I would recommend the word enormous. If you wish to describe the smallest change that nature permits, the word quantum is exact, and I should like to see it used so, at least once, in a press release.\n\nQuantum leap, then, as amended: a very small jump, taken all at once. Do try to remember it, when next you are told that a quantum leap is coming.",
+  "opens": "literature",
+  "bridgeIn": "A dictionary-maker may be forgiven for noticing when a word has been put to the wrong use.",
+  "closes": "science",
+  "bridgeOut": "A quantum leap, correctly used, is a very small jump taken all at once."
+ },
+ {
+  "id": "q015",
+  "teacher": "heisenberg",
+  "title": "Heisenberg is pulled over",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original satire on a well-known modern joke; no real incident is claimed. Facts: the uncertainty principle concerns pairs such as position and momentum of a wave, is not a limit of clumsy instruments, and is negligible for cars; Schrödinger's cat thought experiment of 1935.",
+  "body": "I am told there is a joke about me, and that you have all heard it. A policeman pulls me over and says, do you know how fast you were going? And I reply, no, but I know exactly where I am.\n\nI have thought about this joke for a long while, and I have several complaints.\n\nFirst, I know of no policeman who ever recorded such a stop. The nearest thing in my story is the ferry to Heligoland, where the only trouble was hay fever.\n\nSecond, the joke gets the physics wrong, though it does so with great style. The policeman's radar gun does not trouble me. A car is a heavy object, and its uncertainty is so tiny that a speed camera would have to be accurate to many, many places of decimals before the difficulty began to show. If I truly did not know how fast I was going, the explanation would have nothing to do with my principle, and everything to do with my driving.\n\nThird, and here I am quite serious, the joke suggests that the trade-off comes from the policeman looking. That is the most common mistake of all. It is not that his looking disturbs me. It is that a wave cannot be both short and of a single pitch. If he wanted to be more accurate about where I was, a good wave would simply have to be a mixture of many speeds. The joke is funny precisely because it is a muddle.\n\nNow let me be generous, since a physicist must be able to tell when a joke is better than the idea it is about. The joke has done something that no lecture of mine ever did. It has made the words uncertainty principle familiar to people who will never see an equation. For that, I forgive it.\n\nThere is, I am told, a sister joke. Schrödinger is pulled over, and the policeman asks him to open the boot. Do you know you have a dead cat in here? says the policeman. Schrödinger replies: well, now I do. That one is rather better, and I wish I had thought of it first.\n\nIf you are ever stopped by a policeman, and tempted to cite my principle, do not. The fine will be larger, and the physics will still be wrong.",
+  "opens": "history",
+  "bridgeIn": "There is a joke about me, and I must register a few objections.",
+  "closes": "philosophy",
+  "bridgeOut": "The joke is a muddle about the principle, and I have grown rather fond of it."
+ }
+]

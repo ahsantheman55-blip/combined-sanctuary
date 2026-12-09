@@ -1,0 +1,107 @@
+[
+ {
+  "id": "q026",
+  "teacher": "bell",
+  "title": "Orsay, nineteen eighty-two: Aspect switches the dials in mid-flight",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Clauser, Horne, Shimony and Holt proposed a testable form in 1969; Freedman and Clauser performed the first test at Berkeley in 1972 with calcium atoms; Alain Aspect visited Bell at CERN in the mid 1970s and was asked whether he had a permanent position; Aspect's three experiments at Orsay, 1981 and 1982, the last with polarisers switched during the flight of the photons, which were roughly twelve metres apart; switching took about ten billionths of a second against about forty billionths for light to cross; remaining loopholes concerned lost photons.",
+  "body": "My theorem was a piece of paper. Nature had not yet been asked. Between nineteen sixty-four and nineteen eighty-two, a handful of brave experimenters asked her.\n\nFirst came a proposal in nineteen sixty-nine by four Americans, Clauser, Horne, Shimony and Holt, who turned my abstract limit into something you could actually measure with light. In nineteen seventy-two, John Clauser and Stuart Freedman did it at Berkeley, with photons from excited calcium atoms. The answer came out in favour of quantum mechanics. I was pleased, but I was not satisfied. A critic could say that the settings of the detectors might have been fixed long before the photons set out, and that some quiet signal at ordinary speed could have told each detector what the other was doing.\n\nThen, in the middle of the nineteen seventies, a young Frenchman called Alain Aspect came to see me at CERN. He told me he wanted to do a cleaner experiment. I asked him a question which Aspect has since said he found rather alarming. I asked whether he had a permanent job. I asked because this subject was not a good one to build a career on. Fortunately he was stubborn.\n\nAt Orsay, outside Paris, between nineteen eighty-one and eighty-two, Aspect and his team did three experiments. The third is the beautiful one. The two detectors were about twelve metres apart. Light takes about forty billionths of a second to cross that distance. They arranged that, while the photons were still in flight, each detector's setting was switched, back and forth, in about ten billionths of a second, by a device driven independently on each side. So the choice of which question to ask was made after the photons had left, too late for any signal at the speed of light to inform the other side.\n\nThink of Alice and Bob in the game I described, with a referee whose questions arrive at the very last instant, when no whisper could cross the gap in time. And still the results beat the limit that any pre-agreed plan could reach, and agreed with quantum mechanics.\n\nI was on the jury when Aspect defended his thesis. I am not one to gush, but I will say that it gave me a happy afternoon.\n\nBe honest about what remained. Many of the photons never reached the detectors, and a sceptic could say that the ones which got through might have been an unfair sample. That loophole would take another thirty years to close. But the central question, whether nature will let distant things be correlated more strongly than any pre-agreed plan allows, had been put in the most direct way available. The answer was yes. And a theory that I had started to write down in my spare time, to find out whether Einstein could be right, had told us that he could not be, at least not in the way he had hoped.",
+  "opens": "history",
+  "bridgeIn": "The story of the theorem is a story of brave experimenters, and we begin with a young Frenchman at the door.",
+  "closes": "philosophy",
+  "bridgeOut": "Nature had been asked directly, and she did not side with the pre-agreed plan."
+ },
+ {
+  "id": "q027",
+  "teacher": "einstein",
+  "title": "What I would make of the Nobel Prize of two thousand and twenty-two",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase, an imagined reaction. Facts: loophole-free Bell tests in 2015 at Delft (electron spins in diamond about one and a third kilometres apart), at NIST in Boulder and in Vienna (photons); the Big Bell Test of 2016 used about one hundred thousand volunteers; in 2017 a Chinese satellite distributed entangled photon pairs to ground stations about twelve hundred kilometres apart; the 2022 Nobel Prize in Physics went to Alain Aspect, John Clauser and Anton Zeilinger for experiments with entangled photons, establishing the violation of Bell inequalities and pioneering quantum information science.",
+  "body": "Imagine that I have been shown the newspaper. It is October of two thousand and twenty-two. The Nobel Prize in Physics has gone to three men, Alain Aspect, John Clauser and Anton Zeilinger, for experiments with entangled photons, which established that Bell's limit is broken, and which pioneered what they call quantum information science. I should like to put a few thoughts in order, as one does when told one was wrong.\n\nFirst, congratulations are in order. Not to me. Clauser was a young Californian who, in nineteen seventy-two, built the first test with a colleague, while senior people told him it was a waste of a career. Aspect did the careful experiments in Paris in the early eighties. Zeilinger, in Vienna, spent decades turning a philosophical oddity into a toolkit, including an early teleportation of the state of a particle, in nineteen ninety-seven, and I am happy to admit I should never have predicted such a word.\n\nSecond, the experiments got tighter. Until two thousand and fifteen there were still loopholes: photons lost in transit, detectors too close together. That year, three groups closed them. One in Delft, using tiny magnets in diamonds more than a kilometre apart. One in Boulder, in Colorado, and one in Vienna, both with light. All three agreed, at once, with quantum theory. A year later, about a hundred thousand volunteers from around the world played a video game to supply the random choices of detector settings, in case a stubborn sceptic worried the machines were not random enough. And in two thousand and seventeen, a Chinese satellite sent entangled light to two ground stations over twelve hundred kilometres apart. All in agreement.\n\nThird, what exactly have I lost? Not the argument, in the sense of being refuted on the facts. My complaint was that the theory was incomplete. What was settled is that no completion of the kind I wanted, with answers fixed in advance, and nothing here affecting there, can be right. One of my two cherished assumptions must go. I was quite wrong to think neither would.\n\nBut fourth, and this is the part that gives me great pleasure. The thing I called spooky is now a resource. It is used to share secret keys that cannot be copied unnoticed, and to build computers. The paper that Podolsky and Rosen and I wrote, in a hurry, in Princeton, to complain that the theory was strange, is cited by people who build things with that strangeness.\n\nIf a physicist can be beaten by his own objection, and thereby start a new science, I recommend the experience.",
+  "opens": "history",
+  "bridgeIn": "Imagine that I am handed a newspaper from October of two thousand and twenty-two.",
+  "closes": "science",
+  "bridgeOut": "My objection to the theory had become the foundation of a new technology."
+ },
+ {
+  "id": "q028",
+  "teacher": "schrodinger",
+  "title": "Why the cat looks like a cat: decoherence",
+  "mood": "elegant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Dieter Zeh in Heidelberg, 1970, and Wojciech Zurek in the early 1980s developed decoherence; Serge Haroche's and David Wineland's experiments in the 1990s watched small cat states lose coherence, and the two shared the 2012 Nobel Prize in Physics; decoherence explains why interference vanishes for large objects but does not by itself explain why a single outcome is seen.",
+  "body": "I promised you the answer to the cat's complaint. It took some thirty-five years after my paper for anyone to take it seriously, and the first man to do so, a young physicist in Heidelberg, Dieter Zeh, was largely ignored. Later an American, Wojciech Zurek, and others developed his idea, and it now has a name: decoherence.\n\nLet me build it step by step. Recall the stripes made by electrons passing two slits. The stripes arise because the electron's wave goes through both slits and the two parts overlap. Now suppose that a single air molecule bounces off the electron, and by its recoil carries away some trace of which slit the electron passed. That is enough. The stripes are gone. It does not matter whether any person ever looks at that molecule. The mere fact that a record exists in the world, anywhere, kills the stripes.\n\nSo the lesson is that interference is a very delicate thing. It needs the system to be absolutely private. If the world gets to learn which way, the blend is spoilt.\n\nNow think about the cat. A cat is not an electron in a vacuum. It is a vast number of atoms, warm, hot indeed, bumped continuously by air molecules, and radiating light and heat in every direction. Every atom of it leaves a trace in the world. Within a time far shorter than a millionth of a millionth of a second, the surroundings have recorded everything. Long before any human lifts the lid, the blend has gone.\n\nThink of it this way. A whispered secret passed between two people is easily kept. Put it in a stadium of thirty thousand gossiping people, and it is everywhere at once. It has not been destroyed. It has been spread so widely that nobody could ever collect it back. The blend of live and dead cat is still, in a sense, somewhere in the universe, but spread through the air, the walls and the light, in such a way that no experiment could ever recover it.\n\nExperiments have confirmed the idea. In the nineteen nineties, in Paris and in Colorado, Serge Haroche and David Wineland and their groups created tiny blended states and watched them fade, in a controlled manner, when the world was allowed to peep. They shared a Nobel Prize in two thousand and twelve.\n\nNow the honest limit. Decoherence explains why a cat does not look like a blend. It does not, by itself, explain why, when the blend has gone, you find one particular outcome, and not the other. Why alive, and not dead? On that, my colleagues disagree, and they have good arguments on several sides, as other pieces in this series will show. But the cat's complaint is settled. She is a cat, and a very busy one.",
+  "opens": "history",
+  "bridgeIn": "I owe you the answer to the cat's complaint, and it begins in Heidelberg in nineteen seventy.",
+  "closes": "philosophy",
+  "bridgeOut": "The cat is a cat, and the question of why she is alive rather than dead remains open."
+ },
+ {
+  "id": "q029",
+  "teacher": "heisenberg",
+  "title": "Tunnelling: the microscope that feels the atoms",
+  "mood": "quiet",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: quantum tunnelling was applied to alpha decay by Gamow in 1928, independently of Gurney and Condon; the scanning tunnelling microscope was invented in 1981 by Gerd Binnig and Heinrich Rohrer at IBM Zurich and won the 1986 Nobel Prize in Physics; the tunnelling current falls steeply as the tip is withdrawn; in 1989 Donald Eigler at IBM Almaden positioned xenon atoms to spell IBM; flash memory relies on tunnelling; tunnelling helps the sun's hydrogen to fuse.",
+  "body": "Listen at a thick wall. You hear a muffled version of the conversation next door. The sound has leaked through. Now imagine the wall is thin. The conversation leaks through much more clearly. That, in everyday terms, is quantum tunnelling.\n\nA wave is not stopped dead by a barrier. It dies away inside it, quickly but not at once. If the barrier is thin enough, a little of the wave is still alive on the far side. For a wave that tells you the odds of finding a particle, that means a small chance of finding the particle on the other side of a wall that, by the old rules, it could never cross.\n\nIn nineteen twenty-eight a Russian-born physicist, George Gamow, used this to explain why certain atoms spit out particles. The particle sits inside the nucleus, in a trap with walls it cannot climb. And yet, now and then, it leaks out. The same idea explains the sun. The protons in its core repel one another, and the sun is not hot enough for them to climb over the barrier. They tunnel through, a few at a time, and that is why the sun shines steadily for billions of years instead of blazing up and ending.\n\nNow the invention. In nineteen eighty-one, at the IBM laboratory in Zürich, Gerd Binnig and Heinrich Rohrer brought an extremely sharp metal needle up to a surface, until the gap was about a billionth of a metre, the width of a few atoms. A small voltage was applied, and a current flowed, across a gap which is, by ordinary reasoning, empty. The current was due to tunnelling. And the tunnelling current is exquisitely sensitive to distance: withdraw the needle by the width of a single atom and the current drops by a large factor.\n\nSo they dragged the needle over the surface, raising and lowering it to keep the current constant. The needle's height drew a map of the bumps. It was the first time anyone had a picture of individual atoms on a surface. Imagine reading Braille at the scale of atoms. They received the Nobel Prize for it in nineteen eighty-six.\n\nWithin a few years, someone used the needle not merely to look at atoms but to move them. In nineteen eighty-nine at IBM, thirty-five xenon atoms were pushed into place to spell the three letters of the firm's name. It is the smallest advertisement in history.\n\nThe wise thing is how little it cost, in the beginning. A strange consequence of the wave idea, which my generation regarded as a curiosity, supplied the sun with its fuel, the physicist with a microscope, and your phone with its memory, since the flash memory in it stores its data by letting electrons tunnel through a thin wall and be trapped.",
+  "opens": "science",
+  "bridgeIn": "Let me begin by asking you to put your ear against a wall.",
+  "closes": "engineering",
+  "bridgeOut": "A wave that leaks through a wall now powers the sun, the microscope and the memory in your phone."
+ },
+ {
+  "id": "q030",
+  "teacher": "johnson",
+  "with": [
+   "bohr"
+  ],
+  "title": "Johnson cross-examines the word observer",
+  "mood": "magisterial",
+  "thread": "cross-commentary",
+  "subjects": [
+   "literature",
+   "linguistics",
+   "philosophy",
+   "science"
+  ],
+  "quotes": [
+   {
+    "text": "words are the daughters of earth, and that things are the sons of heaven",
+    "source": "Samuel Johnson, Preface to A Dictionary of the English Language, 1755 (public domain; Johnson died 1784)",
+    "of": "johnson"
+   }
+  ],
+  "source": "Quotation from Johnson's Preface (public domain). Facts: Bohr and Heisenberg used the word observer; in physics an observation need not involve a mind, since any interaction that leaves a record counts; Bell objected in 1990 to the words measurement, system and observer; Bohr introduced complementarity.",
+  "body": "I have been asked to examine the vocabulary of Doctor Bohr, whom I should like to have met, since he seems to have been a man who weighed his words. The great difficulty I find with his subject is not the thing but the language. And I recall that, in the preface to my Dictionary, I confessed I was not so lost in lexicography as to forget that words are the daughters of earth, and that things are the sons of heaven.\n\nTake his favourite word, observer. In common speech, an observer is a person with eyes and a mind, who takes note. The word suggests a gentleman at a window. And so the early accounts of the quantum world, which said that things are undecided until observed, led many readers to suppose that a human mind must be present, and that the moon waits for somebody to look at it.\n\nThat is a mistake of language. In the physicist's sense, to observe is to interact in such a way that a lasting record is left somewhere. A speck of dust can do it. A stray particle of light can do it. No mind is needed. A later physicist, John Bell, was so vexed by words such as measurement and apparatus that he argued they should be kept out of the basic statement of the theory. I have some sympathy. A word with a human smell about it, used for a process that has nothing human in it, is a trap.\n\nTake another word. Doctor Bohr was fond of complementarity. I have looked at it with care. Complement, in my reading, is the full quantity that completes a thing. His meaning, I gather, is that light needs two descriptions, as a wave and as a stream of particles, and that neither is sufficient alone, though you may never use both in the same experiment. They complete each other, as a key and a lock do, without ever occupying the same space.\n\nI find that a better name than most. It is modest, and it is exact.\n\nAnd a third word: particle. It suggests a speck, a grain. But the thing in question is not a grain that has a wave attached, nor a wave that sometimes pretends to be a grain. It is a third thing, for which our language has no name. We have borrowed the words we had, and now we complain that they mislead.\n\nSo here is my lesson, as a maker of dictionaries. When the world turns out to be stranger than the words, do not blame the world. Choose your words with care, and be prepared to retire them.",
+  "opens": "literature",
+  "bridgeIn": "A lexicographer may be allowed to complain about the words that physicists use.",
+  "closes": "philosophy",
+  "bridgeOut": "When the world is stranger than our words, the words must give way."
+ }
+]

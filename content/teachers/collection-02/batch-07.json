@@ -1,0 +1,100 @@
+[
+ {
+  "id": "q031",
+  "teacher": "everett",
+  "title": "Princeton, nineteen fifty-seven: a graduate student lets the universe branch",
+  "mood": "laconic",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "science",
+   "engineering"
+  ],
+  "source": "Original paraphrase. Facts: Hugh Everett III, Princeton PhD under John Wheeler, 1957, the relative-state formulation; Wheeler pressed him to shorten the thesis; his 1959 visit to Copenhagen was unproductive; he worked on nuclear war analysis for the Pentagon's Weapons Systems Evaluation Group; he died of a heart attack in 1982 at fifty-one; his son Mark Oliver Everett is the singer of the band Eels; Bryce DeWitt popularised the name many worlds; the meaning of probability in the theory remains contested, and the theory makes the same predictions as standard quantum mechanics.",
+  "body": "I was twenty-six and I had a problem with a rule. Everyone who learned quantum mechanics was taught that the wave evolves smoothly, according to Schrödinger's equation, until you measure it, whereupon it suddenly collapses to one result. Smooth rule, then a sudden extra rule that has to be added by hand. And nobody could say what counted as a measurement. Was it a Geiger counter? A cat? A graduate student?\n\nSo I asked what would happen if we dropped the extra rule and applied the smooth one to everything, including the measuring device, and the observer, and the whole of the universe.\n\nHere is the picture. A radioactive atom has decayed, and also not decayed, in a blend. A detector, which is made of atoms, interacts with it, and joins the blend: it has clicked, and it has not clicked. Then an observer looks at the detector, and joins the blend as well: an observer who has seen a click, and an observer who has seen no click. Nothing collapses. There are two outcomes, and the world contains both, each with an observer who remembers only his own.\n\nThink of a river that forks. A leaf floating on it goes down one channel, and cannot know about the other. If you could ask the leaf, it would say that the river went left. And in the other branch there is another leaf which says it went right. Neither is wrong.\n\nWhy do the branches never interfere with each other? Because they are, for all practical purposes, entirely separate. The same process that Dieter Zeh studied, and that now goes by the name decoherence, makes the branches drift apart like rivers at the foot of a mountain.\n\nMy supervisor, John Wheeler, was enthusiastic, but nervous. He asked me to cut the thesis a great deal and to soften the claims. Then I went to Copenhagen in nineteen fifty-nine to explain it to Bohr and his circle. It went badly. I had expected a fight, and I got silence.\n\nSo I left physics and went to the Pentagon, where I helped work out the consequences of nuclear war with the best computers then available. It is an odd job for a man who believed the universe is always splitting.\n\nThe name many worlds came later, from Bryce DeWitt, and I am told that it has sold a great many novels and films. Let me be careful. It does not say you can visit your other selves. It makes the same predictions as the old theory. And there is a serious unresolved question, which is what a chance of seventy per cent means if everything happens. People have given answers. Not everyone is convinced.\n\nI died of a heart attack in nineteen eighty-two, at fifty-one. My son, Mark, is the singer in a band, and he has written movingly about me. In some branch, I like to think, I lived long enough to see what became of my idea.",
+  "opens": "history",
+  "bridgeIn": "Our next scene is a graduate student at Princeton in the year of the first satellite, with a problem about a rule.",
+  "closes": "philosophy",
+  "bridgeOut": "If nothing ever collapses, then every outcome happens, and each branch goes on without knowing about the others."
+ },
+ {
+  "id": "q032",
+  "teacher": "debroglie",
+  "title": "The pilot wave: a good idea abandoned, then rescued by an exile",
+  "mood": "rueful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: de Broglie presented his pilot-wave theory at the 1927 Solvay conference and abandoned it after criticism from Pauli among others; David Bohm, who had left the United States in 1951 after refusing to testify to the House Un-American Activities Committee, published a full version in 1952; Einstein told Born in a letter that he found the approach too cheap; John Bell admired it and noted it is non-local; Yves Couder and Emmanuel Fort's walking droplets (2005 onwards) mimic some but not all quantum behaviour; the theory makes the same predictions as standard quantum mechanics.",
+  "body": "I have a confession about nineteen twenty-seven. At the great conference in Brussels, I stood up and presented what I thought was the most natural idea in the world. An electron is a real particle, always in one particular place. And it is guided by a real wave, which travels with it and tells it where to go. I called it the pilot wave.\n\nImagine a surfer on the sea. The surfer is a definite person, in a definite place. But the surfer's path is determined by the wave. In the double slit, the particle goes through one slit, but its pilot wave goes through both, and the wave steers the particle to the bright stripes, never to the dark ones. No mystery about the particle being in two places. The mystery is moved into the wave.\n\nThe reaction was cool. Pauli, who was the sharpest man in the room and never spared a colleague, raised objections to my treatment of collisions. I did not have an answer ready. And I was discouraged, and rather shy, and I saw that Bohr's followers were winning the room. So I gave up the idea, and for twenty-five years I taught the orthodox view. I am not proud of that, and I say it so that young people may learn from it. If you have a good idea, defend it a little longer than I did.\n\nIn nineteen fifty-two, in Princeton, a young American called David Bohm, unaware of my old lecture, found the same idea, and this time worked it out in full. He had a hard time of it. He had refused to answer questions before a committee of Congress about his political friends, and was soon out of a post. He left the country, to Brazil and later to England. Einstein, who was fond of Bohm, did not like his theory, and told Max Born in a letter that it seemed to him too cheap. But John Bell, in Geneva, studied it closely and found it a beautiful proof that a clear picture of particles and waves is possible. The price, as Bell noted, is that the wave steers a particle instantly across any distance. In the language of Bell's game with Alice and Bob, the wave is what carries the question asked in one room into the other.\n\nHere is something delightful, and not at all what I expected. In Paris, in two thousand and five, Yves Couder and Emmanuel Fort let a droplet of oil bounce on a vibrating bath of the same oil. Each bounce makes a ripple, and the ripples push the droplet along. A particle, riding its own wave. It looks very like my idea. Careful experiments since have shown it reproduces some quantum behaviour but not all, and nobody claims the droplet is an electron.\n\nAs for the pilot wave, no experiment distinguishes it from the standard theory. It makes the same predictions. Whether it is true is a matter of taste, and of patience.",
+  "opens": "history",
+  "bridgeIn": "I want to tell you about a good idea that I abandoned, and the exile who found it again.",
+  "closes": "philosophy",
+  "bridgeOut": "The pilot wave gives the same answers as the standard theory, and that leaves the choice to taste and patience."
+ },
+ {
+  "id": "q033",
+  "teacher": "feynman",
+  "title": "Endicott House, nineteen eighty-one: nature is not a classical computer",
+  "mood": "blunt",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "engineering",
+   "science"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman; not his words. Facts: the 1981 Physics of Computation conference at MIT's Endicott House; Feynman's talk Simulating Physics with Computers, published 1982; Benioff and Manin had earlier ideas; David Deutsch's universal quantum computer, 1985; Peter Shor's factoring algorithm, 1994; Grover's search algorithm, 1996; Google's 2019 quantum supremacy claim, disputed by classical rivals; fault tolerance needs many physical qubits per reliable one; as far as is known to the author, in the middle of the twenty-twenties no quantum computer had broken real-world encryption.",
+  "body": "May of nineteen eighty-one, at a country house near Boston, a small crowd of computer people and physicists gathered to talk about the physics of computation. I was asked to give the opening talk, and I decided to be annoying. I said that the world is not made of ones and zeros. It is quantum. And therefore, if you want to simulate nature, a computer made of ones and zeros is the wrong tool.\n\nHere is the difficulty, in a picture. Take a coin. You describe it with one number, say whether it is heads. Take two coins, and you need to list four cases. Ten coins, a thousand and twenty-four. Three hundred coins, and the list is longer than the number of atoms in the observable universe. For ordinary coins that is silly, because you only need to say which are heads. But a quantum system of three hundred things, in a blend, genuinely needs that gigantic list to describe it. Add one more particle and the list doubles.\n\nA classical computer simulating that has to store the whole list. It chokes at about fifty or sixty particles. And nature, with no trouble at all, does it with three hundred atoms in a thimble.\n\nSo I made a suggestion. Why not use nature itself? Build the computer out of quantum things, which already keep the long list for free. I should say that other people were thinking along similar lines around that time, in America and in Russia. I was just loud about it.\n\nA few years later, David Deutsch in Oxford worked out what a general quantum computer would be. In nineteen ninety-four, Peter Shor, at Bell Laboratories, found that such a machine could crack the huge numbers on which much of the world's secret codes rely, far faster than any known classical method. That made the governments pay attention.\n\nNow a warning against the usual nonsense. People say a quantum computer tries all the answers at once. That is wrong, or at least useless. When you look at the end, you get only one answer, chosen at random from all of them. The trick is to arrange the arrows so that the wrong answers cancel and the right one adds up. The arrows are the little clock hands that decide how possibilities add together. It is more like tuning a bell than trying every key.\n\nHow far have we got? As of the middle of the twenty-twenties, the machines have hundreds, in a few cases over a thousand, of the quantum switches called qubits. Real ones are noisy, and mistakes creep in constantly, so a reliable qubit may need hundreds or thousands of real ones to guard it. As far as I know, nobody has yet used one to break real encryption. Treat all my numbers as a snapshot, because it is moving fast.\n\nI did not live to see it. But I like to think the purpose I would have chosen is the original one: to learn how molecules, and the materials and medicines made of them, really behave.",
+  "opens": "history",
+  "bridgeIn": "May of nineteen eighty-one, at a country house near Boston, a physicist decided to be annoying.",
+  "closes": "engineering",
+  "bridgeOut": "The oldest goal of the quantum computer is to let nature calculate its own behaviour."
+ },
+ {
+  "id": "q034",
+  "teacher": "bell",
+  "title": "A lock that tells you when it has been picked",
+  "mood": "dry",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: Stephen Wiesner's quantum money idea of the 1970s, long unpublished; Bennett and Brassard's key-distribution scheme of 1984; the no-cloning theorem of 1982 (Wootters and Zurek, and Dieks); the first demonstration in 1989; Artur Ekert's 1991 scheme based on Bell's theorem; the Swiss canton of Geneva used quantum-secured links for election results in 2007; the 2017 Chinese satellite experiment; quantum key distribution secures only key exchange.",
+  "body": "The best lock is the one that tells you when someone has picked it. Ordinary locks cannot do that. A burglar can copy your key, and you will never know. Quantum physics, in a rather lovely way, allows a lock that rings an alarm.\n\nThe idea has a curious history. In the nineteen seventies, a young American called Stephen Wiesner, then a student, proposed quantum banknotes that could not be forged. The journals turned his paper down, and it lay unpublished for years. Then in nineteen eighty-four, two men, Charles Bennett at IBM and Gilles Brassard in Montreal, saw that the same idea could be used for something simpler than money: for sending secret keys.\n\nHere is the principle. Suppose you send a secret to a friend using single particles of light, each carrying one bit, a yes or a no. You and your friend each choose, at random, which of two ways to prepare and to read each particle. Remember that asking one kind of question scrambles the answer to another kind. So if you and your friend happen to choose the same method, your friend reads exactly what you sent. If you choose differently, your friend gets a random result, and you throw those results away, after comparing methods over an open line.\n\nNow suppose a spy sits in the middle. The spy does not know which method you used for each particle. And, by a theorem proved in nineteen eighty-two, the spy cannot copy an unknown quantum state. Any peeking by the spy randomises some of the answers, and when you and your friend compare a small sample of your results, you find errors. The more the spy listens, the more errors. If the sample is clean, nobody has been listening.\n\nThat is a lock that sets off an alarm, and it works by a law of nature rather than by a mathematical problem that clever people might one day solve. In nineteen ninety-one Artur Ekert took the idea further and used my theorem, with entangled pairs, so that the correlations themselves prove nobody has cheated.\n\nIt has been used. In two thousand and seven, the Swiss canton of Geneva protected the transmission of its election results this way. A Chinese satellite sent such keys over more than a thousand kilometres.\n\nDo not expect miracles. It protects only the key exchange. Real equipment has flaws, and ingenious attackers have exploited them. But the wise thing is the principle itself. A physical fact that I found in my spare time as a puzzle about gloves and referees turned out to be a way of guarding secrets.",
+  "opens": "science",
+  "bridgeIn": "A secret is only as safe as the lock that guards it.",
+  "closes": "engineering",
+  "bridgeOut": "A puzzle about gloves and referees became a way of guarding secrets."
+ },
+ {
+  "id": "q035",
+  "teacher": "euclid",
+  "with": [
+   "feynman"
+  ],
+  "title": "Euclid draws the quantum state as an arrow, and finds Pythagoras waiting",
+  "mood": "delighted",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original writing. Facts: in the standard mathematical form of quantum theory a state is a direction in a vector space; a measurement picks a set of perpendicular axes, and the chance of each outcome is the square of the length of the arrow's shadow on that axis; those squares add to one by the theorem of Pythagoras; spin measurements along directions at a right angle in space correspond to axes at forty-five degrees in the state space, giving equal chances.",
+  "body": "I was asked to comment on the geometry of Doctor Feynman's quantum theory, and I must say it is the first physics I have seen in two thousand years that I recognise.\n\nHere is the picture, in the plainest terms I can manage. The state of a quantum system is an arrow. It points in some direction in a space that has more dimensions than any room in Alexandria. Do not worry about how many. Just keep the arrow in your mind, with its length fixed at one.\n\nNow, a measurement. You ask the system a question, such as up or down, left or right. Every question corresponds to a set of axes, lines at right angles to one another, one axis for each possible answer. You lay your arrow among those axes. And now comes the rule: the chance of getting each answer is the square of the length of the shadow that the arrow casts on that answer's axis.\n\nDo you see what is lovely about that? Squares of shadows. In my first book I proved that, in a triangle with a right angle, the square on the long side is equal to the sum of the squares on the other two. The shadows of the arrow on perpendicular axes are the sides of right-angled triangles, and the arrow is the hypotenuse. So the squares of the shadows always add up to the square of the whole arrow, which has length one. Which means that the chances always add up to one. Not by decree. By Pythagoras.\n\nAnd the strange behaviour of the spinning silver atoms falls out as well. An atom prepared as up has its arrow lying exactly along the up axis. Ask it the sideways question, and you must use a new set of axes, turned partway. The arrow now lies exactly between the new axes, at equal angles to each, so both shadows have equal length, and each answer has half the chance. Then ask the first question again. The arrow, having been laid along one of the new axes, now lies between the old ones. Fifty and fifty. The atom has not forgotten, nor has it been disturbed. You have simply changed the axes.\n\nI should add that the arrows can turn, like the hands of a clock, and that two arrows may add up or cancel, which is how the stripes appear. That I leave to Doctor Feynman, who handled it with great charm.\n\nWhat impresses me is that nobody expected the geometry to survive. In the twentieth century they threw out so much of what I wrote. But it was the shapes that stayed. The universe, it seems, has kept my right angles after all.",
+  "opens": "mathematics",
+  "bridgeIn": "A geometer may be forgiven for being delighted when he finds his own triangles inside a new science.",
+  "closes": "philosophy",
+  "bridgeOut": "The universe kept the right angles after all."
+ }
+]

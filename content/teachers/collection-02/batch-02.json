@@ -1,0 +1,97 @@
+[
+ {
+  "id": "q006",
+  "teacher": "bohr",
+  "title": "Rutherford's nucleus, Bohr's staircase, and a goalkeeper's legend",
+  "mood": "ruminative",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: Geiger and Marsden's gold-foil scattering at Manchester, 1909, and Rutherford's nuclear atom of 1911; the classical prediction that an orbiting electron would radiate and spiral inward; Balmer's 1885 formula for hydrogen; Bohr's 1913 papers; Harald Bohr's silver medal with Denmark at the 1908 Olympic Games; the goalpost story is a legend, flagged as such.",
+  "body": "Imagine a pea in the middle of a football stadium. The pea is the nucleus of an atom. The rest of the stadium is empty, apart from a few electrons out in the stands. Now you understand what my teacher Ernest Rutherford found in Manchester.\n\nHis assistants had fired tiny fast particles at gold foil, thinner than a leaf. Nearly all went straight through. But now and then one bounced right back. Rutherford said afterwards that it was as if you fired a huge naval shell at tissue paper and it flew back and hit you. The answer was a tiny, heavy, positive centre, and the electrons far away.\n\nThe first thing I noticed was that this picture cannot possibly be true. An electron circling a nucleus is a charge going round and round, and a charge going round and round gives off light. Giving off light costs energy, and an electron that loses energy spirals inward. The old physics said every atom should collapse in a hundred-billionth of a second. Yet you are sitting here, and you have not collapsed. So the old physics had to give way, and I was young enough to be willing.\n\nI borrowed from Planck and Einstein the idea that energy comes in steps. Imagine a staircase. A ball can rest on the first step or the second, but never in the air between. Give the electron such a staircase of allowed orbits. At the bottom step it cannot fall further, because there is no step below. So the atom is stable, not because a force holds it up, but because the staircase has a floor.\n\nThen the colours. When an electron drops from a high step to a lower one, the atom lets go of the difference as one packet of light, and the colour of the packet is fixed by the height of the drop. So each kind of atom has its own set of drops, its own barcode of colours. A Swiss schoolteacher, Johann Balmer, had fitted a pattern to the colours of hydrogen in eighteen eighty-five, just by playing with the numbers, with no idea why it worked. When it was shown to me early in nineteen thirteen, I saw at once that my staircase explained it. That was one of the happiest days of my life.\n\nIt is a clumsy picture, and I knew it. It works well for hydrogen, the simplest atom, and badly for the rest. A dozen years later, younger men, Heisenberg and Schrödinger, rebuilt it on better foundations, and my neat little orbits dissolved into something much stranger. But the staircase survived as the right picture of how atoms glow: energy in fixed steps, light in matching packets.\n\nNow a tangent, because my colleagues say I cannot tell a story without one. I was a goalkeeper, quite a good one. My brother Harald, a mathematician, played football for Denmark at the Olympic Games in nineteen oh eight and won a silver medal. There is a story that I was once seen scribbling sums on the goalpost while a shot came in. It is only a story. I would say only that I have never been so absorbed that I failed to notice an incoming ball, more than once.\n\nBack to the staircase. When you look at a neon sign, or at the orange glow of an old sodium street lamp, you are watching electrons step down staircases I was the first to draw. Each colour is a small announcement of one step down.",
+  "opens": "history",
+  "bridgeIn": "Begin with a pea in the middle of a football stadium.",
+  "closes": "science",
+  "bridgeOut": "The atom, it turned out, is a staircase with a floor."
+ },
+ {
+  "id": "q007",
+  "teacher": "debroglie",
+  "title": "A prince, a history degree and a wave for every electron",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "mathematics",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Louis de Broglie took a first degree in history before physics and served in wartime radio at the Eiffel Tower; his brother Maurice, a physicist, introduced him to the 1911 Solvay conference reports; his 1924 Paris doctoral thesis proposed that matter has a wavelength; Langevin sent it to Einstein, who was favourable; Davisson and Germer's electron diffraction at Bell Laboratories, 1927, after an accident with their nickel target; G. P. Thomson's diffraction experiment in Aberdeen; de Broglie's Nobel Prize in 1929.",
+  "body": "I came to physics by the back door. I was born into a family of French dukes and diplomats, and my first degree, at the Sorbonne, was in history. I expected to spend my life among medieval documents. Then my elder brother Maurice, a physicist, showed me the reports of a great physics conference at Brussels, and I was caught. After that came the war, which I spent in the army's wireless service, at the foot of the Eiffel Tower. Radio waves are invisible waves that carry messages. I think those years taught me to see waves everywhere.\n\nBy nineteen twenty-three, the puzzle was this. Einstein had shown that light, which everyone knew to be a wave, can also behave like a stream of particles. I asked the obvious question, the sort a historian might ask: if the traffic runs one way, why not the other? Perhaps matter, which everyone knew to be particles, can also behave like a wave. Perhaps every electron comes with its own wave.\n\nMy examiners at the Sorbonne were doubtful. My teacher Paul Langevin sent a copy of the thesis to Einstein, who read it with approval and said, in effect, that I had lifted a corner of the great veil. That was enough for the examiners.\n\nNow here is the intuition. Take a guitar string, and bend it into a closed ring. Pluck it. A wave runs round the ring, and when it comes back to its starting point it must agree with itself. If it does not, the wave cancels itself out. So only certain waves survive: those that fit a whole number of times round the ring. One wave, two waves, three, never two and a half.\n\nNow remember Bohr's atom, with its staircase of allowed orbits, which he had simply declared. My idea explained it. An electron circling a nucleus is a wave on a ring, and only the waves that fit are allowed. The staircase was not a rule laid on from outside. It was the music of a closed loop.\n\nWas it true? Three years after my thesis, in America, two experimenters, Clinton Davisson and Lester Germer, bounced electrons off a crystal of nickel. After a laboratory accident that forced them to heat the nickel, the crystal reformed, and the electrons suddenly scattered in sharp stripes, exactly as waves would. In Scotland, George Thomson, whose father had proved the electron is a particle, shot electrons through a thin film and saw rings. The father was right. The son was right. The electron is both, in a manner that still defies a tidy sentence.\n\nI should add that a thrown cricket ball also has a wavelength, but it is smaller than the nucleus of an atom by a factor so large that no one will ever see it. That is why a cricket ball never interferes with itself, and why you do not need my wave to bowl a straight line.",
+  "opens": "history",
+  "bridgeIn": "History has a way of sending its students into physics by the back door.",
+  "closes": "science",
+  "bridgeOut": "Every moving thing, it seems, travels with a wave."
+ },
+ {
+  "id": "q008",
+  "teacher": "bohr",
+  "title": "A bad cigar, a silver plate, and the atom that only says yes or no",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: Stern and Gerlach's experiment in Frankfurt, 1922, with silver atoms in a non-uniform magnetic field, which gave two lines, not a smear; Gerlach's postcard to Bohr; the cigar story is from Friedrich and Herschbach, Physics Today, 2003, and is reported not proven; spin was identified in 1925 by Uhlenbeck and Goudsmit, so the first interpretation was incomplete; sequential spin measurements behave as described.",
+  "body": "In February of nineteen twenty-two, I received a postcard. On one side was a photograph. On the other was a note from a young experimenter in Frankfurt called Walther Gerlach, congratulating me on the experimental proof of my ideas about the atom. The photograph showed a beam that had split in two. That split tells you something deep about the world, and it was seen, so it is said, thanks to a bad cigar.\n\nHere is the experiment, which Otto Stern and Gerlach carried out. Heat some silver in a tiny oven until atoms stream out. Pass them in a narrow beam through a magnetic field that is stronger on one side than the other. Each silver atom behaves a little like a small spinning magnet. So the field should push each atom up or down by an amount that depends on how it happens to be tilted. Tilted every which way, they should land everywhere. You expect a smear, like paint from a spray can.\n\nWhat they found was two stripes. Not a smear. Each atom went either up or down, and none went anywhere in between. As if every atom had been asked a question with only two permitted answers.\n\nThe story of how they saw it is delightful. The amount of silver on the plate was minute, and invisible. Stern leaned over it and breathed smoke from his cheap cigar, rich in sulphur, which turns silver black. The stripes appeared before his eyes. Historians who looked into it believe there is some truth in the tale, though I tell it with the caution proper to a story.\n\nNow, the honest footnote. At the time, we thought the explanation lay in the orbits of the electrons. We were wrong. A few years later, two young Dutch physicists, Uhlenbeck and Goudsmit, showed that the electron itself has an inner property, called spin, and that was what Stern and Gerlach had really seen. We had the right result and the wrong reason, which in physics happens more often than we advertise.\n\nAnd here is the part I love. Take the atoms that went up, and send them through a second magnet, turned on its side. The beam splits again, half to the left and half to the right. Now take just the atoms that went left, and ask the first question again. Up or down? You might expect them still to say up. They do not. Half say up, half say down. Asking the sideways question made them forget the answer to the vertical one.\n\nThat is the quantum world in a nutshell. An atom does not carry a tidy list of answers around with it, waiting for you to read them. Ask one kind of question and you get an answer, but asking one kind can scramble the answer to another.",
+  "opens": "history",
+  "bridgeIn": "In nineteen twenty-two, a postcard reached me from Frankfurt, with a photograph of a beam split in two.",
+  "closes": "philosophy",
+  "bridgeOut": "Ask one question of nature, and you may lose the answer to another."
+ },
+ {
+  "id": "q009",
+  "teacher": "debroglie",
+  "title": "The electron microscope: seeing with the waves of matter",
+  "mood": "quiet",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: de Broglie's matter waves, 1924; Hans Busch showed in 1926 that a magnetic coil can focus electrons; Ernst Ruska and Max Knoll built the first electron microscope in Berlin in 1931; Siemens produced commercial models from 1939; viruses were first photographed in the late 1930s; Ruska shared the Nobel Prize in Physics in 1986.",
+  "body": "When I wrote my thesis, I did not think of microscopes. I thought of the wave of an electron as a beautiful idea, and I was content with that. It was other people, with sharper practical minds, who saw what it could do.\n\nConsider why a microscope has a limit. To see something, you light it, and the light bounces off. But light is a wave, and a wave cannot make out any detail much smaller than its own length, just as a thick paintbrush cannot draw a fine line. The ripples of visible light are about half a thousandth of a millimetre long, so they can show you a bacterium, but a virus slips between them like a minnow through the mesh of a net.\n\nThe wavelength of an electron, in my theory, depends on how fast it moves. Make it move fast enough and the wave becomes tens of thousands of times shorter than light. A paintbrush of a single hair, instead of a broom.\n\nThe second ingredient was a lens. An electron has an electric charge, and a magnet can bend its path. A German physicist, Hans Busch, worked out in nineteen twenty-six that a coil of wire carrying a current acts on electrons just as a glass lens acts on light. In Berlin, in nineteen thirty-one, Ernst Ruska and Max Knoll put the two together and built the first electron microscope.\n\nIt was crude at first. It did not beat the light microscope straight away. But within two years Ruska had passed it, and within a decade the firm of Siemens was selling them to hospitals and laboratories. For the first time, people saw viruses, the smallest of our enemies, with their own eyes. Ruska was given the Nobel Prize for it in nineteen eighty-six, long after my own.\n\nThe wise thing here is the order of events. A scholar of waves in an armchair suggests an electron might have a wavelength. Three years later, a laboratory in New York confirms it. A few years after that, a pair of engineers use it to look at things that nobody had ever seen. Pure curiosity, not asked for, turned into a window onto the smallest living things, and into the way every modern computer chip is checked for faults.",
+  "opens": "science",
+  "bridgeIn": "A wave idea from an armchair turned out to be useful at the workbench.",
+  "closes": "engineering",
+  "bridgeOut": "A wave in an armchair became a window on the very small."
+ },
+ {
+  "id": "q010",
+  "teacher": "heisenberg",
+  "title": "Heligoland, nineteen twenty-five: hay fever, a red rock and a strange new arithmetic",
+  "mood": "intense",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "mathematics",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Heisenberg, aged twenty-three, went to Heligoland in June 1925 to recover from severe hay fever; the island was exchanged by Britain for Zanzibar in 1890; his calculations there gave a table-like quantum arithmetic in which the order of multiplication matters; his later account of working out the sums in the small hours and climbing a rock at dawn comes from his memoir of 1969 and is a recollection, not a record; Born recognised the tables as matrices and worked with Jordan and Heisenberg.",
+  "body": "I am twenty-three years old, and my face is swollen. It is June of nineteen twenty-five, and the pollen in Göttingen has made me so ill that my professor, Max Born, lets me go. I take the ferry to a little red rock in the North Sea called Heligoland, where hardly a tree grows, and so hardly a grain of pollen.\n\nNow here is a tangent about the island. It was British for most of a century. In eighteen ninety, Britain handed it to Germany in exchange for Zanzibar, off the coast of Africa, which suited everyone except, one imagines, the people who lived there. So I arrive on a German island that was lately English, to do some thinking in peace.\n\nAnd I am stuck. The puzzle is the light that atoms give out. Bohr had given us orbits, little circles that nobody could ever see, and they never quite worked. I decided to throw them away. I told myself: say only what can be observed. We can observe the colours an atom gives out, and how bright each one is. Nothing else. So I built, from nothing but those colours and brightnesses, a table of numbers, with each entry belonging to a pair of states of the atom.\n\nThen I needed a rule for multiplying such tables together, and the rule I was forced into had an odd feature. If you multiply table A by table B, you get a different answer from B by A. Order matters. I found this ugly, and worried that I had made a mistake.\n\nHere is the intuition. Think of putting on your socks and your shoes. Socks first, then shoes: fine. Shoes first, then socks: a disaster. Order matters in everyday life too. What was strange was that in the atom, the things being ordered were acts of asking, such as asking where something is, and asking how fast it moves. In the quantum world the order in which you ask those two matters in just that way.\n\nOne night, well after midnight, I finished the sums. As I remember it, in a memoir written decades later, the calculation worked, energy was conserved, and I was so shaken, so convinced that I had glimpsed a strange and beautiful structure under the surface of atoms, that I could not sleep. At dawn I climbed a rock on the southern tip of the island and watched the sun rise. I would add that a memory written forty years on is a memory, not a record.\n\nWhen I got back, Born looked at my strange tables and saw at once what they were. Mathematicians had been playing with them for decades. They are called matrices. Within months he and a young colleague, Pascual Jordan, and I, had turned my sketch into a full theory. It had no pictures in it at all. Just numbers, and the strict rules for combining them.\n\nThat is the first lesson of the quantum, as I learned it. Sometimes you make progress by giving up the picture, and keeping only what you can actually measure.",
+  "opens": "history",
+  "bridgeIn": "Our next scene is a rock in the North Sea in the early summer of nineteen twenty-five.",
+  "closes": "mathematics",
+  "bridgeOut": "The quantum began as a table of numbers with a strange rule about order."
+ }
+]

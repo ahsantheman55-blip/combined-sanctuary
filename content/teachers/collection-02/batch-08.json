@@ -1,0 +1,120 @@
+[
+ {
+  "id": "q036",
+  "teacher": "herodotus",
+  "with": [
+   "bohr"
+  ],
+  "title": "Herodotus weighs the hearsay at Solvay",
+  "mood": "amused",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original writing. Facts: Herodotus says in the Histories that his duty is to report what is told him, not necessarily to believe it; the punchy line Einstein, stop telling God what to do circulates widely, while the earlier recorded versions in Heisenberg's memoir are gentler and longer, and the punchy form has no secure source; Bohr's 1949 essay and Heisenberg's 1969 memoir were written long after the events; the horseshoe story is a story told of Bohr.",
+  "body": "I have a professional interest in the sentence that begins, they say. In my own work I made a rule for myself. My duty is to report what I am told. It is not my duty to believe all of it. I have lived by that rule for the whole of my Inquiry, and I find it works very well for the quantum physicists.\n\nConsider the most famous exchange of all. Einstein is supposed to have said that God does not play dice, and Bohr is supposed to have answered, Einstein, stop telling God what to do. Everyone loves it. It is short, it is quotable, it has a sting. And that is exactly what makes me suspicious. In my experience, the best sentences in history are the ones that have been polished by retelling.\n\nSo let us do what a historian does and ask where it comes from. The first half, about dice, can be traced to a private letter that Einstein wrote in nineteen twenty-six, and it is a rather more careful remark than the slogan. The second half is harder. One of the earliest versions that I can find, in the memoirs of Heisenberg, give Bohr a longer and gentler sentence, to the effect that it is not for us to tell God how to run the world. The punchy form, as far as I can tell, has no secure source. It may be what Bohr meant, tidied by those who wished he had said it.\n\nNow consider that Heisenberg's memoir was written some forty years after the conversations it describes, in the form of tidy dialogues. Bohr's own account of his debates with Einstein was written, from memory, in nineteen forty-nine, for a volume in honour of Einstein's seventieth birthday. These are valuable. They are not transcripts.\n\nHere is how I would weigh a quotation. How near to the event was it written down? Was the writer present? Does the speaker come out of the story looking clever? And do two people who disliked one another tell it the same way? If the answers are good, believe it with confidence. If not, believe it with a smile.\n\nAnd what of the story of the horseshoe over Bohr's door, about it working even if you do not believe in it? I like it very much. I report it, and I do not vouch for it.\n\nI will make one confession in my own defence. I too have been accused of repeating tales. But I always told you where I heard them. If a historian cannot say what he knows, he should at least say how he knows it. The physicists, I find, have only just begun to learn that.",
+  "opens": "history",
+  "bridgeIn": "A historian has a professional interest in any sentence that begins with they say.",
+  "closes": "philosophy",
+  "bridgeOut": "If you cannot say what you know, say how you know it."
+ },
+ {
+  "id": "q037",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: is the moon there when nobody looks? The philosopher's case",
+  "mood": "teasing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a question that a famous physicist put to a friend, and philosophy speaks first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of Plato's Socrates. Facts: Abraham Pais recalled that on walks Einstein asked him whether he really believed that the moon exists only when he looks at it; Berkeley held that to be is to be perceived; Bell's theorem rules out local pre-set values; decoherence means large objects are continually recorded by their surroundings.",
+  "body": "The question for this round is the one that Einstein, on walks in Princeton, put to a friend, the physicist Abraham Pais. Do you really believe that the moon is not there when nobody is looking at it? I shall argue that the question needs work before it can be answered, which is the philosopher's usual contribution, and the one most resented.\n\nLet us begin, as I always do, with the words. What do you mean by there? That the moon exists whether or not anyone thinks about it? That it has a definite position and a definite shape at every moment? And what do you mean by looking? A man with eyes? A telescope? A single grain of dust that bumps against it?\n\nYou will see that I have turned one question into three. First: is the moon's existence dependent on a mind? An Irish bishop, Berkeley, said that to be is to be perceived. A famous doctor kicked a stone to refute him, and I have heard the stone is a good argument for the ordinary man. Second: do the moon's properties have definite values before they are measured? And third: what counts as being measured?\n\nNow see what the physicists have discovered. On the second question, the work of Bell and the experiments that followed tell us that, for tiny things, you cannot suppose that every property already has a definite value which is merely waiting to be read, if you also insist that nothing here can affect something there. That is a real discovery, and a strange one.\n\nBut for the moon, which is enormous, the third question answers itself. The moon is being struck by sunlight every instant. It is bathed in the faint glow of the whole sky. Every atom of it leaves traces in its surroundings. In the physicist's sense it is being observed constantly, whether or not any eye is present. So the moon is there, with a definite shape, because everything around it keeps a record.\n\nMy conclusion, as a philosopher, is that the question was never about the moon. It was about what we mean by the word observe. Once the word is cleared, the moon is safe, and the electron remains a puzzle."
+ },
+ {
+  "id": "q038",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: is the moon there when nobody looks? The historian's case",
+  "mood": "robust",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "science",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "The historians answer from the record.",
+  "bridgeOut": "The historian and the physicist, it seems, have been using the same rule all along.",
+  "source": "Original writing. Facts: historians infer the unobserved past from traces and independent witnesses; decoherence is the spreading of a system's record into its surroundings; the moon's surface carries a long record of impacts.",
+  "body": "The philosopher has spent his time cleaning words. Let me spend mine on the moon, and on something I know a great deal about, which is looking at things that nobody saw.\n\nI am a historian. My whole trade is the study of events that nobody can look at, because they are over. The Greeks beat the Persians at Marathon. I was not there. You were not there. The men who were there are dust. How do I know it happened? Because it left traces. Burial mounds. Spearheads in the soil. Accounts written by people who disliked one another and still agreed on the main points. A story that leaves no trace is a rumour, and one that leaves traces everywhere is as good as a fact.\n\nThat is the whole method. A thing is real, for the historian, when it has made a difference to the world that does not depend on one particular witness. You do not need me to confirm Marathon. The mound will do it. Take away every living historian, and the traces remain.\n\nNow look at the moon in the same light. Its face is scarred with craters. Every one is a record of a rock that struck it, long before any creature on Earth had eyes. The record is there whether or not anybody reads it. The moon was keeping its own history, written in its own dust, in the dark.\n\nAnd here is what delights me. The physicists have found, in their way, the very same rule. They say that a thing becomes definite when it leaves a record in its surroundings, a mark that spreads out into the air and the light and cannot be gathered back. That is exactly what I call a trace. The word they use is decoherence. The word I use is evidence.\n\nSo I will answer Einstein's question as a historian. Yes, the moon is there when nobody looks, for the same reason that Marathon happened when nobody was left to remember it: because everything it touched keeps a record. And I would add, as a gentle reminder to my friend the philosopher, that the oldest definition of being real is to have left a mark."
+ },
+ {
+  "id": "q039",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r02",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round two: who won, Einstein or Bohr? The philosopher's case",
+  "mood": "mischievous",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science",
+   "law"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a second question, which sounds like a boxing match, and philosophy speaks first.",
+  "bridgeOut": "Let the historians count the points.",
+  "source": "Original writing in the spirit of Plato's Socrates. Facts: Einstein held that quantum theory was incomplete and that influences cannot act instantly at a distance; Bohr held that the theory was complete and that its descriptions depend on the experimental arrangement; Bell's theorem and the experiments show that no theory with both pre-set values and no instant influence can agree with the results; the two men remained friends.",
+  "body": "Who won, Einstein or Bohr? I notice that everyone asks the question as though it were a boxing match, and I propose to be annoying and ask what was being fought over.\n\nEinstein held two beliefs. One: the world has properties that exist whether or not anyone measures them. Two: what happens here cannot instantly change what happens over there. From these two together he concluded that quantum theory must be incomplete, since it does not speak of those properties. Bohr held that the theory is complete as it stands, and that the two beliefs must be handled with more care than Einstein allowed.\n\nNow let us ask the question I always ask. Can both be right? No. If the facts are as the experiments say, one of the two beliefs must be given up, and perhaps both. So whoever is looking for a clean victory for Einstein will go home hungry.\n\nBut does that make Bohr the winner? Here I hesitate. Bohr said that the theory was complete, and so far no one has found anything missing from its predictions. On that point he stands. But his explanation of why, in his own words, remains difficult. Some say it is profound. Others say it is a kind of fog. I have read some of it, and I am not sure I understood, which, as you know, is my usual condition, and I do not advertise it as wisdom.\n\nThere is a second problem with the question. Einstein did something that no one in a boxing match does. He kept sharpening his opponent. Every time he proposed a clever objection, Bohr had to think harder and speak more clearly, and the theory was refined. A fighter who improves his opponent with every blow is surely a strange kind of loser.\n\nSo my case is that the question is badly put. If you ask who was right about the world, the answer is that each was partly right and partly wrong. If you ask who was the better philosopher, the answer is whichever one you were reading last. If you ask who won, the answer is the argument, the long and friendly argument, which is the only prize a philosopher is permitted to want."
+ },
+ {
+  "id": "q040",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r02",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round two: who won, Einstein or Bohr? The historian's case",
+  "mood": "robust",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "law",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "history",
+  "bridgeIn": "The historians count the points.",
+  "bridgeOut": "The record says that they argued for thirty years, and neither lost the other's friendship.",
+  "source": "Original writing. Facts: Einstein's objections of 1927, 1930 and 1935 and Bohr's replies; the experiments of 1972, 1982 and 2015 favour quantum predictions over local pre-set values; the Nobel Prize of 2022; Einstein died in 1955 and Bohr in 1962; they respected one another throughout.",
+  "body": "The philosopher says the question is badly put, and then, as is his way, he does not give a score. A historian cannot be so shy. Give me a tally.\n\nRound one, nineteen twenty-seven, Brussels. Einstein proposes several clever machines to catch the new theory in a contradiction. Bohr finds the flaw in each, sometimes overnight. Point to Bohr.\n\nRound two, nineteen thirty. Einstein's box of light. Bohr is shaken, and then, after a sleepless night, turns Einstein's own general relativity against him. Another point to Bohr, and a rather elegant one.\n\nRound three, nineteen thirty-five. Einstein, with two colleagues, brings out the argument about distant, linked particles. Bohr answers, but his answer is not entirely clear to anyone. Draw, and most historians would say a moral victory for Einstein, because he had found the one real weak point, though he had drawn the wrong conclusion from it.\n\nThen the long gap. Nineteen sixty-four, Bell finds a way to decide the matter by experiment. Nineteen seventy-two, nineteen eighty-two, and again in two thousand and fifteen, the experiments come in, and every one goes against the pair of assumptions that Einstein held together. On the question of the world, Bohr's side takes the match.\n\nBut now the second half of the ledger. In two thousand and twenty-two, the Nobel Prize in Physics went to the people who did those experiments, and its citation praises the whole new field of quantum information. And the root of that field is Einstein's strange paper of nineteen thirty-five. The objection that he raised in order to shake the theory became the seed of a new science. A defeat that founds a discipline is not a normal defeat.\n\nSo the tally: Bohr wins on the facts. Einstein wins on the question. And the philosopher is right that the real prize was the argument.\n\nI will close with the part that no tally can hold. Einstein died in nineteen fifty-five, and Bohr in nineteen sixty-two. In all those years, they never ceased to respect one another. On the blackboard in Bohr's study, the last drawing he made, the day before he died, is said to be Einstein's box of light. In my Inquiry I tried to record why Greeks and Persians fought. I confess I should have liked to record more stories of enemies who stayed friends."
+ }
+]

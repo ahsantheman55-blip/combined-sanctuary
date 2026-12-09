@@ -1,0 +1,97 @@
+[
+ {
+  "id": "q042",
+  "teacher": "feynman",
+  "title": "The number that should make you proud",
+  "mood": "proud",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "mathematics",
+   "philosophy"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman; not his words. Facts: quantum electrodynamics was completed in the late 1940s by Schwinger, Tomonaga and Feynman; measurements of the electron's magnetic strength made with single trapped electrons agree with theory to better than one part in a trillion; London to Edinburgh is roughly five hundred and thirty kilometres, so a trillionth is about half a thousandth of a millimetre.",
+  "body": "In the late nineteen forties, three men, Julian Schwinger, Sin-Itiro Tomonaga and, I am pleased to say, myself, learned how to calculate what light does to an electron. The theory is called quantum electrodynamics. One of its predictions concerns how strong a little magnet an electron makes of itself. That can be measured, and it has been, again and again, with a single electron held in a trap.\n\nTheory and experiment agree to better than one part in a trillion. Imagine measuring the distance from London to Edinburgh and being right to within the width of a single bacterium.\n\nA theory that works that well, about a world that strange, deserves respect, even from people like me who say that nobody understands it. We can calculate it. That is a different thing from understanding it, and I have never claimed to have done both.",
+  "opens": "science",
+  "bridgeIn": "Here is a number that should make you proud of the human race.",
+  "closes": "philosophy",
+  "bridgeOut": "Calculating the world is one achievement, and understanding it is another."
+ },
+ {
+  "id": "q043",
+  "teacher": "heisenberg",
+  "title": "Cool it as far as you like, and it still will not keep still",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: zero-point motion follows from the position and momentum trade-off; liquid helium does not freeze at ordinary pressure even at absolute zero and needs roughly twenty-five times atmospheric pressure to solidify.",
+  "body": "Take a sample of anything and cool it, colder and colder, towards the lowest temperature there can be, which is called absolute zero. The old physics said all motion would stop, and every atom would sit perfectly still.\n\nBut remember the trade-off between position and speed. An atom held perfectly still, in a perfectly known place, would have a position known exactly and a speed known exactly, and nature does not allow both. So even at absolute zero, the atoms keep a small quivering. It is called zero-point motion.\n\nIt has real consequences. Helium is the clearest case. Its atoms are so light, and their quivering so lively, that at ordinary pressure helium never freezes, however close to absolute zero you cool it. It stays a liquid. To make it solid you must squeeze it with about twenty-five times the pressure of the air around you.\n\nA liquid at the very bottom of the thermometer, kept moving by a rule about waves.",
+  "opens": "science",
+  "bridgeIn": "Cool something as far as you possibly can, and you will find that it never quite comes to rest.",
+  "closes": "science",
+  "bridgeOut": "The coldest liquid there is stays liquid because of a rule about waves."
+ },
+ {
+  "id": "q044",
+  "teacher": "bohr",
+  "title": "A saying they give to me, and what I make of it",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "economics"
+  ],
+  "source": "Original paraphrase. Facts: the saying that an expert is someone who has made all the mistakes that can be made in a very narrow field is widely attributed to Bohr, but no secure original source is known, so the piece treats it as folklore.",
+  "body": "It goes like this: an expert is a person who has made all the mistakes that can be made in a very narrow field. People tell me it is mine. I cannot find where I said it, and as far as I know, nobody else can either. It turns up in anecdotes about me, in several versions, so I am inclined to treat it as folklore that has found a good home.\n\nI should like to adopt it all the same, because it is true. In my own field I have made a fair share of the available mistakes, and Einstein was kind enough to point out most of them.\n\nThe danger lies in the other direction: the man who has made no mistakes because he has never attempted anything difficult. If you are not making mistakes, you are standing on a very small piece of the map.",
+  "opens": "history",
+  "bridgeIn": "There is a saying that people attach to my name, and I would like to be honest about it.",
+  "closes": "philosophy",
+  "bridgeOut": "An expert is simply someone who has been wrong in a great many instructive ways."
+ },
+ {
+  "id": "q045",
+  "teacher": "schrodinger",
+  "title": "Dublin, nineteen forty-three: a physicist lectures on life",
+  "mood": "elegant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "biology",
+   "science",
+   "literature"
+  ],
+  "source": "Original paraphrase. Facts: Schrödinger gave public lectures at Trinity College Dublin in February 1943 and published them as What Is Life? in 1944, proposing that heredity is carried by an aperiodic crystal; Francis Crick and James Watson have said the book influenced their route to the double helix; some of his details were wrong.",
+  "body": "The subject was life. I was a physicist with no training in biology, which is the ideal qualification for boldness. In February of nineteen forty-three, at Trinity College in Dublin, I gave a set of public lectures, and the next year I published them as a little book called What Is Life?\n\nI asked how the hereditary information that makes a child resemble its grandfather could be stored in so small a space, and survive so many divisions without blurring. Quantum theory, I argued, tells us how atoms can form a stable structure. So the thing that carries heredity must be a kind of crystal, but not a boring, repeating one. An aperiodic crystal, I said, in which the pattern itself, like the letters of a very long message, is the code.\n\nSeveral young scientists read the book, and two of them, Francis Crick and James Watson, have said that it set them on the road to the double helix. I got some details wrong. I like to think the question was right.",
+  "opens": "history",
+  "bridgeIn": "In nineteen forty-three, in Dublin, I lectured on a subject I had never studied.",
+  "closes": "science",
+  "bridgeOut": "A physicist asked what life is made of, and biologists answered."
+ },
+ {
+  "id": "q046",
+  "teacher": "bell",
+  "title": "Why entanglement cannot send a text message",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "engineering",
+   "law"
+  ],
+  "source": "Original paraphrase. Facts: measurement outcomes on one half of an entangled pair are random by themselves, so entanglement cannot transmit a message; correlations appear only when the two sets of results are compared by ordinary means (the no-signalling property).",
+  "body": "I am afraid not, and the reason is simple. Suppose two friends, far apart, each hold one of an entangled pair. When you measure yours, your results are completely random: a string of yeses and noes with no pattern at all. The same is true for your friend. You cannot choose what you get, and so you cannot put a message into it.\n\nThe connection appears only afterwards, when the two of you bring your lists together, by telephone or letter or any ordinary means that travels at ordinary speeds. Only then do you notice that the lists match in a way that no pre-agreed plan could produce.\n\nSo the entanglement is real, and the strange connection is real, but it carries no message. I like to say that nature has been very careful to keep her secrets exactly as far as relativity requires, and no farther.",
+  "opens": "science",
+  "bridgeIn": "People often ask me whether entangled particles could send messages faster than light.",
+  "closes": "philosophy",
+  "bridgeOut": "Nature keeps the connection, but she will not let it carry a message."
+ }
+]
