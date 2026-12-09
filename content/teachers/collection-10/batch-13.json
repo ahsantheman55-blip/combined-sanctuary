@@ -1,0 +1,283 @@
+[
+ {
+  "id": "p187",
+  "teacher": "fourier",
+  "title": "White noise, pink noise and the sound of rain",
+  "mood": "gentle",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering",
+   "music"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "I showed, in my work on heat, that any wavy pattern, however irregular, can be built from simple smooth waves added together.",
+  "bridgeOut": "And there is something rather pleasant about knowing that the rain on the window, the hiss of a fan, and the faint motion of electrons in a wire are all, in the end, the same mathematical family: a crowd of simple waves, quietly adding up to a sound.",
+  "body": "The same is true of sound. A violin note is a handful of pure tones. A spoken word is a changing crowd of them. And a hiss is a very big crowd indeed.\n\nImagine a sound that contains every pitch at once, from the lowest rumble to the highest squeak, each with the same strength. It is called white noise, by analogy with white light, which contains all the colours. It sounds like a steady shushing, like a radio between stations, or a rushing tap. Because it is so bright at the high end, to the ear it can seem sharp.\n\nNow imagine a gentler sound, in which the strength falls away as the pitch goes up, so that each octave, each doubling of pitch, gets the same total share. It is called pink noise, and it sounds fuller and softer, a little like steady rain or wind in leaves or a distant waterfall. Many natural sounds are close to it.\n\nNoise is not only in the air. In the nineteen twenties, at the Bell Laboratories, an engineer named Johnson noticed that every electrical resistor, even a resting one, gives out a faint random hiss of voltage. His colleague Nyquist soon explained it. The electrons in the wire are jostled by the heat of the material, and they dart about at random, as the pollen grains do in water, and their motion makes a tiny noisy current. It is the sound of warmth. Any warm thing is faintly humming with chance.\n\nPeople have long used steady sounds to help them sleep, like the ticking of a clock, a fan, the sea. A steady sound can cover sudden noises: a car door or a voice. It may be that the brain stops paying attention to something that never changes, and so is less likely to be startled. I should say plainly that the scientific evidence is mixed. Some small studies find that people fall asleep a little more easily with such sounds, and others find little or no effect, and some people find the hiss irritating.\n\nIf it helps you, keep it. If it does not, do not worry. There are many roads to rest.",
+  "source": "Original writing in the spirit of Joseph Fourier, a paraphrase. Basis: Fourier analysis, by which any steady sound is a sum of pure tones of different frequencies; white noise has equal power at every frequency, so it hisses; pink noise has equal power in each octave, so it sounds deeper and more natural; thermal noise in electrical resistors was measured by John Johnson at Bell Labs in 1926 and explained by Harry Nyquist in 1928, arising from the random motion of electrons caused by heat; the evidence that steady noise helps people sleep is mixed, with small studies showing benefit for some people, and is flagged here as uncertain."
+ },
+ {
+  "id": "p188",
+  "teacher": "somerville",
+  "title": "The hush of fresh snow",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "geography",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Have you noticed that after a fall of snow, the world seems to go quiet?",
+  "bridgeOut": "It is a small, kind piece of physics, in which a blanket of ice and air takes the noise out of the world, for a day.",
+  "body": "It is not only that people stay indoors, and that the traffic goes slowly. It is that the snow itself is eating the sound. A new fall of snow is a very strange kind of material. It is made of countless small ice crystals, loosely piled, with great pockets of air between them. Indeed, fresh snow is mostly air, nine parts in ten, or more. You can push your hand into it as into a feather bed.\n\nWhen a sound wave meets such a thing, it does not bounce, as it would from a wall or a frozen pond. It runs into the network of tiny channels between the crystals, and the air in those channels is pushed back and forth, rubbing on the ice, and the sound's energy is turned into a very little heat. The deeper and softer the snow, the more of the sound is lost. The high notes, such as the clink of a spoon or the squeak of a gate, are lost especially well, and what remains is deeper and more distant.\n\nThat is why a snowy morning has a velvet quality. Voices sound close and muffled, as if the world had been wrapped in wool. Footsteps make a crunching, and then not even that, as the snow grows deep.\n\nWhile the flakes are still falling, they also take sound out of the air, in the same way, a little at a time, as they come down through it.\n\nAfter a day or two, the snow settles and packs, or it melts a little and freezes again into a crust, and the air spaces are closed. Then it is a hard, smooth surface, and sound bounces from it as from a mirror, and the muffling is gone. The hush belongs to the first soft layer, and does not last.\n\nIn my own long life, I have seen many winters, and I have always loved that first quiet morning.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: fresh snow is a porous material, mostly air (often ninety percent or more by volume), and sound entering it loses energy by friction with the ice crystals and in the narrow air passages, so that it absorbs much of the sound, especially at higher pitch; older, packed or crusted snow is much less absorbent; falling snow itself also damps sound in the air; the effect is familiar from accounts of snowy mornings, and has been measured in acoustics studies of snow cover."
+ },
+ {
+  "id": "p189",
+  "teacher": "lehmann",
+  "title": "The Earth rings like a bell",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "geography",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "When a bell is struck, it does not just make a single note.",
+  "bridgeOut": "But the planet under your bed is quietly humming, to itself, as it turns.",
+  "body": "It rings, with a mixture of tones, which fade slowly away. It does so because a bell is an elastic object, and when it is struck, it is set vibrating in a certain number of ways, each with its own pitch, called its modes. The same is true of a drum, a wineglass or a violin.\n\nAnd it is true of the Earth.\n\nIn May of nineteen sixty, a huge earthquake struck southern Chile, the greatest ever recorded by instruments. In the days after, sensitive instruments in many countries, among them strainmeters, which measure tiny stretching of the ground, detected something astonishing. The whole planet was ringing. The Earth was vibrating, slowly, like a gigantic bell, and it went on for weeks.\n\nThe slowest note is very low indeed. In it, the globe squeezes in along one axis and bulges out along another, becoming a rugby-ball shape, and then swings the other way, taking about fifty-four minutes to go through one full swing. There are others, in which it swells and shrinks, or twists, or ripples in patterns, and each has its own period. Seismologists, who study earthquakes, had long predicted these modes, but this was the first time they were seen.\n\nThe importance of it is this. The frequencies of a ringing object depend on its structure, its size, its density and stiffness at every depth. By measuring the frequencies of the ringing Earth very precisely, scientists have been able to work out the interior of the planet in more detail, and check what the waves of earthquakes told us about the core, the mantle and the crust. I myself worked on the waves from earthquakes in the nineteen thirties, and found that the Earth has a small inner core inside the liquid outer one, which was later shown to be solid. The bell's ringing confirms this kind of finding by another route.\n\nEven when there are no earthquakes, there is a faint hum. In the late nineteen nineties, scientists found that the Earth is always very slightly ringing, with a period of several minutes, shaken, it seems, by ocean waves and the weather in the atmosphere. You cannot hear it, or feel it.",
+  "source": "Original writing in the spirit of Inge Lehmann, a paraphrase and not her words. Basis: the great Chilean earthquake of 22 May 1960, magnitude about 9.5, the largest ever recorded, after which sensitive instruments detected that the whole Earth was vibrating in a set of natural modes, a ringing that lasted for weeks; the slowest mode, in which the planet alternately squeezes into a rugby-ball shape in one direction and then another, has a period of about 54 minutes; there is also a faint continuous background ringing, called the Earth's hum, discovered in 1998, which is driven by ocean waves and the atmosphere, and has a period of a few minutes."
+ },
+ {
+  "id": "p190",
+  "teacher": "alhazen",
+  "title": "Why the Moon looks bigger near the horizon",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "On some evenings, the full Moon rises slowly over the rooftops and looks huge, a great golden lamp filling a patch of the sky.",
+  "bridgeOut": "You are only seeing it a little with the mind.",
+  "body": "Hours later, high above, it has become small and silver. Has it shrunk?\n\nIt has not. You can prove this in several ways. You can hold a small coin or a pea at arm's length, and compare it with the Moon when it is low, and again when it is high. You will find it covers the same amount of the sky each time. A photograph taken at both times, with the same lens, will show the same size. The Moon's angular size, the angle it makes at your eye, is about half a degree, and is the same.\n\nIn fact, if anything, the Moon is very slightly larger when high in the sky, for the Earth's turning has carried you a little closer to it, by about a radius of the Earth, in the course of the night.\n\nSo the change is not in the Moon, nor in the light. It is in us. Ptolemy, who wrote on this long before me, thought the air near the ground might act as a sort of magnifying glass. I disagree, for the air does not do that.\n\nMy own answer, which I set down in the Book of Optics, is that it is a question of judgement. The eye gives us an angle. But what we see is not only an angle, it is a guess about size and distance. When the Moon is near the horizon, we see it with hills, trees and houses in front of it, and we know these are far away. The Moon appears even further, and so the mind decides that it must be really large. When it is high in the empty sky, there is nothing to compare it with, and the distance seems less, so the Moon seems smaller. We perceive the sky as a flattened dome, farther away at the edges than overhead, and the same angle on a farther surface means a bigger thing.\n\nPsychologists still argue about the details, which pleases me. What I like about the illusion is that it shows that seeing is a kind of reasoning. Our eyes do not just receive pictures. Our minds make something of them.\n\nSo when the large Moon rises, enjoy it. You are not wrong to see it as large.",
+  "source": "Original writing in the spirit of Ibn al-Haytham (Alhazen), a paraphrase. Basis: the Moon illusion, in which the Moon seems larger near the horizon than high in the sky although its angular size is the same, about half a degree; Ptolemy suggested a cause in the air; Ibn al-Haytham, in his Book of Optics (about 1020), argued that it is a matter of judgement of distance, because the sky is seen as a flattened vault and objects near the horizon seem farther away, and so larger; the explanation is still debated by psychologists; the Moon in fact is slightly farther away when it is high than when it is near the horizon because the observer is carried closer to it by the Earth's rotation, so it is very slightly larger when high."
+ },
+ {
+  "id": "p191",
+  "teacher": "feynman",
+  "title": "Why a whip cracks",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Whips are very old.",
+  "bridgeOut": "It is a good example of how the plainest tools can hide the most surprising physics.",
+  "body": "Men were driving oxen with whips thousands of years before they had any idea what they were doing, and the answer, which was found only in the last century, is rather splendid. When a whip cracks, the tip of it is moving faster than sound.\n\nThe crack is a miniature sonic boom. When anything moves through the air faster than sound, it leaves behind a shock wave, a thin cone of squeezed air, which reaches your ear as a sharp bang. A supersonic bullet does it, and a jet aircraft does it. And so does the end of a stockwhip.\n\nHow does a flick of the wrist create a speed greater than that of sound, which is about three hundred and forty metres a second? The secret is in the shape. A whip is thick at the handle and thin at the tip. When you flick it, you send a loop running along its length, like a ripple along a rope. As the loop travels, the part of the whip in front of it is still, and the part behind it is moving. The loop has momentum, and the whip's mass is getting smaller and smaller as the loop moves to the thinner part. By the conservation of momentum, as the mass in motion becomes less, its speed must get greater. At last, the very tip, with almost no mass at all, is thrown forward at an enormous speed, and breaks the sound barrier.\n\nThe same happens when you flick a wet towel, and make it snap, or when you shake out a tablecloth.\n\nAn experiment to test the speed of the tip was made with high-speed cameras. The photographs show a little cone of shock waves from the tip at the instant of the crack, as with a bullet. In eighteen eighty-six, Ernst Mach and his friend Peter Salcher took the first picture of a bullet in flight, using a spark of light so brief that the bullet seemed to stand still, and in the image you can see the shock wave in the air, like the bow wave of a ship. The ratio of an object's speed to the speed of sound is now called the Mach number.\n\nI love that such a simple toy, held in the hand of a farmer for thousands of years, was for most of that time a supersonic machine that no one knew about.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the crack of a whip is a small sonic boom, made by the tip travelling faster than the speed of sound (about 343 metres per second in air); the loop travelling down the tapered whip speeds up as the mass it carries becomes smaller, and the tip may reach about twice the speed of sound, as shown by high-speed photography and modelling, notably in a 2002 paper by Alain Goriely and Tyler McMillen; Ernst Mach and Peter Salcher photographed a bullet in flight with its shock wave in 1886; the Mach number is named for Mach."
+ },
+ {
+  "id": "p192",
+  "teacher": "bragg",
+  "title": "The crystal as a diffraction grating: seeing the pattern of atoms",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "medicine",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In the summer of nineteen twelve, I was a young research student at Cambridge, when a paper arrived from Germany that changed my life.",
+  "bridgeOut": "A small rule about layers in a crystal, found by a student, ended in the picture of life itself.",
+  "body": "A physicist named Max von Laue had shone X-rays through a crystal and found that they came out in a regular pattern of spots. This proved two things at once: that X-rays were waves, as some had suspected, and that crystals are made of atoms arranged in neat repeating patterns, as others had suspected. The crystal acts like a grid with the spacing of the atoms, so tiny that it can bend an X-ray, whose wavelength is also tiny.\n\nI worked at his explanation, which seemed to me too complicated. I thought of the crystal as a stack of flat layers of atoms, like pages in a book, and the X-rays as bouncing off each layer, as light bounces off a mirror. The waves reflected from different layers must travel different distances, and they will reinforce each other only when the extra distance is a whole number of wavelengths. That gave a very simple rule: the beam is strongly reflected only at certain angles, which depend on the spacing of the layers and on the wavelength. Find the angle, and you have the spacing.\n\nMy father and I built an instrument to measure these angles. With it, we found the arrangement of atoms in common salt, and in diamond, and in many other crystals. In salt, we found something odd: there are no molecules of salt at all, only an endless chequerboard of sodium and chlorine atoms.\n\nWe shared a Nobel Prize in nineteen fifteen. I was twenty-five, and I am told that no one has been younger in physics since.\n\nThe method went on to grander things. In the nineteen fifties, it was applied to the huge molecules of living things. In May of nineteen fifty-two, at King's College in London, Raymond Gosling, a research student working under Rosalind Franklin, took an X-ray photograph of a thread of DNA, and the image, known as Photo 51, showed a cross of spots that told of a spiral. In January of nineteen fifty-three, Watson was shown the photograph, and he and Crick, in my laboratory at Cambridge, used it to build their model of the double helix. Franklin died in nineteen fifty-eight, and was not among those honoured with the Nobel Prize in nineteen sixty-two, which cannot be awarded after death. Her work deserves to be remembered with theirs.",
+  "source": "Original writing in the spirit of William Lawrence Bragg, a paraphrase and not his words. Basis: Max von Laue's 1912 discovery that X-rays are diffracted by crystals, which showed that X-rays are waves and that crystals have regular arrangements of atoms; W. L. Bragg, then a 22-year-old student at Cambridge, worked out a simple law linking the angle of the reflected beam to the wavelength and the spacing of atomic layers; with his father William Henry Bragg he built the X-ray spectrometer, and solved the structure of rock salt (1913); they shared the 1915 Nobel Prize in Physics, and the younger Bragg, aged 25, remains the youngest ever winner in physics; X-ray diffraction later revealed the structures of proteins and of DNA, including the photograph known as Photo 51 taken by Raymond Gosling under Rosalind Franklin's direction in 1952; Franklin died in 1958 and so was not eligible for the 1962 Nobel Prize for the structure of DNA."
+ },
+ {
+  "id": "p193",
+  "teacher": "onnes",
+  "title": "The helium that climbs out of its cup",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "On the tenth of July, nineteen eight, in my laboratory at Leiden, I was the first person in the world to see liquid helium.",
+  "bridgeOut": "I find it wonderful that something I held in a flask was doing a thing I could not explain, and that it climbed out of the cup while I looked.",
+  "body": "It took a whole day and night. Helium is the hardest gas to liquefy, because its atoms hold on to each other so weakly. My assistants cooled it step by step, with liquid air, and liquid hydrogen, and then let it expand through a valve to cool it further. At last, in the glass flask, a clear, mobile, colourless liquid appeared. It was at a temperature of only four degrees above absolute zero, colder than anywhere else on Earth.\n\nI went on to use the cold to discover superconductivity, where metals lose all resistance. But the helium had a secret of its own, which I did not learn.\n\nIn the year nineteen eleven, I noticed that the density of liquid helium reached a peak at about two degrees above absolute zero, and then fell. It was strange, and I recorded it, and did not understand it. It was twenty-six years before anyone did.\n\nIn nineteen thirty-seven and thirty-eight, in Moscow, Pyotr Kapitza, and in Cambridge, John Allen and Don Misener, found that below this temperature, helium behaves in a most extraordinary way. It flows with no friction at all. It can run through crevices so narrow that no ordinary liquid could pass. If you put it in a beaker and spin the beaker, the helium largely stays still. It conducts heat so well that it will not even boil, but quietly evaporates from the surface.\n\nAnd it climbs. A thin film of the helium, only a few atoms thick, crawls up the inside wall of the cup, goes over the rim, and runs down the outside, and drips off the bottom, until the cup is empty. If you lower a small empty dish into a bath of this helium, it will fill up by itself, as the liquid creeps up its walls. If you lift the dish, it will empty itself.\n\nIt is called a superfluid, and it is explained by quantum mechanics, which usually governs only the very small. In the cold, so many helium atoms fall into the same quantum state that they move as a single wave, and there is nothing to slow them. A cup of liquid becomes a quantum object you can see with your own eyes.",
+  "source": "Original writing in the spirit of Heike Kamerlingh Onnes, a paraphrase and not his words. Basis: Onnes liquefied helium at Leiden on 10 July 1908, reaching about 4.2 kelvin, the lowest temperature then achieved; he noticed in 1911 an anomaly in its density near 2.2 kelvin without recognising its meaning; helium below 2.17 kelvin becomes a superfluid, flowing with no viscosity, a property discovered in 1937 and 1938 by Pyotr Kapitza and, independently, by John Allen and Don Misener; a superfluid film creeps up the walls of its container and over the rim (the Rollin film), and can pass through pores that stop ordinary liquids; it is explained by quantum mechanics acting on a large scale."
+ },
+ {
+  "id": "p194",
+  "teacher": "rutherford",
+  "title": "The clock in a piece of charcoal: radiocarbon dating",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "archaeology",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I showed that radioactive atoms decay at a steady, unhurried rate, which cannot be hurried or slowed, and I proposed that this might one day be used as a clock.",
+  "bridgeOut": "An atom's patience, in the end, turned out to be a means of counting the years of humankind.",
+  "body": "After I was gone, a chemist in Chicago made the clock.\n\nIt works like this. High in the atmosphere, cosmic rays strike the air and release neutrons. Some of these hit nitrogen atoms, and turn them into a rare, radioactive kind of carbon, carbon-fourteen. It combines with oxygen to make carbon dioxide, which mixes through the air and is taken up by plants, and eaten by animals. So every living thing carries a tiny, steady proportion of the radioactive carbon, one atom in a million million of its carbon.\n\nBut when a plant or animal dies, it stops taking in carbon. The carbon-fourteen already in it begins to decay, with a half-life of about fifty-seven hundred years, as I would have called it: after that time, half is left, after twice as long, a quarter. So by measuring how much remains in a piece of charcoal, a bone, a scrap of cloth, you can tell how long ago the living thing died.\n\nWillard Libby, in Chicago, in the late nineteen forties, built the first counters for this purpose. He tested the method on objects whose ages were already known, from historical records, a piece of an Egyptian king's tomb, wood from a ship, and it agreed. He won the Nobel Prize in nineteen sixty.\n\nThere have been refinements. The amount of carbon-fourteen in the air has not been quite constant, so scientists compare their results with tree rings, which can be counted year by year back thousands of years, and make a calibration. The method reaches back some fifty thousand years, beyond which too little remains.\n\nIt has dated the scrolls found in caves by the Dead Sea, the charcoal of ancient cave paintings, and the bones of early peoples. In nineteen eighty-eight, three laboratories dated a piece of the Shroud of Turin, which had been believed by some to be the burial cloth of Christ, and found that its flax was from between about twelve sixty and thirteen ninety. Some people have questioned the result, and scientists have answered. It shows that a method can be used on things people care about most.",
+  "source": "Original writing in the spirit of Ernest Rutherford, a paraphrase. Basis: radiocarbon dating, developed by Willard Libby at the University of Chicago in 1946 to 1949, for which he won the 1960 Nobel Prize in Chemistry; cosmic rays make carbon-14 in the upper air, living things take it up, and after death it decays with a half-life of about 5,730 years; the atmospheric supply has varied over time, so dates are calibrated against tree rings and other records; a 1988 test of the Shroud of Turin by three laboratories (Oxford, Zurich and Arizona) gave a date of about 1260 to 1390, a result some people dispute. Rutherford died in 1937, before the method."
+ },
+ {
+  "id": "p195",
+  "teacher": "joule",
+  "title": "You are a hundred-watt lamp, and the waterfall that was warmer",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "medicine",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I have a tale to tell you about my honeymoon, and a fact about you that you may not know.",
+  "bridgeOut": "But I am even more pleased that what began with a thermometer and a waterfall can tell you something so personal as this: that you are, at this moment, a quietly glowing lamp, burning the sunlight of last summer's harvest, and keeping the room company.",
+  "body": "First, the tale. In eighteen forty-seven, I was married, and my wife and I went to Switzerland, where I carried, along with my luggage, a very fine thermometer. William Thomson, who later became Lord Kelvin, was also walking in the Alps that summer, and he tells how he met me near Chamonix, in the valley, carrying a long thermometer, and told him that I was on the way to measure the temperature of the water at the top and at the bottom of a waterfall. The story is told that my wife, who was patient, came along in the carriage.\n\nThe idea was clear to me. I had shown that when work is done, heat appears, as in my paddle wheel. A waterfall's water, falling a hundred metres, has lost much potential energy as it fell. When it hits the bottom, and churns in the pool, that energy should become heat, and the water should be a little warmer. For a hundred metres, I reckoned it would be about a quarter of a degree. I did not succeed in measuring it, for the spray and the wind spoiled the experiment, but the sum was right, and I believed in it.\n\nNow, the fact. A person, resting, is giving out heat at about the rate of a lamp of eighty to a hundred watts. In a day, a person eats food that has about two thousand kilocalories of energy, which comes, in my units, to about eight and a half million joules. Spread over twenty-four hours, that is close to a hundred joules each second, a hundred watts. Nearly all of it comes out of your body as heat, whatever you do, whether you are sleeping or running.\n\nThat is why a small room warms up when many people are in it, and why a bed with two people in it is a pleasant thing in winter. A dozen sleeping people give out about as much heat as a small electric fire.\n\nThe unit of energy, the joule, was named after me, and I am proud of that.",
+  "source": "Original writing in the spirit of James Prescott Joule, a paraphrase. Basis: a person at rest uses energy at about eighty to a hundred watts (a typical diet of 2,000 kilocalories a day is about 8.4 million joules, or about 97 watts on average), most of it released as heat; the temperature rise of water falling through a height h is gh divided by the specific heat, about 0.23 degrees Celsius for a hundred metres, so a waterfall of that height should be warmer at the bottom by about a quarter of a degree; Joule is said to have met William Thomson in 1847 near Chamonix with a thermometer on his honeymoon, in a story told by Thomson and others. Doubtful: the precise details of this meeting are embroidered in different tellings."
+ },
+ {
+  "id": "p196",
+  "teacher": "blackstone",
+  "title": "The Inch applies to remain in the Realm",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "science",
+   "politics"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "In the matter of the Inch against the Metre, the court sat in a spirit of general benevolence, and the following was heard.",
+  "bridgeOut": "And it recommended that all persons wishing to build a shelf be provided with a ruler marked in both, for the avoidance of tears.",
+  "body": "The Inch, appearing in person, a small and rather worn figure with a good deal of ink about the edges, applied to be permitted to remain in the Realm, notwithstanding the late Revolution in measures. He relied upon his great age, his respectable family, and his three barleycorns, round and dry, which, he said, had served the English nation faithfully since the time of the Edwards, though he admitted that the exact statute was a matter of dispute amongst antiquaries.\n\nThe Metre, appearing by counsel from Paris, observed with perfect politeness that the Inch had already been reduced to the condition of a tenant, and a most dependent one. By the Agreement of the year nineteen fifty-nine, the Inch had been declared to be exactly twenty-five point four of the Metre's thousandths, neither more nor less, and this was the whole of his legal existence. Whenever the Inch wished to know his own length, he must ask the Metre.\n\nThe Inch answered, with some warmth, that he did not complain of the arrangement, since a tenant who pays his rent has a right to the roof. He called to mind his relations: the Foot, who was originally a foot, though of a king; the Yard, who had once been the distance from a king's nose to his thumb, an ancient report which the Court received with caution; the Furlong, who was no more than the length of a furrow in a ploughed field; and the Acre, who was as much land as a yoke of oxen could plough in a day, a most unscientific measure, but one which had the merit that a person could picture it. The Metre replied that a measure from the nose of a king varied with the king, and the Court was obliged to agree.\n\nThe Chain, the Rod, the Stone and the Gill sent letters of support, but could not attend, having been detained by other business.\n\nThe Court, having considered the matter, found for both parties. It declared that the Inch might remain, so long as he understood that he was the Metre's tenant, and the Metre must permit him to remain, so long as he did not charge rent.",
+  "source": "Original satire in the manner of Sir William Blackstone, a mock legal hearing; not a historical document. Facts under the jest: since the international yard and pound agreement of 1959, the inch has been defined as exactly 25.4 millimetres, so the traditional units now depend on the metre; old English units had humble origins: the inch was said to be three barleycorns, round and dry, laid end to end (a rule attributed to a medieval statute, with the date and authority uncertain), the furlong was a furrow's length, and the acre the area a yoke of oxen could plough in a day; the chain, the rod and the stone are also old units."
+ },
+ {
+  "id": "p197",
+  "teacher": "herschel",
+  "title": "The day that is longer than the year: Venus",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Of all the planets, the brightest and most beautiful in our sky is Venus, the evening star and the morning star, and it has the strangest day of any.",
+  "bridgeOut": "When you see it, shining low in the evening, remember that its day is long, its dawn is in the west, and its beauty, as with many things, is only seen from a distance.",
+  "body": "On Earth, a day is shorter than a year, by a long way: three hundred and sixty-five spins to one trip round the Sun. On Venus, the spinning is so slow that it takes about two hundred and forty-three of our days to turn once on its axis. The trip round the Sun takes about two hundred and twenty-five days. So, a day on Venus, measured against the stars, lasts longer than its year.\n\nAnd the spin goes the wrong way. Most planets turn in the same direction as they travel round the Sun, anticlockwise as seen from above the north. Venus turns backwards, clockwise, very slowly. If you could stand on its surface, which you could not, and see the Sun through the clouds, you would see it rise in the west and set in the east. And from one noon to the next, the Sun would take about a hundred and seventeen of our days.\n\nNobody saw this by looking. I studied Venus through my telescopes, and could see only a bright, smooth, featureless ball. That is because Venus is covered in a thick layer of cloud, which hides the surface from sight. We did not know how it spun until radar was bounced off it, in the nineteen sixties. The surface, as it turns, moves towards or away from the radar beam, and the echo comes back slightly shifted in frequency, so the speed of spin could be measured.\n\nIn the following years, spacecraft went there, and found a world far from the gentle goddess of beauty after whom it was named. The air is mostly carbon dioxide, at ninety times the pressure of Earth's air at sea level, like the pressure of the deep sea. The surface is hot enough to melt lead, more than four hundred and sixty degrees. The clouds are made of acid.\n\nVenus is not far from Earth in size or in distance. It is a sister world that went another way, and the study of how it did so helps us understand our own.",
+  "source": "Original writing in the spirit of William Herschel, a paraphrase. Basis: Venus rotates once in about 243 Earth days, backwards compared with most planets (retrograde), and orbits the Sun in about 225 Earth days, so its sidereal day is longer than its year; because of the retrograde spin, a solar day on Venus, from one noon to the next, is about 117 Earth days, and the Sun rises in the west; its rotation was measured by radar from Earth in the early 1960s, as the thick clouds hide the surface; the atmosphere is mostly carbon dioxide at about ninety times the pressure of Earth's, and the surface is hot enough to melt lead (about 465 degrees Celsius); Mikhail Lomonosov saw the atmosphere in the transit of 1761."
+ },
+ {
+  "id": "p198",
+  "teacher": "huygens",
+  "title": "A riddle in sixty-two letters: the ring of Saturn",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "literature",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In sixteen ten, Galileo saw something odd about Saturn.",
+  "bridgeOut": "I like to think of the ring as a riddle, half solved by me and half by Maxwell, and entirely solved by nature, in the long years before either of us was born.",
+  "body": "It seemed to him to have two companions, one on either side, like handles on a jug. A few years later, they disappeared, and he was puzzled, and wondered whether Saturn had devoured his children, as the old god did. For forty years, astronomers disagreed over what the planet looked like.\n\nIn sixteen fifty-five, I made myself a telescope of better quality, with the help of my brother, and turned it upon Saturn. I saw a moon, the one called Titan, circling the planet. And I saw that the odd handles were not handles at all. The planet was surrounded by a ring, a thin flat circle, which at some times we see edge-on and cannot see at all.\n\nBut I was cautious. I was not ready to claim it, because I was not yet sure, and I was afraid that someone else would claim the discovery. So I did what scientists did in those days. I published a riddle, a string of letters, arranged in alphabetical order, so that no one could read it, but I could prove, later, that I had known the answer. It was a jumble of sixty-two letters, with some a's, some c's, and so on.\n\nThree years later, when I was sure, I published the answer, in my book on the system of Saturn. It was a Latin sentence: Annulo cingitur, tenui, plano, nusquam cohaerente, ad eclipticam inclinato. It means: it is girdled by a thin, flat ring, nowhere touching it, and inclined to the ecliptic.\n\nThe ring was not solid, though. A young Scottish mathematician, James Clerk Maxwell, in eighteen fifty-nine, in an essay to win a prize, showed that a solid ring would be torn apart or fall into the planet. A liquid ring would break into drops. The only stable arrangement is a great number of tiny separate bodies, each going round the planet in its own orbit, like a swarm of tiny moons. In eighteen ninety-five, an American astronomer named Keeler showed this, by looking at the light from the ring through a spectroscope, and finding that the inner parts move faster than the outer, exactly as separate bodies should.\n\nWe now know that the rings are mostly ice, from specks of dust to blocks as big as houses. They are spread across hundreds of thousands of kilometres, yet they are perhaps only ten metres thick in places, which is like a sheet of paper that stretches across a city.",
+  "source": "Original writing in the spirit of Christiaan Huygens, a paraphrase. Basis: Galileo in 1610 saw Saturn as having odd handles and could not interpret them; Huygens in 1655 found Saturn's moon Titan and, with a better telescope, realised the planet has a ring, which he announced in 1656 in a Latin anagram of sixty-two letters, solved in 1659 in his book Systema Saturnium as: it is girdled by a thin flat ring, nowhere touching, and inclined to the ecliptic; James Clerk Maxwell won the Adams Prize in 1859 for showing that a solid ring would be unstable and that the rings must be made of many separate small bodies; James Keeler confirmed it with spectroscopy in 1895; the rings are mostly water ice and are very thin, perhaps ten metres thick in places, though hundreds of thousands of kilometres across."
+ },
+ {
+  "id": "p199",
+  "teacher": "newton",
+  "title": "The little telescope with a mirror",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "When I had shown, with the prism, that white light is a mixture of colours bent by different amounts, I realised something unwelcome about the telescopes of my day.",
+  "bridgeOut": "I find it very agreeable that a thing I made with my hands, to correct an error in a theory of mine, which was wrong, grew into the instrument that looks at the first light of the stars.",
+  "body": "A lens bends blue light more than red. So a telescope lens focuses the different colours at slightly different places, and every bright star in a lens telescope is surrounded by a fringe of colour, and the image is blurred. I thought, mistakenly, as it turned out, that nothing could be done about it. Better lenses were not the answer. But a mirror, I saw, reflects all colours equally. So if I made a telescope that used a curved mirror to collect the light, it would be free of colour fringes.\n\nIn sixteen sixty-eight, I made one. I made the mirror myself, from a metal alloy of copper and tin, called speculum metal, which I mixed, cast, ground and polished by hand. It was a very small instrument, not much more than the length of my forearm, and I put the eyepiece in the side of the tube, with a little flat mirror at an angle to turn the light aside. It magnified things about forty times, which was as good as a lens telescope six feet long. With it, I could see the moons of Jupiter, and the crescent of Venus.\n\nThe Royal Society asked to see it, and in the winter of sixteen seventy-one, I sent them a second, better one. The King was shown it, and the Society elected me a Fellow within a few weeks. That was how I first came to be known in public, with a short letter about my work with light.\n\nThe reflecting telescope has had a long and distinguished career since. Today, every large telescope in the world is a reflector. It is easier to make a large mirror than a large lens, since a mirror needs only one surface to be perfect, and it can be supported at the back, while a lens, held only by its edges, sags under its weight.\n\nThe newest of them, I am told, is a telescope that was launched into space in December of twenty twenty-one, with a mirror of six and a half metres, made of eighteen hexagonal segments of beryllium, covered in a thin layer of gold. It looks back across more than thirteen billion years.",
+  "source": "Original writing in the spirit of Isaac Newton, a paraphrase. Basis: Newton built a reflecting telescope in 1668, with a small concave mirror made of speculum metal (an alloy of copper and tin) ground and polished by himself, about 15 centimetres long and magnifying about forty times, and presented a second version to the Royal Society in late 1671, which led to his election as a Fellow in January 1672; mirrors avoid the colour fringes that lenses make (chromatic aberration), which Newton believed could not be cured in lenses; modern large telescopes are all reflectors; the James Webb Space Telescope, launched in December 2021, has a 6.5-metre mirror made of eighteen gold-coated beryllium segments."
+ },
+ {
+  "id": "p200",
+  "teacher": "rumford",
+  "title": "The warm secret of a blanket",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "history",
+   "medicine"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I once made a series of experiments on what makes a person warm in bed, and found that the answer is not at all what most people suppose.",
+  "bridgeOut": "The blanket is only a gentle fence of still air, built round you with the patience of a hundred thousand fibres.",
+  "body": "Most people think that a blanket gives warmth, as a fire does. It does not. A blanket makes no heat at all. Your own body is the fire, the hundred-watt lamp that glows all night. What a blanket does is merely to slow the escape of that heat to the cold room.\n\nAnd how does it slow it down? I tested all the fabrics I could find: wool, cotton, silk, fur, eiderdown, and even raw cotton, loose from the plant. I wrapped each around a thermometer, heated it, and noted how fast it cooled. And I found something that surprised me. The warmth of a material was not much to do with what it was made of, but with how much air it held. The finer and more fluffy the fibres, the more air was trapped, and the warmer it was. Cotton wool beat many a thick cloth. Eiderdown, which is the light under-feathers of a duck, was best of all.\n\nWhy should air matter? Air itself is a poor conductor of heat. Heat passes through it very slowly. But air in a large space will move about, carrying heat from the warm place to the cold, as in the draught from a window. The tiny pockets between the fibres of a blanket are too small for air to circulate. It is held still, a very thin layer at a time, and acts as a barrier.\n\nThat is why a bird in the cold fluffs up its feathers, trapping more air. It is why a layer of loose clothes is warmer than a single tight one of the same weight, and why snow, which is mostly trapped air, can shelter a hare or a little house of ice for a man in the Arctic.\n\nI am told that during the night, the body's core temperature falls gently, by about one degree, as part of its natural rhythm of sleep, and that it does this by letting heat out through the hands and feet. A cool room and a warm blanket are good for sleeping, for each reason.\n\nSo, as you lie in bed tonight, remember that the warmth is yours.",
+  "source": "Original writing in the spirit of Count Rumford, a paraphrase. Basis: Rumford's experiments of the 1780s and 1790s on the heat-insulating power of materials such as fur, wool, down and cotton, in which he found that what keeps one warm is the air trapped between the fibres, which is a poor conductor of heat and, in tiny pockets, cannot circulate and carry the heat away by convection; birds fluff their feathers in the cold for the same reason; the human body loses heat by conduction, convection, radiation and evaporation; a lowering of body core temperature of about one degree Celsius at night is part of the natural sleep cycle, with heat shed through the hands and feet, which is why a warm bed and a slightly cool room are said to suit sleep (an approximate, widely quoted account)."
+ },
+ {
+  "id": "p201",
+  "teacher": "galileo",
+  "title": "The sleeping ship, and how fast you are going now",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In my Dialogue on the two chief systems of the world, I asked my readers to imagine a ship, and a cabin below decks.",
+  "bridgeOut": "That is a good thought to take to sleep: that you are in motion, with all the stars, and that all of it is gentle.",
+  "body": "Shut yourself in with a friend, I said, in the largest room under the deck of a large ship, and take with you some flies and butterflies, and a large bowl of water with fish swimming in it. Hang up a bottle that empties drop by drop into a wide vessel beneath. Now watch carefully. The flies fly in all directions, with no preference for the stern or the prow. The fish swim about the bowl as they please. The drops fall into the vessel below. If you throw something to your friend, you need throw it no harder in one direction than another. If you jump, you land in the same place.\n\nNow let the ship move, with any speed you please, so long as the motion is uniform and does not rock this way or that. You will not discover the least change in any of the effects named. You could not tell from any of them whether the ship was moving or standing still.\n\nIt was an argument for a world that moves. Those who denied that the Earth moves said that if it did, we should feel it: birds would be left behind, and stones dropped from towers would fall to the west. I said no: we share the Earth's motion, as the flies share the ship's, and so we do not notice it. It is acceleration that we feel, as a jolt or a sway, but not smooth motion.\n\nAnd so, as you lie in your bed, I can tell you how fast you are going, though you feel nothing. The Earth is turning, and a sleeper in London is carried along at about a thousand kilometres an hour, and one at the equator at sixteen hundred and seventy. The Earth is carrying you round the Sun at about thirty kilometres in every second. And the Sun itself is sweeping the whole solar system round the centre of the Milky Way at some two hundred kilometres every second.\n\nYou are in a ship far larger than any I ever imagined, with a cabin, a bed and a bottle of water, going very fast and very smoothly, and no instrument can tell you so from inside.",
+  "source": "Original writing in the spirit of Galileo Galilei, a paraphrase. Basis: the ship thought experiment in Galileo's Dialogue Concerning the Two Chief World Systems (1632), in which a person below decks in a ship moving smoothly cannot tell by any experiment on flies, butterflies, fish in a bowl or dripping water whether the ship is moving or at rest; the principle that uniform motion cannot be detected from the inside (Galilean relativity); a person at the equator moves with the Earth's spin at about 1,670 kilometres an hour and in London, at latitude 51.5 degrees, at about 1,040 kilometres an hour; the Earth moves round the Sun at about thirty kilometres a second (about 107,000 kilometres an hour), and the Sun round the centre of the galaxy at about 220 kilometres a second."
+ }
+]
