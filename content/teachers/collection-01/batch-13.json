@@ -1,0 +1,160 @@
+[
+ {
+  "id": "t125",
+  "teacher": "alkhwarizmi",
+  "title": "Restoring and balancing: how algebra got its name",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "law",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History hides a whole science inside the title of one book.",
+  "bridgeOut": "And every equation solved since carries those two old operations at its heart, which is mathematics as a craft of balance.",
+  "source": "Original writing in the spirit of Muhammad ibn Musa al-Khwarizmi, summarising his Compendious Book on Calculation by Restoring and Balancing (about 820, Baghdad), its stated purpose of inheritance, trade and land measurement, the Latin translation by Robert of Chester (1145), and the derivation of 'algebra' and 'algorithm'. Paraphrased, not quoted.",
+  "body": "In Baghdad, around the year eight hundred and twenty, under the patronage of the caliph al-Mamun, I wrote a short book. Its title, in Arabic, was al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala: the compendious book on calculation by restoring and balancing. From the second word of that title, al-jabr, your language takes the word algebra. And from my own name, written in Latin as Algoritmi, it takes the word algorithm. I find that rather touching, and slightly alarming.\n\nLet me explain the two operations, because they are the whole science in miniature.\n\nAl-jabr means restoring, or setting right. The same word was used for setting a broken bone, and in Spanish a bonesetter was once called an algebrista. In calculation, it means this: if one side of a problem has something subtracted, you restore it by adding that amount to both sides. Suppose a quantity less four equals ten. Restore the four to both sides, and the quantity equals fourteen. The broken side is made whole.\n\nAl-muqabala means balancing, or setting face to face. If both sides contain the same kind of thing, you remove it from both. If a square and five things equal a square and twenty, take the square from each side and you are left with five things equal to twenty.\n\nI wrote no symbols, by the way. No x, no equals sign. Everything was in words: a square, roots, and numbers. Even my numbers were often written as words. My students learned to say: a square and ten roots equal thirty-nine units. And then I gave the rule for finding the root, and a geometric figure showing why the rule worked, by completing a square drawn on the page. The answer to that one is three.\n\nWhy did I write it? I said so plainly in my introduction: for what people constantly need in matters of inheritance, legacies, partition, lawsuits and trade, in measuring land and digging canals. More than half the book is practical problems, many of them about dividing estates under Islamic law, where a widow, sons, daughters and a stranger named in a will must each receive the proper fraction. The law set the shares; my algebra found the numbers.\n\nHere is the tangent I promised myself. My book was translated into Latin in eleven forty-five by an Englishman, Robert of Chester, working in Spain. He was also the first, so far as we know, to translate the Quran into Latin, a few years earlier. Imagine him at his desk in Segovia, carrying across two of the most consequential books from one civilisation to another, the one about God and the one about balancing.\n\nAnd now the idea I want to leave with you. Restoring and balancing are not only operations on numbers. They are what any fair dispute requires. You restore what was taken from one side; you remove what both sides share, so that only the true difference remains. A judge does it. A good negotiator does it. Even two friends in a quarrel do it, if they are wise. Perhaps algebra was always a moral technique wearing a mathematical coat, and that is why it began among lawyers' problems, in a city that loved both law and mathematics."
+ },
+ {
+  "id": "t126",
+  "teacher": "enheduanna",
+  "title": "The first author who signed her name",
+  "mood": "proud",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History's first named author was a priestess at Ur.",
+  "bridgeOut": "And from that signature grows the whole idea of an author, which is the foundation of literature as we know it.",
+  "source": "Original writing in the spirit of Enheduanna; modern translations are not quoted. Facts: daughter of Sargon of Akkad, high priestess (en) of the moon god Nanna at Ur, about the 23rd century BC; the Exaltation of Inanna and the cycle of temple hymns attributed to her; the alabaster disk found by Leonard Woolley's excavations at Ur in 1927; her exile during a revolt led by Lugal-ane.",
+  "body": "What you will hear is in the spirit of Enheduanna, not her own words, since her poems survive in modern translations that are still protected, and I will not borrow them. But her life is history, and history is free.\n\nMy father was Sargon of Akkad, the man who united the cities of Sumer and Akkad by conquest and made what many call the first empire. He appointed me high priestess of the moon god Nanna in the ancient city of Ur. It was a political appointment as well as a sacred one: an Akkadian king's daughter at the heart of a Sumerian holy city, binding the two peoples through worship.\n\nI wrote poems. Hymns to the goddess Inanna, fierce, glorious, terrifying, and a cycle of hymns to temples across the land, forty-two of them, each addressing a sacred house in its city as if it were a living being. At the end of that temple cycle, the scribes recorded a line saying that the compiler of the tablet was Enheduanna. That is why scholars call me the earliest author in the world known by name. Before me, words were written, but no one signed them.\n\nThink about what a signature means. It means that a poem is not simply the voice of the temple, or the king, or the tradition. It is the voice of one person, who chose these words and not others. In one of my poems, I speak of giving birth to the hymn in the night, as if composition were labour. That is an author describing the work of writing. Your writers still describe it the same way.\n\nThen the trouble came. A rebel named Lugal-ane rose against my family's rule, and I was driven from my temple and from Ur. In the poem known as the Exaltation of Inanna, I describe that exile and call on the goddess to restore me, and the poem ends with my restoration. Whether it happened exactly as the poem says, who can tell? But I made my suffering into literature, and that literature was copied by scribes in the schools for centuries after my death, as a model of fine Sumerian.\n\nAnd here is the tangent. In nineteen twenty-seven, the archaeologist Leonard Woolley, digging at Ur, found a broken disk of white alabaster. On one side is a carved scene of a ritual: a priestess in a flounced robe, with attendants. On the back, an inscription names her: Enheduanna, wife of Nanna, daughter of Sargon. The disk had been smashed in antiquity, perhaps during that very revolt, and later pieced together. So the poet who wrote of her exile turned up in the ground with her image literally broken and restored, four thousand years later.\n\nThe idea I leave with you is a question about authorship itself. Was the signature a claim of pride, or a claim of responsibility? Perhaps both. To sign a poem is to say: if these words are wrong, blame me. Literature began, in a sense, the moment someone was willing to be blamed."
+ },
+ {
+  "id": "t127",
+  "teacher": "euclid",
+  "title": "There is no largest prime",
+  "mood": "serene",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Mathematics can prove something about numbers no one will ever count.",
+  "bridgeOut": "And so a few lines about numbers become a claim about infinity, which is a question for philosophy.",
+  "source": "Euclid, Elements, Book 9, Proposition 20, summarised in modern words (Heath's 1908 translation is public domain; Heath died 1940). Not quoted.",
+  "body": "In the ninth book of my Elements, the twentieth proposition, I proved something that still pleases mathematicians more than almost anything else in the work. In Heath's careful English, it says that prime numbers are more than any assigned multitude of prime numbers. In plainer words: there is no largest prime. Whatever list of primes you give me, I can show there is another.\n\nFirst, what is a prime? A number greater than one that can be divided exactly only by one and itself. Two, three, five, seven, eleven, thirteen. Every other number, like twelve or thirty-five, can be built by multiplying primes together. The primes are the atoms of multiplication.\n\nNow the proof. Suppose someone hands you what they claim is a complete list of primes. Let us say, for the sake of a small example, two, three and five. Multiply them all together: thirty. Add one: thirty-one.\n\nNow ask: is thirty-one divisible by two? No; dividing leaves a remainder of one, because thirty is divisible by two and we added one. By three? Again a remainder of one. By five? A remainder of one. So whatever primes divide thirty-one, none of them is on our list. Either thirty-one is itself a new prime, which it is, or it is built from primes not on the list. Either way, the list was incomplete.\n\nAnd the trick works for any list, however long. Multiply all the primes on it, add one, and the result is not divisible by any of them. So no finite list contains every prime.\n\nNotice what I did not do. I did not say that the product plus one is always prime. People often misremember the proof that way. Take two, three, five, seven, eleven and thirteen: multiplied together they make thirty thousand and thirty, and one more is thirty thousand and thirty-one, which is fifty-nine times five hundred and nine. Not prime. But both fifty-nine and five hundred and nine are primes missing from the list, which is all the proof requires.\n\nHere is the tangent. Your mathematicians have searched for enormous primes with great computers, and every few years someone announces a record: a prime with tens of millions of digits. They use special numbers, one less than a power of two, named after a seventeenth century French friar, Marin Mersenne. And yet my proof guarantees in advance that every record will be broken. No computer can ever find the last one, because there is none.\n\nWhat strikes me, sitting here among your machines, is the difference between knowing and seeing. No one has seen all the primes. No one ever will. Yet we know, with more certainty than we know almost anything about the visible world, that they go on for ever. How can a mind be certain about an infinity it cannot inspect? Plato would say the mind touches a realm beyond the senses. Others say we have only learned the consequences of our own rules. That question about the nature of certainty is a question of philosophy."
+ },
+ {
+  "id": "t128",
+  "teacher": "hammurabi",
+  "title": "The stone that was stolen twice",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "engineering",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "History has carried my laws away as loot more than once.",
+  "bridgeOut": "And a stone carried off as plunder ended up teaching the world about law.",
+  "source": "Original writing in the spirit of Hammurabi. Facts: the basalt stele of the Code of Hammurabi, about 2.25 metres tall, carried from Babylonia to Susa as booty by the Elamite king Shutruk-Nakhunte in the 12th century BC; discovered at Susa in 1901 to 1902 by a French expedition under Jacques de Morgan; translated by Jean-Vincent Scheil in 1902; now in the Louvre. Several columns on the front were erased in antiquity.",
+  "body": "My laws were carved on a tall pillar of black stone, a little taller than a man, polished and rounded at the top. At the summit stands a relief: I stand before the sun god Shamash, the god of justice, who sits on his throne and holds out to me the symbols of authority. Beneath, in close columns of cuneiform, come the prologue, nearly three hundred laws, and the epilogue. I set up such stones so that any wronged man could come and have the stone read to him, and see his case, and let his heart breathe easier.\n\nNow the history. About six hundred years after my death, a king of Elam, the land to the east of Babylonia, named Shutruk-Nakhunte, raided the Babylonian cities. He carried off monuments as trophies to his capital at Susa, among them my stone. Kings in those days took each other's monuments the way your armies once took each other's flags. It was humiliation in basalt.\n\nNotice something about my stone in the Louvre today. On the front, several columns at the bottom have been rubbed away. Scholars think the Elamite king intended to carve his own inscription there, as he did on other monuments he took, boasting of the conquest. For some reason he never did. So my laws were erased, partly, by a man who then lost interest.\n\nThen my stone lay buried at Susa for some three thousand years. In the winter of nineteen hundred and one to nineteen hundred and two, a French expedition led by Jacques de Morgan dug at Susa and found it in three large pieces. Within months, a scholar named Jean-Vincent Scheil had published a translation. The stone was taken to Paris, where it stands today. So it was carried off twice as a prize, once by an Elamite king and once, you might say, by a French museum, although the second time it was read rather than defaced.\n\nHere is my tangent. The erased columns are not entirely lost. Copies of my laws were made on clay tablets by scribes in later centuries, because the laws became a classic text, studied in schools much as you study old literature. Fragments of those copies have let scholars fill in many of the missing laws. The stone was the monument; the tablets were the library. And the library, though humbler, was the more faithful.\n\nThat gives me the idea I want to leave you with. A law carved in stone is a law that cannot easily change. That is its strength: no official can quietly alter it. But it is also a danger, because a society changes, and its rules must change with it. The clay copies were made, recopied, and occasionally modified by scribes over generations. Which is the true law: the fixed text, or the living tradition that keeps it in use? Every legal system you have, from written constitutions to the slowly growing common law, is still choosing between stone and clay."
+ },
+ {
+  "id": "t129",
+  "teacher": "vitruvius",
+  "title": "Archimedes in the bath, and the doubt of Galileo",
+  "mood": "amused",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History's most famous bath was written down by an architect.",
+  "bridgeOut": "And the quarrel over how he really did it is a small lesson in how science checks its own legends.",
+  "source": "Original writing in the spirit of Vitruvius, retelling his Ten Books on Architecture, Book 9, introduction (Archimedes and Hiero's crown), paraphrased rather than quoted; Galileo's 1586 essay La Bilancetta ('The Little Balance'), which argued the bath method was too crude and proposed a balance in water.",
+  "body": "It is I, Vitruvius, who preserved the story you all know, though you may not know it was I. In the introduction to my ninth book, I told how King Hiero of Syracuse had given a goldsmith a weighed amount of gold to make a votive crown for the gods. The crown came back, beautifully made and of the right weight. But a rumour arose that the goldsmith had kept some of the gold and mixed in an equal weight of silver. Hiero was furious, but could not prove it without destroying a sacred offering. So he asked Archimedes.\n\nArchimedes, I wrote, happened to go to the baths while thinking about the problem, and as he stepped into the tub he noticed that the more of his body went in, the more water ran out over the edge. At once he saw the solution, leapt out, and ran home naked through the streets, shouting in Greek that he had found it. Eureka, eureka.\n\nHis method, as I described it, was this. He made two lumps, one of gold and one of silver, each of the same weight as the crown. He filled a vessel to the brim and lowered in the silver, and measured how much water overflowed. Then the gold, which, being denser, displaced less. Then the crown, which displaced more than the pure gold. From the difference he showed that silver had been mixed in, and the theft was proved.\n\nA fine story, and I told it to praise the cleverness of philosophers. But now listen to an objection, raised about sixteen hundred years later by a young man in Pisa named Galileo Galilei. In eighteen pages called The Little Balance, written in fifteen eighty-six, he said that my method, as reported, would hardly work. The difference in overflow between pure gold and a slightly alloyed crown would be tiny, a few drops perhaps, far too small to measure reliably at the brim of a vessel. Galileo thought Archimedes, a master of exact reasoning, would have used something better, and proposed it: a balance, with the crown on one arm and pure gold on the other, both lowered into water. The denser gold would sink deeper relative to the crown, and the balance would tip. That method uses Archimedes' own principle of buoyancy, and it is sensitive enough to work.\n\nI accept the criticism with good grace. I was an architect retelling a story two hundred years old, and I may have simplified it, or the tellers before me did. It is quite possible that the bath and the shout are true and the method I described is not.\n\nHere is the wise thing. A legend can preserve a real discovery while garbling the details. The principle of displacement and buoyancy is true, and Archimedes did understand it; his work on floating bodies survives. What the story got wrong was the measurement, the practical part. Science advanced not by discarding the legend but by asking whether it could actually have worked, as Galileo did, with a balance and some arithmetic. That habit of asking whether a famous story is physically possible is one of the quiet engines of science."
+ },
+ {
+  "id": "t130",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r07",
+  "side": "both",
+  "title": "Philosophers versus Historians, round seven: should we trust a good story?",
+  "mood": "sparring",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "literature",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The contest returns, and this round both sides share one stage.",
+  "bridgeOut": "The round is drawn, and the question of how a story earns belief passes back to philosophy.",
+  "source": "Original dialogue in the spirit of Herodotus and of Socrates as portrayed by Plato; draws on Herodotus, Histories 2.123 and 7.152 (his statements that he reports what is told without necessarily believing it) and Plato's Republic, Book 3 (the critique of poets' stories), summarised, not quoted.",
+  "body": "Herodotus speaks first, for the historians.\n\nI am accused of telling too many stories. Ants as big as foxes that dig gold in India. A man who rode to shore on a dolphin. And I answer as I answered in my own book. More than once I wrote that I am obliged to report what people say, but I am not obliged to believe it all, and this principle holds for my whole history. I gave my readers the evidence I had, including the tales, and let them weigh it. Sometimes I gave two or three versions of the same event and said which I found more convincing and why. Is that not honest? A historian who throws away every unlikely story will also throw away some true ones. The Phoenicians, I reported, claimed that when they sailed round Africa, the sun was on their right as they went west. I did not believe it. And that detail, which I doubted, is exactly what you would see sailing west south of the equator. My scepticism was wrong, and my honesty in reporting saved the truth.\n\nSocrates replies, for the philosophers.\n\nHerodotus, I admire you, and I mean that without irony, which you will agree is rare for me. But consider what a story does to the soul. In the Republic, Plato has me argue that the stories told to the young shape their characters, and that we must be careful which ones we allow. A vivid tale is not weighed by the listener, whatever the teller intends. It enters him whole. You report the dolphin, you add that you doubt it, and what does the listener remember? The dolphin. Not the doubt. The story wins because it is pleasant, not because it is true. Is that not dangerous for anyone who seeks knowledge?\n\nHerodotus.\n\nThen the fault lies with the listener, not the story. You would have us hear only what is certain. But the certain is a very small room. Most of what anyone knows about the past comes from testimony, and testimony comes in stories. The cure for a bad story is not silence. It is more stories, compared.\n\nSocrates.\n\nComparison, yes. There we agree. But comparing requires a standard, something that tells you which story is better. You used one with the sun on the right: you asked what would be seen, and reasoned about it. That is not history any longer. That is reasoning about nature, which is philosophy's work and science's work. So perhaps you were a philosopher all along, and only dressed as a storyteller.\n\nHerodotus.\n\nAnd perhaps you, Socrates, who spoke in myths at the end of so many dialogues, were a storyteller dressed as a philosopher.\n\nThe judge's note: the round is drawn. Both teachers agreed that a story becomes knowledge only when it is tested against something outside itself. They disagreed on whether the test belongs to history or to philosophy, and that disagreement is the contest itself."
+ },
+ {
+  "id": "t131",
+  "teacher": "gilgamesh",
+  "title": "The man who read the flood in the British Museum",
+  "mood": "excited",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History once surprised a young engraver reading broken clay.",
+  "bridgeOut": "And so my old poem was reborn in the nineteenth century, not as scripture or as myth, but as literature.",
+  "source": "Original writing in the voice of Gilgamesh as a character. Facts: George Smith, a self-taught assistant at the British Museum, identified the flood narrative on Tablet 11 of the Epic of Gilgamesh in 1872 and announced it to the Society of Biblical Archaeology on 3 December 1872; the Daily Telegraph funded his 1873 expedition to Nineveh, where he found further fragments; he died in 1876 near Aleppo. The anecdote of his excitement comes from a later account by E. A. Wallis Budge and is told as such.",
+  "body": "My poem was lost for more than two thousand years. The clay tablets on which it was written, many of them from the library of the Assyrian king Ashurbanipal at Nineveh, lay buried in rubble after the city fell in six hundred and twelve before your era. In the eighteen fifties, British excavators dug them up by the thousand and shipped them to London, where they sat in drawers at the British Museum, broken and unread.\n\nEnter George Smith. He had left school young and trained as an engraver of banknotes. In his lunch hours he went to the museum and stared at the cuneiform tablets until the staff noticed that he could read them better than almost anyone. They gave him a job sorting fragments.\n\nIn eighteen seventy-two, he was working through pieces of what you now call the eleventh tablet of my story. In it, a man named Utnapishtim tells me how he survived a great flood. The gods had decided to destroy humanity. One god, Ea, warned him secretly, telling him to tear down his house and build a boat. He sealed it with pitch, loaded it with his family and the seed of every living thing, and rode out the storm for days. When the waters fell, the boat came to rest on a mountain, and he sent out a dove, which came back, then a swallow, which came back, then a raven, which did not return, because it had found dry land.\n\nSmith recognised at once what he was reading: a story strikingly similar to the flood of Noah, written on clay older than the oldest surviving manuscripts of Genesis. According to an account written years later by a colleague, Wallis Budge, Smith was so overcome that he jumped up, rushed about the room in great excitement and began to take off his clothes, to the astonishment of everyone present. Budge was not always the most reliable witness, so take the undressing with a grain of salt. But the excitement was real.\n\nOn the third of December, eighteen seventy-two, Smith presented his discovery to the Society of Biblical Archaeology in London. The Prime Minister, William Gladstone, was in the audience. A newspaper, the Daily Telegraph, offered to pay for Smith to go to Nineveh to look for the missing part of the story. Astonishingly, within days of starting work in the mound, he found a fragment that filled part of the gap. He made further journeys, and on the last, in eighteen seventy-six, he fell ill and died near Aleppo, aged thirty-six.\n\nHere is the tangent. My poem was not, at first, read as a poem. People in the eighteen seventies wanted to know whether it proved the Bible, or disproved it, or showed that the Bible borrowed from Babylon. Only slowly did readers stop asking whether my flood was the real flood, and start asking what the story meant: why the gods regretted it, why the hero who survived it was granted immortality, and why I, who crossed the waters of death to ask him the secret, came home without it.\n\nThat is the idea I leave with you. A text changes kind depending on the questions people bring to it. Mine was evidence, then rival scripture, and only at last what it always was: a great work of literature."
+ },
+ {
+  "id": "t132",
+  "teacher": "hammurabi",
+  "title": "Hammurabi drafts the terms and conditions",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "law",
+   "economics",
+   "engineering",
+   "history"
+  ],
+  "opens": "law",
+  "closes": "economics",
+  "bridgeIn": "Law has always been tempted to hide its teeth in small print.",
+  "bridgeOut": "And that is the strange economics of consent: an agreement nobody reads is still a price everyone pays.",
+  "source": "Original satire in the voice of Hammurabi as a character; the imagined clauses are invented for this piece and are not laws from the Code. Real elements: the stele's public display so that anyone could have it read, and the epilogue's curses on future rulers who alter the laws.",
+  "body": "They have shown me the documents you agree to before using one of your little glowing tablets. Terms and conditions, you call them. Thousands of words that no one reads, accepted with a tap. I am impressed. I carved my laws on a pillar in a public square so that every wronged man could have them read aloud. You have achieved the opposite: rules everyone accepts and no one has heard.\n\nSo, as a respectful professional exercise, I have drafted terms and conditions for my own kingdom, in your modern style. I must stress these are inventions; none of this is in my code.\n\nClause one. By entering Babylon through any gate, the visitor agrees to these terms, which may be updated at any time by royal decree, with notice given by announcement in a temple the visitor is unlikely to attend.\n\nClause two. The king may collect information about the visitor's grain, livestock, debts and family relations, in order to improve the visitor's experience of taxation.\n\nClause three. Disputes shall be resolved by the river ordeal, to be held at a river of the king's choosing, in a city the visitor has never heard of.\n\nClause four. The visitor may opt out of these terms at any time by leaving Babylon, provided he leaves behind his house, fields and second-best ox.\n\nClause five. The king's liability for floods, locusts, plague and acts of the gods shall be limited to the cost of one sheep.\n\nClause six. By continuing to breathe within the city walls, the visitor confirms that he has read and understood clauses one to five, and the further two hundred and seventy-six clauses on the reverse of the stone, which is set against a wall.\n\nNow let me step out of the joke. At the end of my real code, I wrote a long epilogue. I invoked the gods to curse any future king who altered my laws, erased my name, or distorted my judgements. I wanted the rules fixed and public, so that the powerful could not quietly change them to suit themselves. That was the whole point of putting them in stone in a public place.\n\nYour terms and conditions reverse every part of that design. They are private, not public. They change whenever the stronger party wishes. And they are written so that the weaker party will not read them. My prologue said the laws existed so that the strong should not harm the weak. Some of your small print seems to exist for the opposite reason.\n\nBut here is the economic puzzle that interests me most. Your economists say that time has a price. To read every agreement you accept in a year would take, by some estimates, weeks of work. So not reading is, in a sense, rational: each person reasonably decides the reading costs more than it is worth. Yet when everyone decides that, no one checks the terms, and the terms grow worse for everyone. Each choice is sensible, and together they are foolish. That is economics in one clay tablet: a cost too small for anyone to fight, paid by all."
+ }
+]

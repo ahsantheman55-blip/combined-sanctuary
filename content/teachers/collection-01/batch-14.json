@@ -1,0 +1,181 @@
+[
+ {
+  "id": "t133",
+  "teacher": "socrates",
+  "title": "The boy who doubled a square",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "history",
+   "education"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "Philosophy once tested itself on a boy and a square drawn in the sand.",
+  "bridgeOut": "Whatever you make of the theory, the lesson is pure mathematics: the side of the doubled square is the diagonal.",
+  "source": "Plato, Meno 82b to 85b, summarised in modern words; Jowett's translation (Jowett died 1893; public domain) paraphrased, not quoted.",
+  "body": "My friend Meno asked me whether virtue could be taught, and I said I did not even know what virtue was. He then raised a clever objection: how can you search for something when you do not know what it is? If you do not know it, you will not recognise it when you find it.\n\nI answered with an old teaching I had heard from priests and poets: that the soul is immortal, has seen all things before, and that what we call learning is really recollection. Meno, quite reasonably, asked me to prove it. So I called over one of his household slaves, a boy who spoke Greek but had never studied geometry, and drew a square in the dust.\n\nHere is a square, I said, two feet on each side. How big is it? He worked out that it was four square feet. Now, I said, can you draw a square twice as big, eight square feet? How long must its side be?\n\nFour feet, he said at once. Double the area, double the side. It is what almost everyone says.\n\nSo we drew it. A square with sides of four feet. And he counted, and saw that it contained sixteen square feet, not eight. Four times as big, not twice.\n\nThen three feet, he guessed, splitting the difference. We drew that one too. Nine square feet. Still wrong.\n\nNow Meno, I said, watch him. At the start he thought he knew, and answered confidently. Now he knows he does not know, and he is puzzled. Have we harmed him by numbing him, as I am accused of doing? No. Now he will want to find out, which he never did when he thought he knew.\n\nThen I drew the diagonal of the original square, the line from one corner to the opposite corner, and built a new square on it. By asking him questions, each of which he answered himself, he saw that this new square was made of four half-squares, each half of the original. Four halves make two wholes: eight square feet. The side of the doubled square is the diagonal of the first.\n\nI told him nothing, I said to Meno. I only asked. So where did his knowledge come from? I suggested it was already in him, from before his birth, and the questions only stirred it up like a dream.\n\nI will be honest, as I try always to be. I said at the end that I would not swear to every detail of the theory of recollection. What I would fight for, in word and deed, is that we will be better and braver if we believe we ought to inquire, rather than believing it is impossible to find what we do not know.\n\nYour teachers still argue about that demonstration. Some say I did lead the boy, with questions that pointed the way. Perhaps. But here is the tangent that I enjoy. The diagonal of a square of side two is not a whole number of feet, nor any fraction. It is the square root of eight, and no ratio of whole numbers can express it exactly. The Greeks after me called such lengths irrational, and they troubled the Pythagoreans deeply. So the boy, without knowing it, drew a line whose length could be constructed with perfect precision and yet never written down exactly as a number. That is one of the strangest facts in mathematics."
+ },
+ {
+  "id": "t134",
+  "teacher": "rogerbacon",
+  "title": "The clock that beat without water",
+  "mood": "grounded",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "philosophy",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History started counting hours differently near the end of my life.",
+  "bridgeOut": "And so a device for monks became the heartbeat of every later machine, the escapement, which is still the core of precise engineering.",
+  "source": "Original writing in the spirit of Roger Bacon, who died about 1292. Facts: weight-driven mechanical clocks with a verge-and-foliot escapement appear in Europe in the late 13th century; the Salisbury Cathedral clock (about 1386) is among the oldest surviving working examples; earlier clocks were water clocks; Su Song's water-driven astronomical clock tower at Kaifeng (1090s) had an escapement-like mechanism; Christiaan Huygens' pendulum clock of 1656.",
+  "body": "In the years near my death, around twelve hundred and ninety, something new began to tick in the monasteries and cathedrals of Europe. I will tell you about it carefully, because the dates are uncertain and I despise those who claim more than they know.\n\nBefore then, we measured time with the sun, with burning candles marked in bands, and with water clocks, vessels from which water dripped at a steady rate. Water clocks were ancient and clever. But in an English winter they froze, and the hours they measured drifted with the temperature of the water.\n\nThe new invention was a clock driven by a falling weight. A weight hangs on a cord wound round a drum. Left alone, it would fall and spin the drum wildly. The trick, and it is a great trick, was to let it fall only in tiny, regular steps. This is the escapement. A toothed wheel turned by the weight is caught by a pair of small flaps on a rod, and the rod carries a crossbar with weights on each end, the foliot, which swings back and forth. Each swing lets one tooth escape, then catches the next. Tick, and tock. The falling weight is tamed into a rhythm.\n\nWhy did monks want it? Because their day was divided into the canonical hours of prayer: matins in the night, lauds at dawn, prime, terce, sext, none, vespers and compline. Someone had to wake the brothers in the dark. A machine that struck a bell at the right time was a holy convenience.\n\nLet me be honest about the East, too. In China in the ten nineties, a scholar official named Su Song built a great astronomical clock tower at Kaifeng, driven by a water wheel that was checked and released in regular steps, a kind of escapement worked by water. It was a marvel, and it was dismantled when the capital fell. There is no clear evidence that Europe learned of it. Two civilisations, perhaps, solved the same problem independently, which is itself a lesson about the problems nature sets.\n\nThe earliest European clocks were not very accurate: they could drift by a quarter of an hour in a day. One of the oldest that still works is at Salisbury Cathedral, from around thirteen eighty-six. It has no face. It only strikes the hours. Accuracy came three centuries later, in sixteen fifty-six, when the Dutch scientist Christiaan Huygens replaced the swinging foliot with a pendulum, whose swing keeps a far steadier beat. Error fell from many minutes a day to seconds.\n\nHere is the wise thing, and I mean it as an engineer's lesson, not a sermon. The greatest power is useless without a regulator. The falling weight was always there; any child knows things fall. What made the clock was the little device that let the power out in measured portions. Your engines, your computers, your electrical grids all depend on such regulators, from the governor on a steam engine to the clock signal inside a processor ticking billions of times a second. Power gets the praise. Regulation does the work. That is the quiet truth at the core of engineering."
+ },
+ {
+  "id": "t135",
+  "teacher": "johnson",
+  "with": [
+   "feynman"
+  ],
+  "title": "Johnson and Feynman on knowing the name of a bird",
+  "mood": "good-humoured",
+  "thread": "cross-commentary",
+  "subjects": [
+   "literature",
+   "science",
+   "philosophy",
+   "education"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Literature trades in names, and that can be a trap.",
+  "bridgeOut": "So the lexicographer concedes the scientist's point: a definition is the start of an inquiry, not its end, which is the beginning of science.",
+  "source": "Original writing in the spirit of Samuel Johnson, responding to a paraphrase in the spirit of Richard Feynman, who recalled his father teaching him that knowing a bird's name in many languages tells you nothing about the bird (paraphrased, not quoted). Johnson's Dictionary definition of 'network' is quoted from the 1755 Dictionary (public domain).",
+  "quotes": [
+   {
+    "text": "Any thing reticulated or decussated, at equal distances, with interstices between the intersections.",
+    "source": "Samuel Johnson, A Dictionary of the English Language, 1755, entry 'network' (public domain; Johnson died 1784)",
+    "of": "johnson"
+   }
+  ],
+  "body": "A physicist of your century, Richard Feynman, used to tell a story about his father, and I will give it in the spirit of his telling, not his words. His father pointed to a bird and said, you can know the name of that bird in every language in the world, and when you are finished you will know nothing whatever about the bird. You will only know about people in different places, and what they call it. So let us look at the bird and see what it is doing.\n\nSir, I am a man who spent nine years making a dictionary. That story is aimed squarely at me. And I must answer it honestly, which means I must concede most of it.\n\nConsider my definition of network. I wrote: \"Any thing reticulated or decussated, at equal distances, with interstices between the intersections.\" I have been laughed at for it ever since, and justly. A reader who did not know what a network was could not possibly learn it from that. I explained an easy word with three harder ones. I gave the bird a longer name, and called it knowledge.\n\nFeynman's father would have taken the boy to a fishing net and let him handle it. Here, the knots; here, the holes; see how it stretches; see how the fish cannot pass but the water can. In a minute the child knows more about networks than my definition could teach a scholar in a year.\n\nAnd yet, let me defend my trade a little, because a lexicographer is not a fool merely for loving words. A name is a handle. Once you have a handle you can pick a thing up, carry it, compare it with other things. The naturalist Linnaeus, a contemporary of mine, gave plants and animals their two-part Latin names, and that system of names let observers across Europe know they were talking about the same bird. Without shared names there is no shared science. Feynman's father, after all, had to use the word bird.\n\nSo here is where I land. The name is necessary but not sufficient. It is the label on the drawer. The danger, which Feynman saw clearly, is the student who memorises the labels and never opens a drawer. Our schools, I fear, have often rewarded exactly that, and they did it in my day too, with boys reciting Latin grammar they could not use.\n\nThe tangent I cannot resist. The word bird itself has a curious history. In Old English the common word was fugol, which became your word fowl. Brid, which turned into bird, originally meant a young bird, a nestling. Over centuries the small word for the chick displaced the big word for the adult, and fowl shrank to mean chickens and ducks. So even the word for the creature has been flying about. The names move. The bird does not care.\n\nI concede the point to the physicist. A definition should send you to the thing, not stand in its place. Watch what the bird does, and then name it. That order of operations, looking first and labelling second, is the beginning of science."
+ },
+ {
+  "id": "t136",
+  "teacher": "feynman",
+  "title": "Cargo cult science",
+  "mood": "serious",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Philosophy asks what it means to know something, and one scientist answered with a warning.",
+  "bridgeOut": "And that extra honesty, reporting everything that might make you wrong, is the working definition of science.",
+  "source": "Original paraphrase in the spirit of Richard Feynman's 1974 Caltech commencement address, 'Cargo Cult Science', including its image of airstrips built to summon planes and its call for a kind of utter honesty in reporting; not his words. Historical note on Melanesian cargo movements summarised with care.",
+  "body": "What follows is in the spirit of Richard Feynman, not his words. In nineteen seventy-four he gave a talk to new graduates at the California Institute of Technology, and he called it cargo cult science.\n\nHe described, in a simplified way, what were called cargo cults in Melanesia. During the Second World War, islanders saw military planes land and unload enormous quantities of goods. After the war, the planes stopped coming. In some places, people built imitation airstrips, lit fires along the sides, made a wooden hut for a man to sit in with carved pieces of wood on his head like headphones, and waited. Everything looked right. The form was perfect. But no planes landed.\n\nHistorians and anthropologists have since pointed out that these movements were more complicated than that picture suggests: they were often also political and religious responses to colonial rule, and outsiders misread them. That is worth saying. But Feynman was not really talking about islanders. He was talking about scientists, and especially about some of the fields around him in which people did things that looked like science, with experiments, statistics and journals, but which were missing something essential.\n\nWhat was missing? He called it a kind of scientific integrity, a principle of thought corresponding to utter honesty, a leaning over backwards. If you do an experiment, you should report everything that might make it invalid, not only what you think is right. If you make a theory, you should list all the facts that disagree with it, as well as those that agree. The first principle, he said, is that you must not fool yourself, and you are the easiest person to fool.\n\nHe gave a lovely example about experiments with rats running through mazes. A researcher in the nineteen thirties named Young found that rats could tell which door they had come through, not from the maze design, but from tiny cues: the smell of the floor, the sound underfoot, the light. He had to eliminate every one of those, finally putting the maze on sand so the rats could not hear the corridors, before the experiment was actually testing what it claimed. Feynman said, in effect, that this work was the real thing, and that later researchers ignored it and went on running rats the old careless way.\n\nThere is an economic side to this that I find sharp. Scientists need grants and jobs. Journals prefer exciting positive results. Negative results, experiments that found nothing, are harder to publish. So the incentives push toward the cargo cult: produce things that look like discoveries. In your century this has become a serious discussion, about results in medicine and psychology that other laboratories could not reproduce.\n\nThe philosophical heart of it is simple and hard. Knowing something is not the same as having the outward signs of knowing it. A degree, a citation, a laboratory coat, a graph: all of these are the bamboo headphones. The planes land only when the reasoning is honest all the way down, including the part where you look hardest for your own mistakes. That is what science is."
+ },
+ {
+  "id": "t137",
+  "teacher": "euclid",
+  "title": "Euclid's eye, which sent out rays",
+  "mood": "candid",
+  "thread": "wise-things",
+  "subjects": [
+   "mathematics",
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "Mathematics can build a perfect theory of something it misunderstands.",
+  "bridgeOut": "And the correction, made by a scholar in Cairo, is one of the founding moments of experimental science.",
+  "source": "Original writing in the voice of Euclid as a character, summarising Euclid's Optics (rays proceeding from the eye in straight lines forming a cone; apparent size depends on visual angle); Ibn al-Haytham's Book of Optics (Kitab al-Manazir, about 1011 to 1021) and his intromission theory and use of experiment. Not quoted.",
+  "body": "I wrote a book called the Optics. It begins by assuming that rays go out from the eye in straight lines, forming a cone whose point is in the eye and whose base is the thing seen. Things seen under a larger angle appear larger; under a smaller angle, smaller. From these assumptions I proved, in the style of my geometry, many true things about how sizes and shapes appear.\n\nFor example, I proved that objects of equal size at unequal distances appear unequal, the nearer looking larger. I showed why a row of columns seems to shrink as it recedes, and why a wheel seen from the side looks like an oval. These results are correct, and painters, many centuries later, used reasoning very like mine when they worked out perspective.\n\nBut my starting point was wrong. Light does not shoot out of the eye. It comes in.\n\nWhy did I believe otherwise? It was a respectable opinion among Greek thinkers. A visual ray from the eye explained neatly why you notice a thing only when you turn to look at it, and why a needle on the floor can be missed until your gaze lands on it. And for my purposes it made no difference: a straight line is a straight line whichever way you walk along it. The geometry worked either way.\n\nThat is the wise thing I want to share, and it is uncomfortable for a mathematician. A theory can make correct predictions and still be wrong about what is really happening. The mathematics was sound; the physics was backwards.\n\nThe correction came from Cairo, around the year one thousand and twenty, from a scholar named Ibn al-Haytham. In his great Book of Optics, he argued that light travels from objects into the eye. Every point of a lit object sends light in all directions, and the eye receives it. He used my straight lines, and the geometry of Ptolemy, but he also did something we Greeks did rarely. He tested his claims with deliberate experiments. He studied how light passes through a small hole into a darkened room, the camera obscura, and showed that light from different candles crosses at the hole and forms separate images on the far wall, which made sense only if light travels in straight lines from the sources.\n\nHe also gave arguments against my view. When you look at the sun, it hurts. If seeing were rays leaving the eye, why should the sun injure you? And how could rays from a small eye reach the stars instantly when you open your eyes at night? Light coming in answered these easily.\n\nSo here is my tangent, and my confession. In the Elements, I began with definitions and postulates and never asked whether they were true of the world, only whether they were consistent. That was a strength in geometry. In optics, it let me build a beautiful house on a false foundation. Ibn al-Haytham's method was different: suspect your assumptions, then test them with arranged experiments that could prove you wrong. That shift, from deriving to testing, is a large part of the birth of science."
+ },
+ {
+  "id": "t138",
+  "teacher": "blackstone",
+  "title": "Ten guilty men, and the arithmetic of mercy",
+  "mood": "weighing",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "law",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "economics",
+  "bridgeIn": "Philosophy sometimes hides in a single number.",
+  "bridgeOut": "And that is how a maxim of the criminal law turns into a question of costs and trade-offs, the language of economics.",
+  "source": "William Blackstone, Commentaries on the Laws of England, Book 4, chapter 27 (1769), quoted (public domain; Blackstone died 1780). Earlier and later versions of the ratio (Fortescue's twenty, Hale's five, Franklin's hundred) summarised from the legal-history literature.",
+  "quotes": [
+   {
+    "text": "it is better that ten guilty persons escape, than that one innocent suffer",
+    "source": "William Blackstone, Commentaries on the Laws of England, Book 4, chapter 27, 1769 (public domain; Blackstone died 1780)",
+    "of": "blackstone"
+   }
+  ],
+  "body": "I wrote a sentence in my fourth volume that has been repeated more than almost anything else I ever wrote. Speaking of the rules of evidence in criminal trials, I said that the law holds that \"it is better that ten guilty persons escape, than that one innocent suffer\".\n\nPeople quote it as a principle of mercy, and it is. But notice that it is also a number. Ten to one. Why ten?\n\nI was not the first to give a ratio, and the others do not agree with me. Sir John Fortescue, a judge of the fifteenth century, wrote that he would rather twenty guilty men escape death through mercy than one innocent be condemned unjustly. Sir Matthew Hale, in the seventeenth century, said five. After my time, Benjamin Franklin wrote, in a letter, that it is better a hundred guilty persons should escape than that one innocent should suffer. Some later wits have put the number at a thousand. The ancient Book of Genesis has Abraham bargaining with God over the city of Sodom: would he spare it for fifty righteous men? For forty-five? For ten? And God agrees: for ten.\n\nSo the number varies wildly, and yet everyone agrees on the direction. Wrongful conviction is worse than wrongful acquittal. Why?\n\nHere is the philosophical argument. When the state punishes an innocent person, it commits a wrong itself, with all its power, in the name of everyone. When a guilty person escapes, a wrong has gone unpunished, but the state has not added a fresh one. Further, the innocent man punished suffers twice: from the punishment, and from the knowledge that his own community has falsely branded him.\n\nNow here comes the turn, and I find it fascinating. My maxim has become, in your century, a problem of mathematics and economics. Every system of proof must choose a threshold. Set the bar for conviction very high, and fewer innocent people are convicted, but more guilty go free. Lower it, and the reverse. You cannot reduce both kinds of error at once without better evidence. Statisticians call the two mistakes errors of the first and second kind, and they face the same trade-off in testing a medicine or a factory part.\n\nMy ratio, then, is a statement about the relative cost of the two errors. If wrongly convicting costs ten times as much as wrongly acquitting, the threshold should be set accordingly high: proof beyond reasonable doubt, as your courts now say.\n\nBut economists push the question further, and uncomfortably. Guilty people who go free may commit more crimes, and their future victims are innocent too. So the real comparison is not only one innocent defendant against ten guilty ones. It is one innocent defendant against whatever harms the ten guilty may later do. I still believe the maxim. But I see now that it is not only a moral sentiment. It is a price, set by a society on two kinds of suffering, and pricing suffering is economics."
+ },
+ {
+  "id": "t139",
+  "teacher": "socrates",
+  "with": [
+   "ibnkhaldun"
+  ],
+  "round": "r08",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round eight: do societies follow laws like nature? The philosopher's case",
+  "mood": "probing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science",
+   "law"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "The contest returns, and the philosophers ask whether history has laws at all.",
+  "bridgeOut": "So, says the philosopher, if there are laws of history, show me one that people cannot break by knowing it, and now let the historian answer.",
+  "source": "Original writing in the spirit of Socrates as portrayed by Plato; the cycle of constitutions in Plato's Republic, Book 8, summarised; Jowett translation public domain, paraphrased not quoted.",
+  "body": "The question for this round is whether societies follow laws as nature does, so that a wise person could predict their rise and fall. My opponent, Ibn Khaldun, believes something close to that. I wish to examine it.\n\nFirst, I must admit that Plato has me describe such a pattern myself. In the eighth book of the Republic, I sketch how the best city decays. Rule by the wise gives way to rule by those who love honour, then to rule by the wealthy few, then to democracy, and finally to tyranny. Each stage, I argued, contains the seed of the next. The lovers of honour grow to love money. The money-makers neglect their sons, who become reckless democrats. Unlimited freedom breeds disorder, and from disorder a tyrant rises, promising to restore it.\n\nSo I am not against patterns. But notice how I presented that sequence. As a story about souls. The city decays because the characters of its people change, and the characters change because of how they were raised and what they came to love. It is a pattern in human choices, not a law like the fall of a stone.\n\nHere is my first question for the historian. When a stone falls, it does not know the law of falling. But people can learn the pattern of history. If a ruler reads that dynasties decay in the third generation, can he not act to prevent it? Can a society that knows the cycle not break the cycle? And if it can, then the cycle was not a law of nature. It was a tendency, a habit, which knowledge can change.\n\nMy second question. How many societies have you observed? A natural philosopher can drop a thousand stones. A historian has perhaps a few dozen dynasties, each different, each tangled in its own wars, plagues and accidents. From so few cases, can you separate the law from the coincidence?\n\nMy third question, the one I care about most. Suppose you are right, and societies follow laws. What then should a person do? If decline is fated, why should anyone strive to be just, or brave, or temperate? It seems to me that belief in iron laws of history could become an excuse for every vice. The tyrant may say, it was destined. The coward may say, nothing could be done.\n\nI do not say there is nothing to learn from the past. There is a great deal. I only say that what we learn is closer to wisdom than to physics: knowledge of how people tend to behave, which a wise person uses to choose better. That is why I keep asking questions, not announcing laws. Laws describe what must be. Questions open what might be.\n\nLet me end with a challenge, in fairness. Show me a law of history that cannot be broken by people who know it. If you can, I will concede the round. I suspect you will instead show me something subtler and more interesting, and I am eager to hear it."
+ },
+ {
+  "id": "t140",
+  "teacher": "ibnkhaldun",
+  "with": [
+   "socrates"
+  ],
+  "round": "r08",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round eight: do societies follow laws like nature? The historian's case",
+  "mood": "steady",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "economics",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "The historians answer, with a theory of cities and deserts.",
+  "bridgeOut": "So, says the historian, the pattern lives in the incentives that shape people, and incentives are the material of economics.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun's Muqaddimah (1377): his concept of asabiyya (group solidarity), the cycle of dynasties over about three or four generations, and the observation that taxes are low at the start of a dynasty and high at its end (later cited by economists in discussions of the Laffer curve). Rosenthal's translation is not quoted.",
+  "body": "What you will hear is in the spirit of Ibn Khaldun, not his own words, since the standard English translation of his book is still protected.\n\nSocrates asks for a law of history that cannot be broken by those who know it. I will give him something he did not quite ask for, which is a pattern built from incentives, and I will argue that knowing it rarely saves anyone.\n\nIn my Muqaddimah I described what I saw in the history of North Africa, again and again. A group from the desert or the mountains, living hard lives, bound tightly together by kinship and shared danger, possesses what I called asabiyya: group feeling, solidarity, the willingness of each to fight and sacrifice for the others. Such a group can conquer a settled kingdom whose people have grown soft.\n\nThen the dynasty settles in the city. The first generation remembers the desert and keeps the old solidarity. The second generation, raised in palaces, has only heard of it. The third generation, I wrote in effect, has forgotten it entirely and lives in luxury. Rulers stop relying on their kinsmen and hire mercenaries. Expenses grow. And within roughly three or four generations, about a hundred and twenty years, the dynasty is weak enough to be swept away by a new group with fresh solidarity from the edges.\n\nNow Socrates will say: could the rulers not read my book and prevent it? Here is my answer. The forces at work are not ignorance but comfort and incentive. A prince raised in luxury knows perfectly well that hardship built his family's power. Knowing it does not make him want to sleep in a tent. Each generation acts sensibly according to its own circumstances, and the sum of sensible acts is decline. That is a law of a kind: not a law that cannot be broken, but a law that is rarely broken, because breaking it requires people to act against their own comfort, all of them, for generations.\n\nAnd here is a piece of the pattern your economists have noticed. I observed that at the start of a dynasty, taxes are low in rate but bring in a large total, because people prosper and cultivate more. At the end, rates are high and bring in little, because heavy taxes discourage effort, and people stop producing. The ruler raises rates to pay for luxury and mercenaries, and the revenue falls. In the twentieth century, an economist named Arthur Laffer argued for a similar relationship between tax rates and revenue, and some writers cited me as an ancestor of the idea. How far modern economies resemble my dynasties is argued about fiercely, and I take no side there.\n\nSo to Socrates I say: you are right that history is not physics. Nobody falls like a stone. But people respond to incentives with great regularity, and a historian who studies those incentives can foresee a great deal, not because people cannot choose otherwise, but because they so seldom do. That, I think, is where history meets economics."
+ }
+]
