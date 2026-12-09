@@ -1,0 +1,173 @@
+[
+ {
+  "id": "t097",
+  "teacher": "vitruvius",
+  "title": "Vitruvius tours an open-plan office",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History's architects had firm views on where people should work.",
+  "bridgeOut": "And the science of sound, it turns out, was on my side all along.",
+  "source": "Original writing in the spirit of Vitruvius. Facts: Vitruvius, Book 5, chapter 5, on bronze sounding vessels in theatres, and Book 6 on orienting rooms (libraries facing east for morning light); research on open-plan offices (for example Bernstein and Turban, 2018) found face-to-face interaction fell after moves to open plans.",
+  "body": "They have taken me to see a modern office. I was told it was designed to encourage collaboration. It is a single enormous room, with long tables, no walls, and two hundred people wearing small cushions over their ears so as not to hear one another.\n\nI wrote ten books on architecture, and in them I insisted that every room be suited to its purpose and its exposure. Libraries, I said, should face the east, because their use requires the morning light, and because books in such rooms will not decay. Bedrooms also east. Winter dining rooms west, to catch the evening warmth. I did not imagine that anyone would put the library, the dining room, the bedroom and the marketplace into one space and call it innovation.\n\nAnd the sound. In my fifth book I described how the Greeks placed bronze vessels in niches beneath the seats of theatres, tuned to different notes, so that the voice of the actor would strike them and be enriched and carried clearly to the back. I cared enormously about how a voice travels. Here, every voice travels everywhere. A man discussing a contract is accompanied by a woman ordering a sandwich and a third person laughing at something on a little glowing screen.\n\nI am told that researchers watched people move into such offices, fitted with sensors to measure their conversations. Face-to-face interaction fell sharply. People sent more messages instead. The room built to make them talk made them type.\n\nI do not say walls are always good. A forum is a fine thing; I praised the forum. But a forum is where you go to meet people, not where you go to think. The Romans had both, and walked between them.\n\nSo here is my proposal, offered with the deference due to a modern client. Build your office as I would build a house: rooms facing the right way, each for its purpose, with a courtyard in the middle where people may collide by choice. And if you must have a vast hall, at least put bronze jars under the desks. They will not help the noise, but they will make me feel that somebody listened."
+ },
+ {
+  "id": "t098",
+  "teacher": "socrates",
+  "title": "The cave, and the trouble with coming back",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "science",
+   "education",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Philosophy's most famous picture is set underground.",
+  "bridgeOut": "And every scientist who has seen something new has had to walk back down into the cave of common opinion, which is where philosophy hands over to science.",
+  "source": "Plato, Republic, Book 7, the allegory of the cave, summarised; Jowett's translation (Jowett died 1893; public domain) paraphrased, not quoted.",
+  "body": "In the seventh book of the Republic, Plato has me describe prisoners chained in a cave since childhood, facing a wall. Behind them a fire burns, and between the fire and the prisoners people carry objects, statues of animals and men, whose shadows fall on the wall. The prisoners see only shadows, and hear echoes, and they take these for reality. They even hold competitions, giving honours to whoever is best at predicting which shadow will come next.\n\nNow suppose one prisoner is freed and forced to turn round. The fire dazzles him. He is shown the objects and told they are more real than the shadows, and he does not believe it. Then he is dragged up the steep path into daylight, and at first he can see nothing, and only gradually, looking at reflections in water, then at things themselves, then at the night sky, does he come at last to look at the sun.\n\nThat is the part people remember. But the part I care about most comes next. The freed man pities the prisoners and goes back down. His eyes, used to the light, cannot see in the darkness. He stumbles. He is worse than they are at predicting shadows. They laugh at him, and say his journey ruined his eyes, and that if anyone tried to free them and lead them up, they would kill him.\n\nYou will remember what happened to me.\n\nNow let me take this somewhere unexpected. Every great scientific revolution has had this shape. When Copernicus, Galileo and Kepler argued that the earth moves round the sun, they were telling people that the familiar sunrise was a kind of shadow, and that the truth was stranger. When doctors were first told that invisible creatures caused disease, many laughed. The person who has seen further is, at first, clumsier in the old game. Predicting the shadows well is not the same as knowing what casts them."
+ },
+ {
+  "id": "t099",
+  "teacher": "rogerbacon",
+  "title": "The water screw that lifted a river",
+  "mood": "admiring",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History's farmers needed water to climb uphill.",
+  "bridgeOut": "And the secret of the screw is a curve that belongs to mathematics.",
+  "quotes": [
+   {
+    "text": "There is also the method of the screw, which raises a great quantity of water, but does not carry it as high as does the wheel.",
+    "source": "Vitruvius, The Ten Books on Architecture, Book 10, chapter 6, translated by Morris Hicky Morgan, 1914 (Morgan died 1910; public domain); Project Gutenberg ebook 20239",
+    "of": "vitruvius"
+   }
+  ],
+  "body": "I need my science to move water, and one of the cleverest machines ever made for it was already ancient in my time: the water screw, which tradition credits to Archimedes.\n\nPicture a long wooden cylinder, tilted at an angle, with its lower end in a stream. Inside it, wound round a central shaft, is a spiral blade, like the thread of a screw. Turn the shaft, by hand or by treading, and each pocket of water trapped between the turns of the blade is carried up the slope, turn by turn, until it pours out at the top into a channel.\n\nVitruvius, the Roman architect, described how to build one, with careful instructions for marking out the spiral on the shaft using equal divisions. In Morgan's translation he says: \"There is also the method of the screw, which raises a great quantity of water, but does not carry it as high as does the wheel.\"\n\nThat is a perfect engineer's sentence, because it states a trade-off. The water wheel with buckets lifts water high but carries less. The screw carries a great deal but not so high. Choose your machine by your problem.\n\nHere is the wise thing. The screw has almost no valves, no seals, no delicate parts. It cannot easily clog, so it can lift muddy water, and even, in modern sewage works, solids that would choke a pump. That is why, more than two thousand years after its invention, screws are still turning: in Dutch polders draining land below the sea, in water treatment plants, and, run backwards, as small turbines that let a river turn the screw and generate electricity, with fish passing through unharmed.\n\nAnd the mathematics: the curve of its blade is a helix, a line that climbs a cylinder at a constant angle. Unroll the cylinder flat and the helix becomes a straight line. The whole machine is a straight slope, wrapped round a pole, so that it fits in a small space and can be turned."
+ },
+ {
+  "id": "t100",
+  "teacher": "hammurabi",
+  "with": [
+   "socrates"
+  ],
+  "title": "Hammurabi answers Thrasymachus",
+  "mood": "regal",
+  "thread": "cross-commentary",
+  "subjects": [
+   "law",
+   "philosophy",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "law",
+  "bridgeIn": "Philosophy once claimed that justice is only the interest of the stronger.",
+  "bridgeOut": "Which may be the best answer a king can give to a philosopher about law.",
+  "quotes": [
+   {
+    "text": "so that the strong should not harm the weak",
+    "source": "Code of Hammurabi, prologue, translated by L. W. King, 1910 (King died 1919; public domain); Avalon Project",
+    "of": "hammurabi"
+   }
+  ],
+  "body": "I have heard the argument of the Greek sophist Thrasymachus, reported by Plato: that justice is nothing but the advantage of the stronger, a word rulers use to make the weak obey. I was a stronger party if ever there was one. Let me answer him.\n\nIn the prologue to my laws I wrote that the gods called me to bring about the rule of righteousness in the land, to destroy the wicked and the evil-doers, \"so that the strong should not harm the weak.\" And at the end, in the epilogue, I invited any oppressed man who had a lawsuit to come before my stele and have it read to him, so he might understand his case and his heart be set at ease.\n\nThrasymachus would sneer. Of course a king says that, he would reply. It is propaganda, carved in stone. And he would have a point. My laws protected the ranks of Babylon as they were: the noble, the commoner, the slave, each with different penalties. They did not make men equal.\n\nBut consider what it means that I needed to say it. A king who rules purely by force does not need to publish laws or promise to protect widows and orphans. He needs only soldiers. Publishing the laws bound me, in a small way, to my own words. A judge could point to the stone. A wronged man could demand that the written penalty be applied, and not some whim of the governor.\n\nThat is my answer to Thrasymachus. Even if justice begins as the advantage of the stronger, it does not stay there. Once written in public, the strong man's promises become the weak man's weapon. The very act of claiming legitimacy creates a standard by which the claimant can be judged. The stele is propaganda and protection at once, and over the centuries the protection tends to outlive the propaganda."
+ },
+ {
+  "id": "t101",
+  "teacher": "feynman",
+  "title": "There is plenty of room at the bottom",
+  "mood": "visionary",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History sometimes gets its future from an after-dinner talk.",
+  "bridgeOut": "And so a playful speech became a blueprint for engineering.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, summarising his talk There's Plenty of Room at the Bottom, given at the American Physical Society meeting at Caltech on 29 December 1959, and its two prizes (won by William McLellan in 1960 for a tiny motor and by Tom Newman in 1985 for tiny writing). Not his words.",
+  "body": "On the twenty-ninth of December, nineteen fifty-nine, at a meeting of the American Physical Society at Caltech, the physicist whose spirit this piece borrows gave an after-dinner talk with a mischievous title: There's Plenty of Room at the Bottom.\n\nHis question was simple. Why can't we write the entire Encyclopaedia Britannica on the head of a pin? He did the arithmetic. The head of a pin is about a sixteenth of an inch across. Shrink each page of the encyclopaedia twenty-five thousand times, and it fits. At that scale, each dot of the printing would still contain about a thousand atoms. Nothing in the laws of physics forbids it. The difficulty is only in the tools.\n\nThen he went further. What if we could arrange atoms one by one, the way we want them? What if we built tiny machines that build tinier machines? He talked about miniaturising computers, which in nineteen fifty-nine filled rooms. He offered two prizes of a thousand dollars each: one for a working electric motor no bigger than a sixty-fourth of an inch on each side, and one for shrinking a page of text twenty-five thousand times.\n\nThe first prize was claimed within a year, by an engineer named William McLellan, who built a tiny motor by hand, patiently, with tweezers and a microscope, using no new principle at all. It was not quite what the physicist had hoped for. The second took until nineteen eighty-five, when a graduate student called Tom Newman used an electron beam to write the opening page of A Tale of Two Cities at the required scale.\n\nHere is the wise thing. Today's computer chips pack billions of switches into a fingernail, each a few dozen atoms across in places. The talk did not cause that; engineers chasing faster, cheaper electronics did. But it named the direction, and showed by arithmetic that the road was open. Sometimes the most useful thing a thinker can do is not invent, but calculate that an invention is allowed."
+ },
+ {
+  "id": "t102",
+  "teacher": "herodotus",
+  "title": "Neither snow nor rain: the Persian messengers",
+  "mood": "admiring",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "literature",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History's empires ran on the speed of news.",
+  "bridgeOut": "And so a line about Persian couriers became a motto in literature, carved in American stone.",
+  "source": "Original paraphrase of Herodotus, Histories, Book 8, chapter 98 (the Persian relay messengers) and Book 5, chapters 52 to 54 (the Royal Road); the inscription on the James A. Farley Building in New York adapts a translation of Herodotus. Not quoted.",
+  "body": "When Xerxes' fleet was beaten at Salamis, he sent the news home to Persia, and I described how it travelled. The Persians had a system of mounted messengers, stationed along the road at intervals of a day's ride, each with a fresh horse. One rider would gallop his stage and hand the message to the next, as in the torch-race that we Greeks run for Hephaestus. Nothing mortal, I wrote, travels faster. And I added that these riders were stopped neither by snow nor rain nor heat nor darkness from completing their appointed stage at full speed.\n\nI also described the Royal Road from Sardis, near the Aegean, to Susa in Persia, some fifteen hundred miles, with royal stations and fine inns all along it. A traveller on foot took about three months. The relay riders, it is thought, could carry a message across it in a week or so.\n\nHere is the wonderful afterlife of that sentence. When the main post office in New York was built, completed in nineteen fourteen, an architect chose to carve along its front an adaptation of my words: neither snow nor rain nor heat nor gloom of night stays these couriers from the swift completion of their appointed rounds. Americans often take it as the official motto of their postal service. It is not, officially. It is a Greek's description of Persian horsemen, translated, adapted, and carved in granite in Manhattan.\n\nAnd underneath, the economics. An empire is a problem of information. The king must know what happens in distant provinces before a rebellion grows, and his orders must arrive before they are out of date. The Persian relay was an investment in speed: horses, stations, riders, fodder. The Romans built roads, the British laid cables. Every great state has paid to shorten the distance between an event and the person who must act on it. My sentence survived because it captures the romance of that investment."
+ },
+ {
+  "id": "t103",
+  "teacher": "alkhwarizmi",
+  "title": "Mapping the world from Baghdad",
+  "mood": "expansive",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History's maps were also tables of numbers.",
+  "bridgeOut": "So geography, in my hands, became a branch of mathematics.",
+  "source": "Original paraphrase in the spirit of al-Khwarizmi. Facts: his Kitab surat al-ard (Book of the Image of the Earth), about 833, a revision of Ptolemy's Geography listing coordinates of some 2,400 places; al-Mamun's measurement of a degree of the meridian on the plain of Sinjar.",
+  "body": "My algebra is famous; my geography less so. Yet I spent years on a book called The Image of the Earth, in which I set out the positions of more than two thousand places, cities, mountains, seas, islands and rivers, each given by two numbers: its longitude and its latitude.\n\nI did not start from nothing. The Greek astronomer Ptolemy, working in Alexandria in the second century, had compiled a Geography with coordinates for some eight thousand places. My work revised his, correcting him where travellers and merchants of the caliphate knew better. Ptolemy had made the Mediterranean too long, stretching it by many degrees; we shortened it. He had imagined the Indian Ocean as an enclosed lake; we knew ships sailed out of it.\n\nAnd in my time the caliph al-Mamun ordered a remarkable measurement. Teams of surveyors went out onto a flat plain in northern Mesopotamia and walked north and south, measuring with rods and checking the height of the pole star, until it had shifted by one degree. The distance they paced gave the length of a degree of the earth's circumference, and so the size of the whole earth. Their answer was close to the modern figure.\n\nNotice what this means. A map, in my book, is not a picture. It is a table of numbers, from which anyone can draw a picture, at any scale, again and again, without the errors that creep in when one painter copies another. Turning places into coordinates is turning geography into mathematics.\n\nAnd so your phone, which knows where you are to a few metres by listening to satellites, is doing exactly what my tables did: reducing the world to two numbers. The House of Wisdom would have called it the image of the earth, made exact."
+ },
+ {
+  "id": "t104",
+  "teacher": "socrates",
+  "with": [
+   "euclid"
+  ],
+  "title": "Socrates and Euclid argue about definitions",
+  "mood": "lively",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "law",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "law",
+  "bridgeIn": "Philosophy has always been obsessed with definitions.",
+  "bridgeOut": "And the law, which must define everything, has inherited the quarrel.",
+  "source": "Original writing; Socrates's search for definitions in Plato's early dialogues (for example Euthyphro on piety, Laches on courage) and Euclid's definitions in Elements Book 1, summarised.",
+  "body": "Socrates spent his life asking people for definitions. What is courage? What is piety? What is justice? And almost every conversation ended in failure: each proposed definition was too broad, or too narrow, or circular, and Socrates and his friend parted, confused and a little annoyed.\n\nEuclid, a century later, opened his Elements with definitions as if it were easy. A point is that which has no part. A line is breadthless length. A circle is a plane figure contained by one line such that all the straight lines falling upon it from one point among those lying within it are equal.\n\nImagine them meeting. Socrates would pounce. You define a line as breadthless length. But what is length, my friend? And what is breadth? You define one unknown by two others.\n\nEuclid would answer calmly. My definitions are not meant to capture the essence of things. They fix how I will use the words, so that my proofs can proceed. I do not need to know what a point really is. I need only to agree with my reader about how points behave.\n\nAnd Socrates, I think, would smile, because Euclid has conceded exactly his point: that the essence remains unknown. But he would also have to admit that Euclid's approach worked spectacularly. Euclid built a body of certain knowledge on definitions he did not claim to understand, while Socrates, demanding real definitions, built none.\n\nHere is where the quarrel goes next. The law faces it every day. Statutes define vehicle, or employee, or harm, and the definitions are Euclid's kind: working agreements, not essences. Then a case arrives that the definition did not foresee, a scooter in a park or a gig worker with an app, and the judge must ask Socrates's question after all: never mind the words, what is this thing really? Every legal system needs both: Euclid's working definitions to get on with things, and Socrates's questions for the day they break."
+ }
+]

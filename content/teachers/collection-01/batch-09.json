@@ -1,0 +1,219 @@
+[
+ {
+  "id": "t087",
+  "teacher": "rogerbacon",
+  "title": "The burning mirror and the sun's power",
+  "mood": "intent",
+  "thread": "wise-things",
+  "subjects": [
+   "philosophy",
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "engineering",
+  "bridgeIn": "Philosophy asks what light is; the craftsman asks what light can do.",
+  "bridgeOut": "And so a question about light becomes, in the end, a piece of engineering.",
+  "source": "Original paraphrase in the spirit of Roger Bacon. Facts: Bacon praised burning mirrors and the work of Peter of Maricourt on them; the legend of Archimedes burning Roman ships at Syracuse (reported by much later authors such as Lucian and Zonaras) is doubtful; modern concentrated solar power plants use fields of mirrors.",
+  "body": "Among the wonders I described for the Pope was the burning mirror: a concave mirror, or many flat mirrors arranged in a curve, gathering the rays of the sun to a single point, so hot that it could set wood ablaze at a distance. I wrote that a master of experiment, whom I admired, had laboured for years to make such a mirror, and that with it, if it were large enough, one might burn the tents and camps of an enemy.\n\nYou will have heard the legend that Archimedes did this to the Roman fleet at Syracuse. I must tell you, with the honesty my method demands, that the earliest writers on that siege do not mention burning mirrors at all. The story appears centuries later. Modern people have tried to reproduce it, and found that setting a moving, damp wooden ship alight at a bowshot's distance with polished bronze shields is very hard indeed. A fine story, poor evidence.\n\nBut the principle is sound, and that is what interests a friar who needs his science to work. A curved mirror of the right shape, a paraboloid, sends every ray parallel to its axis to a single focus. The sun delivers roughly a kilowatt of power on each square metre of ground on a clear day at noon. Gather the light from many square metres onto a small spot, and the temperature there soars.\n\nNow, here is the wise thing, and I mean it as a practical man. In your century, engineers have built fields of thousands of mirrors in deserts, each turning to follow the sun, all aimed at a single tower. At the top, the gathered light heats molten salt to hundreds of degrees, and that heat boils water to drive a turbine, day and even night, because the hot salt can be stored.\n\nSo the burning mirror I dreamed of as a weapon became a power station. The same physics, pointed at a boiler instead of a tent. Every discovery waits to learn which way it will be aimed.\n\nAnd one more lesson, for those who would follow me. The legend of Archimedes is false in its details and true in its spirit. Someone, very early, understood that light could be concentrated into power. The task of each age is to take that old intuition and build the mirror properly."
+ },
+ {
+  "id": "t088",
+  "teacher": "socrates",
+  "with": [
+   "vitruvius"
+  ],
+  "title": "Socrates asks Vitruvius what beauty is",
+  "mood": "curious",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "engineering",
+   "mathematics",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "Philosophy cannot pass a beautiful building without asking a question.",
+  "bridgeOut": "And so the question of beauty lands, rather neatly, in mathematics.",
+  "quotes": [
+   {
+    "text": "All these must be built with due reference to durability, convenience, and beauty.",
+    "source": "Vitruvius, The Ten Books on Architecture, Book 1, chapter 3, translated by Morris Hicky Morgan, 1914 (Morgan died 1910; public domain); Project Gutenberg ebook 20239",
+    "of": "vitruvius"
+   }
+  ],
+  "body": "Imagine Socrates stopping a Roman architect in the street, as he stopped everyone, and asking him a question.\n\nVitruvius, you write that buildings must have three qualities. In Morgan's translation: \"All these must be built with due reference to durability, convenience, and beauty.\" Durability I understand: a building that falls down is a poor building. Convenience I understand: a house where the kitchen is three streets from the dining room is a foolish house. But beauty. What is it?\n\nVitruvius, to his credit, has an answer. Beauty, he says, is when the appearance of the work is pleasing and in good taste, and when its parts are in due proportion according to correct principles of symmetry. And by symmetry he means something more than mirror images: a proper agreement between the parts and the whole, measured by a common unit, as the parts of a well-formed human body relate to one another.\n\nSocrates presses. So beauty is a matter of numbers? If I build a temple whose columns are exactly in the proportions you prescribe, it will be beautiful, whether or not anyone likes it?\n\nHere Vitruvius hesitates, as he should. He admits elsewhere that an architect must sometimes adjust proportions to correct for the eye: columns at the corners made a little thicker, because against the open sky they look thinner; horizontal lines curved slightly, because a perfectly straight one looks as if it sags. The Greek temple builders did this. The Parthenon has almost no truly straight line in it.\n\nAnd that is a wonderful admission. Beauty is not the numbers alone, and not the eye alone. It is numbers adjusted for the eye. The proportion gives the order; the correction gives the life.\n\nSocrates would be delighted, because he has found a question with no simple answer. And yet notice where the inquiry has led: to measurements, ratios, corrections, small curves of a few centimetres over seventy metres. The philosopher asked what beauty is, and the answer came back in mathematics."
+ },
+ {
+  "id": "t089",
+  "teacher": "faraday",
+  "title": "Faraday's letter about the Thames",
+  "mood": "indignant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "law",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "History remembers a scientist on a steamboat with a pocketful of paper.",
+  "bridgeOut": "Observation, published, became pressure, and pressure became law.",
+  "source": "Original writing in the spirit of Michael Faraday. Facts: Faraday's letter to The Times, published 9 July 1855, describing dropping white cards into the Thames from a steamboat; Punch published a cartoon of Faraday presenting his card to Father Thames.",
+  "body": "In July eighteen fifty-five I took a steamboat on the Thames between London Bridge and Hungerford, and I conducted the simplest experiment of my life. I tore some white cards into pieces, wetted them so that they would sink, and dropped them overboard at every pier, watching how far down I could still see them.\n\nBefore they had sunk an inch below the surface, they became invisible. The water was an opaque, pale brown fluid. Near the bridges, the sewage rolled up in clouds so dense that they could be seen on the surface. The smell was very bad, and common to the whole of the water.\n\nI wrote a letter to The Times describing what I had seen, and they printed it. I urged that the river, which flowed for so many miles as a sewer, should not be neglected, and warned that if it was, we could not expect to escape the consequences: a hot season might give us sad proof of the folly of our carelessness.\n\nThe magazine Punch drew a cartoon of me, holding my card to my nose, presenting it to a filthy old Father Thames rising from the water. I did not mind. A cartoon reaches people a scientific paper never will.\n\nThree years later, in the hot summer of eighteen fifty-eight, came the Great Stink. Parliament, sitting beside the river, could bear it no longer, and passed legislation to fund Bazalgette's great sewers within weeks.\n\nHere is what I want you to notice. My experiment required no laboratory, no instrument beyond a card and an honest eye. Its power lay not in its sophistication but in its publicity. Science that stays in the notebook changes nothing. Science that reaches the newspaper, and then the cartoonist, and then the Member of Parliament holding his handkerchief, can change the law."
+ },
+ {
+  "id": "t090",
+  "teacher": "ibnkhaldun",
+  "title": "The division of labour, before Adam Smith",
+  "mood": "lucid",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "History's cities all rest on a simple arithmetic of cooperation.",
+  "bridgeOut": "And that cooperation, measured in bread, is the beginning of economics.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun, summarising the Muqaddimah on cooperation and the division of labour (the example of a single day's wheat); Adam Smith, The Wealth of Nations, 1776, pin factory. Not his words.",
+  "body": "In my introduction to history I asked a question that seems too simple to ask. How does a single person get bread?\n\nHe cannot do it alone. Consider just the wheat needed for one day's food. It must be sown, which needs a plough, which needs a carpenter for the wood and a smith for the iron share. It must be harvested, threshed, ground, which needs a miller and a mill. It must be baked, which needs an oven and fuel. Each of these crafts depends on others. If one man tried to do all of it himself, I argued, he would starve before the first loaf.\n\nSo human beings must cooperate, and cooperation produces something remarkable: the combined labour of many people yields far more than the sum of what each could make alone. A group that divides its tasks produces enough to feed itself and more besides. That surplus, I said, is the foundation of cities, of crafts, of luxury, and of the sciences.\n\nThen I went further. In a large city, where many people work, the surplus is greater, and so people can afford more refined goods and services, which in turn create employment for more craftsmen. Prosperity breeds prosperity. Labour, I wrote, is the real source of value and wealth; gold and silver are only its measure.\n\nNearly four centuries later, a Scot named Adam Smith opened his Wealth of Nations, in seventeen seventy-six, with a pin factory, where ten men dividing the work into eighteen operations made tens of thousands of pins a day, where each alone might not make twenty. The same insight, illustrated with a sharper example.\n\nI do not say Smith read me; there is no evidence he did. I say only that two careful observers, in Tunis and in Kirkcaldy, looked at how bread and pins are made, and saw the same engine of wealth turning underneath."
+ },
+ {
+  "id": "t091",
+  "teacher": "euclid",
+  "title": "The primes never run out",
+  "mood": "exultant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History has few proofs that are still used exactly as written.",
+  "bridgeOut": "And there mathematics touches philosophy: a truth about the infinite, known by a finite mind.",
+  "source": "Original paraphrase in the spirit of Euclid, Elements, Book 9, Proposition 20 (there are more primes than any given multitude), summarised rather than quoted. RSA encryption, 1977.",
+  "body": "In my ninth book there is a proposition that has never needed correcting. Prime numbers, I showed, are more than any assigned multitude of prime numbers. In plainer words: the primes never run out.\n\nA prime, you will remember, is a number divisible only by one and itself: two, three, five, seven, eleven, thirteen. As you go higher, they thin out. Between one and a hundred there are twenty-five; between nine hundred and a thousand, only fourteen. One might suspect that eventually they stop altogether, and that every large number is built from a finite stock of primes.\n\nHere is the argument, as you might tell it today. Suppose someone hands you what they claim is the complete list of primes. Multiply them all together and add one. Call the result N. Now, N divided by any prime on the list leaves a remainder of one. So either N is itself a prime not on the list, or it has a prime factor not on the list. Either way, the list was not complete. And since this works for any list whatsoever, no list can ever be complete.\n\nThat is the whole proof. A few lines. It holds for every number that ever existed or ever will.\n\nNow let me take you somewhere I could never have imagined. Your century has built its secrets on primes. When you buy something online, your device and the shop often use a method published in nineteen seventy-seven, called RSA after its inventors, which relies on a simple fact: multiplying two enormous primes is easy, but given only the product, finding the two primes is extraordinarily hard. The security of your bank rests on there being enough enormous primes to choose from. My proposition guarantees there always will be.\n\nAnd the philosophical sting: how can a finite mind, in a finite number of steps, know something certain about infinitely many numbers? That question troubled philosophers for two thousand years. The proof does not answer it. It simply works, which is perhaps the most unsettling thing a proof can do."
+ },
+ {
+  "id": "t092",
+  "teacher": "gates",
+  "title": "Malthus, fertiliser and the most important invention you have never heard of",
+  "mood": "emphatic",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "economics",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History was supposed to end in famine.",
+  "bridgeOut": "And the most important harvest of the century came out of a laboratory of science.",
+  "source": "Original paraphrase in the spirit of Bill Gates, who has publicly praised the energy and materials historian Vaclav Smil; facts: Thomas Malthus, An Essay on the Principle of Population, 1798; Fritz Haber's ammonia synthesis 1909, industrialised by Carl Bosch at BASF from 1913; Smil's estimate that synthetic fertiliser supports roughly half the world's population. Not his words.",
+  "body": "The man whose spirit this piece borrows has said publicly that one of his favourite authors is Vaclav Smil, a historian of energy and materials who counts things most people never think about, such as how much nitrogen it takes to feed the world. Let me follow that thread, because it leads to the most important invention most people have never heard of.\n\nIn seventeen ninety-eight, an English clergyman named Thomas Malthus argued that population tends to grow faster than the food supply, so that famine and misery would always push humanity back down. It was a grim and powerful argument, and for most of history it looked roughly right.\n\nThe bottleneck was nitrogen. Plants need it to build proteins. The air is nearly four fifths nitrogen, but in a form that plants cannot use, two atoms locked together by one of the strongest bonds in chemistry. Farmers depended on manure, on crop rotation with peas and beans whose roots host nitrogen-fixing bacteria, and, in the nineteenth century, on guano and saltpetre mined from the coasts of South America.\n\nIn nineteen oh nine, a German chemist named Fritz Haber found a way to combine nitrogen from the air with hydrogen, under high pressure and temperature with a catalyst, to make ammonia. Carl Bosch, an engineer at the chemical firm BASF, turned it into an industrial process by nineteen thirteen. Ammonia makes fertiliser.\n\nSmil has estimated that without synthetic nitrogen fertiliser, the world could feed only about half its current population. Billions of people are alive because of a reaction most of them have never heard of.\n\nAnd the shadow, for wise things always cast one: the same ammonia made explosives for the First World War, and Haber also led Germany's poison gas programme. The process also consumes a few percent of the world's natural gas and produces a large share of emissions. So the next great task for science is the same reaction made clean."
+ },
+ {
+  "id": "t093",
+  "teacher": "blackstone",
+  "with": [
+   "socrates"
+  ],
+  "round": "r05",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round five: where do rights come from? The philosopher's case",
+  "mood": "measured",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "law",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "law",
+  "bridgeIn": "A fresh round of the contest, and the philosophers open with first principles.",
+  "bridgeOut": "So, says the philosopher, rights come first, and law only writes them down.",
+  "source": "Original writing in the spirit of Blackstone, Commentaries, Book 1, chapter 1 (absolute rights of individuals: personal security, personal liberty, private property), summarised rather than quoted.",
+  "body": "The question for this round: where do rights come from? I argue, perhaps surprisingly for a lawyer of precedent, for the philosophers.\n\nIn the first chapter of my Commentaries on the rights of persons, I described what I called absolute rights: the right of personal security, the right of personal liberty, and the right of private property. I called them absolute because they belong to individuals merely as human beings, whether or not they live in society. Society, I argued, was formed to protect these rights, not to create them. The first and primary end of human laws is to maintain them.\n\nThat is a philosopher's claim, not a historian's. It does not say the English happened to enjoy these rights because of Magna Carta or the Bill of Rights of sixteen eighty-nine, though I cited those documents gladly. It says the documents recognised something that was already there, as a map recognises a coastline.\n\nWhy does it matter where rights come from? Because if rights are merely granted by law, the same law can take them away. A parliament that gave liberty can repeal it. But if rights exist before law, then a law that violates them is not merely unwise, it is wrong, and can be judged wrong by a standard outside itself.\n\nThe American colonists read me this way, and used my language against my own king. Their Declaration of Independence speaks of rights with which men are endowed by their Creator, not by Parliament.\n\nSo my case is this: rights are discovered by reason, and law is our attempt to write them down. The historians will tell you otherwise. Let them."
+ },
+ {
+  "id": "t094",
+  "teacher": "ibnkhaldun",
+  "with": [
+   "blackstone"
+  ],
+  "round": "r05",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round five: where do rights come from? The historian's case",
+  "mood": "cool",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "law",
+   "economics",
+   "philosophy"
+  ],
+  "opens": "law",
+  "closes": "history",
+  "bridgeIn": "The historians reply that law has a past, and the past is not tidy.",
+  "bridgeOut": "And so, says the historian, rights are not found but won, and their story belongs to history.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun; facts: Magna Carta, 1215, chiefly protected barons and free men; the English Bill of Rights, 1689; abolition of slavery in the British Empire, 1833. Not his words.",
+  "body": "Sir William speaks beautifully of rights that exist before law, like coastlines waiting for a map. Let me speak as a historian and a judge who watched dynasties rise and fall.\n\nLook at Magna Carta, which his countrymen treasure. In twelve fifteen it was a peace treaty between a weak king and rebellious barons. Its protections applied chiefly to free men, and most of the English were not free men; they were villeins, bound to the land. It was annulled by the Pope within months. It survived because it was reissued, cited, fought over and reinterpreted for centuries, until it came to mean something far larger than its authors intended.\n\nOr take the right of personal liberty, which Sir William called absolute. In his own day, British ships carried enslaved Africans across the Atlantic by the hundred thousand. Slavery was not abolished in the British Empire until eighteen thirty-three, more than half a century after his death. If liberty was an absolute right belonging to all human beings by nature, the coastline was invisible to the mapmakers for a very long time.\n\nSo my case is this. Rights, as people actually enjoy them, arise from struggle and from power. A group with enough solidarity and strength demands protections; a ruler concedes them to keep the peace; later generations remember the concession and expand it. What I called group feeling, the cohesion of people willing to stand together, is what turns a philosopher's claim into a protection anyone can rely on.\n\nI do not say the philosopher is wrong to hope that rights are natural. Perhaps they are. I say only that, without people prepared to fight for them, natural rights have a curious habit of not being noticed."
+ },
+ {
+  "id": "t095",
+  "teacher": "johnson",
+  "title": "Short: a definition of network",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "mathematics",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "mathematics",
+  "bridgeIn": "A short word game from literature.",
+  "bridgeOut": "I had, without knowing it, defined a graph in mathematics.",
+  "quotes": [
+   {
+    "text": "Any thing reticulated or decussated, at equal distances, with interstices between the intersections.",
+    "source": "Samuel Johnson, A Dictionary of the English Language, 1755, entry Network (Johnson died 1784; public domain)",
+    "of": "johnson"
+   }
+  ],
+  "body": "My critics enjoy my definition of network: \"Any thing reticulated or decussated, at equal distances, with interstices between the intersections.\" They say I explained a simple word with harder ones. Guilty. But look again: crossings, and spaces between the crossings. That is exactly how your mathematicians describe a network today, as points joined by lines, with gaps between."
+ },
+ {
+  "id": "t096",
+  "teacher": "enheduanna",
+  "with": [
+   "socrates"
+  ],
+  "title": "Enheduanna answers Socrates on poetry",
+  "mood": "proud",
+  "thread": "cross-commentary",
+  "subjects": [
+   "literature",
+   "philosophy",
+   "history",
+   "law"
+  ],
+  "opens": "literature",
+  "closes": "philosophy",
+  "bridgeIn": "Literature has had to defend itself against philosophers before.",
+  "bridgeOut": "Which leaves the oldest quarrel in philosophy still open: is poetry a way of knowing?",
+  "source": "Original paraphrase in the spirit of Enheduanna; Plato's criticism of poets in Republic, Books 3 and 10, summarised. Not her words.",
+  "body": "Socrates, in the long conversation your pupil Plato called the Republic, you proposed that the poets be sent out of the ideal city, crowned with garlands perhaps, but sent away. Poetry, you argued, imitates appearances, which are themselves copies of true forms, so it stands at two removes from truth. It stirs up the passions that reason should govern. It shows gods behaving badly.\n\nI was a poet and a priestess, almost two thousand years before you. Let me answer.\n\nYou say poetry imitates. Mine did not merely imitate. My hymns to the temples organised a conquered land into one sacred geography. My laments set out a grievance and appealed for justice. The words did things: they bound cities together, they petitioned gods, they made a priestess's authority audible. Poetry, in my world, was not a copy of an action. It was the action.\n\nYou say poetry inflames passion. Yes. But you yourself, in the Symposium and the Phaedrus, speak of a divine madness, of love that lifts the soul towards beauty itself. You argued with the poets because you were one of them. Your dialogues are dramas, full of characters, jokes, myths and images: the cave, the charioteer, the ship. You banished poetry and then wrote it.\n\nAnd here is my real answer. A philosopher asks what justice is, and argues for years. A poet makes a person feel the injustice of being driven from a temple, in a few lines that survive four thousand years. Both are ways of knowing. Argument shows you that something is true. Poetry shows you what it is like for it to be true.\n\nSo, Socrates, I propose a truce. Keep your reason as the ship's navigator. But let the poets keep the sails. A ship with no sails goes nowhere, however well it is steered."
+ }
+]
