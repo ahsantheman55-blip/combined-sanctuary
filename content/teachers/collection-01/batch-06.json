@@ -1,0 +1,223 @@
+[
+ {
+  "id": "t057",
+  "teacher": "socrates",
+  "title": "The unexamined life, said in a courtroom",
+  "mood": "calm and unrepentant",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "law",
+   "history",
+   "ethics"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Philosophy has a habit of turning up in court.",
+  "bridgeOut": "And so a sentence spoken to a jury became one of the most quoted lines in history.",
+  "quotes": [
+   {
+    "text": "the unexamined life is not worth living",
+    "source": "Plato, Apology, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1656",
+    "of": "socrates"
+   }
+  ],
+  "body": "In the year three hundred and ninety-nine before your era, I stood before a jury of five hundred and one citizens of Athens, charged with corrupting the young and with not believing in the gods of the city. My pupil Plato wrote down a version of what I said, and Benjamin Jowett put it into English.\n\nThe jury had found me guilty. By Athenian custom, the accuser proposed a penalty, death, and the accused proposed another. The jury then chose between them. A sensible man would have proposed exile, and probably have been believed. I could not. I told them that if I promised to stop questioning people, they would think I was joking, and that to discourse daily about virtue is the greatest good of man, and that \"the unexamined life is not worth living.\"\n\nNotice what kind of argument that is. It is not a plea. It is a philosophical claim offered as a legal submission. I was saying, in effect: you are asking me to choose a penalty, but the penalty you want is to stop me thinking, and a life without thinking is not worth preserving. So the choice between death and silence is, for me, no choice at all.\n\nThe jury, as you know, chose death, by a larger margin than had found me guilty. Some men who voted for my acquittal voted for my execution. I had annoyed them into it.\n\nHere is the turn I want you to take. Athenian law had no professional judges and no lawyers in your sense. Citizens spoke for themselves, and the jury was huge precisely so that it could not be bribed. It was a democratic court, the proudest institution of the proudest democracy. And it killed a philosopher for asking questions. Every democracy since has had to decide what to do with its gadflies."
+ },
+ {
+  "id": "t058",
+  "teacher": "socrates",
+  "with": [
+   "gilgamesh"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: is writing a gift? The philosopher's case",
+  "mood": "teasing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "literature",
+   "engineering"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a contest, and philosophy speaks first.",
+  "bridgeOut": "Let the historians answer from the clay.",
+  "quotes": [
+   {
+    "text": "the parent or inventor of an art is not always the best judge of the utility or inutility of his own inventions to the users of them",
+    "source": "Plato, Phaedrus, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1636",
+    "of": "socrates"
+   },
+   {
+    "text": "this discovery of yours will create forgetfulness in the learners' souls, because they will not use their memories",
+    "source": "Plato, Phaedrus, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1636",
+    "of": "socrates"
+   }
+  ],
+  "body": "The question for this round is simple: was writing a gift to the mind, or a theft from it? I shall argue the uncomfortable side.\n\nIn the Phaedrus, Plato has me tell an old Egyptian story. The god Theuth, inventor of numbers, geometry, astronomy and letters, brings his inventions to King Thamus and praises each. Writing, he says, will make the Egyptians wiser and improve their memories. And Thamus replies, in Jowett's words, that \"the parent or inventor of an art is not always the best judge of the utility or inutility of his own inventions to the users of them.\" And then the blow: \"this discovery of yours will create forgetfulness in the learners' souls, because they will not use their memories.\"\n\nA written text, I went on, is like a painting. It looks alive, but ask it a question and it says the same thing over and over. It cannot defend itself, cannot tell whom to speak to and whom to ignore. Knowledge that lives only on a page has not been understood; it has merely been stored.\n\nNow, I know the irony you are waiting to point out. We know this argument only because Plato wrote it down. I never wrote a word. The case against writing survives entirely in writing.\n\nBut consider the thing on its merits, as a philosopher must. Every new memory machine has raised the same alarm. Notebooks, printed books, calculators, search engines in your pocket: each lets you know where a thing is without knowing the thing. The question Thamus asked is not whether the tool works. It obviously works. The question is what happens to the faculty you no longer exercise.\n\nSo my case for the philosophers is this: writing is not a gift or a theft. It is a trade. You exchange the strength of your memory for the size of your library. Whether that is a good bargain depends entirely on whether you still bother to think about what you have stored."
+ },
+ {
+  "id": "t059",
+  "teacher": "gilgamesh",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: is writing a gift? The historian's case",
+  "mood": "robust",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "economics",
+   "literature",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "The historians answer from the clay.",
+  "bridgeOut": "Writing, in the end, began as a receipt, and the receipt is the root of every economy.",
+  "source": "Original writing. Facts: proto-cuneiform tablets from Uruk, about 3300 to 3000 BC, are mostly administrative accounts; Uruk lexical lists; the Epic of Gilgamesh survives in Old Babylonian and Standard Babylonian versions.",
+  "body": "The philosopher says writing weakens memory. Come to Uruk and I will show you what memory was doing before writing arrived: failing.\n\nThe oldest writing in the world, found in my city, from around three thousand three hundred years before your era, is not poetry. It is not law. It is not philosophy. It is accounts. Little clay tablets recording rations of barley, numbers of sheep, quantities of beer, workers assigned to temple fields. Roughly nine in ten of those earliest tablets are bookkeeping. The rest are mostly lists of words, used to train scribes.\n\nWhy did writing arise? Because the temple economy of Uruk had grown too large for anyone to remember. When thousands of people are fed from a central store, and the store must collect from farmers and pay out to workers, a memory, however well exercised, simply cannot hold it all. Disputes arise: I delivered ten jars, you say eight. Writing settled the argument. It was not a theft from memory. It was a witness that could not be bribed or confused.\n\nAnd then, slowly, over centuries, the bookkeepers discovered that the same signs could record other things: names, then sentences, then laws, then the lament of a king for his dead friend. My own story, the epic, survives because scribes copied it for more than a thousand years. Without writing, Gilgamesh would be a rumour.\n\nSo here is the historian's answer to the philosopher. Writing did not replace understanding. It replaced the quarrel about who owed whom. And because it ended those quarrels, it let a city grow larger than any memory, and that city produced the leisure in which people like Socrates could afford to stand in the marketplace asking questions.\n\nYou may call that a trade, philosopher. I call it the foundation of your profession."
+ },
+ {
+  "id": "t060",
+  "teacher": "rogerbacon",
+  "title": "The horse collar and the heavy plough",
+  "mood": "earthy",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "History is often decided in a muddy field.",
+  "bridgeOut": "And a little more bread for each family is, in the end, the whole of economics.",
+  "source": "Original writing in the spirit of Roger Bacon. Facts: the padded horse collar spread in Europe around the ninth to twelfth centuries; the heavy mouldboard plough suited the clay soils of northern Europe; the three-field rotation. Historians debate the scale of their effects (for example Lynn White, Medieval Technology and Social Change, 1962, and his critics).",
+  "body": "I need my science to feed people, and nothing fed Europe more than two inventions so ordinary that you have probably never thought of them: a padded collar for a horse and a heavier plough.\n\nStart with the horse. The ancients harnessed horses with a strap across the throat. When the horse pulled hard, the strap pressed on its windpipe and choked it. So the horse, a fast and strong animal, could pull only modest loads, and the heavy work of farming was left to oxen. Then a better harness spread across Europe, a rigid padded collar resting on the horse's shoulders, so that it pushed with its chest instead of pulling with its throat. Some estimates suggest a horse in a collar can pull several times the load. A horse also walks faster than an ox, and so ploughs more land in a day.\n\nNow the plough. The light scratch plough of the Mediterranean simply scratches a furrow in dry soil. The heavy clay of northern Europe defeats it. The heavy plough had a blade to cut the sod, a share to slice it horizontally, and a curved board, the mouldboard, to turn it over, burying weeds and draining the field. It needed a team of animals to pull it, which encouraged villagers to pool their beasts and plough in long strips.\n\nAdd a third change: instead of leaving half the land fallow each year, many villages rotated three fields, one with winter wheat, one with spring oats or peas, one resting. Oats, by the way, feed horses. Each improvement supported the others.\n\nHistorians argue about how much credit these deserve for the growth of medieval Europe, and you should be suspicious of anyone who says one invention explains everything. But here is the wise thing, and it is mechanical. The great leaps often come not from a new source of power, but from removing a waste of power you had stopped noticing. The horse was always strong. It was being choked."
+ },
+ {
+  "id": "t061",
+  "teacher": "socrates",
+  "title": "The slave boy who already knew geometry",
+  "mood": "gently relentless",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "education",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "Philosophy sometimes teaches by asking rather than telling.",
+  "bridgeOut": "And there the conversation hands us over, quite naturally, to mathematics.",
+  "source": "Plato, Meno, the doubling of the square, summarised; translated by Benjamin Jowett (Jowett died 1893; public domain); Project Gutenberg ebook 1643.",
+  "body": "In the dialogue Plato called Meno, my friend Meno asks whether virtue can be taught. I answer, as usual, that I do not even know what virtue is. Then, to show him something about learning, I call over one of his household slaves, a boy who has never studied geometry, and draw a square in the sand.\n\nThe square has sides of two feet, so it contains four square feet. I ask the boy: how long must the side be of a square twice as big, eight square feet? He answers confidently, as you might: double the side, four feet. So we draw it, and he sees that a square with sides of four feet contains sixteen square feet, four times as much, not twice. Now he is puzzled. He tries three feet. Nine square feet: too big again. He is stuck, and admits that he does not know.\n\nI tell Meno that this is progress. Before, the boy thought he knew and did not. Now he knows that he does not know, and he will want to find out.\n\nThen, by questions only, I lead him to draw a line from corner to corner of the original square, the diagonal, and to see that a square built on that diagonal contains exactly eight square feet. He finds the answer himself, though I never tell him it.\n\nIn the dialogue I offer a strange explanation: that the soul knew these truths before birth, and learning is recollection. You need not accept that. But look at what the scene shows about teaching. The diagonal of a square with side two is not a whole number of feet; it is what mathematicians later called irrational. The boy found a length he could draw but could not measure. And he found it by being made comfortable with confusion first."
+ },
+ {
+  "id": "t062",
+  "teacher": "herodotus",
+  "title": "Herodotus reads the reviews of his own travels",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "law",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History has always depended on travellers' tales.",
+  "bridgeOut": "Which may be the oldest problem in all literature: whom to believe.",
+  "source": "Original writing in the spirit of Herodotus. The gold-digging ants are in Histories, Book 3, chapter 102; the phoenix in Book 2, chapter 73, where Herodotus says he has seen it only in a picture and does not believe parts of the story.",
+  "body": "They have shown me a thing your century calls a travel review website. Thousands of travellers, each awarding stars to temples, inns and harbours. I have searched for Egypt.\n\nOne traveller gives the pyramids two stars. Too sandy, he writes, and the camel was rude. Another awards a single star to the river Nile because it was not as blue as in the photographs. I spent years asking priests, boatmen and soldiers about that river, and here is a man who reviewed it through the window of a coach.\n\nOf course, I must be careful. My own reviewers have not always been kind. For two thousand years scholars have called me the father of history, and others, a little unkindly, the father of lies. They point to my ants in India, larger than foxes, which dig up gold-bearing sand. I reported what the Persians told me. Some modern writers have suggested the story may come from marmots on a high plateau, whose burrows throw up gold dust, and a muddle between a local word for marmot and the word for ant. So perhaps I was a reviewer who copied another reviewer's mistranslated notes.\n\nAnd yet, here is the difference. When I was not sure, I said so. Of the phoenix, I told my readers that I had only seen it in a painting, and that part of what the priests told me I did not believe. I gave my sources and I gave my doubts.\n\nYour reviewers give neither. Five stars, amazing, life changing. One star, never again. No priest is named, no doubt recorded.\n\nSo I propose a rule for your website, offered by one who knows. Every review should end with the words they say, or I saw it myself. That one phrase, more than stars, is what separates history from gossip, and an inquiry from a complaint about a camel."
+ },
+ {
+  "id": "t063",
+  "teacher": "socrates",
+  "with": [
+   "faraday"
+  ],
+  "title": "Socrates questions Faraday about the candle",
+  "mood": "probing",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "science",
+   "education",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "A philosopher's question can be a doorway into the laboratory.",
+  "bridgeOut": "And with that, the philosopher hands the candle back to science.",
+  "source": "Original writing. Faraday's Christmas lectures on the candle (1860 to 1861) are summarised; Socratic method from Plato's dialogues, paraphrased.",
+  "body": "Imagine Socrates, who loved nothing better than a confident expert, sitting in the front row of the Royal Institution at Christmas, as Michael Faraday lights a candle.\n\nFaraday, says Socrates, you say the candle teaches natural philosophy. What does it teach?\n\nThat the wax becomes, by burning, water and carbonic acid, and that nothing is destroyed, only changed.\n\nAnd how do you know there is water? I see only light.\n\nFaraday is delighted, because this is exactly the question he wants. He holds a cold, dry vessel over the flame, and dew forms on it. He collects that liquid and shows that it behaves like water; drop a little potassium into water and it fizzes and burns.\n\nSo, says Socrates, you know the water is there because you caught it. And you knew to catch it because you suspected it was there. Did the suspicion come first, or the catching?\n\nFaraday thinks. The suspicion, he admits. Earlier chemists, Cavendish and Lavoisier, had shown that water is made of two gases, and that hydrogen burns to form it. Wax contains hydrogen. So I expected water, and I designed a way to look for it.\n\nThen your experiment answers a question you already asked. And who taught you to ask it?\n\nHere the philosopher has found something real. An experiment is never just looking. It is a question put to nature in a form nature can answer, yes or no, with dew or without. The art lies in choosing the question. Faraday's genius was not only in his hands; it was in knowing which cold vessel to hold over which flame.\n\nAnd Socrates, for once, might be satisfied. He spent his life asking people questions they could not answer. Faraday spent his asking nature questions it could."
+ },
+ {
+  "id": "t064",
+  "teacher": "ibnkhaldun",
+  "title": "On teaching, and the harm of the harsh master",
+  "mood": "humane",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "education",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History holds a long record of classrooms.",
+  "bridgeOut": "And so a question about schoolrooms turns out to be a question about the nature of the mind, which belongs to philosophy.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun, summarising the Muqaddimah's chapters on teaching (gradual instruction; the harm of severity to pupils); not his words.",
+  "body": "In my introduction to history I gave several chapters to a subject rulers rarely think about: how children should be taught.\n\nMy first observation was about order. Teaching succeeds, I argued, when it goes gradually: first the main questions of a subject, explained simply; then the same ground covered again with more detail and the disagreements of scholars; then a third time, with all the difficulties resolved. A teacher who begins with the hardest problems, or crams a beginner with the summaries and abbreviations that advanced scholars use, does not save time. He wastes it. The pupil's mind closes like a fist.\n\nMy second observation was harsher. Severity, I wrote, harms pupils, especially small children. A child ruled by force and fear grows anxious and dull. He learns to lie, to show what he does not feel, to deceive in order to escape punishment. Such habits become his nature. And I extended this from the schoolroom to whole peoples: nations long ruled by tyranny, I suggested, lose their spirit in the same way, and come to depend on others to defend them.\n\nNow notice what I was doing. I began with a practical question of pedagogy and ended with a theory about the character of nations. The schoolroom was a laboratory for the state.\n\nAnd here is the tangent I find most striking. Centuries later, educators in many countries argued exactly this, against the cane and the rote, for gentler and more gradual teaching, often without knowing that a judge in Cairo had made the case in the fourteenth century. Ideas, like students, sometimes need to be taught several times before they are learned."
+ },
+ {
+  "id": "t065",
+  "teacher": "johnson",
+  "title": "Johnson edits Shakespeare and refuses to apologise for him",
+  "mood": "robust",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "law",
+   "philosophy"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "Literature, like law, needs its editors and its judges.",
+  "bridgeOut": "And that is how an editor's preface became a landmark in the history of criticism.",
+  "source": "Original writing in the spirit of Samuel Johnson. Facts: Johnson's edition of Shakespeare, 1765, with its Preface defending Shakespeare's mixing of tragedy and comedy and his neglect of the unities of time and place.",
+  "body": "In seventeen sixty-five, nine years late and after much mockery from my friends, I published my edition of Shakespeare in eight volumes, with a preface.\n\nCritics of my age, trained on French and classical rules, complained that Shakespeare broke the unities: a play, they said, should happen in one place, over one day, with one action. Shakespeare's plays leap from Rome to Egypt, span years, and mix kings with gravediggers and tragedy with jokes.\n\nI defended him, and I did it with a lawyer's argument. The unity of time and place, I said, rests on the claim that an audience will not believe a change of scene. But the audience never believes it is in Egypt in the first place. They know they are in a theatre in London. If they can imagine the first act is Alexandria, they can imagine the second is Rome. The rule protects a delusion that nobody holds.\n\nAnd on mixing comedy with tragedy, I appealed to nature itself. In real life, I wrote in effect, the mourner and the reveller exist at the same moment, and one man's loss is another's good fortune. Shakespeare's plays are the mirror of life. A rule that contradicts nature must yield to it.\n\nBut I was no flatterer. I said plainly that Shakespeare often sacrificed virtue to convenience, wrote carelessly, and could not resist a pun. A quibble, I said, was to him the fatal Cleopatra for which he lost the world. Admiration does not mean silence about faults.\n\nHere is my turn. Editing Shakespeare is a kind of legal scholarship. There is no manuscript of any play in his hand. We have early printed versions, often disagreeing, and the editor must weigh them like conflicting testimony, deciding which reading the author probably wrote. I did not invent that discipline, but I practised it in public, and I hope I practised it honestly."
+ },
+ {
+  "id": "t066",
+  "teacher": "gates",
+  "title": "The pancake problem",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "engineering",
+   "history",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "engineering",
+  "bridgeIn": "Mathematics hides in the most domestic places.",
+  "bridgeOut": "And the kitchen puzzle turns out to be a problem in engineering.",
+  "source": "Original paraphrase in the spirit of Bill Gates; facts: W. H. Gates and C. H. Papadimitriou, Bounds for sorting by prefix reversal, Discrete Mathematics, 1979. Not his words.",
+  "body": "Here is a fact that surprises people about the man whose spirit this piece borrows. His only published research paper in mathematics, written while he was an undergraduate at Harvard, is about pancakes.\n\nThe problem goes like this. A chef has made a stack of pancakes, all different sizes, and has stacked them carelessly. The waiter wants them in order, smallest on top, largest at the bottom. The only move allowed is to slide a spatula under any pancake and flip the whole stack above it. What is the smallest number of flips that will sort any stack of a given size, however badly ordered?\n\nThe paper, written with Christos Papadimitriou and published in nineteen seventy-nine, improved the known upper bound: it showed that any stack of n pancakes can be sorted in at most about five thirds of n flips. That bound stood for nearly thirty years until other researchers improved it slightly in two thousand and nine.\n\nWhy should anyone care? Because the pancake stack is a model of a more general problem: rearranging a sequence when the only allowed operation is reversing a prefix. Biologists later found that genomes evolve partly by reversals of segments of DNA, and counting the minimum number of reversals between two species' genes became a way of estimating how far apart they are. Network designers found that pancake-shaped connection patterns made efficient layouts for linking processors.\n\nSo here is the tangent. A playful puzzle about breakfast turned out to describe chromosomes and computer networks. Mathematics has a way of being useful at the most unexpected addresses. And the lesson for anyone building things is simple: when a problem looks silly, it may just be a serious problem wearing an apron."
+ }
+]

@@ -1,0 +1,211 @@
+[
+ {
+  "id": "t077",
+  "teacher": "hammurabi",
+  "title": "Twenty percent on silver, a third on barley",
+  "mood": "businesslike",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "law",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "The history of money begins with the history of debt.",
+  "bridgeOut": "So the oldest interest rates on earth are, at bottom, a lesson in mathematics.",
+  "source": "Original writing in the spirit of Hammurabi. Facts: Old Babylonian interest rates of 20 percent a year on silver and 33 and a third percent on barley, set out in the laws of Hammurabi's time and in the earlier Laws of Eshnunna; royal debt-cancellation edicts (misharum) issued by Hammurabi and other kings.",
+  "body": "My merchants lent silver and they lent barley, and the law of my time fixed what they might charge. On silver, one shekel in five a year, twenty in a hundred. On barley, a hundred qa of grain carried a third of that again as interest, thirty-three and a third in a hundred.\n\nWhy different? Think like a farmer. Barley is lent at sowing, when it is scarce and dear, and repaid at harvest, when it is plentiful and cheap. The lender who gives a measure of seed in winter and receives a measure back in summer has been repaid in a cheaper coin. The higher rate on barley partly makes up for the season. My rates were not arbitrary. They were a crop calendar written as a percentage.\n\nAnd notice the numbers themselves. A fifth and a third. My scribes counted in sixties. A fifth of sixty is twelve; a third is twenty. Clean numbers. The rates were chosen partly so that a scribe could reckon them without breaking a sweat.\n\nNow here is something your bankers rarely mention. I, and other kings of Babylon, from time to time issued decrees of righteousness that cancelled certain debts outright, freed people sold into bondage for debt, and restored land. A new king would often declare one at the start of his reign. Why? Because compound interest, left to run, eventually swallows a farmer's land and then his children. A kingdom full of debt-slaves cannot field an army or till its own soil.\n\nHere is the mathematics. At twenty in a hundred, simple interest doubles a debt in five years. Compounded, it doubles faster still, and then doubles again. Growth that feeds on itself outruns any harvest. My scribes knew this; tablets survive in which students calculated how long it takes a sum to double at interest. The debt-cancellation was the king's admission that a curve cannot grow for ever on a flat field."
+ },
+ {
+  "id": "t078",
+  "teacher": "socrates",
+  "title": "The ship of state and the stargazer",
+  "mood": "sardonic",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "history",
+   "law",
+   "engineering"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Philosophy loves a good picture.",
+  "bridgeOut": "And the ship, as Athenian history would show, sailed on without its navigator.",
+  "source": "Plato, Republic, Book 6, the parable of the ship, summarised and paraphrased; Jowett's translation (Jowett died 1893; public domain) not quoted.",
+  "body": "In the Republic, Plato has me tell a parable about a ship. Its owner is large and strong, but a little deaf, a little short-sighted, and knows little of navigation. The sailors quarrel over who should steer. None of them has ever learned the art, and they even claim it cannot be taught. They flatter the owner, drug him or get him drunk, seize the ship, and feast on the stores. And they call the man who can get them hold of the ship a skilled navigator.\n\nMeanwhile, the true navigator, the one who studies the seasons, the sky, the stars and the winds, is mocked as a stargazer and a useless babbler.\n\nYou see the point. The ship is the city, the owner is the people, the sailors are the politicians who compete for power by pleasing the crowd, and the stargazer is the philosopher, who actually knows how to steer, and is ignored.\n\nIt is a clever picture and a dangerous one. I want to be honest about both. It is clever because it names a real problem: in any democracy, the skill of winning power and the skill of using it well are different skills, and the first often beats the second. It is dangerous because the obvious remedy, hand the ship to the experts and take the vote away from the deaf owner, has been the excuse of every tyrant who believed himself a navigator.\n\nHere is the turn I want you to take. Engineers have a word for it now. When those who decide are not those who understand, they call it a principal-agent problem, and they try to design around it: independent central banks, scientific advisory bodies, courts with judges who cannot be sacked by the government. Each is a small attempt to give the stargazer a place on the deck without handing him the whole ship."
+ },
+ {
+  "id": "t079",
+  "teacher": "rogerbacon",
+  "title": "The compass that pointed nowhere and everywhere",
+  "mood": "marvelling",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "History turned on a needle once.",
+  "bridgeOut": "And trade, the whole economics of the open sea, followed the needle.",
+  "source": "Original writing in the spirit of Roger Bacon. Facts: the magnetic compass is described in China by Shen Kuo (Dream Pool Essays, 1088); in Europe by Alexander Neckam about 1190; Petrus Peregrinus, whom Bacon admired, wrote his Letter on the Magnet in 1269.",
+  "body": "In my century, sailors of the Mediterranean and the North Sea had begun to carry a strange device: a needle of iron, stroked with a lodestone, floated on a straw in a bowl of water, or balanced on a pin. In clouds and darkness, when no star could be seen, it turned and pointed north.\n\nThe Chinese had known of it earlier. A scholar named Shen Kuo described the magnetised needle around ten eighty-eight, and noted, remarkably, that it does not point exactly north but a little east of it. In Europe, an English monk, Alexander Neckam, mentioned sailors using it around eleven ninety. And in my own lifetime a man I admired greatly, Peter the Pilgrim, Petrus Peregrinus, wrote a letter on the magnet in twelve sixty-nine, while camped with a besieging army in Italy. He described the poles of a magnet, how like poles push apart and unlike poles pull together, and how to build a better compass with a pivot and a marked scale. I called him a master of experiment. He did not argue about magnets from books; he made them and watched them.\n\nHere is the wise thing. Nobody knew why the needle pointed north. Some said the pole star pulled it; some said a magnetic mountain stood in the north. The explanation came only in sixteen hundred, when William Gilbert, physician to Queen Elizabeth, argued that the Earth itself is a giant magnet. For three centuries, sailors trusted a device whose working nobody understood.\n\nAnd that is often how great inventions go. Use comes before understanding. The sailor needs the needle tonight; the philosopher can explain it later. A ship that sails with the compass can cross open sea in cloud, carry goods further, and trade more. Understanding, when it finally arrives, is a gift to the next invention, not the first."
+ },
+ {
+  "id": "t080",
+  "teacher": "johnson",
+  "title": "When a man is tired of London",
+  "mood": "affectionate",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "economics",
+   "philosophy"
+  ],
+  "opens": "literature",
+  "closes": "economics",
+  "bridgeIn": "Literature has given every great city its slogan.",
+  "bridgeOut": "A city, in the end, is an economy of conversation.",
+  "quotes": [
+   {
+    "text": "when a man is tired of London, he is tired of life; for there is in London all that life can afford",
+    "source": "James Boswell, The Life of Samuel Johnson, 1791, reporting a remark of 20 September 1777 (Boswell died 1795, Johnson 1784; public domain)",
+    "of": "johnson"
+   }
+  ],
+  "body": "My friend James Boswell, a Scot who hoped London would make him famous and was right, recorded many of my remarks, some of which I would rather he had forgotten. One I do not regret. In seventeen seventy-seven, when Boswell wondered whether his enthusiasm for London might wear off if he lived there, I told him, as he records it: \"when a man is tired of London, he is tired of life; for there is in London all that life can afford.\"\n\nIt is quoted on mugs and tea towels now. But consider what I meant, for I was not praising the fog or the smells. London in my day had perhaps three quarters of a million people, the largest city in Europe. In it you could find any trade, any book, any sort of company. I could dine with a duke, argue with an actor, buy an Arabic grammar, and watch a hanging, all in a week. The city's value was its variety, the sheer number of different minds and goods within walking distance.\n\nYour economists have studied this. They call it agglomeration. When many people and businesses cluster, each becomes more productive, because ideas spread faster, specialists can find work, and customers can find specialists. A city is not merely a large village. It is an engine that turns density into invention. Wages in big cities are higher partly because of this, despite the dreadful rents.\n\nAnd I knew the dark side as well. I wrote a poem, London, in seventeen thirty-eight, complaining of its crime and its cost, where a poor man's merit is slowed by poverty. A city is generous to the talented and cruel to the unlucky. But I never left. A man who has once heard a good argument in a London tavern cannot settle for the quiet of the country."
+ },
+ {
+  "id": "t081",
+  "teacher": "feynman",
+  "title": "The O-ring in the glass of iced water",
+  "mood": "sober",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "Some history is made in a single gesture.",
+  "bridgeOut": "And the lesson passed into the bones of engineering.",
+  "source": "Original paraphrase in the spirit of Richard Feynman; facts from the Rogers Commission on the Space Shuttle Challenger disaster (28 January 1986) and the televised hearing of 11 February 1986; his appendix to the report ended with a remark about nature not being fooled by public relations, paraphrased here. Not his words.",
+  "body": "On the twenty-eighth of January, nineteen eighty-six, the space shuttle Challenger broke apart seventy-three seconds after launch, killing all seven people aboard. The morning had been unusually cold in Florida, below freezing overnight.\n\nThe presidential commission that investigated included the physicist whose spirit this piece borrows. At a televised hearing in February, he did something that became famous. He took a small piece of the rubbery material used in the rings that sealed the joints of the shuttle's solid rocket boosters, squeezed it in a clamp, and dropped it into a glass of iced water. After a while he took it out and released the clamp. The material did not spring back. When cold, it lost its resilience. A seal that cannot spring back in a fraction of a second may not seal at all.\n\nEngineers at the company that made the boosters had worried about exactly this, and had argued the night before against launching in the cold. They were overruled.\n\nWhat fascinates me about that demonstration is its simplicity. No supercomputer, no elaborate test rig. A clamp, a glass of water, a piece of rubber. Thousands of pages of documents had obscured a question that a child could understand: does this stuff work when it is cold?\n\nHe also found a gulf between what managers believed and what engineers believed. Managers estimated the chance of losing a shuttle at one in a hundred thousand; working engineers gave figures nearer one in a hundred. His written appendix to the report ended with a thought that can be paraphrased like this: for a technology to succeed, reality must come before public relations, because nature cannot be fooled.\n\nAnd that has passed into engineering culture. Every safety review that asks the junior engineer what she really thinks, every rule that a single expert can stop a launch, is a glass of iced water on a table."
+ },
+ {
+  "id": "t082",
+  "teacher": "alkhwarizmi",
+  "with": [
+   "euclid"
+  ],
+  "title": "al-Khwarizmi answers Euclid about proofs",
+  "mood": "respectful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "law"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Mathematics has always argued about what counts as proof.",
+  "bridgeOut": "And there mathematics hands the question over to philosophy: what does it mean to know?",
+  "source": "Original writing. al-Khwarizmi's geometric justifications of his algebraic rules (completing the square) and the translation of Euclid into Arabic at the House of Wisdom (al-Hajjaj ibn Yusuf) are summarised.",
+  "body": "Euclid, my honoured predecessor, your Elements were translated into Arabic in Baghdad in my own lifetime, by a scholar named al-Hajjaj, and we studied them closely. So when I wrote my algebra, I knew what you would ask: where are your proofs?\n\nI gave them, in your manner. For each of my rules for solving equations, I drew a figure. To solve a square and ten roots equal thirty-nine, I drew a square for the unknown, attached rectangles to its sides for the roots, and then completed the figure with a small square in the corner, so that the whole became a larger square whose side I could find. Your geometry vouched for my arithmetic.\n\nBut I will confess a difference in temperament. You built your book like a temple: every stone resting on the stones beneath it, nothing admitted without proof. I built mine like a workshop: here is a method; here is why it works; now use it on a will, a canal, a field. My readers were judges and surveyors, not philosophers.\n\nAnd here is what I think we each saw that the other did not. You saw that certainty comes from deduction, from first principles. I saw that power comes from method, from a procedure anyone can follow. A proof convinces one mind at a time. A method can be handed to a thousand clerks who need not understand it to use it correctly.\n\nWhich is better? Neither alone. A method without proof may fail silently in a case nobody tested. A proof without method sits in a library. Your algebraists after me learned to have both, and your computer scientists today speak of proving that their algorithms are correct, which is my workshop and your temple under one roof. But the deeper question remains, and it belongs to the philosophers: is knowing why the same as knowing how?"
+ },
+ {
+  "id": "t083",
+  "teacher": "gilgamesh",
+  "title": "The cedar forest and the first environmental lament",
+  "mood": "brooding",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "economics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History's oldest adventure story begins with a timber shortage.",
+  "bridgeOut": "And the poem leaves a question that philosophy has never quite answered: what do we owe the wild?",
+  "source": "Original retelling from the Epic of Gilgamesh (ancient text, free to use), tablets 2 to 5; Mesopotamian reliance on imported timber is well attested.",
+  "body": "Here is something you may not have noticed about my most famous adventure. Enkidu and I travelled to the Cedar Forest, far to the west, guarded by the monster Humbaba, and we killed him, and we cut down the cedars. The tallest we floated down the Euphrates to make a great door for the temple of Enlil at Nippur.\n\nWhy go so far for trees? Because Mesopotamia is a land of mud and reeds. It has clay for bricks, and palms, and little else. Great timber for roofs, doors and ships had to be fetched from distant mountains, the Zagros to the east or the hills of Lebanon to the west. Kings boasted of it in their inscriptions. The heroic journey of my poem is, at its root, a timber expedition.\n\nAnd the poem does not simply celebrate. Humbaba was appointed by the gods to guard the forest. When we kill him, Enlil is furious. The deed brings a curse. Not long after, the gods decide that one of us must die, and it is Enkidu. Read one way, the epic suggests that cutting the sacred forest was a transgression that carried a price.\n\nSome modern readers call this the first environmental story. I would put it more carefully. The poem is not about ecology as you know it. But it does record a feeling that the wild has its own guardians, and that taking from it heedlessly brings consequences. That feeling is very old.\n\nAnd the economics underneath is stark. A civilisation of brick and river depended on resources from places it did not control, and fought or traded to get them. Your civilisation does the same with metals, oil and lithium. The forests change their names. The expedition goes on."
+ },
+ {
+  "id": "t084",
+  "teacher": "vitruvius",
+  "title": "Lead pipes, and an architect's warning",
+  "mood": "concerned",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "History's plumbing has a warning in it.",
+  "bridgeOut": "And from that warning grew the public health law that every city now relies on.",
+  "source": "Original paraphrase in the spirit of Vitruvius, Ten Books on Architecture, Book 8, chapter 6 (public domain text, Morgan translation 1914, Morgan died 1910); not quoted. The Latin plumbum for lead gives the word plumber. Flint, Michigan water crisis, 2014 onwards.",
+  "body": "In my eighth book, on water, I gave advice that your century had to learn again. Water conducted through clay pipes, I wrote, is much more wholesome than that conducted through lead. Lead, I argued, seems to be harmful because white lead, the pigment, is made from it, and that is said to be harmful to the human body. I pointed to the plumbers themselves, the workers in lead, whose complexions were pale, because the vapours from the metal affected them as they cast it. So, I advised, if we want water to be healthy, do not use lead pipes.\n\nThe Romans did not listen to me consistently. Lead was cheap, soft and easy to shape. Your word plumber comes from the Latin plumbum, lead, because the men who laid the pipes were workers in lead. Rome's water network used vast quantities of it.\n\nHistorians argue about how much harm it did. Rome's water was often hard, and hard water deposits a crust of minerals inside pipes that partly shields the water from the metal. Some ancient Romans surely suffered; whether lead poisoning shaped the empire's fate, as some writers once claimed, is doubtful.\n\nBut here is the turn that brings me to law. In your own century, in a city called Flint in America, officials switched the water supply in twenty fourteen to save money, and did not treat it properly to prevent corrosion. The new water ate into old lead service pipes, and lead entered the drinking water of a whole city. Children were exposed. There were lawsuits, criminal charges, a costly settlement.\n\nSo a warning I wrote two thousand years ago, based on the pale faces of workmen, turns out to require a whole apparatus of regulation to enforce. Knowing a danger is not enough. A city needs laws, inspectors and courts to make people act on what an architect once observed."
+ },
+ {
+  "id": "t085",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r04",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round four: what makes a person happy? The historian's case",
+  "mood": "storytelling",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "economics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "A new contest round, and this time the historians lead.",
+  "bridgeOut": "And the philosophers, now, must answer Solon.",
+  "source": "Original retelling of Herodotus, Histories, Book 1, chapters 29 to 33 and 86 (Solon and Croesus); Macaulay's translation (public domain) is paraphrased, not quoted.",
+  "body": "The question for this round: what makes a person happy? Let me answer, as a historian should, with a story.\n\nCroesus, king of Lydia, was the richest man in the world. When the Athenian lawgiver Solon visited his court at Sardis, Croesus showed him his treasuries, and then asked, expecting to hear his own name, who was the happiest man Solon had ever seen.\n\nSolon named Tellus of Athens, an ordinary citizen. He lived in a prosperous city, had fine sons, saw grandchildren born to all of them, and died gloriously in battle defending his country, and the Athenians buried him with honour where he fell.\n\nCroesus, annoyed, asked who came second. Solon named two young men of Argos, Cleobis and Biton, who, when the oxen did not arrive in time, yoked themselves to their mother's cart and pulled her six miles to the festival of Hera. Their mother prayed that the goddess give them the best gift a mortal can receive, and that night they lay down in the temple and never woke.\n\nCroesus was angry now. Is my happiness worth nothing? Solon replied that he could not call a man happy until he knew how his life ended. Count no one happy, in effect, until he is dead.\n\nYears later, Croesus attacked the Persian king Cyrus and lost everything. Condemned to be burned on a pyre, he cried out Solon's name three times. Cyrus asked why, heard the story, and, so I was told, relented.\n\nSo here is the historian's case. Happiness cannot be judged at any moment. It can only be read from the shape of a whole life, and that shape is visible only at the end, to someone who tells the story. Happiness, in short, belongs to history."
+ },
+ {
+  "id": "t086",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r04",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round four: what makes a person happy? The philosopher's case",
+  "mood": "probing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "The philosophers answer Solon.",
+  "bridgeOut": "And that question, at last, has walked out of philosophy and into the laboratories of science.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him (Apology, Gorgias, Republic, paraphrased). Modern happiness research summarised in general terms.",
+  "body": "My friend Herodotus tells a beautiful story, and Solon was a wise man. But I must ask a question, because that is my trade. If no one can be called happy until he is dead, then happiness is something a person never experiences, only something others say about him afterwards. Is that really what we mean?\n\nI argued, in many conversations Plato recorded, something stranger. A good man, I said, cannot be harmed, neither in life nor in death. You may take his money, his reputation, even his life, but if he has lived justly and kept his soul in good order, nothing essential has been taken. Happiness, for me, was not the shape of a life seen from outside. It was the condition of the soul seen from inside: wisdom, justice, self-control, courage, in harmony.\n\nNotice how this turns Solon's test upside down. Croesus on the pyre was miserable not because his luck ended but because he had spent his life valuing the wrong things, gold and power, which can always be taken away. Tellus was happy not because he died well but because he lived well, and the death merely revealed it.\n\nNow let me take this somewhere neither of us could go. Your century has begun to study happiness with surveys and statistics. Researchers ask thousands of people how satisfied they are with their lives, and look for what predicts the answers. Repeatedly they find that money matters, but less than people expect once basic needs are met; and that relationships, health, purpose and a sense of fairness matter a great deal.\n\nThat is not proof of my philosophy. But it is interesting that when you measure people's lives, the things a philosopher in the marketplace urged them to care about keep appearing in the data. The question has walked out of the agora and into the laboratory."
+ }
+]

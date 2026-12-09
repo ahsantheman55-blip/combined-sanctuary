@@ -1,0 +1,215 @@
+[
+ {
+  "id": "t067",
+  "teacher": "rogerbacon",
+  "title": "Why experiment must be the judge",
+  "mood": "insistent",
+  "thread": "wise-things",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Philosophy, at its most practical, asks how we know anything at all.",
+  "bridgeOut": "That is the hinge on which philosophy swings open into science.",
+  "source": "Original paraphrase in the spirit of Roger Bacon. Facts: Opus Majus (1267), part six, on experimental science (scientia experimentalis); Bacon's study of the rainbow and his measurement of its angle as about 42 degrees.",
+  "body": "In my great work I set out a claim that made some of my brothers uneasy. There are, I said, two ways of knowing: by argument and by experience. Argument concludes a question, and makes us grant the conclusion, but it does not remove doubt, so that the mind rests in the truth, unless the truth is found by experience.\n\nI gave an example that every schoolboy of my day could test. People said, from books, that a diamond could only be broken with goat's blood. Nonsense, I wrote. Try it. Diamonds can be broken without it. A thousand books repeating a claim do not make it so; one honest trial can undo them all.\n\nAnd I tried to practise what I preached. I studied the rainbow. Not as a sign from heaven, though I was a friar, but as a thing in the sky with a shape and a position. I noted that the bow is always opposite the sun, that its colours always appear in the same order, and I measured the greatest height of the bow above the horizon, finding it to be about forty-two degrees. Your modern optics gives very nearly the same figure for the angle at which sunlight leaves a raindrop most strongly after one internal reflection. A friar with an astrolabe measured something true about water and light.\n\nHere is the wise thing I want to leave with you, and it is mechanical rather than mystical. An argument is a machine for moving truth from one place to another. It can carry a falsehood just as smoothly. Experience is the machine that checks the cargo. You need both, and the second must have the last word."
+ },
+ {
+  "id": "t068",
+  "teacher": "euclid",
+  "with": [
+   "socrates"
+  ],
+  "round": "r02",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round two: where did mathematics come from? The philosopher's case",
+  "mood": "austere",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "history",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "A new round of the contest, and the philosophers go first.",
+  "bridgeOut": "So, says the philosopher, mathematics was found in the mind, and only later written on the ground.",
+  "source": "Original writing in the spirit of Euclid, drawing on the Platonic view of mathematics (Plato, Republic and Meno, paraphrased).",
+  "body": "The question for this round: did mathematics come from the mud of the fields, or from the mind?\n\nI speak here for the philosophers, though I am a geometer, because I learned my trade in a tradition shaped by Plato's Academy, over whose door, a much later story claims, was written: let no one ignorant of geometry enter. Whether or not the sign existed, the idea did. For the Platonists, a mathematical truth is not about the world we touch. It is about perfect forms that the world only imitates.\n\nConsider. No surveyor's rope is perfectly straight. No farmer's field is a perfect triangle. And yet the theorem that the angles of a triangle sum to two right angles is exactly true, not roughly true. Where does that exactness come from? Not from the field. The field is rough. The exactness must come from somewhere else: from the mind, or from a realm of ideas the mind can reach.\n\nThat is why I begin my Elements with definitions of things nobody has seen, the point without parts, the breadthless line. If mathematics were merely generalised experience, we would have to say the angles of a triangle sum to about two right angles, give or take a hair. We do not. We prove it, and once proved, it is true for every triangle that ever has existed or ever will.\n\nThe historians will tell you about Egyptian rope-stretchers and Babylonian tablets. I honour them. But they found approximate rules that worked. What the Greeks added was the proof, which turns a rule that works into a truth that must be so. The tablets show that people were measuring. Only the mind could show that they were right."
+ },
+ {
+  "id": "t069",
+  "teacher": "herodotus",
+  "with": [
+   "euclid"
+  ],
+  "round": "r02",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round two: where did mathematics come from? The historian's case",
+  "mood": "amiable",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "mathematics",
+   "economics",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "Mathematics, say the historians, has a birthplace you can visit.",
+  "bridgeOut": "And there the historians rest their case, in the muddy fields of history.",
+  "source": "Original writing. Facts: Herodotus, Histories, Book 2, chapter 109 (geometry from Egyptian land measurement, paraphrased); Babylonian tablet Plimpton 322 (about 1800 BC) and YBC 7289 (approximating the square root of two).",
+  "body": "My friend the geometer speaks of forms and proofs, and I bow to him. But I travelled, and I asked, and I will tell you where mathematics was born. In the fields, by the river, in the tax office.\n\nI wrote that geometry began in Egypt, when the Nile flood washed away the boundaries of farms and the king's surveyors had to measure again how much land each man had lost, so his tax could be lowered. From there, I said, the Greeks learned it. Whether I was right about Egypt in particular, scholars still discuss.\n\nBut look further east than I travelled. In Babylon, centuries before Euclid, scribes were doing astonishing mathematics on clay. A small tablet now at Yale, catalogued as YBC seventy-two eighty-nine, shows a square with its diagonals, and on it a value for the square root of two that is correct to about six decimal places in your notation. Another tablet, called Plimpton three twenty-two, lists sets of numbers that fit the rule you call Pythagoras's theorem, over a thousand years before Pythagoras.\n\nWhy did the Babylonians need such accuracy? For land, for canals, for dividing inheritances, for building ramps and walls, for predicting the moon and the planets. Their mathematics was practical, and it was superb.\n\nSo here is the historian's answer. The mind did not find mathematics alone. Mathematics was hammered out by people with real problems, and only after centuries of solving them did someone sit down and ask why the methods always worked. The proof is magnificent. But it is the crown, not the root. The root is a surveyor up to his knees in mud."
+ },
+ {
+  "id": "t070",
+  "teacher": "vitruvius",
+  "title": "Archimedes in the bath, as I told it",
+  "mood": "lively",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "law",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History's most famous bath was a question about fraud.",
+  "bridgeOut": "And so a suspicion of theft became a lesson in the science of density.",
+  "source": "Original retelling in the spirit of Vitruvius of the story he tells in The Ten Books on Architecture, Book 9, introduction (public domain text, Morgan translation 1914, Morgan died 1910); not quoted. Galileo's doubts are from his early essay La Bilancetta (1586).",
+  "body": "The story you all know, of Archimedes leaping out of his bath and running naked through Syracuse shouting eureka, exists because I wrote it down, in the introduction to my ninth book, about two centuries after his death. Let me tell it again, and then tell you what I may have got wrong.\n\nKing Hiero of Syracuse gave a goldsmith a weighed quantity of gold to make a crown for the gods. The crown came back, beautifully made and exactly the right weight. But a rumour spread that the smith had kept some gold and mixed in silver of equal weight. Hiero asked Archimedes to find out without damaging the crown.\n\nArchimedes, stepping into a full bath, noticed the water overflowing, and saw the method at once. He took a lump of gold and a lump of silver, each the same weight as the crown, and lowered each into a vessel full to the brim. The silver, being bulkier for its weight, made more water overflow. Then he lowered the crown. It spilled more water than the gold, and less than the silver. So it was not pure gold. The smith was exposed.\n\nNow here is the turn. A young Galileo, in fifteen eighty-six, read my story and doubted it. A crown is light; the difference in overflow would be a few drops, very hard to measure at the rim of a vessel. Archimedes, Galileo suggested, would surely have used his own principle of buoyancy instead: hang the crown and an equal weight of gold from a balance, and lower both into water. If the crown is bulkier, it is pushed up more, and the balance tips. A tiny difference becomes visible.\n\nSo my version may be the popular one, not the precise one. And that, too, is a wise thing: the story people remember is often the simplest, while the method that truly works is the cleverer cousin nobody tells at dinner."
+ },
+ {
+  "id": "t071",
+  "teacher": "socrates",
+  "title": "What is justice? Ask Thrasymachus",
+  "mood": "combative",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "law",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "law",
+  "bridgeIn": "Philosophy's oldest question about society is a simple one.",
+  "bridgeOut": "And every court since has been answering Thrasymachus, one way or another, in law.",
+  "source": "Plato, Republic, Book 1, the argument with Thrasymachus, summarised; Jowett's translation (Jowett died 1893; public domain) is paraphrased, not quoted.",
+  "body": "At the opening of the long conversation Plato called the Republic, I was at the house of an old man named Cephalus in the Piraeus, the harbour of Athens, and we fell to asking what justice is.\n\nCephalus suggested it was telling the truth and paying your debts. I asked: suppose a friend lends you a weapon while sane, and then, having gone mad, asks for it back. Should you return it? Clearly not. So justice cannot simply be paying what you owe.\n\nThen a sophist called Thrasymachus could bear it no longer. He burst in like a wild beast, as Plato describes him, and declared that justice is nothing but the advantage of the stronger. Every government makes laws for its own benefit, he said, a democracy democratic laws, a tyranny tyrannical ones, and calls obedience to those laws justice. Justice is a word the powerful use to make the weak serve them.\n\nIt is a serious argument, and I did not pretend otherwise. I asked him whether rulers ever make mistakes about their own advantage. He admitted they can. Then, I said, if subjects must obey the laws, and the laws sometimes harm the rulers by mistake, justice will sometimes be the disadvantage of the stronger. He wriggled. He said a ruler, in so far as he is a ruler, does not err. I asked whether a doctor, in so far as he is a doctor, seeks his own profit or the patient's health. And so on.\n\nI will be honest. Many readers feel Thrasymachus was silenced rather than refuted, and the rest of the Republic, all ten books, is my attempt to give a better answer.\n\nBut here is the turn. Every modern legal system lives between those two positions. When a court strikes down a law for violating fundamental rights, it is saying that justice is more than whatever the stronger enacted. When cynics say the law protects the rich, they are speaking for Thrasymachus. The argument in Cephalus's house never ended."
+ },
+ {
+  "id": "t072",
+  "teacher": "faraday",
+  "title": "Faraday names the anode and the cathode",
+  "mood": "pleased",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "literature",
+   "history",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "literature",
+  "bridgeIn": "Science needs words as much as it needs apparatus.",
+  "bridgeOut": "And so a chemist, with a classicist's help, enriched the English literature of science.",
+  "source": "Original writing in the spirit of Michael Faraday. Facts: in 1834 Faraday, after correspondence with William Whewell of Trinity College, Cambridge, introduced the terms electrode, anode, cathode, ion, anion, cation and electrolyte.",
+  "body": "When I studied how an electric current passes through a solution and breaks it into its parts, I found myself short of words. The old terms, positive pole and negative pole, assumed things I did not believe: that the metal ends were attracting the parts of the solution, like magnets. I thought the action lay in the solution itself.\n\nI had no Greek to speak of. So I wrote to William Whewell, a Cambridge scholar of enormous learning, and we exchanged letters about what to call things. Out of that correspondence came words you use every day without thinking of their origin. Electrode, a way for the electricity. Anode, the way up, for the surface where current enters, and cathode, the way down, where it leaves. And for the travelling particles themselves, ion, from the Greek for going, and anion and cation for those that go each way.\n\nI tell you this because it shows something about science that is often forgotten. A good name is a theory in miniature. By refusing to say pole, I refused to say attraction. By saying ion, a goer, I put movement at the heart of the matter. The words did some of my thinking for me, and they did it for everyone who used them afterwards.\n\nAnd here my thought wanders towards literature. Poets know this perfectly well. A metaphor is a hypothesis: to call time a river is to claim it flows one way and cannot be pushed back. Choose the wrong word and you lock a reader into the wrong picture. Whewell, as it happens, also coined the word scientist itself, in eighteen thirty-four, because the men of science needed a name, as artists had one. It was not popular at first. Words, like experiments, must earn their place."
+ },
+ {
+  "id": "t073",
+  "teacher": "ibnkhaldun",
+  "with": [
+   "socrates"
+  ],
+  "round": "r03",
+  "side": "both",
+  "title": "Philosophers versus Historians, round three: does history have laws? Both sides in one voice",
+  "mood": "judicial",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "economics",
+  "bridgeIn": "For this round, one judge argues both sides.",
+  "bridgeOut": "And there, at the edge of philosophy, the argument walks into economics.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun, who was both a philosopher of history and a historian; not his words.",
+  "body": "In this round I am asked to argue both sides, which suits a judge, and suits me, because I have been accused of being both a philosopher and a historian.\n\nThe philosopher's case first. If history is merely one thing after another, it is a chronicle, and chronicles teach nothing. But human beings share a nature. They need food, so they cooperate; they need protection, so they form groups; they compete, so groups rise and fall. Wherever a nature is constant, regular patterns follow, as surely as fire burns upward. So history must have laws, or at least strong tendencies, and the task is to discover them. That was my ambition in the introduction to my history: to find the nature of civilisation itself.\n\nNow the historian's case. Every time someone announces a law of history, history disobeys it. Dynasties that should have fallen in four generations lasted ten. Nomads that should have conquered stayed in their tents. A plague arrives, as the Black Death did in my youth and killed my parents and my teachers, and overturns every pattern. Human beings remember the patterns, and so they act to escape them, which no stone or star ever does.\n\nAnd my judgement? History has tendencies, not laws. They are real, in the way that a river has a current. You can predict the direction, roughly, but not where any particular leaf will land. The philosopher is right that there is a current. The historian is right that you must watch the leaves.\n\nAnd here is the turn. Economists, in your age, have the same quarrel. They build models of how prices and wages behave, and then a crisis comes that the models did not foresee. Their discipline is my dilemma, translated into numbers."
+ },
+ {
+  "id": "t074",
+  "teacher": "blackstone",
+  "title": "Sole and despotic dominion",
+  "mood": "ironic",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "philosophy",
+   "history",
+   "economics"
+  ],
+  "opens": "law",
+  "closes": "philosophy",
+  "bridgeIn": "Law, at its root, has to say what it means to own something.",
+  "bridgeOut": "And so the definition of property opens a question that only philosophy can close.",
+  "quotes": [
+   {
+    "text": "that sole and despotic dominion which one man claims and exercises over the external things of the world, in total exclusion of the right of any other individual in the universe",
+    "source": "William Blackstone, Commentaries on the Laws of England, Book 2, chapter 1, 1766 (Blackstone died 1780; public domain)",
+    "of": "blackstone"
+   }
+  ],
+  "body": "At the start of my second volume, I wrote a description of property that is quoted to this day, usually by people who stop reading too soon. I said that nothing so generally strikes the imagination of mankind as the right of property, \"that sole and despotic dominion which one man claims and exercises over the external things of the world, in total exclusion of the right of any other individual in the universe.\"\n\nDespotic. Total. Universe. Fine words. But I wrote them as a description of how property strikes the imagination, not of how English law actually worked. The very next pages, and indeed the whole volume, are a catalogue of exceptions: rights of way across your land, rights of common, the rights of tenants, of widows, of the Crown, easements, servitudes, the duty not to use your land so as to injure your neighbour. Real property in English law was never a despot's kingdom. It was a crowded village of overlapping claims.\n\nWhy, then, the grand phrase? Partly because I wished to ask a philosophical question: how did such a right ever arise? In the beginning, I wrote, the earth was given to mankind in common. How did any one man come to exclude all others? I followed John Locke in part: by occupation and by labour, by being first and by working the land. But I admitted that these were reasons, not a contract anyone ever signed.\n\nHere is the turn. Your century has made my phrase newly urgent. Who owns the air above your house, now that machines fly through it? The old maxim said ownership of land runs up to the heavens and down to the centre of the earth. Courts have had to cut that down to size for aircraft, and then again for drones. Property, it seems, is not a fact of nature. It is a philosophical answer to the question of who may exclude whom, renegotiated each time a new thing appears in the sky."
+ },
+ {
+  "id": "t075",
+  "teacher": "feynman",
+  "with": [
+   "socrates"
+  ],
+  "title": "Feynman on not fooling yourself, after Socrates",
+  "mood": "earnest",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "education"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Philosophy's oldest warning is about self-deception.",
+  "bridgeOut": "And that turns an old philosopher's warning into the first rule of science.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, who in a 1974 Caltech commencement address on cargo cult science spoke about not fooling yourself; not his words. Socrates's claim to know nothing, Plato, Apology, paraphrased.",
+  "body": "Socrates is famous for saying, in effect, that he was wiser than other people only because he knew that he did not know. In the spirit of a twentieth-century physicist who made a career of saying I don't understand that yet, let me take that ancient idea into a modern laboratory.\n\nThe physicist in question gave a talk to graduating students in nineteen seventy-four in which he described something he called cargo cult science. The name came from stories, told by anthropologists, of islanders in the Pacific who, after the Second World War, built imitation airstrips and wooden control towers, hoping to bring back the aircraft that had once landed with supplies. They did everything right in form. The planes did not come. His point was that much research has the form of science, the equations, the papers, the statistics, but misses the essential thing.\n\nAnd the essential thing, he argued, is a kind of radical honesty. The first principle is that you must not fool yourself, and you are the easiest person to fool. That means reporting the results that do not fit. It means describing every way your experiment could have gone wrong. It means not tuning your analysis until it gives the answer you hoped for.\n\nThat is Socrates in a lab coat. The Athenian walked through the city finding people who thought they knew and did not. The modern scientist must do that to himself, every day, before anyone else does it for him.\n\nHere is the turn. Science has built machinery to enforce this: peer review, replication, blind trials in which neither doctor nor patient knows who gets the real drug. Each is a device for stopping clever people from believing what they wish. Socrates had only conversation. We have institutions. But the enemy is the same, and it lives inside every one of us."
+ },
+ {
+  "id": "t076",
+  "teacher": "enheduanna",
+  "title": "Short: the seal that signed for you",
+  "mood": "crisp",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "A small object from history now.",
+  "bridgeOut": "A personal mark, pressed into clay, became the first legal signature.",
+  "source": "Original paraphrase in the spirit of Enheduanna; facts: Mesopotamian cylinder seals, used for over three thousand years; seals of Enheduanna's household survive. Not her words.",
+  "body": "In my world, every person of standing carried a cylinder seal, a small carved stone rolled across wet clay to leave a picture. A seal closed jars and doors, so that tampering would show. It also signed contracts. Seals belonging to people of my own household survive, naming their owners as servants of Enheduanna. To lose your seal was to lose your identity, and a lost seal was formally reported, so that nobody could sign in your name."
+ }
+]
