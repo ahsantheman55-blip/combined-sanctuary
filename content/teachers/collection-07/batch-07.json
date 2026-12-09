@@ -1,0 +1,97 @@
+[
+ {
+  "id": "s034",
+  "teacher": "bach",
+  "title": "The crab canon, the mirror fugue, and Bach's visit to the king",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "music",
+   "history",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "In May of seventeen forty-seven, an old church musician was summoned to Potsdam to meet a king with a theme.",
+  "bridgeOut": "A tune can be run forwards, backwards or upside down, and still be itself, which is as good a definition of symmetry as I know.",
+  "source": "Original writing in the spirit of J. S. Bach, an original paraphrase. Basis: in May 1747 Bach visited Frederick the Great at Potsdam, was given a theme, improvised on it, and later published the Musical Offering on that theme, including canons; the crab canon is a two-voice canon in which one voice is the other played backwards; the Art of Fugue includes mirror fugues in which the whole piece is inverted, notes turned upside down; the report that the king exclaimed that old Bach had come comes from Bach's first biographer, Forkel, writing in 1802 from the recollections of Bach's sons, and is second-hand.",
+  "body": "I was sixty-two that year, and my son Carl Philipp Emanuel, who worked at the court of King Frederick of Prussia, had been telling his master that I should visit. So I travelled to Potsdam. It is reported by the man who wrote my first life, after talking to my sons, that when the king was told of my arrival, he said, to the assembled musicians, \"Gentlemen, old Bach is come.\" I give it as it was handed down, at second hand.\n\nThe king played me a theme of his own devising, long and awkward, and asked me to improvise a fugue on it. I did so. When I returned to Leipzig, I worked on that theme at greater length, and I printed a set of pieces which I called a musical offering, dedicated to the king.\n\nAmong them is a canon that I like to call the crab. A canon is a piece in which one voice imitates another. In this one, the second voice is the first one played backwards, from the last note to the first. Imagine two players, one reading a single line of music from left to right, and the other reading the same line from right to left, and the two lines fit together as harmony. Crabs, as you know, walk backwards.\n\nAnother kind of trick, which I used in my last works, is the mirror. You turn the tune upside down, so that every note which rose now falls by the same amount, and every step down becomes a step up. The same melody has been reflected in a horizontal line. And if you write a whole piece so that it works both the right way up and upside down, you have a mirror fugue.\n\nNow, why would anyone do such a thing? Because the hearing mind finds pleasure in a thing that is the same, and not the same. A listener who does not know the rules may still feel the order. And I have found that these rules, which lock the music into a pattern, free me. When the shape is firm, the imagination can play within it."
+ },
+ {
+  "id": "s035",
+  "teacher": "bach",
+  "title": "Four things you can do to a tune",
+  "mood": "light",
+  "thread": "wise-things",
+  "subjects": [
+   "music",
+   "mathematics",
+   "education",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "A tune is a small object, and there are only a few ways to handle it.",
+  "bridgeOut": "Mozart's name is attached to a mirror duet that perhaps was not his, which suits the subject well enough.",
+  "source": "Original writing in the spirit of J. S. Bach, an original paraphrase. Basis: the four standard operations on a melody are transposition (shifting all notes up or down), inversion (turning the intervals upside down), retrograde (playing backwards) and retrograde inversion; applied together with doing nothing they form a group of four elements; a duet called Der Spiegel (The Mirror), written so that two players can read the same sheet from opposite sides, is attributed to Mozart but the attribution is doubtful.",
+  "body": "Here is a tune. Five notes will do. What can you do with it, and have it still be the same tune?\n\nYou can move it, starting every note a step higher. You can turn it upside down, so that every rise becomes an equal fall, like a face seen in a pond. You can play it backwards, from the last note to the first. And you can do the last two together. Leave aside the moving, add doing nothing at all, and you have a family of four.\n\nDo two of these in a row and you land on another of them. Turn it upside down twice and you are home. A tiny group, in my music long before the mathematicians drew it.\n\nA duet called The Mirror is attached to the name of Mozart, for two players facing each other over one sheet. It is a lovely idea, but scholars doubt that he wrote it."
+ },
+ {
+  "id": "s036",
+  "teacher": "thompson",
+  "title": "Starfish, jellyfish and the shapes that animals choose",
+  "mood": "observant",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "If you look at an animal long enough, you can often guess how it lives, just from its symmetry.",
+  "bridgeOut": "Number, and a little geometry, show up in the sunflower for the same reason that they show up in a snowflake: they are economical.",
+  "source": "Original writing in the spirit of D'Arcy Wentworth Thompson, author of On Growth and Form (1917). Basis: animals that move in one direction have bilateral symmetry (left and right mirror each other, front and back differ); jellyfish and sea anemones have radial symmetry; adult starfish and sea urchins have five-fold symmetry but their larvae are bilateral, so the five-fold form is derived; spirals in sunflower heads and pine cones often involve consecutive Fibonacci numbers, and a golden angle near 137.5 degrees separates successive seeds in many plants, though the claim that the golden ratio appears everywhere in nature is greatly exaggerated.",
+  "body": "Consider how an animal lives. A dog, a fish, a beetle, a man: each moves chiefly forward. It has a front end, which meets the world first, and a back end, a top, and a bottom. But look at the left side and the right, and you will find that they are the mirror of each other. Why? Because nothing about moving forward favours one side. A creature with a heavier left leg would swim in circles. So it is the symmetry of the task that fixes the symmetry of the body.\n\nNow consider a jellyfish, drifting. No direction is its front. The water might bring food from any quarter, and so it has equal arms all round, like the spokes of a wheel. It is the symmetry of a creature that does not choose where to go.\n\nThe starfish is an odd case. It has five arms, and no head. But there is a curious fact, which the embryologists found. A baby starfish, when it is first hatched, is a bilateral creature, with a left and a right, like a tiny fish. Only as it grows does it rearrange itself into five. Its five-fold form is a later thing, and its ancestors, we think, were like the rest of us.\n\nIn plants, there is a different habit. Look at the head of a sunflower, and you will see two sets of curving rows of seeds, one set spiralling clockwise and the other anticlockwise. The numbers of rows are often neighbours in a famous sequence, in which each number is the sum of the two before: one, one, two, three, five, eight, thirteen, twenty-one, thirty-four. Each new seed is placed a certain fraction of a turn round from the last, an angle of about a hundred and thirty-seven degrees, and that placement packs the seeds as tightly as can be.\n\nBut I must warn you against a common excess. It is often said that a particular famous ratio, the golden ratio, is found everywhere in nature. It is found in some places, and in many it is not. A shell may be a spiral without being golden. Here I would ask for care, not for scepticism, and for measurement before admiration."
+ },
+ {
+  "id": "s037",
+  "teacher": "turing",
+  "title": "How a leopard could get its spots",
+  "mood": "mild",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "biology",
+   "science",
+   "computing"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "A perfectly smooth, perfectly even embryo is a puzzle, because nothing in it seems to say where the stripes should go.",
+  "bridgeOut": "An even world can be unstable, and in a world that is unstable, patterns can grow from nothing.",
+  "source": "Original writing in the spirit of Alan Turing, an original paraphrase and not his words. Basis: Turing, The Chemical Basis of Morphogenesis (1952): two chemicals that react and diffuse at different rates can make a uniform mixture unstable, so that a pattern of spots or stripes grows from tiny random differences; Turing died in 1954; later experiments support reaction-diffusion patterns in some systems, such as pigment stripes in zebrafish and digit patterns in mouse paws, though whether it explains the leopard's spots is not settled.",
+  "body": "A perfectly smooth, perfectly even embryo is a puzzle, because nothing in it seems to say where the stripes should go. And yet an animal grows up with a pattern on its skin, with spots on a leopard, stripes on a zebra, and rows of dots on a fish. How does an even ball of cells decide?\n\nIn nineteen fifty-two I proposed an answer, and I should say at once that it is a proposal, a sketch, which later work has supported in some cases and not in others.\n\nSuppose there are two chemicals in the skin. One of them, call it the activator, makes more of itself, and also makes the other chemical. The second, the inhibitor, shuts the first one down. That is a natural arrangement, like a fire and a rain. Now add one more fact: the inhibitor spreads out faster than the activator. Think of the fire staying where it starts, and the rain falling over a wide circle.\n\nStart with everything perfectly even. Is it stable? You would think so. But a tiny accident, a random speck, produces a little extra activator in one place. That place begins to grow, and as it grows it makes inhibitor, which spreads out and suppresses activator in a ring all round. Beyond the ring, the inhibitor is weak, and another patch of activator can grow. And so, from an accident, one gets a spot, and around it a space, and then another spot. Spread across a surface, this gives spots. Under slightly different conditions, it gives stripes.\n\nDo you see what has happened? The beginning was perfectly symmetric. There was no pattern at all. The end is a pattern, of a typical size, which arose from nothing but the laws and a trace of chance. It is the same story as the pencil falling: a symmetric start, an unstable balance, and a choice.\n\nI do not claim that this is how the leopard gets its spots. The experiments suggest that something of the kind happens in the stripes of tropical fish and in the way fingers are laid out in the hand. For the leopard, we are still guessing."
+ },
+ {
+  "id": "s038",
+  "teacher": "dirac",
+  "title": "The equation that was smarter than its author",
+  "mood": "quiet",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "I have been called a man of few words, and one of the words I used most was beauty.",
+  "bridgeOut": "Beauty gave him a prediction, and a machine in a laboratory gave him the proof.",
+  "source": "Original writing in the spirit of Paul Dirac, an original paraphrase and not his words. Basis: Dirac's 1928 equation for the electron combined quantum mechanics with special relativity and had unexpected negative-energy solutions; in 1931 he proposed an anti-electron; Carl Anderson photographed the positron in a cloud chamber in 1932; Dirac's view, stated in a 1939 lecture and in 1963, that mathematical beauty is a guide to physical truth; the remark that the equation was smarter than he was is often attributed to him and is probably apocryphal; the jokes about his silence, such as the unit of one word per hour, were told by Cambridge colleagues and are exaggerations.",
+  "body": "In nineteen twenty-eight I was trying to find an equation for the electron that would respect both the quantum theory and the symmetry of relativity. Both were already established. But nobody had been able to combine them. I worked, as I have always worked, by trying to make the mathematics as simple and as lovely as I could.\n\nThe result was an equation of a startling economy. It described the electron, and it made no further assumptions. It explained why the electron has a kind of spin, which had been added by hand before. It did so without being asked. I was pleased.\n\nBut there was a price. The equation had solutions that I did not like. In addition to the electron, with its positive energy, it seemed to allow states with negative energy. For three years I tried to avoid them, and could not. In nineteen thirty-one I decided to take the equation seriously, and to say that these were real. The result was a particle, with the mass of an electron but the opposite charge, which I first thought might be the proton, and then saw could not be. I said there must be an anti-electron.\n\nIn the summer of nineteen thirty-two, an American, Carl Anderson, was photographing the tracks of cosmic rays in a cloud chamber, and found a track that curved the wrong way. It was a particle with the mass of an electron, and a positive charge. He named it the positron. My equation had predicted antimatter before anyone had seen any.\n\nPeople ask me what I make of this. I say that a physical law ought to have mathematical beauty, and that beauty, followed carefully, has led to truth. But I would not say that it always does. I tried to follow it in other places, and did not always succeed. It is said that I once remarked that my equation was smarter than I was. I do not recall saying it, and I suspect somebody invented it.\n\nAnd as for being a silent man, that is an exaggeration made by my colleagues. They say that a unit of conversation was one word an hour. I speak when I have something to say."
+ }
+]

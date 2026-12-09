@@ -219,6 +219,48 @@
     "cross-commentary": 3,
     "contest": 2
    }
+  },
+  {
+   "id": "symmetry",
+   "name": "Symmetry, collection 1: why the universe cares about invariance",
+   "date": "2026-12-09",
+   "description": "The first Symmetry collection: intuition over equations, from the plate that turns and looks the same, Plato's solids, Kepler's snowflake, crystals and the Alhambra, through Galois and the birth of group theory, Emmy Noether's link between symmetry and conservation, relativity as a symmetry, mirror symmetry and the 1956 cobalt experiment, symmetry breaking and the Higgs field, gauge symmetry, music, living things and Turing's stripes, to Dirac and the question of whether beauty should guide physicists, with a wise-things thread, cross-commentary between teachers, a Philosophers versus Historians round, and four satires, plus a few very short pieces.",
+   "file": "symmetry.json",
+   "pieces": 44,
+   "minutes": 117,
+   "teachers": [
+    "weyl",
+    "plato",
+    "kepler",
+    "bragg",
+    "ibnkhaldun",
+    "johnson",
+    "vitruvius",
+    "blackstone",
+    "galois",
+    "noether",
+    "feynman",
+    "einstein",
+    "galileo",
+    "leibniz",
+    "kant",
+    "wu",
+    "pauli",
+    "pasteur",
+    "higgs",
+    "bach",
+    "thompson",
+    "turing",
+    "dirac",
+    "curie",
+    "newton"
+   ],
+   "threads": {
+    "core": 34,
+    "wise-things": 4,
+    "cross-commentary": 4,
+    "contest": 2
+   }
   }
  ]
 }

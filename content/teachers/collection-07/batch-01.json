@@ -1,0 +1,168 @@
+[
+ {
+  "id": "s001",
+  "teacher": "weyl",
+  "title": "What a mathematician means by symmetry",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "science",
+   "education"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "Before the universe and before the snowflakes, there is one small and gentle question.",
+  "bridgeOut": "A plate that turns and still looks the same is the first small door into the whole of physics.",
+  "source": "Original writing in the spirit of Hermann Weyl. Basis: Weyl's lectures published as Symmetry (1952), which define a thing as symmetrical if some operation can be performed on it that leaves it looking as it did; the rotations and reflections of a square tile; the circle's unlimited rotations.",
+  "body": "Here is the question. Is there something you could do to this thing, so that when you had finished, it looked exactly as it did before?\n\nTake a round dinner plate with nothing on it. Turn it a little. Turn it a lot. Flip it over. It looks the same every time. Now take a plain square tile. Turn it a quarter of the way round and it fits its own hole perfectly. Turn it a tenth of the way round and it does not. So the square has a few things you can do to it that leave it unchanged, and the circle has endlessly many.\n\nThat is the whole idea, and I have always liked how modest it is. Symmetry is not a feeling of balance, or of prettiness, although it can give you both. It is a list of actions that change nothing. A thing is symmetrical, in my way of speaking, if you can do something to it, and when you have done it, it looks the same as before.\n\nNotice what is hidden in that. You need a thing, and you need a change. And what makes the idea so powerful is that the change can be described without looking at the thing at all. Turn it a quarter. Flip it. Slide it along. Swap two of its parts. These are actions, and actions can be done one after another, and undone, and counted.\n\nNow comes the surprise that this whole series will follow. You can ask the same question of the universe. Is there something you could do to the entire world, such as moving it a metre to the left, or starting it a day later, or turning it round, so that every law of nature stays exactly as it was? It turns out that the answer is yes, again and again, and that each yes quietly decides something large about how the world behaves.\n\nSo we will begin with tiles and snowflakes, and we will end with the largest question I know. For now, rest your hands. Imagine a plate, turning slowly, and looking the same."
+ },
+ {
+  "id": "s002",
+  "teacher": "plato",
+  "title": "Plato's five solids, and the elements built from them",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "natural philosophy",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "The oldest idea about symmetry in physics is a speech about five solid shapes.",
+  "bridgeOut": "A wrong answer built on a true idea is still a gift to the people who come after.",
+  "quotes": [
+   {
+    "text": "To earth, then, let us assign the cubical form; for earth is the most immoveable of the four and the most plastic of all bodies",
+    "source": "Plato, Timaeus, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1572",
+    "of": "plato"
+   },
+   {
+    "text": "the pyramid is the solid which is the original element and seed of fire",
+    "source": "Plato, Timaeus, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1572",
+    "of": "plato"
+   }
+  ],
+  "source": "Quotations from Jowett's Timaeus, checked word for word against Project Gutenberg 1572. Basis: the five regular solids (Euclid, Elements, Book 13, credits Theaetetus with the octahedron and icosahedron); the corner-angle argument for why there are only five; Timaeus assigns cube to earth, pyramid to fire, octahedron to air, icosahedron to water, and the dodecahedron to the heavens.",
+  "body": "I am a man of dialogues, and one of my longest speeches is given to an astronomer called Timaeus, who tells how the world was made. His world does not begin with mud or fire or water. It begins with shapes.\n\nLet me tell you which shapes. There are exactly five solid bodies whose faces are all the same flat figure, whose edges are all the same length, and which look alike from every corner. The pyramid with four triangular faces. The cube. The octahedron, with eight triangles. The dodecahedron, with twelve five-sided faces. And the icosahedron, with twenty triangles. You can hold all five in your hands, if you ever find a set of gaming dice.\n\nWhy only five? Here is the intuition, and nobody has to be clever to follow it. At every corner of such a solid, several faces meet. To make a corner that sticks out, the angles of the faces there must add up to less than a full turn, or the corner would simply lie flat. Triangles can do this in three ways, squares in one, and pentagons in one. Hexagons already fill a flat floor, so they never make a corner at all. And so the list stops. It is a tiny family, and a complete one. A friend of mine, the mathematician Theaetetus, is credited with showing much of this, and Euclid ended his Elements with the proof.\n\nNow the speech. Timaeus gives each element a solid. In Jowett's English: \"To earth, then, let us assign the cubical form; for earth is the most immoveable of the four and the most plastic of all bodies.\" For fire, the sharpest and lightest of the four, \"the pyramid is the solid which is the original element and seed of fire.\" Air receives the octahedron, water the icosahedron, and the dodecahedron is kept for the heavens as a whole.\n\nIt is wrong, of course. Fire is not made of small pyramids. But look at what we did. We said that the world, at its root, is made of shapes that have symmetry, and that the character of things comes from the symmetries of their smallest parts. I do not claim to have known where this would lead. I only say that two thousand years later, the people who studied matter were still using the same idea, with better shapes."
+ },
+ {
+  "id": "s003",
+  "teacher": "kepler",
+  "title": "Kepler's snowflake, a New Year's gift of almost nothing",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "On a snowy day at the start of sixteen eleven, a famous astronomer realised he had no present to give.",
+  "bridgeOut": "His snowflake question took four hundred years to answer, and the answer arrived as a computer proof.",
+  "source": "Original writing in the spirit of Kepler, as an original paraphrase. Basis: Kepler, Strena seu de nive sexangula (A New Year's Gift, or On the Six-Cornered Snowflake), 1611, for his patron Johannes Matthaus Wackher von Wackenfels; Kepler's pun on nix, nothing and snow; his thoughts on honeycombs, pomegranate seeds and stacked spheres; Thomas Hales announced a proof of the Kepler conjecture on sphere packing in 1998, with a fully formal verification announced in 2014 and published in 2017. The pun is part of the traditional telling of the booklet.",
+  "body": "I was crossing a bridge in Prague, thinking about what to give my patron for the New Year, when a few flakes of snow settled on my coat. They were small, and six-cornered, and each one a different star. I had my present.\n\nNow I will be honest with you, as I was honest in the little book I wrote. A man with no money may offer his patron nothing, and the Latin word for snow sounds a little like the word for nothing. So I gave him almost nothing, a thing that falls from the sky and melts in the hand, and I asked him a question about it. Why six corners? Why never five, or seven?\n\nI searched for a cause. I looked at the honeycomb, where bees build cells with six sides, and at the seeds inside a pomegranate, which press against each other until each seed takes a flat-sided shape. I thought about cannonballs piled in a heap by soldiers, and about how a heap of equal spheres fits together. If you stack them as tightly as you can, each ball touches twelve others, and the pattern has the same sixfold look, as if the snow were built of tiny balls pressed into the most economical arrangement.\n\nI could not prove that I was right. I said so plainly, and I said that I would leave the real cause to someone cleverer. I even admitted that I might be looking in the wrong place. It is no shame to give your patron a good question and a modest answer.\n\nHere is what I did not know. My guess about stacking balls was correct, but nobody could prove that no tighter stack could ever be found. The question outlived me. It outlived all the mathematicians who tried it. In nineteen ninety-eight an American called Thomas Hales announced a proof that used a great deal of computer time, and a team spent years checking it by machine. The answer was yes, my heap is the tightest there is.\n\nAnd the snow? That is another story, about water, and cold, and how six-sidedness comes from the shape of the water molecule itself. But the idea that a pattern in snow could be a hint about the building blocks of matter, that was mine, and I was proud of it."
+ },
+ {
+  "id": "s004",
+  "teacher": "bragg",
+  "title": "Crystals, and the hidden order in every grain of salt",
+  "mood": "fond",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Pick up a grain of salt, and you are holding a very large number of tiny, identical rooms.",
+  "bridgeOut": "Nature builds with a short list of symmetries, and only a patient century of mathematics could show how short.",
+  "source": "Original writing in the spirit of Sir William Henry Bragg. Basis: Rene Just Haüy's crystal theory of the 1780s and the traditional story of the dropped calcite crystal (told by later biographers and doubtful in detail); the crystallographic restriction (only two, three, four and six-fold rotations fit a repeating lattice); the 230 space groups worked out by Fedorov, Schoenflies and Barlow in the early 1890s; Laue's X-ray diffraction 1912; W. H. Bragg and W. L. Bragg 1913, Nobel Prize in Physics 1915; Dan Shechtman's quasicrystals reported 1982, Nobel Prize in Chemistry 2011.",
+  "body": "Shake a few grains of table salt into your palm and rub them gently. They are not round pebbles. Each one is a tiny cube, or a corner of one, because salt breaks along flat planes. Somebody noticed this long ago. In the story that is told about a French priest, René Haüy, he dropped a precious crystal of calcite belonging to a friend, and it shattered into small pieces, every one of them shaped the same. The story is traditional, and I would not swear to the details. But the conclusion he drew is sound: the crystal must be built from tiny, identical blocks, stacked without gaps.\n\nNow put that to the test of symmetry. A repeating pattern, in a floor or in a crystal, can only turn a few ways and still match itself. You may turn it a half turn, a third, a quarter, or a sixth. Try a fifth, and it will not work. Pentagons cannot tile a floor, which any bathroom fitter can tell you. So crystals have only a few kinds of turning, and a few kinds of flipping, and when you combine them, you get a finite list. Mathematicians in Russia, Germany and England worked this out in the eighteen nineties. There are two hundred and thirty ways in which a pattern can repeat in three dimensions. No more.\n\nBut for a long time all of this was a theory about shapes. Nobody had seen inside. Then in nineteen twelve, a German physicist passed X-rays through a crystal and found that they came out in a regular scatter of spots. My son and I, in the following year, worked out how to read those spots, and found the atoms inside, placed in just the arrangements that the old mathematics had predicted. I was very proud of my son, who was twenty-two when we began.\n\nOne last thing, because the story has a late chapter that I was not alive to see. In nineteen eighty-two, a chemist called Dan Shechtman saw an alloy that had fivefold symmetry, which was supposed to be impossible. It was not a true crystal, but something stranger, ordered without repeating. He was laughed at, by distinguished people, for a time. In two thousand and eleven he won the Nobel Prize. A forbidden pattern turned out to be only a pattern in a new language."
+ },
+ {
+  "id": "s005",
+  "teacher": "ibnkhaldun",
+  "title": "The Alhambra, a palace of repeating stars",
+  "mood": "serene",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "architecture",
+   "mathematics",
+   "religion"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Above the city of Granada stands a red palace whose walls are covered in stars.",
+  "bridgeOut": "A pattern that never runs out of room is a quiet way of speaking about something that never ends.",
+  "source": "Original writing in the spirit of Ibn Khaldun, an original paraphrase. Basis: the Alhambra, the Nasrid palace in Granada, built and rebuilt mainly in the thirteenth and fourteenth centuries, with much of the decoration seen today from the reigns of Yusuf I and Muhammad V; Ibn Khaldun spent time at the Nasrid court in the early 1360s; zellige tilework, carved stucco and muqarnas vaults; the claim that all seventeen wallpaper patterns appear at the Alhambra is traditional and disputed (some specialists find fewer); M. C. Escher visited in 1922 and 1936 and copied the tilings.",
+  "body": "I spent some time in Granada in my middle years, in the early thirteen sixties, when the sultan Muhammad the Fifth was on his throne and the court was at its most refined. I have seen the palace of the Alhambra with my own eyes. I will describe it, but you must accept that words are a poor tile.\n\nWalk into one of its rooms and look at the walls. They are covered, from the floor to the height of a man's chest, in glazed tiles, cut into small shapes, and fitted together into stars, with eight points, or twelve, or sixteen, which are surrounded by other shapes, which are in turn surrounded by yet more stars. Above the tiles is carved plaster, which seems like lace, and above that is a ceiling like a honeycomb, built of hundreds of little hollow cells, rising upwards like a frozen fountain.\n\nHere is the thing I want to tell you. All of this is made by the same method. A craftsman starts with a circle, divides it into equal parts, and lets lines run between the dividing points. He needs only a compass and a straight edge. From that, there grow patterns that can be repeated, shifted, turned and mirrored across a wall, with no joins and no gaps. There is no beginning to the pattern and no end to it. It is not a picture of a thing. It is a way of showing that order is endless.\n\nI should tell you what I think about why this art took the form that it did. It is often said that the avoidance of pictures of living creatures, in religious places, led the artists towards geometry. That may be so, but it cannot be the only reason, because the same artists carved flowers and writing with equal love. I think, rather, that a settled and prosperous society produces craftsmen who can spend a lifetime on one skill, and that the skill of pattern is the one which most rewards a lifetime.\n\nA later visitor, a Dutch artist, copied these tilings in his notebook in the nineteen twenties and again in the thirties, and said he had never found a richer source. Some also say that every one of the seventeen possible ways of repeating a flat pattern can be found in this one palace. Learned men disagree about that count, and I would not swear to it."
+ },
+ {
+  "id": "s006",
+  "teacher": "johnson",
+  "title": "Doctor Johnson is shown the seventeen wallpapers",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "English literature",
+   "mathematics",
+   "architecture",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "mathematics",
+  "bridgeIn": "A paper-stainer once called on Doctor Johnson, with a sample book under his arm and a hopeful expression.",
+  "bridgeOut": "The seventeen patterns were found by mathematicians, and the eighteenth was found by Doctor Johnson, and it is plain.",
+  "source": "Original satire. The paper-stainer and the conversation are invented. Basis: there are exactly seventeen ways in which a pattern can repeat across a flat surface (the wallpaper groups, proved by Evgraf Fedorov in 1891 and again by George Polya in 1924); Boswell's report that Johnson, in 1763, kicked a large stone to refute Bishop Berkeley is real and well known.",
+  "body": "The visitor said that his name was Tidmarsh, and that he sold paper for walls. Johnson received him from an armchair, with the air of a man who has been interrupted in an important silence.\n\n\"Sir,\" said Mr Tidmarsh, \"I have the honour to tell you that, however many patterns of wallpaper I show you, there are only seventeen kinds.\"\n\n\"Seventeen, sir?\" said Johnson. \"I have counted at least three hundred in the houses of my acquaintance, and a good many more in the houses of my enemies.\"\n\n\"The decorations, sir, are various. The roses, the birds, the little Chinese gentlemen on bridges. But beneath the decoration there is the manner in which the pattern repeats. It may be slid along, or turned, or flipped, like a reflection, or flipped and slid at the same time. The mathematicians have shown that when you have exhausted every such arrangement, there are seventeen, and no more.\"\n\n\"And who,\" said Johnson, \"has been paid to find this out?\"\n\n\"Gentlemen in Russia, sir, and a Hungarian after them.\"\n\n\"Then I deplore the waste of Russia. And I do not believe it.\" He rose, and with great deliberation kicked the sample book across the floor. \"I refute it thus.\"\n\nMr Tidmarsh, who had read his Boswell, replied that the kick proved the book was solid, but not that there were more than seventeen patterns. Johnson considered this, and was silent for a time, which was the highest compliment he paid to a tradesman.\n\n\"Very well,\" he said. \"If you are right, then my back bedroom already has one of your seventeen. And it is the dullest.\"\n\n\"Which one, sir?\"\n\n\"The one with nothing on it. I take a plain wall, Mr Tidmarsh, and I will pay you nothing for it.\"\n\nWhich is how, in the end, the greatest talker in England chose the only pattern that has no pattern at all, and that the mathematicians, to be fair, leave out of their seventeen."
+ },
+ {
+  "id": "s007",
+  "teacher": "vitruvius",
+  "title": "Symmetria, the Roman word that did not mean what you think",
+  "mood": "workmanlike",
+  "thread": "wise-things",
+  "subjects": [
+   "architecture",
+   "history",
+   "linguistics",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "Sometimes a word travels so far that it arrives wearing a different coat.",
+  "bridgeOut": "The word symmetry has had two meanings, and the older one is still the more useful to a builder.",
+  "source": "Original writing in the spirit of Vitruvius. Basis: Vitruvius, De architectura, Book 3 (on the proportions of temples and the human body) and Book 1, on symmetria as agreement of the parts with the whole through a common measure; the modern English sense of mirror symmetry developed from the seventeenth and eighteenth centuries; the Vitruvian Man drawing by Leonardo da Vinci is about 1490.",
+  "body": "When I wrote about temples, I used a Greek word, symmetria, in a way that would puzzle you. I did not mean that the left side mirrors the right. I meant that the parts are measured against a common unit, so that the whole building agrees with itself.\n\nTake a column. Its width at the base is the unit. Its height is a fixed number of those units, and so is the gap between columns. Know one measure and you can work out the rest, like a sentence in which every word is the right size for its neighbours.\n\nI looked for the same agreement in the human body, and told my readers that a well-formed man, with arms stretched out, fits inside a square, and with arms and legs spread, inside a circle. Fifteen centuries later a Tuscan painter drew that figure from my description, and it became famous under my name.\n\nLater writers used symmetry for the matching of left and right, and by your time that is what it means. But the older sense survives. When a composer says that one bar answers another, he is using my meaning again. And the physicists use the larger sense of the word: agreement through change."
+ },
+ {
+  "id": "s008",
+  "teacher": "blackstone",
+  "title": "Blackstone and the two neighbours who were each other's mirror",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "law",
+   "architecture",
+   "history",
+   "mathematics"
+  ],
+  "opens": "law",
+  "closes": "mathematics",
+  "bridgeIn": "A certain case came before me concerning two gentlemen who lived in houses that were exact mirror images.",
+  "bridgeOut": "The law is very fond of a middle line, and so, I am told, are the mathematicians.",
+  "source": "Original satire. Mr Hartley, Mr Quill and the case are invented. Basis: semi-detached houses are commonly built as mirror images across a shared party wall; English law has long treated the middle line of a party wall as dividing ownership, and neighbours' disputes about boundaries and chimneys are very old. Blackstone's Commentaries (1765 to 1769) deal with property boundaries in general terms.",
+  "body": "The first gentleman was called Hartley, and the second was called Quill. They lived in a pair of houses built together by one speculative builder, with a single wall between them. Mr Hartley's front door was on the left and Mr Quill's on the right. The staircase of one was at the back, on the right, and the staircase of the other at the back on the left. In short, each house was the other seen in a looking glass.\n\nTheir quarrel was a chimney. It rose from the middle of the shared wall, and each said it was properly his.\n\nMr Hartley argued that his house was plainly the original, since it was on the left, and left is the first side we are taught. Mr Quill said that nobody knows which side is first, and that his house was therefore the original, and Hartley's merely a reflection.\n\nI asked whether either could point to a single feature that distinguished the two houses, other than the order in which they stood. They could not. The same bricks, the same builder, the same drains. I observed that if I interchanged the owners overnight, neither would know in the morning. That alarmed them both, which I took as progress.\n\n\"Gentlemen,\" I said, \"I find that the original is neither of you. The only thing in this case which is not duplicated is the line in the middle, where the two houses meet. And in the law, when two persons hold land on either side of such a line, each is taken to own his half of the wall up to that line. The chimney sits on the line, and therefore it belongs to both of you, and each must pay for the sweeping.\"\n\nThey left, I understand, in better temper than they had arrived, and in perfect symmetry, each leaving by his own door.\n\nThe law is very fond of a middle line. So, I am told, are the mathematicians, who call it the axis, and who would say that the whole case was decided before it began."
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "s015",
+  "teacher": "noether",
+  "title": "Emmy Noether and the door that was nearly shut",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "education",
+   "mathematics",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the summer of nineteen fifteen, two of the most famous mathematicians in the world invited a woman to join their university, and the university said no.",
+  "bridgeOut": "Within three years she had written down a theorem that physicists now use every day.",
+  "source": "Original writing in the spirit of Emmy Noether, an original paraphrase and not her words. Basis: born in Erlangen in 1882, daughter of the mathematician Max Noether; allowed to audit lectures, took the examinations in 1903 and gained her doctorate in 1907; invited to Gottingen in 1915 by Hilbert and Klein; the faculty's objection to a woman lecturer; Hilbert's reported remark that a university senate is not a bathhouse is widely quoted but its exact wording is uncertain; she lectured for some years under Hilbert's name; habilitation in 1919; theorem presented 1918; dismissed in 1933; Bryn Mawr; died 14 April 1935.",
+  "body": "When I was a girl in Erlangen, women were not allowed to enrol at the university. I was permitted to sit in on lectures if the professor agreed, and I did, and in nineteen hundred and three I took the examinations, which I passed. A few years later the rules changed, and I was able to take a doctorate in the usual way. My father was a mathematician there, so perhaps people were kind.\n\nIn nineteen fifteen I was invited to Göttingen, which was the great centre of mathematics in the world, by David Hilbert and Felix Klein. They were working on Einstein's new theory of gravity and they had come up against a puzzle that they thought I could solve. The faculty there objected. Some of the professors of history and languages were against having a woman teach, and they said so plainly.\n\nHilbert's answer is a famous one. I have heard that he replied that he did not see why the sex of the candidate should be an argument against her admission, since a university senate was not a bathhouse. I cannot vouch for his exact words. Everyone who tells this story tells it a little differently. But I do know what he did. He listed lectures under his own name, with a note that Fräulein Noether would help, and I gave them. That is how I taught for some years, with no pay and no title.\n\nI was not bitter about it, or not for long. There was always another problem. And the problem he had given me was a good one. It was a question about energy, and about why it could be so slippery in the new theory of gravity. By nineteen eighteen I had an answer, and the answer was a general principle about symmetry, much larger than the question.\n\nI was admitted to the staff at last in nineteen nineteen, when the old order had fallen with the war. And fourteen years after that, the order that came next dismissed me, because I was born a Jew."
+ },
+ {
+  "id": "s016",
+  "teacher": "noether",
+  "title": "Why a repeated experiment gives the same answer, and what that has to do with energy",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Imagine you do an experiment on Monday, and then do it again on Tuesday, in exactly the same way.",
+  "bridgeOut": "The law that nothing is made from nothing turns out to be a fact about the calendar.",
+  "source": "Original writing in the spirit of Emmy Noether, an original paraphrase. Basis: Noether's first theorem (1918): every continuous symmetry of the laws of a physical system corresponds to a conserved quantity; time-translation symmetry corresponds to conservation of energy; the failure of perpetual-motion machines; in an expanding universe the laws do change with cosmic time and total energy is not conserved in a simple global sense.",
+  "body": "Imagine you do an experiment on Monday, and then do it again on Tuesday, in exactly the same way. A ball rolls down a ramp. A pendulum swings. A kettle boils. You expect the same result both times. Of course you do. And yet here is the question: why?\n\nYou will say that the laws of nature do not change from day to day. That is correct, and it is a very strong statement. It says that if you took the whole world, with all its parts, and started it a day later, it would run in just the same way, a day behind. Nothing in the laws refers to what the date is. That is a symmetry. The mathematicians call it symmetry in time.\n\nNow for my result. It says that whenever the laws have a smooth symmetry of this kind, there is a quantity that stays the same as the world changes. Not an approximation, but exactly, and always. And for the symmetry in time, the quantity that does not change is the one that the physicists call energy.\n\nWhy should this be? Here is a way to see it without any mathematics. Suppose energy could be made from nothing. Then someone could build a machine that makes a little energy each day and feeds it back to itself, and runs for ever. That is the dream of perpetual motion. Now ask what this machine would be doing. It would be producing more on Tuesday than on Monday, from the same starting point. It would be telling the difference between two days. And that is exactly what we said the laws could never do.\n\nHere is a homely example. A roller coaster car is hauled to the top of the first hill, and at the top it is high and nearly still. Then it plunges, and at the bottom it is low and very fast. Height has been traded for speed. If you add the two together, using the right kind of arithmetic, the sum is the same at every point on the track. Why? Because the track, laid down on Monday, behaves in just the same way on Tuesday. The ride would not be repeatable otherwise.\n\nSo the old rule that you cannot get something for nothing is not a separate rule. It is the shadow of a symmetry. The world does not care what the date is, and therefore its books always balance.\n\nI should add one honest note. On the largest scale, the universe is expanding, and the laws look different at different cosmic ages. In that setting the neat conservation of energy does not hold in the simple way. It is a reminder that a conservation law is only as firm as the symmetry beneath it."
+ },
+ {
+  "id": "s017",
+  "teacher": "noether",
+  "title": "Shifting and turning: why pushes and spins cannot vanish",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Energy was only the first of the quantities that my theorem finds.",
+  "bridgeOut": "Each way you can move the world without changing it leaves behind one number that stays the same.",
+  "source": "Original writing in the spirit of Emmy Noether, an original paraphrase. Basis: Noether's theorem links symmetry under shifting in space to conservation of momentum, and symmetry under rotation to conservation of angular momentum; a skater spinning faster as she draws in her arms; recoil of a rocket or a gun; in the theorem the charge conservation of electricity corresponds to a symmetry of a quantum phase.",
+  "body": "Take your laboratory, with its benches and its instruments, and move it three metres to the east. Nothing about the experiments changes. A ball thrown in the new place flies as it flew in the old one. That is a symmetry in space, and it says that no place in the universe is special.\n\nMy theorem asks what that gives you, and the answer is a different conserved quantity, which the physicists call momentum. You may think of it as the quantity of push. Here is why it follows. If the laws are the same everywhere, then when two bodies push on each other, the push one gives must be exactly the push the other receives, or else the pair would behave differently here than there. So a gun and a bullet fly apart with equal and opposite quantities of push. A rocket pushes gas backwards, and goes forwards. It is not magic. It is simply the books being balanced.\n\nNow turn the laboratory a quarter of the way round. Again, nothing changes. There is no special direction in space. That symmetry gives us another quantity, called angular momentum, which you may think of as the amount of spin.\n\nYou can feel this in your own body. Sit on a chair that swivels, hold your arms out, and be spun gently. Then pull your arms in close. You will turn faster. Nothing has pushed you. But the amount of spin cannot change, and if your arms are closer to the middle, the turning must go faster to keep the amount the same. A skater does it for applause.\n\nAnd there is a third quantity, in the world of electricity. A hidden dial, inside the mathematics of the smallest particles, can be turned without changing anything that we can observe. The consequence is that electric charge is never created or destroyed.\n\nSo here is my list. Move it, and you gain momentum. Turn it, and you gain spin. Wait, and you gain energy. Turn the hidden dial, and you gain charge. Every way to alter the world without changing it leaves behind a number that stays the same."
+ },
+ {
+  "id": "s018",
+  "teacher": "feynman",
+  "title": "The boy with the blocks, and what energy really is",
+  "mood": "playful",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "education",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There is a story I like to tell about a small boy, his mother, and twenty-eight toy blocks.",
+  "bridgeOut": "Energy is not a thing you can hold, but a number that the world refuses to change.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, not his words. Basis: the parable of Dennis and his blocks in The Feynman Lectures on Physics, Volume 1, chapter 4 (1963): a mother counts twenty-eight blocks, finds some hidden in a box, in the bathwater and elsewhere, and keeps a correction formula; energy is a quantity that can be calculated in many forms and always adds to the same total. This follows the lecture in outline, with invented details.",
+  "body": "A mother has a small boy, and the boy has twenty-eight blocks. Every evening, she counts them. And every evening, there are twenty-eight.\n\nThen one day she counts, and there are only twenty-seven. She looks around, and finds one under the sofa. Fine. Another day, there are twenty-six, and she cannot find them anywhere. But the box in the corner is locked, and when she lifts it, it is a bit heavier than an empty box. She weighs it, and works out how many blocks it must hold. Three. And now the sum comes out right again.\n\nAnother day, the bath is cloudy and the water level is higher than it should be, and she works out, from the height of the water, that there are two blocks at the bottom. And so she builds herself a set of rules for finding the hidden ones, and each time, the total is twenty-eight. The blocks never go away. She only has to look in the right places.\n\nNow that is the idea of energy. There is no block you can pick up and call energy. There is only a number. You work it out for a swinging pendulum, a hot cup of tea, a stretched spring, a ray of light, a stone at the top of a hill, and the sum of all these numbers never changes. When it looks as if some energy has gone missing, we look for the box, or the bath. And so far, every time, we have found where it went.\n\nWhy should there be such a number? That is the deepest part, and it is a gift from a woman named Noether. The reason the total never changes is that the laws of nature are the same today as they are tomorrow. A world which did not care what day it was could never lose a block."
+ },
+ {
+  "id": "s019",
+  "teacher": "einstein",
+  "with": [
+   "noether"
+  ],
+  "title": "Einstein and the paper from Fräulein Noether",
+  "mood": "admiring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "history",
+   "mathematics",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In the spring of nineteen eighteen, I received a paper from a mathematician at Göttingen, and I read it with growing delight.",
+  "bridgeOut": "The old guard at Göttingen, I thought then and still think, could have learned a great deal from her.",
+  "source": "Original paraphrase in the spirit of Albert Einstein, not his words. Basis: Einstein wrote to Hilbert on 24 May 1918 expressing admiration for Noether's paper on invariants and suggesting the Gottingen establishment should learn from her; Hilbert and Klein had asked her to help with the status of energy conservation in general relativity; her second theorem shows that for symmetries that vary from place to place, as in general relativity, energy and momentum conservation become identities and energy is hard to localise; Einstein's tribute after her death appeared in the New York Times on 4 May 1935, and called her the most significant creative mathematical genius produced since higher education for women began (this is a paraphrase of his published letter).",
+  "body": "The puzzle was ours, though we had not asked anyone for help. In my theory of gravity, the energy of a system seemed to be a slippery thing. In ordinary physics, you can say how much energy is in a box. In my theory, the gravitational field itself carries energy, and it is difficult to say where. Hilbert and Klein worried about it as I did. They asked Fräulein Noether, who was in Göttingen, whether the mathematics could say something.\n\nShe answered with two theorems, and the answer was not what I had expected. She showed that the conservation of energy, and of the other great conserved quantities, is tied to symmetry in a precise and general way. And she showed that when the symmetry is the sort in my theory, where the laws are the same however you choose your coordinates, the conservation law takes on a different character. It no longer says that a certain amount sits in a certain place. It says something subtler about how the equations hang together.\n\nI wrote to Hilbert to say that I was most impressed. I told him that I was astonished that such things could be understood in such a general way. I added, with a little mischief, that the old guard in Göttingen should take lessons from her.\n\nI had nothing to do with the obstacles in her way. But I was sorry for them. When she died, seventeen years later, aged only fifty-three, I wrote a letter that was printed in a New York newspaper. I said that in the judgment of the most competent living mathematicians, she was the most significant creative genius that mathematics had produced since the higher education of women began. I stand by that. It was no kindness. It was a report."
+ }
+]

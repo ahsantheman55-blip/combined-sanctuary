@@ -1,0 +1,78 @@
+[
+ {
+  "id": "s030",
+  "teacher": "higgs",
+  "title": "A pencil on its tip: when a symmetric world makes a choice",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Stand a sharp pencil on its tip and let go, and you will see a very deep idea at work.",
+  "bridgeOut": "The laws can be perfectly fair, and the world can still be lopsided, because someone had to fall one way.",
+  "source": "Original writing in the spirit of Peter Higgs, an original paraphrase and not his words. Basis: spontaneous symmetry breaking, in which the laws of a system are symmetric but its lowest-energy state is not; the standard picture of a ball on a hat with a raised centre (the Mexican hat potential); Yoichiro Nambu carried the idea from superconductors into particle physics around 1960 and shared the 2008 Nobel Prize in Physics.",
+  "body": "Stand a sharp pencil on its tip and let go. What will it do?\n\nIt will fall, of course. But in which direction? Look at the situation before it falls. The pencil is upright, the table is flat, and there is no direction that is special. Everything about the setup is the same all the way round. If you turned the table through any angle, nothing would be different. That is a symmetry. And yet the pencil, when it falls, lies along one direction, and not another. The setup was perfectly symmetric. The outcome is not.\n\nThis is a very common thing in nature, and it is easy to be confused by it, so let me say it carefully. The rules of the game are fair. They show no preference. But the actual state of affairs which results is lopsided. The symmetry has not been destroyed. It is still in the laws. It is only hidden in the result.\n\nHere is a picture that physicists like. Imagine a hat with a brim, and a dent in the middle of its crown, so that the top is a little hill, and around the hill is a circular valley. Put a marble on the very top of the hill. It is a symmetric place. But it is unstable. The marble will roll down, into the valley, and come to rest at one point along the circle. Which point? It does not matter. Every point of the valley is equally low. But the marble must choose one, and the moment it does, the symmetry is broken.\n\nNow think what it would be like to be a small creature living in the valley. You would see a direction, the one the marble had chosen, and you might conclude that nature itself prefers that direction. But you would be wrong. Nature has no preference. The preference is an accident of the choice.\n\nAnd as we will see, the physicists of my generation came to suspect that the whole of the world we live in is the marble, after it has rolled."
+ },
+ {
+  "id": "s031",
+  "teacher": "higgs",
+  "title": "Magnets, ice and the first moments of the universe",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "chemistry"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "A piece of iron, heated red hot, forgets that it was ever a magnet.",
+  "bridgeOut": "We live, it seems, in the cooled-down world of a once much more symmetrical universe.",
+  "source": "Original writing in the spirit of Peter Higgs, an original paraphrase and not his words. Basis: the Curie point of iron is about 770 degrees Celsius, above which it loses its magnetism; above the Curie point the tiny atomic magnets point at random, below it they align in a chosen direction, breaking rotational symmetry; liquid water has no preferred direction while ice has crystal axes; in the standard picture the electroweak symmetry broke as the universe cooled, about a trillionth of a second after the beginning.",
+  "body": "A piece of iron, heated red hot, forgets that it was ever a magnet. Let it cool, and it may remember. This is a fine example of the idea I have just described, and it takes place on your kitchen table.\n\nInside the iron there are countless tiny atomic magnets, each one pointing in a direction. When the iron is hot, above about seven hundred and seventy degrees on the Celsius scale, the atoms are jostled about so much that their magnets point every which way. On the whole, nothing points anywhere. The iron is symmetric: whichever way you turn it, it looks the same.\n\nNow let it cool. As the jostling dies down, the little magnets begin to influence each other, and they like to line up with their neighbours. At a certain moment, they all line up at once, and they choose a single direction, any one, quite at random. The iron is now a magnet. It has a north and a south. The symmetry has broken, and it broke by itself, as the temperature fell.\n\nYou can see the same idea in water. Liquid water is the same in every direction. A drop of it has no up, no down. But freeze it, and ice is a crystal with definite axes, and a snowflake has six arms. Cooling made a choice.\n\nNow, here is what excited those of us in my line of work. Suppose that the entire universe went through something of the sort. At the very beginning, when everything was fiercely hot, the laws were as symmetric as they could be. Some of the forces, which today look quite unlike each other, were in truth the same force. As the universe cooled, about a trillionth of a second after the start, the temperature fell below a critical point, and the symmetry between them broke. One force became two. Particles that had been alike in the hot world became different.\n\nIt is a bit like the iron. The laws did not change. What changed was the state of the world, which settled into one of its many equally good possibilities. The symmetry did not vanish. It went into hiding, and the clues that it was once there are in every particle we study."
+ },
+ {
+  "id": "s032",
+  "teacher": "higgs",
+  "title": "The field that fills space, and where mass comes from",
+  "mood": "measured",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Now to the question that made the pencil and the marble famous: where does mass come from?",
+  "bridgeOut": "A rumour in a crowded room turned out to be a particle, and it took half a century to catch it.",
+  "source": "Original writing in the spirit of Peter Higgs, an original paraphrase and not his words. Basis: the 1964 papers of Robert Brout and Francois Englert, of Peter Higgs, and of Gerald Guralnik, Carl Hagen and Tom Kibble describing a mechanism by which symmetry breaking gives mass to the carriers of the weak force; the W and Z bosons are roughly eighty to a hundred times heavier than a proton while the photon is massless; the Higgs boson was announced at CERN on 4 July 2012 and the Nobel Prize in Physics in 2013 went to Englert and Higgs (Brout died in 2011); the champagne contest set by the science minister William Waldegrave in 1993, won by David Miller's party analogy; the nickname God particle comes from a 1993 book title by Leon Lederman, and the tale that his publisher shortened a more colourful name is the usual telling; most of the mass of a proton comes from the binding energy of the strong force, not from the Higgs field.",
+  "body": "There was a puzzle in the nineteen sixties. The theory of the forces that make atoms decay, the weak force, worked best if its carriers were as massless as light. But in the real world, the weak force reaches only a tiny distance, which means that its carriers must be heavy. A symmetry that would make the equations tidy seemed to demand that they weigh nothing. And experiment said they weighed a great deal.\n\nIn the autumn of nineteen sixty-four, several of us found the same solution, within weeks of one another. Robert Brout and François Englert in Brussels, myself in Edinburgh, and three others, Guralnik, Hagen and Kibble, in London and America. The answer was the pencil and the marble.\n\nSuppose that space is not empty. Suppose there is a field filling all of it, like a very faint substance, and that it is the marble on the hat. Its resting value is not zero, but some definite amount, away from the middle of the hat, and so in every region it has already rolled into the valley. Particles that interact with this field find it hard to move through, as a person might find it hard to cross a crowded room. Those that interact strongly are slowed a great deal, and that slowing is what we call mass. Those that do not interact at all, such as light, cross freely, and have no mass.\n\nThe weak force carriers, which are called the W and the Z, interact strongly with this field, and so they are about eighty to a hundred times heavier than a proton. Light does not, and stays massless. A single hidden symmetry gives both results.\n\nThere is also a ripple that can be set up in the field itself, if you hit it hard enough, and that ripple would be a particle. It was named after me, though the others have as good a claim. It took nearly fifty years to find it. At the Large Hadron Collider at CERN, on the fourth of July in twenty twelve, two teams announced that they had seen it. I was in the audience, and I confess that I wiped my eyes. The prize in two thousand and thirteen was shared with Englert. Brout had died, and the prize is not given after death.\n\nIn nineteen ninety-three, a British science minister set a challenge: explain the Higgs on a single page, and win a bottle of champagne. The winner pictured a party of people, with a famous person walking in. The crowd gathers about her, and she moves slowly. That is a fair picture. The particle has often been called the God particle, a name which I dislike, and which began as the title of a book.\n\nOne last point of honesty. The field does not give mass to everything. Most of the weight of a proton, and so of you, comes from the energy of the strong force that binds its insides. The Higgs field gives mass to the electron, and to the quarks, and to the W and Z. It is a large part of the story, but not all of it."
+ },
+ {
+  "id": "s033",
+  "teacher": "weyl",
+  "title": "The dial that can be set differently in every place",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Here is the most surprising thing I ever learned about symmetry: that it can demand a force.",
+  "bridgeOut": "In the gauge idea, symmetry does not merely describe the forces, it asks for them.",
+  "source": "Original writing in the spirit of Hermann Weyl, an original paraphrase. Basis: Weyl's 1918 attempt to make the scale of lengths a local symmetry, which Einstein criticised (a clock's rate would depend on its history); Weyl's 1929 reinterpretation with the phase of the quantum wave; the principle of gauge invariance, by which demanding a symmetry that can be set independently at each point requires a compensating field, which for the phase is the electromagnetic field; Yang and Mills extended the idea in 1954; the Standard Model of particle physics is built from three such symmetries.",
+  "body": "Here is the most surprising thing I ever learned about symmetry: that it can demand a force.\n\nImagine a very large choir, singing a long chord. Each singer has to start from some note, and what matters is how each note relates to the others, not the absolute pitch. So we could ask all the singers to start a tone higher, and the music would be exactly the same. That is a symmetry. It is global, because it applies to everyone at once.\n\nNow ask something harder. Suppose each singer is allowed to choose a starting note of his own, quite independently. Can the music still be the same? Not unless something is done. The singers must listen to their neighbours, and adjust. If they were all in one place they might manage, but if they are spread over a great hall, they need a conductor, who passes messages from one to another, telling each how far the others have drifted. The conductor is a new thing that was not in the original music. It has been added in order to keep the rule that each may choose for himself.\n\nThat is the gauge idea, and I came to it in two steps. In nineteen eighteen, I thought the thing that could be chosen independently at each place was the scale, the size of the ruler. I imagined that the ruler could grow or shrink from point to point, and that a field would be needed to keep the books. It was a lovely thought. Einstein wrote to me, kindly, and pointed out that it would make the rate of an atomic clock depend on its past, which no real clock does. He was right, and I had to put the idea aside.\n\nThen, in nineteen twenty-nine, after the quantum theory had been found, I saw that the thing to vary from place to place was not the size of the ruler but the phase of the quantum wave, a kind of hidden dial. Allowing the dial to be set differently in every place, and keeping the laws unchanged, demands the existence of a field that connects the dials together. And that field, when we work it out, is exactly the electromagnetic field. Light is the conductor of the choir.\n\nLater, other physicists carried the same trick further, and found that the weak and the strong forces appear in the same way, from larger sets of hidden dials. I want to be careful not to claim too much. The argument does not say why nature chose these particular dials, or how many. It says only that if you grant the freedom to set a dial independently in every place, a force follows as a matter of consistency. That is already a remarkable thing for symmetry to do.\n\nThe world of forces, it seems, is what you get when you refuse to let symmetry be merely local."
+ }
+]

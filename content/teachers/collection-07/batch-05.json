@@ -1,0 +1,98 @@
+[
+ {
+  "id": "s025",
+  "teacher": "wu",
+  "title": "The puzzle of two particles that were twins",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In the spring of nineteen fifty-six, two young theorists in New York asked a question that nobody thought needed asking.",
+  "bridgeOut": "Everybody agreed that nature must be mirror-symmetric, and that is exactly why it was worth testing.",
+  "source": "Original writing in the spirit of Chien-Shiung Wu, an original paraphrase and not her words. Basis: the tau-theta puzzle of the early 1950s, in which two particles of the same mass and lifetime appeared to decay into final states of opposite parity; Tsung-Dao Lee and Chen-Ning Yang's paper of 1956, The Question of Parity Conservation in Weak Interactions, observed that parity had been well tested in strong and electromagnetic interactions but not in weak ones, and proposed experiments; Wu, a professor at Columbia and an expert on beta decay, was approached by Lee; the often-told detail that she cancelled a planned sea voyage to begin work is traditional and not documented in detail.",
+  "body": "I want to tell you about the question, before the answer.\n\nIn those days, physicists had found two particles that were puzzling. They had the same mass, and lived for the same time, and in every way that mattered they looked like twins. But when they decayed, one twin broke into two smaller pieces and the other into three, and the rules about mirrors, which everyone trusted, said that this could not happen to a single kind of particle. A particle that decays into two pieces and one that decays into three must be different things, according to the old rules. Yet they were not different in any other way.\n\nTwo theorists, Tsung-Dao Lee and Chen-Ning Yang, thought hard about this. They realised that everyone had been taking one assumption for granted. The assumption was that nature makes no difference between left and right. If you were to watch any event in a mirror, you would see something that could also happen in the real world. This was called parity, and it had been checked carefully in the forces that hold the nucleus together, and in the forces of electricity and magnetism. But nobody had checked it for the weak force, which is the one that makes certain atoms decay. They said so in a paper, and they suggested ways it could be tested.\n\nI was a professor at Columbia University, and I had spent my working life studying the kind of decay that the weak force produces. Dr Lee was a colleague, and he came to see me. I knew at once that the experiment was possible, and that it would be difficult. I also knew, as I think a good scientist should, that nobody expected a surprising answer.\n\nIt is often said that I had planned to go on a long sea voyage that spring, and that I gave it up to begin the work. It makes a good story, and I will leave it with you as a story. What I can say is that I had a rare chance, and I did not wish it to pass.\n\nA question about left and right sounds like a child's question. But if the answer had turned out to be yes, as everyone expected, there would have been nothing to say. It was worth asking because it was so likely to be settled."
+ },
+ {
+  "id": "s026",
+  "teacher": "pauli",
+  "title": "Pauli places a large bet on a left-handed God",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "science",
+   "history",
+   "religion",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "There was a physicist in Zurich so critical that colleagues called him the conscience of physics, and he had just been offered a bet.",
+  "bridgeOut": "The bet, as it happens, was never paid, because it was never actually made.",
+  "source": "Original satire in the spirit of Wolfgang Pauli, an original paraphrase and not his words. The conversation with the angel is invented. Basis: in January 1957, before the cobalt result was confirmed, Pauli wrote to Victor Weisskopf that he could not believe God was a weak left-hander and was ready to bet a large sum that the experiments would show symmetric results; after the result he wrote that he was shocked that God was left-right symmetric when expressing himself strongly; Pauli was known for sharp remarks, and for the Pauli effect, the legend that equipment failed when he came near; he reportedly never paid the large sum, because no bet was actually made.",
+  "body": "The angel, rather out of breath, arrived in Zurich with the news. \"Professor Pauli,\" he said, \"a young woman in New York is about to show that God is left-handed.\"\n\n\"Nonsense,\" said Pauli. \"I cannot believe that God is a weak left-hander. I am ready to bet a large sum that her experiment will give symmetric results.\"\n\n\"How large?\"\n\n\"Large. Very large. Large enough to be impressive.\"\n\n\"I have been asked,\" said the angel, \"to take it down. Shall I write that you are willing to bet?\"\n\nPauli paused. It is known that he disliked unclear thinking, and he had a habit of examining his own words the way he examined other people's. \"Write down that I would have bet,\" he said. \"A bet requires a second party, and I do not see anyone.\"\n\n\"I have the second party here,\" said the angel, \"but he does not accept money. He asks that you stand in the laboratory when the cobalt is cooled.\"\n\n\"Never,\" said Pauli. \"I am famous for breaking the apparatus when I come near. Everybody knows it. It is called the Pauli effect.\"\n\n\"I would not suggest that in this case, Professor, it would make a difference.\"\n\nAnd so, in January of nineteen fifty-seven, the news arrived: the electrons from the cobalt came out preferentially on one side. The old man took a long time to answer. When he did, he wrote to a friend that he was not so much shocked that the Lord was left-handed, but that he was still left-right symmetric when he expressed himself strongly.\n\nIt is, I think, the most graceful way anyone has ever lost a bet that he did not make. The letter that began the affair is real, and the second letter is real. The angel and the apparatus are mine."
+ },
+ {
+  "id": "s027",
+  "teacher": "wu",
+  "title": "The cobalt experiment, in a very cold box",
+  "mood": "focused",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "To test whether nature prefers left or right, you must first make some atoms point the same way.",
+  "bridgeOut": "I was not the one who received the prize, and I have found that science can be generous and unfair on the same day.",
+  "source": "Original writing in the spirit of Chien-Shiung Wu, an original paraphrase and not her words. Basis: the experiment on beta decay of cobalt-60, carried out in late 1956 at the National Bureau of Standards in Washington by Wu with Ernest Ambler, Raymond Hayward, Dale Hoppes and Ralph Hudson; nuclei aligned by a magnetic field in a crystal cooled by adiabatic demagnetisation to about 0.01 kelvin; electrons were emitted preferentially opposite to the nuclear spin; the asymmetry disappeared as the sample warmed; announced in January 1957; Garwin, Lederman and Weinrich independently confirmed with muon decay within days; Lee and Yang received the 1957 Nobel Prize in Physics; Wu was not included, and received the first Wolf Prize in Physics in 1978.",
+  "body": "Here is the idea. Take an atom of cobalt, of a kind that decays by shooting out an electron. Make all the atoms spin in the same direction, like a field of tiny compass needles all aligned. Now count the electrons that come out going upwards, and the ones that come out going downwards.\n\nIf nature has no preference between left and right, the numbers must be equal. Why? Because if you looked at the experiment in a mirror, up would still be up, but the direction of the spin would flip. A mirror image of a spinning top spins the other way. So in the mirror, the electrons that came out against the spin would come out with the spin. If the real world and the mirror world are equally possible, the two counts have to match.\n\nThe difficulty was the cold. Atoms in a warm crystal jiggle too much to line up. We needed to cool the cobalt to a hundredth of a degree above the lowest temperature that exists. Nobody at Columbia had a machine that could do it, so I turned to colleagues at the National Bureau of Standards in Washington, who had done work of this kind. We spent the autumn building, testing, and failing. The first crystal warmed too quickly. The counters misbehaved. We rebuilt things during the Christmas week.\n\nThere was a further precaution, and it mattered a great deal. We put counters above and below the crystal, so that we could compare the electrons going each way at the same moment. And we ran the whole experiment twice, with the magnetic field reversed, so that the nuclei pointed the other way. If something in the apparatus were fooling us, it would not know to reverse. The pattern reversed exactly as it should.\n\nAt last, the numbers came. Far more electrons were flying out in one direction than the other. The nuclei pointed one way, and the electrons preferred the opposite. And, as a final check, when the crystal warmed up and the atoms lost their alignment, the preference faded away together with it. The mirror had broken.\n\nWithin days, other physicists in New York, using a different kind of particle, saw the same thing. The news was on the front page of a newspaper within a fortnight.\n\nThe prize for the discovery went to the two theorists who had asked the question. I was not included. I do not wish to dwell on that, and I will say only that I was awarded other honours, in later years, and that the experiment is the same experiment, whoever is named."
+ },
+ {
+  "id": "s028",
+  "teacher": "feynman",
+  "title": "How do you explain left to someone on a distant planet?",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Suppose you were talking by radio to a creature on another planet, and you wished to tell it which side is your left.",
+  "bridgeOut": "The universe, it seems, has a thumb on the scale, though it is a very light thumb.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, not his words. Basis: the left-right communication puzzle discussed by Feynman in The Feynman Lectures on Physics, Volume 1, chapter 52, and named the Ozma problem by Martin Gardner in 1964; before 1956 no physical process was thought able to distinguish left from right without a shared example; after the cobalt experiment the weak force provides one; the warning about antimatter follows Feynman's remark in the lecture.",
+  "body": "Suppose you were talking by radio to a creature on another planet. You cannot send a picture, because they might see it from behind, or reflected. You can only speak. And you wish to tell them what you mean by left.\n\nBefore nineteen fifty-six, you would have been in trouble. You could say that the heart is on the left, but that is a fact about animals on your own planet, and theirs may be different. You could say that the sun rises in the east, and that if you face north, the east is on the right. But that supposes you share a north, and a rotating planet, and that your word for the direction of rotation means the same. All the laws of physics that were known would look the same in a mirror. Nothing in them could possibly give you a way to tell left from right, without already knowing which was which.\n\nAfter the cobalt experiment, the problem has an answer. You say to your friend: take a kind of atom called cobalt-sixty, and put it in a magnetic field made by a coil of wire, in which electricity is flowing round and round. Count the electrons that come out. More of them come out in one direction along the axis of the coil than the other. Now, you say, the direction that the majority of the electrons go, compared with the way the current goes round, defines for us the sense of our turning. Tell us which way the current is flowing in your coil, and then we will know which is left.\n\nThere is a final joke, and I cannot resist it. Suppose, after weeks of talking, you and the creature agree to meet and shake hands. If your friend sticks out his left hand, according to your definition, you can shake it with pleasure. But if he sticks out his right, don't touch him. He is made of antimatter, and you will both disappear in a flash of light.\n\nAll of this assumes the creature can do the cobalt experiment, and that I have not muddled which way the electrons go. I leave it as an exercise for you to check."
+ },
+ {
+  "id": "s029",
+  "teacher": "pasteur",
+  "title": "Pasteur and the crystals that were mirror images",
+  "mood": "intent",
+  "thread": "core",
+  "subjects": [
+   "chemistry",
+   "science",
+   "history",
+   "biology"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Let me tell you about the winter when I sat with a magnifying glass and a pair of tweezers, sorting crystals into two heaps.",
+  "bridgeOut": "Life, said the chemist, takes sides, and nobody has yet explained why.",
+  "source": "Original writing in the spirit of Louis Pasteur. Basis: Pasteur's work of 1848 on tartaric acid and racemic acid (also called paratartaric acid): the salts of racemic acid form two kinds of crystal that are mirror images; he separated them by hand and found one kind rotated polarised light to the left and the other to the right; the mixture, which does nothing, had puzzled chemists; molecules therefore have handedness; living things make and use molecules of one hand only (amino acids in proteins are almost all left-handed, sugars of life almost all right-handed); why life chose these is unknown; the story that he ran out of the laboratory in joy and embraced a physics assistant is traditional and unverified.",
+  "body": "In the winter of eighteen forty-eight I was twenty-five, and I had a problem about two chemicals that were nearly the same. One was tartaric acid, which comes from the sediment in wine barrels. The other, called racemic acid, had the same chemical formula and the same behaviour in every test I knew. But there was a difference. A beam of polarised light, passed through a solution of the first, was twisted. Through the second, it was not.\n\nI decided to look at the crystals. The salts of the racemic acid make very small crystals, each with tiny faces. As I looked, I saw that they were of two kinds. Both were of the same general shape, but one kind had a small facet on the left, and the other had the same facet on the right. They were mirror images of each other, as a left hand is of a right. They could not be fitted one on the other, however you turned them.\n\nSo I took a pair of tweezers and a lens, and I sorted them. I put the left-facing crystals in one dish, and the right-facing crystals in another. I dissolved each heap in water, and passed light through them. The first twisted the light to the left. The second twisted it exactly as far to the right. The mixture of the two had twisted it to neither, because the effects had cancelled.\n\nThe conclusion was that molecules themselves can have a handedness. The same atoms, in the same bonds, can be arranged in two ways, one the mirror image of the other. Chemists had not suspected it.\n\nAnd then came a deeper surprise. When I made these molecules in a flask, from simple things, I always got equal amounts of left and right. But living things do not. The tartaric acid of the grape is of one hand only. Almost all the amino acids that make the proteins in our bodies have one hand, and the sugars the other. There is a line down the middle of life that nature, when it works with a flask, does not draw.\n\nIt is said that I rushed out of the laboratory in delight and embraced the first person I met, a physics assistant, crying that I had just made a great discovery. I would like it to be true. I cannot prove it."
+ }
+]

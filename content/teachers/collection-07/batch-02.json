@@ -1,0 +1,119 @@
+[
+ {
+  "id": "s009",
+  "teacher": "galois",
+  "title": "A square, a shuffle, and the idea of a group",
+  "mood": "eager",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "logic",
+   "history",
+   "education"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "Take a square tile and ask how many ways you can pick it up and put it back exactly where it was.",
+  "bridgeOut": "Out of that small habit of mind, a boy of seventeen built a whole new kind of mathematics.",
+  "source": "Original writing in the spirit of Evariste Galois. Basis: the eight symmetries of a square (four rotations including doing nothing, and four flips); composing symmetries gives another symmetry, each can be undone, and doing nothing is one of them, which are the rules of a group; Galois used the word groupe in this technical sense in his work of 1830 to 1832; the Rubik's cube was invented in 1974 by Erno Rubik.",
+  "body": "Take a square tile and ask how many ways you can pick it up and put it back exactly where it was.\n\nYou can leave it alone, which counts, and I will explain why in a moment. You can turn it a quarter of the way round, or half, or three quarters. That is four. Then you can flip it over, along a line through the middle from side to side, or from corner to corner. There are four of those too. Altogether, eight ways. Not nine, not seven. Eight.\n\nNow do two of them one after the other. Turn it a quarter, and then flip it. The result, you will find, is the same as one of the eight. It must be, because the tile still sits perfectly in its hole. That is the first surprise: the list is closed, which means that doing one after another never takes you outside the list.\n\nSecond, every one of the eight can be undone by another one of them. A quarter turn forwards is undone by a quarter turn back. A flip is undone by the same flip.\n\nThird, doing nothing is on the list, and it is the one that changes nothing, which is why I said it counts.\n\nThat is all. A collection of actions that can be chained, undone, and that includes doing nothing. I called such a collection a group, in my own papers, and that is the word that has stayed. Notice what has happened. I am not talking about the square any more. I am talking about the pattern of what you can do. A cube in the hands of a child, with its faces that twist, has a group. A dance in which dancers swap places has a group. And as I will tell you, so does an equation.\n\nMy teachers would have said that I was playing with toys. I said I was learning the grammar of change."
+ },
+ {
+  "id": "s010",
+  "teacher": "galois",
+  "title": "The riddle of the fifth degree",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "science",
+   "education"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "For four thousand years, people had been finding recipes for solving equations, and then the recipes stopped.",
+  "bridgeOut": "Abel had closed the old door, and a better question stood waiting behind it.",
+  "source": "Original writing in the spirit of Evariste Galois. Basis: Babylonian methods for quadratic problems (about 1800 BC); al-Khwarizmi's systematic treatment of quadratics about 820; the cubic solved by del Ferro and Tartaglia and published by Cardano in Ars Magna, 1545; the quartic by Ferrari; Ruffini's incomplete proof of 1799; Niels Henrik Abel's proof in 1824 that no general formula exists for the fifth degree; Abel died in 1829 aged 26; Galois's wider criterion came a few years later.",
+  "body": "Let me start with the simplest riddle. A number, multiplied by itself, plus a few more of that number, equals something. Find the number. That is a square equation. The scribes of Babylon were solving such riddles nearly four thousand years ago, and you were probably taught a formula for it at school.\n\nThe next step is the cubic, where the number is multiplied by itself twice. It looks only a little harder, and it defeated the world's best for centuries. In Italy, in the fifteen hundreds, a man named Tartaglia found a way, and told it to a physician named Cardano, who promised to keep it secret and then printed it in a book. There was a bitter quarrel, which I have always found a rather sad introduction to such beautiful mathematics. Cardano's pupil Ferrari then solved the quartic, and by the middle of the century, three kinds of equation had formulae.\n\nAnd then nothing. Nobody could solve the fifth degree. Mathematicians tried for two hundred and fifty years. In seventeen ninety-nine an Italian called Ruffini wrote a long proof that it could not be done, but it had a gap in it. In eighteen twenty-four a young Norwegian, Niels Henrik Abel, completed a proof. He died five years later, aged twenty-six, of an illness which was made worse by poverty. Think of that. A man had settled a question that had stood for centuries, and no one in the grand academies had found a post for him.\n\nAbel had shown that there is no single formula for all equations of the fifth degree. But that leaves a question that is much more interesting. Some equations of the fifth degree can be solved, by a formula. Others cannot. What separates them? What is the difference, inside the equation, between the ones that yield and the ones that do not?\n\nThat was the question I asked, and the answer, as I saw it, had to do with symmetry."
+ },
+ {
+  "id": "s011",
+  "teacher": "galois",
+  "title": "Shuffling the roots: why some equations can be unlocked",
+  "mood": "absorbed",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "logic",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Here is what I saw, and I will try to say it without a single symbol.",
+  "bridgeOut": "An equation is not a lock to be picked, but a shape to be listened to.",
+  "source": "Original writing in the spirit of Evariste Galois, with no equations. Basis: Galois theory, in which the symmetry group of an equation's roots (the permutations of the roots that preserve every algebraic relation among them with ordinary fractions) decides whether the equation can be solved by radicals; the general equation of the fifth degree has the full group of 120 permutations of five roots, whose subgroup of 60 even permutations is simple and cannot be broken into smaller steps.",
+  "body": "Every equation has answers, called roots. A square equation has two, a cubic three, and the fifth degree five. Think of these roots as five people standing on a platform.\n\nNow, here is a strange thing. Some of those people cannot be told apart by anything you could say about them using ordinary fractions. Take the two roots of the equation whose answer is the square root of two. One is plus that number and the other is minus. Any true statement about the first, written with ordinary fractions, is also true of the second. You could swap them without anyone noticing. Mathematicians say there is a symmetry between them.\n\nSo I asked: for a given equation, which shuffles of its roots leave every such statement true? That collection of allowed shuffles is the thing I called the group of the equation. It is the symmetry of the equation, hidden inside it, as the quarter turns are hidden inside a square.\n\nNow the key. Solving an equation by a formula, with roots and fractions and nothing else, comes to the same thing as taking that group of shuffles apart in layers. Each layer must be a very simple kind of rotation, like the hand of a clock coming round. If the group peels apart like an onion into such layers, the equation can be solved by a formula. If the group has a core which will not come apart, then no formula will ever work.\n\nAnd for the general equation of the fifth degree, the allowed shuffles include every possible shuffle of five things, a hundred and twenty of them, and inside that hundred and twenty is a hard core of sixty that cannot be taken apart at all. It is like a lock with no middle layers. For the equation of the fourth degree, the layers are there. For the fifth, they are not.\n\nThat is why four was the end of the road. It was never a failure of cleverness. It was a fact about symmetry."
+ },
+ {
+  "id": "s012",
+  "teacher": "galois",
+  "title": "The young man in a hurry",
+  "mood": "urgent",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "politics",
+   "mathematics",
+   "education"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "If I seem to hurry, it is because I did not expect to be given very much time.",
+  "bridgeOut": "Papers were lost and examiners were deaf, but the idea survived in a few pages that a friend kept safe.",
+  "source": "Original writing in the spirit of Evariste Galois. Basis: born 1811 at Bourg-la-Reine; his father, the mayor, took his own life in 1829; Galois failed the entrance examination to the Ecole Polytechnique in 1827 and 1828 (the story that he threw a blackboard cloth at an examiner is traditional and unproven); the memoir sent to the Academy in 1829 was lost or set aside; a prize entry of 1830 was lost after Fourier died; Poisson's report of 1831 judged the argument not clear or developed enough; Galois was expelled from the Ecole Normale in December 1830, and imprisoned in 1831.",
+  "body": "I was born in a village near Paris, in eighteen eleven, and I was taught at home by my mother until I was twelve. I must be honest: I did not do well at school. Greek and Latin bored me. But when they gave me a geometry book by Legendre, I read it, they say, like a novel, in two days.\n\nI tried twice to enter the École Polytechnique, the grandest school for mathematicians in France. I failed both times. The examiners wanted me to explain my thinking step by step, and I saw no reason to explain things that seemed obvious. There is a story that I threw a cloth at an examiner's head. It is told so often that I will not deny it, but nobody can prove it either, and I will say only that I was a boy who was not easy to examine.\n\nMeanwhile, I wrote papers. Cauchy, the leading mathematician of the day, took one to present at the Academy, and then, as far as anyone can tell, it was lost. I wrote another for a grand prize. The secretary who received it, the great Fourier, died within weeks, and the manuscript was never found among his papers. A third, which I sent to Poisson in eighteen thirty-one, came back with a report saying that my reasoning was not clear enough, and not sufficiently developed for them to judge it. I think I can say, without vanity, that this was the nearest they came to being fair.\n\nIn the middle of all this was a country in turmoil. The king had been overthrown in eighteen thirty. I was a republican, and I let everyone know it. I was expelled from my school, and later arrested for threatening the new king at a dinner, though a jury let me go. Then I was arrested again, on the day when the fall of the Bastille is celebrated, for wearing the uniform of a guard which had been disbanded. I spent months in prison.\n\nI wrote my mathematics in the margins of days like these, in a hurry, because I always felt there was not time."
+ },
+ {
+  "id": "s013",
+  "teacher": "galois",
+  "title": "The last night of Galois, and what is legend",
+  "mood": "quiet",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "literature",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The story of my last night is among the most famous in mathematics, and a good part of it is not true.",
+  "bridgeOut": "The legend gives a night of frantic writing, but the truth gives something better, a man who had already finished.",
+  "source": "Original writing in the spirit of Evariste Galois, with the legend flagged. Basis: the duel took place on 30 May 1832 and Galois died in hospital on 31 May aged twenty; his letter to Auguste Chevalier dated 29 May was published in the Revue encyclopedique in September 1832; the marginal note je n'ai pas le temps (I have no time) on one manuscript is real; the picture of a night in which he wrote down all his mathematics for the first time comes largely from popular accounts of the twentieth century and is exaggerated; the cause of the duel (a love affair, a political plot, or both) is disputed; the reported last words to his brother Alfred are traditional and unverified; Liouville published his work in 1846.; his letter to the republicans of 29 May 1832 says he dies the victim of an infamous flirt and her two dupes",
+  "body": "You have probably heard it. The night before the duel, the young Galois sat up writing out all his mathematics, in a fever, scribbling in the margin that he had no time, and then went out at dawn to die. It is a splendid story, and I am afraid that most of it was embroidered, long after my death, by people who liked a tragic tale.\n\nLet me give you what we know. I was challenged to a duel, with pistols, at dawn on the thirtieth of May, eighteen thirty-two. Why, nobody is sure. Some say it was over a young woman. Some say it was a political trap laid by royalists, or even by false friends among the republicans. I will not tell you which, because I think the truth is that nobody knows. I was shot in the stomach, I was left lying where I fell, and a passer-by carried me to a hospital, where I died the next day. I was twenty years old.\n\nNow the night. It is true that I wrote letters that night, including one to my friend Auguste Chevalier, asking him to have my work published and to ask two great mathematicians to say not whether it was true, but whether it was important. It is true that I added notes to old manuscripts, and in one place I wrote in the margin that I had no time. That scrap is real. But the ideas were not scribbled in a single night. They had been written down already, in the papers that the Academy had misplaced, over two years. What I did, in my last hours, was to put in order what was already complete.\n\nThere is one more piece of evidence, and it is the best we have. In a letter to my republican friends, dated the twenty-ninth, I wrote that I was dying the victim of an infamous flirt and two of her dupes. I cried out, on the page, why should one die for so small and so contemptible a thing? That is the strongest support for the romantic account of the duel. It does not tell us who the dupes were, or whether a political hand was behind them, and so the mystery stays open.\n\nOne more tradition: I am said to have comforted my brother Alfred at the hospital, telling him not to weep because I needed all my courage to die at twenty. Perhaps I did. It is reported, but not proved.\n\nFourteen years afterwards, a mathematician called Liouville read my papers, and saw that they were right. By the end of the century, they had become the foundation of a whole subject. The ideas had been waiting, as a tune waits in an instrument."
+ },
+ {
+  "id": "s014",
+  "teacher": "noether",
+  "with": [
+   "galois"
+  ],
+  "title": "Noether tells Galois what became of his groups",
+  "mood": "warm",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "history",
+   "philosophy",
+   "education"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "If Emmy Noether could have spoken with the young Galois, she would have begun by telling him he was right.",
+  "bridgeOut": "Galois gave the subject its first idea, and Noether taught it to think in structures instead of sums.",
+  "source": "Original imagined conversation in the spirit of Emmy Noether, an original paraphrase and not her words. Basis: Noether (1882 to 1935) was a founder of modern abstract algebra; she emphasised proving things from structure and concepts rather than long calculations; Bartel van der Waerden's textbook Moderne Algebra (1930) drew heavily on her lectures; the remark attributed to her that everything is already in Dedekind is reported by her students and is not documented in her own writing.",
+  "body": "Noether: Monsieur Galois, I am sorry to bring you bad news and good. The good is that you were right. The bad is that it took fourteen years for anyone to read you carefully, and nearly forty before they began to see how large it was.\n\nGalois: Then someone finally read the papers.\n\nNoether: Liouville did, and then a Frenchman named Jordan wrote a great book about your groups. After that, in my own time, we did a strange thing to your idea. We forgot about the equations.\n\nGalois: Forgot them? The equations were the point.\n\nNoether: They were the occasion. When you looked at the shuffles of roots, what you really discovered was a structure: a collection of actions that can be chained and undone. And a structure like that turns up everywhere, in numbers, in surfaces, in rotating bodies. The trick that my students learned from me was to stop calculating, and to ask what the structure must be, from its rules alone.\n\nGalois: That is how I tried to think. They told me I was obscure.\n\nNoether: They said the same of me, though usually to my face, and usually about my handwriting. My students said I used to tell them that everything was already in Dedekind. I am told I said this. I cannot swear that I did.\n\nGalois: And your own discovery, Fräulein?\n\nNoether: That one is about symmetry, but in the physical world, not in the roots of equations. It says that whenever the laws of nature have a symmetry, there is a quantity that never changes.\n\nGalois: A quantity that never changes. That sounds like the thing I was looking for in my equations, all my life.\n\nNoether: Yes. I think you would have liked it very much."
+ }
+]

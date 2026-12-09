@@ -3,6 +3,23 @@ import { createRequire } from 'module';
 const require = createRequire(import.meta.url);
 export const LINK = require('../shared/teachers-link.js');
 export const TEACHERS = {
+  galois:      { name: 'Evariste Galois, French mathematician', short: 'Galois', era: '1811 to 1832', modernOnly: false, pron: 'his', added: true },
+  noether:     { name: 'Emmy Noether of Erlangen and Gottingen', short: 'Noether', era: '1882 to 1935', modernOnly: true, pron: 'her', added: true, why: 'Her papers were in German and the English translations are in copyright, so every piece is an original paraphrase.' },
+  weyl:        { name: 'Hermann Weyl, mathematician and physicist', short: 'Weyl', era: '1885 to 1955', modernOnly: true, pron: 'his', added: true, why: 'His English-language books are in copyright, so every piece is an original paraphrase.' },
+  wu:          { name: 'Chien-Shiung Wu of Columbia University', short: 'Wu', era: '1912 to 1997', modernOnly: true, pron: 'her', added: true, why: 'Her writing is in copyright, so every piece is an original paraphrase.' },
+  higgs:       { name: 'Peter Higgs of Edinburgh', short: 'Higgs', era: '1929 to 2024', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  pauli:       { name: 'Wolfgang Pauli of Zurich', short: 'Pauli', era: '1900 to 1958', modernOnly: true, pron: 'his', added: true, why: 'English translations of his letters are in copyright, so every piece is an original paraphrase.' },
+  dirac:       { name: 'Paul Dirac of Cambridge', short: 'Dirac', era: '1902 to 1984', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  turing:      { name: 'Alan Turing', short: 'Turing', era: '1912 to 1954', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  kepler:      { name: 'Johannes Kepler', short: 'Kepler', era: '1571 to 1630', modernOnly: true, pron: 'his', added: true, why: 'The standard English translations of his Latin are in copyright, so every piece is an original paraphrase.' },
+  plato:       { name: 'Plato of Athens', short: 'Plato', era: 'about 428 to 348 BC', modernOnly: false, pron: 'his', added: true,
+                 why: 'Added for Symmetry. Quotations only from Benjamin Jowett\'s translations (Jowett died 1893, public domain).' },
+  bragg:       { name: 'Sir William Henry Bragg, crystallographer', short: 'Bragg', era: '1862 to 1942', modernOnly: false, pron: 'his', added: true },
+  thompson:    { name: 'Sir D\'Arcy Wentworth Thompson of Dundee and St Andrews', short: 'Thompson', era: '1860 to 1948', modernOnly: false, pron: 'his', added: true },
+  pasteur:     { name: 'Louis Pasteur', short: 'Pasteur', era: '1822 to 1895', modernOnly: false, pron: 'his', added: true },
+  kant:        { name: 'Immanuel Kant of Konigsberg', short: 'Kant', era: '1724 to 1804', modernOnly: false, pron: 'his', added: true },
+  bach:        { name: 'Johann Sebastian Bach', short: 'Bach', era: '1685 to 1750', modernOnly: false, pron: 'his', added: true },
+  curie:       { name: 'Pierre Curie, French physicist', short: 'Curie', era: '1859 to 1906', modernOnly: false, pron: 'his', added: true },
   gilgamesh:   { name: 'Gilgamesh, the legendary king of Uruk', short: 'Gilgamesh', era: 'about 2700 BC, legendary', modernOnly: false, pron: 'his' },
   enheduanna:  { name: 'Enheduanna, high priestess of Ur', short: 'Enheduanna', era: 'about 2300 BC', modernOnly: true, pron: 'her',
                  why: 'Her hymns survive mainly in modern translations still in copyright, so every piece is an original paraphrase.' },

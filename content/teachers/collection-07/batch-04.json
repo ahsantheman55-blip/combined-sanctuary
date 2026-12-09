@@ -1,0 +1,101 @@
+[
+ {
+  "id": "s020",
+  "teacher": "galileo",
+  "title": "The cabin below decks, and the first symmetry of motion",
+  "mood": "vivid",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Shut yourself in a large cabin below the deck of a ship, with a friend, a few flies, and a bowl of fish.",
+  "bridgeOut": "If no experiment can tell you that you are moving, then moving cannot be the kind of thing the laws care about.",
+  "source": "Original writing in the spirit of Galileo. Basis: the thought experiment of the ship's cabin in Galileo's Dialogue Concerning the Two Chief World Systems (1632), Second Day, in which no experiment performed below decks reveals whether the ship is moving smoothly or standing still; this is the principle of Galilean relativity, an invariance of the laws of motion under steady motion.",
+  "body": "Shut yourself in a large cabin below the deck of a ship, with a friend, a few flies and butterflies, and a bowl of fish. Hang up a bottle that drips into a vessel beneath it. Now, with the ship standing still in harbour, watch carefully what happens. The flies buzz about the cabin in every direction. The fish swim wherever they please. The drops fall straight down into the vessel. When you jump, you cover the same distance whichever way you face. Make a note of everything.\n\nNow let the ship sail, with a smooth and steady motion, not rocking this way and that. Do you find the slightest change in any of the effects I have named? You will not. You could not tell, from anything that happens in the cabin, whether the ship is moving or standing still. The flies will not be left behind. The drops will fall straight, though the ship has moved while they were falling. If you throw a ball to your friend, you will need no more force one way than the other.\n\nThat is what I wrote in my book, in the voice of a character named Salviati, who was arguing with a man who believed in an old philosophy. Those who said that the Earth could not be moving used to say that if it were, we should feel it, or a stone dropped from a tower would land far to the west. My cabin answered them. A steady motion cannot be felt, because it does not change any of the laws.\n\nI did not call it a symmetry. That word came much later. But look at what I had found. There is something you can do to the whole experiment, namely give everything a steady push, and none of the laws are altered. That is an invariance, though I lacked the name for it.\n\nAnd do you see where this leads? If there is no way to tell that you are moving, then there is no way to say what it means to be absolutely at rest. Rest and steady motion are the same condition, seen from different ships."
+ },
+ {
+  "id": "s021",
+  "teacher": "einstein",
+  "title": "Light, and the symmetry that would not break",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There was a conflict between two beautiful ideas, and I could not make both of them true.",
+  "bridgeOut": "I did not give up the symmetry, and so I had to give up something that nobody had ever thought could be given up.",
+  "source": "Original paraphrase in the spirit of Albert Einstein, not his words. Basis: the Galilean relativity principle and Newtonian ideas of space and time; Maxwell's equations (1860s), which give a fixed speed for light; the Michelson-Morley experiment (1887) found no motion through an ether (historians still debate how much Einstein knew of it in 1905); Einstein's 1905 paper postulated the same laws and the same speed of light for all observers in steady motion.",
+  "body": "I want to tell you about a conflict between two beautiful ideas.\n\nThe first idea belongs to Galileo, and you have just heard it. All steady motion is alike. Nothing you can do inside a closed cabin will tell you how fast it moves. The laws of nature are the same for everyone who travels smoothly. I believed this deeply.\n\nThe second idea belongs to Maxwell, and to the study of electricity and light. His equations say that light is a wave, and that it travels at a particular speed, about three hundred thousand kilometres every second. And here is the trouble. Under Galileo's rules, speeds add. If you run at ten kilometres an hour along a train going at eighty, you are doing ninety. Then a person chasing a beam of light ought to see it going slowly. But Maxwell's equations have no room for that. They give one speed for light, with no mention of who is looking.\n\nMany physicists thought the answer was that Maxwell's equations hold only for observers who are at rest in a special invisible sea called the ether. An American experiment in eighteen eighty-seven looked for the motion of the Earth through this sea and found nothing. I have been asked many times how much that experiment influenced me. Honestly, I am not sure, and the historians still argue about it. What I knew was that I had two principles, both of them beautiful, and one of them had to bend.\n\nI decided that neither of them would. The laws of nature are the same for everyone moving steadily. And the speed of light is the same for everyone. If these two are both true, then something else must give way. What gives way is the idea that time passes at the same rate for everybody, and that distance is the same for all. Your clock and mine need not agree.\n\nIt was a strange bargain. I kept the symmetry, and in exchange I had to give up the old, comfortable notion of a single, shared now. I thought it a very good trade."
+ },
+ {
+  "id": "s022",
+  "teacher": "weyl",
+  "title": "Space and time as one shape, and the tilt that mixes them",
+  "mood": "contemplative",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "A tilted pencil casts a shadow on the floor and another on the wall, and neither shadow is the pencil.",
+  "bridgeOut": "The laws of nature are the same in every direction through spacetime, once you learn which directions are allowed.",
+  "source": "Original writing in the spirit of Hermann Weyl, an original paraphrase. Basis: Hermann Minkowski's 1908 lecture Raum und Zeit, which treated space and time as one four-dimensional continuum, declaring that space by itself and time by itself were doomed to fade into shadows; Minkowski had been one of Einstein's mathematics teachers at Zurich, and the remark attributed to him that Einstein was a lazy dog is traditional and not well documented; Minkowski died in 1909 of appendicitis; Weyl's Raum, Zeit, Materie (Space, Time, Matter) appeared in 1918.",
+  "body": "A tilted pencil casts a shadow on the floor and another on the wall, and neither shadow is the pencil. Turn the pencil, and the two shadows change. One grows longer, the other shorter. Yet the pencil itself has not changed. Its true length is the same, whichever way you hold it. Space has this kind of symmetry. You are free to turn, and what stays fixed is the real distance between two points.\n\nNow comes a thought which I owe to Hermann Minkowski, whose lectures I heard as a student, a man of great imagination. In nineteen hundred and eight, only three years after Einstein's first paper on relativity, he stood up before a meeting in Cologne and said that space by itself and time by itself were doomed to fade away into shadows. Only a kind of union of the two would remain.\n\nWhat did he mean? Think of an event, as a point with a place and a moment. If you move at a steady speed, your idea of where and when changes. But, as with the pencil, there is a quantity that does not change. It is a kind of distance, but in space and time together. What Einstein had shown is that moving at a steady speed is like turning the pencil, not in space, but in the larger shape that includes time. The shadows, which are your measurements of distance and of duration, change as you turn. The real thing, in the union, does not.\n\nIt follows that relativity is a symmetry. It says that the laws of nature are unchanged under these turnings of spacetime, just as the laws were unchanged under turnings of space alone. And the whole theory can be said in a sentence: look for what stays the same when you change your point of view.\n\nI have heard it said that Minkowski once called young Einstein a lazy dog, who had never bothered about mathematics. If he did, he made handsome amends. He died the year after his lecture, at forty-four. The idea has outlived him by a long way."
+ },
+ {
+  "id": "s023",
+  "teacher": "leibniz",
+  "with": [
+   "newton"
+  ],
+  "title": "Leibniz asks what happens if the whole universe is moved east",
+  "mood": "sparring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "religion",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Sir Isaac, I have a question about the universe, and it requires only a very small push.",
+  "bridgeOut": "I think I was nearer the truth than your friends allowed, and I am sure you would not have admitted it.",
+  "source": "Original writing in the spirit of Leibniz. Basis: the Leibniz and Clarke correspondence of 1715 and 1716, in which Leibniz argued that if absolute space existed, God could have placed the whole universe differently, say a mile to the east, with everything the same, which would be a difference without any difference, contrary to the principle of sufficient reason; Newton's view, defended by Samuel Clarke, was that space is real and absolute; the modern view that shifting everything is an unobservable symmetry follows Leibniz in spirit.",
+  "body": "Sir Isaac, I have a question about the universe, and it requires only a very small push.\n\nYou hold that space is a real thing, an enormous empty stage on which the world stands. Very well. Then imagine that, in the creation, God had placed the whole world a little differently on this stage. Suppose He had set it down a mile to the east. Everything the same: the stars, the Earth, you, myself, our quarrel, all in the same arrangement with one another, only the whole thing shifted. Would anything be different?\n\nNothing would. Not one living creature could tell. No experiment could detect it. And I say that if a change makes no difference, then it is not a real change. There is only one world, and the stage is an illusion. What there really is, is the relation of things to one another: how far this star is from that, how this body lies compared to that. Space is only the order in which things coexist, as a family tree is the order of relatives.\n\nYour friend Doctor Clarke answered that God could have had reasons I knew nothing about. But I hold, as a great principle, that nothing occurs without a sufficient reason, and I could see no reason at all for a mile to the east rather than a mile to the west.\n\nYou may think this a mere philosopher's game. But look at what has become of it. Today, those who study nature say that the laws do not depend on where in the universe an experiment is done. They speak of a symmetry. And they find that this symmetry brings with it a conserved quantity, the quantity of push. In my day, I only said that a difference without any difference was no difference. They have found a way to calculate what follows from it.\n\nI confess I did not see where it would lead. But I am happy to have asked the question."
+ },
+ {
+  "id": "s024",
+  "teacher": "kant",
+  "title": "Kant is sold one glove",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "philosophy",
+   "history",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "The philosopher of Königsberg went one morning to buy a pair of gloves, and came home with a problem.",
+  "bridgeOut": "A shop can sell you one glove, but only the universe decides which one is left.",
+  "source": "Original satire. The glover and the conversation are invented. Basis: in 1768 Kant wrote on the ground of the distinction of regions in space, using the left and right hand as incongruent counterparts, identical in every measurement but impossible to fit into each other's place, to argue against Leibniz that space cannot be only relations between things; the story that his neighbours set their clocks by his afternoon walk is a famous exaggeration; the later parity-violation experiments make left and right physically distinguishable.",
+  "body": "The glover, a cheerful man named Pfeil, asked what he could do for the professor.\n\n\"I wish to buy a pair of gloves,\" said Kant, \"of the kind that fits a hand.\"\n\n\"Certainly, Herr Professor. Here is a pair.\"\n\nKant took the left glove and examined it carefully. He measured its fingers. He turned it over. Then he took the right glove and did the same. \"I observe,\" he said, \"that these two are identical in every respect. The lengths are the same. The angles are the same. The stitches are the same.\"\n\n\"Naturally, Herr Professor. They are a pair.\"\n\n\"And yet,\" said Kant, in a voice which rose a little, \"I cannot put the left glove on my right hand. Try as I might. Whichever way I turn it, in the space I know, it will not go. It is the same in every measurable way, and yet it is not the same. Do you understand what this means, Herr Pfeil?\"\n\n\"That you need the other glove, Herr Professor?\"\n\n\"It means that space itself must have something in it beyond the relations between things. Otherwise, how could two bodies be identical in all their relations, and yet differ? Leibniz was wrong. Space has directions, and they are not merely derived from the objects that sit in it.\"\n\nHerr Pfeil said that was very interesting, and asked whether the professor would take the pair.\n\n\"I shall need a week to consider it,\" said Kant. \"For the present, I will take the left one only. The right one I must leave with you, as a matter of principle.\"\n\nThis, I should say, is not recorded in any biography. The best-known fact about Kant, that his neighbours set their clocks by his afternoon walk, is also probably an exaggeration. But the glove problem is real, and he did think about it. He would have been astonished to learn that, two centuries later, the physicists would find that the universe itself, in one corner of its laws, can tell left from right."
+ }
+]

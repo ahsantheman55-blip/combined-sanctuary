@@ -1,0 +1,136 @@
+[
+ {
+  "id": "s039",
+  "teacher": "curie",
+  "title": "Pierre Curie's rule: a cause cannot be less symmetric than its effect",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There is a simple rule that tells you, before you do the experiment, what cannot happen.",
+  "bridgeOut": "When something lopsided appears from a perfectly even beginning, look for the hidden hand that tipped it.",
+  "source": "Original writing in the spirit of Pierre Curie. Basis: Curie's 1894 paper on symmetry in physical phenomena (Sur la symetrie dans les phenomenes physiques), stating that the symmetry elements of the causes must be found in the effects produced, and that the symmetry of the effects can be greater than that of the causes; Curie, with his brother Jacques, discovered piezoelectricity in 1880; Curie died in 1906 in a street accident in Paris. The rule is used in crystal physics and is made precise by spontaneous symmetry breaking, in which the effect is less symmetric than the cause, in apparent contradiction, resolved by hidden instabilities and chance.",
+  "body": "I wish to offer you a rule of thumb, which I published in eighteen ninety-four, and which I have found useful in the laboratory. It is that the effect must have at least as much symmetry as its cause.\n\nLet me say it in plain words. Suppose you set up an experiment with a certain symmetry. Say it is turned the same way all round, like a round dish of water, heated evenly at the bottom. Then the result must be equally round. It cannot favour the north over the south, because nothing in the set-up distinguishes north from south. If the water begins to swirl in one direction, there must have been something in the cause that was not symmetric: a draught in the room, a tilt of the dish, a small difference in the heating.\n\nThis rule has been very useful. Take a crystal. If you wish it to produce electricity when squeezed, the crystal must not look the same when turned upside down, because otherwise squeezing it from above and below would give the same result and the effects would cancel. So I could look at a crystal, and tell by its symmetry which effects it might possibly show. My brother Jacques and I found a number of crystals that make electricity when pressed, using this sort of reasoning as a guide.\n\nThe rule says that the effect may have more symmetry than the cause. It cannot have less. And yet I should tell you what has since been found. There are situations, like the pencil that falls, in which the cause is symmetric and the effect is not. This seems to break my rule. But it does not, quite, because such situations are unstable. The perfectly upright pencil is a knife-edge, and some tiny unseen disturbance breaks it. The tiny disturbance is the cause that has less symmetry. The rule stands, if you are willing to look closely.\n\nI give it to you because it is a very human sort of principle. It says that wherever you see a difference, there must be a reason for it, and where there is no difference in what you started with, you must not expect one in what you end up with, unless some small, hidden thing has been at work."
+ },
+ {
+  "id": "s040",
+  "teacher": "newton",
+  "title": "Nature is pleased with simplicity",
+  "mood": "plain",
+  "thread": "wise-things",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "At the head of my rules for reasoning in philosophy, I set down one about economy.",
+  "bridgeOut": "Simplicity and symmetry are not the same, but physicists have found that they are very close neighbours.",
+  "quotes": [
+   {
+    "text": "Nature is pleased with simplicity, and affects not the pomp of superfluous causes",
+    "source": "Isaac Newton, Mathematical Principles of Natural Philosophy, Book III, Rules of Reasoning, translated by Andrew Motte (Motte died 1730, so the translation is in the public domain); text of the 1846 edition on Wikisource",
+    "of": "newton"
+   }
+  ],
+  "source": "Quotation from Motte's translation of the Principia, Rule I of Book III (Wikisource text of the 1846 edition of Motte's translation), checked word for word. Basis: Newton's Rules of Reasoning in Philosophy, added to the second edition (1713); the rule of admitting no more causes than are true and sufficient.",
+  "body": "In my Principia, at the head of the third book, I set down a few rules for reasoning, and the first is a rule of economy. We are to admit no more causes of natural things than are both true and sufficient to explain them. And Mr Motte gives my reason in English: \"Nature is pleased with simplicity, and affects not the pomp of superfluous causes.\"\n\nI meant it as a plain working rule. If one cause is enough, do not invent two. Later men took it for a claim about the world, that nature is simple, and went looking for a simplicity with a shape: the same law everywhere, at all times, in every direction. A cautious man keeps the two apart. Simplicity is a taste, and symmetry is a fact that can be tested. But it is a happy thing when the taste leads to the fact."
+ },
+ {
+  "id": "s041",
+  "teacher": "plato",
+  "with": [
+   "ibnkhaldun"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: should beauty guide physics? The philosopher's case",
+  "mood": "combative",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a contest, and the philosophers speak first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of Plato. Basis: the Eightfold Way of Murray Gell-Mann and Yuval Ne'eman (1961), which arranged particles by a symmetry and predicted the omega-minus particle, found at Brookhaven in 1964; Dirac's antimatter; Maxwell's equations; Weyl's gauge symmetry; the Greek view that the world is an ordered cosmos accessible to reason.",
+  "body": "The question for this round is whether beauty should guide the physicist. I say that it should, and I will argue it as I have always argued, by asking what we are looking for.\n\nFirst, a plain observation. What does a physicist hope to find? Not a heap of facts, but a few laws, from which the facts follow. And when he finds them, what do they look like? They are short. They have a form. They are the same here as there, now as then. A world that can be understood at all is a world that has some order in it, and order is the beginning of beauty. Nobody has yet found a law that was shapeless and true.\n\nSecond, an example, from the record of recent years. In the nineteen sixties, two physicists noticed that the many particles they were finding, in the debris of collisions, could be arranged in neat patterns, eights and tens, like the eight-fold arrangement of a symmetry. One pattern had a gap in it. The pattern said that there ought to be a particle with certain properties, and none had been seen. They predicted it, with its mass. In nineteen sixty-four it was found, and it had that mass. A beautiful pattern told a man where to look, and he found what it promised.\n\nThird, an argument about reason. If the world did not care about symmetry, then there would be no reason why the same law should hold on Earth and among the stars, or yesterday and tomorrow. We could never have learned anything. The beauty is not an ornament laid on top of the truth. It is part of the reason we can know the truth.\n\nI do not say that beauty never misleads. Of course it can. But a man who sets it aside is like a sailor who throws away his compass because it once pointed the wrong way, during a storm. I rest my case, and I look forward to hearing the historians, whose profession is to remind us of mistakes."
+ },
+ {
+  "id": "s042",
+  "teacher": "ibnkhaldun",
+  "with": [
+   "plato"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: should beauty guide physics? The historian's case",
+  "mood": "amused",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy",
+   "religion"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The historian replies, and the first thing he does is to count the casualties.",
+  "bridgeOut": "Beauty is a good lantern for walking in the dark, and a poor judge of what you will find there.",
+  "source": "Original writing in the spirit of Ibn Khaldun, an original paraphrase. Basis: Ptolemy's astronomy and its use of perfect circles, which lasted about fourteen centuries; Kepler's 1596 model of the planets nested within the five regular solids; Newton's contemporaries' vortices and Kelvin's vortex atoms; the 1956 overthrow of mirror symmetry in the weak force; supersymmetry, a beautiful idea that experiments at the Large Hadron Collider have so far not confirmed (the state of that search is as understood in the 2020s and may change).",
+  "body": "I have listened to my colleague with pleasure, and I will answer as my trade requires, by looking at what actually happened.\n\nThe first witness is the sky. For about fourteen hundred years, astronomers held that the planets must move in circles, because the circle is the most perfect of shapes, and the heavens are perfect. When the observations did not fit, they added circles upon circles. The beauty of the circle was a guide, and it guided them in the wrong direction for a very long time. A man named Kepler, who had loved perfect shapes, spent years trying to nest the planets' orbits inside the five solid figures, and in the end gave it up, because his own measurements, which he trusted more than his love, said no.\n\nThe second witness is the history of mirrors. For centuries it was believed, as a matter of course, that the laws of nature are the same in a mirror. This belief was so elegant that nobody thought to test it, in the case of the weak force, until nineteen fifty-six. When they did, nature said otherwise. If beauty were a guide to truth, it was a guide that had to be overruled.\n\nThe third witness is more recent. A theory called supersymmetry is very beautiful, and many able people believed in it. They built a huge machine to look for the particles it predicts. So far, as far as I understand, they have not seen them. That may change. I report only what has been found to date.\n\nNow I do not say that beauty is worthless. Plainly it has sometimes led to discoveries, and my colleague has named one. What I say is that it works for the discoverer like a lantern for a man walking in the dark. It shows him which road to try. It does not tell him what is at the end. Every great success of beauty has been confirmed by experiment, and every failure has been ended by it.\n\nSo I give this verdict. Follow the beautiful, but check it against the world. The philosophers may keep the compass. The historians will keep the logbook."
+ },
+ {
+  "id": "s043",
+  "teacher": "einstein",
+  "with": [
+   "weyl"
+  ],
+  "title": "Einstein and Weyl, between the beautiful and the true",
+  "mood": "affectionate",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In nineteen eighteen, a friend sent me a theory so beautiful that I wished it were true.",
+  "bridgeOut": "The friend's theory failed, but the idea underneath it came back and became the foundation of modern physics.",
+  "source": "Original paraphrase in the spirit of Albert Einstein, not his words. Basis: Weyl's 1918 gauge theory of gravity and electromagnetism, which Einstein admired as a grand intellectual achievement but criticised because it implied that atomic clocks would depend on their history; Weyl later reinterpreted the idea in 1929; the remark that Weyl tried to unite the true with the beautiful and, when forced to choose, chose the beautiful, was reported by Freeman Dyson in his obituary notice of Weyl in 1956, and is second-hand.",
+  "body": "In nineteen eighteen, a friend sent me a theory so beautiful that I wished it were true. His name was Hermann Weyl, a mathematician with a poet's temperament, and he had found a way to extend the symmetry of my theory of gravity, so that electricity would come out of it too, with no extra assumptions. Gravity and light in a single geometry. It was a magnificent idea.\n\nI wrote to him, and I was honest. I said that it was a stroke of genius, and that I could not find anything wrong with the logic. But I told him that I believed it could not be physically right. Here was my objection. In his theory, if you carried a clock around a loop and brought it back, its rate would depend on the path it had travelled. Atoms are clocks, of a kind. They give off light of definite colours. Yet hydrogen atoms in every part of the universe give the same colours, whatever their history. His theory would not allow that.\n\nHe did not take offence. We argued, in letters, in good humour, and he went on thinking. He said later, I am told, that his work had always tried to unite the true with the beautiful, but when he had to choose between them, he usually chose the beautiful. That remark is reported by a physicist who knew him, and I cannot swear to the words. But it sounds like him.\n\nWhat I want to say is that we were both right. I was right about the clocks. He was right about the idea. In nineteen twenty-nine, after quantum theory had come in, he saw that the same trick worked if you took the thing that varies from place to place to be a quantum phase, not the length of a ruler. The beautiful idea survived, in a different dress. And it turned out to be the pattern for all the forces. Beauty had led him to a true thing, but not the one he first thought."
+ },
+ {
+  "id": "s044",
+  "teacher": "weyl",
+  "title": "Why the universe cares, and where we do not yet know",
+  "mood": "settling",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "science",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "So here we come to the end of our walk, and a question that has been waiting at the door all along.",
+  "bridgeOut": "If you are drifting off now, drift with the plate that turns and looks the same.",
+  "source": "Original writing in the spirit of Hermann Weyl, an original paraphrase. A closing summary of the series: symmetry, conservation laws (Noether), relativity, broken symmetry and the Higgs mechanism, gauge symmetry; why the laws have the symmetries they have is not known.",
+  "body": "So here we come to the end of our walk, and a question that has been waiting at the door all along. Why does the universe care about symmetry?\n\nRemember what we found. If the laws are the same on any day, energy cannot be made from nothing. If they are the same in any place, pushes cannot vanish. If they are the same in any direction, spin cannot be lost. If every steady observer sees the same laws, we get relativity. Let a hidden dial vary from place to place, and forces must appear to keep the books. And when a symmetric world settles into one of its possibilities, it gives us mass, and snowflakes, and stripes, and the lopsided left-handed world.\n\nI cannot tell you why the laws have just these symmetries. I do not think anyone can, and I think we should keep that question open.\n\nNow rest. If you are drifting off, drift with the plate that turns and looks the same."
+ }
+]
