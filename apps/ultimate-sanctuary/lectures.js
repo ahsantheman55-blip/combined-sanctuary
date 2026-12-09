@@ -243,7 +243,7 @@ function section(helpers){
     el('div',{class:'check'},[el('input',{type:'radio',id:'lecModeFun',name:'lec-mode',value:'fun'}),el('label',{for:'lecModeFun',text:'Fun mode, short bites of about 10 to 15 seconds'})])
   ]);
   const kids=[
-    el('p',{class:'hint',text:'Every lecture series from Combined Sanctuary, read aloud in this app with your phone\'s voice. Press Start at the top if you want the sanctuary (fire, clocks and the other worlds) to play underneath. Spoken with a British English voice when one is installed. Your place is saved.'}),
+    el('p',{class:'hint',text:'Every lecture series from Cross-disciplinary Sanctuary, read aloud in this app with your phone\'s voice. Press Start at the top if you want the sanctuary (fire, clocks and the other worlds) to play underneath. Spoken with a British English voice when one is installed. Your place is saved.'}),
     el('p',{id:'lecStatus',class:'hint',role:'status','aria-live':'polite','aria-atomic':'true',text:'Loading the lecture list.'}),
     el('div',{class:'field'},[el('label',{for:'lecSeries',text:'Series'}),el('select',{id:'lecSeries'})]),
     el('div',{class:'field'},[el('label',{for:'lecLecture',text:'Lecture'}),el('select',{id:'lecLecture'})]),

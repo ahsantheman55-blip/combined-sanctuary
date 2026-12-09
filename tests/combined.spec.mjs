@@ -53,7 +53,7 @@ for (const [link, h] of [['Sanctuary', 'Sanctuary'], ['Lectures', 'Lectures'], [
   check(`nav: ${link} marked current`, await page.getByRole('navigation').getByRole('link', { name: link, exact: true }).getAttribute('aria-current') === 'page');
 }
 check('nav: only one view visible at a time', await page.evaluate(() => [...document.querySelectorAll('.view')].filter(v => !v.hidden).length === 1));
-check('nav: page title follows the view', await until(async () => (await page.title()) === 'Combined Sanctuary: Home'));
+check('nav: page title follows the view', await until(async () => (await page.title()) === 'Cross-disciplinary Sanctuary: Home'));
 const ids = await page.evaluate(() => [...document.querySelectorAll('[id]')].map(e => e.id));
 check('a11y: no duplicate ids', new Set(ids).size === ids.length);
 const unlabelled = await page.evaluate(() => [...document.querySelectorAll('input,select,button')].filter(e => { const l = e.labels && e.labels.length; return !(l || e.getAttribute('aria-label') || (e.textContent || '').trim()); }).map(e => e.id || e.name));
@@ -62,10 +62,10 @@ check('a11y: every control has a label', unlabelled.length === 0, unlabelled.joi
 /* ---- Lists of merged apps ---- */
 const apps = await page.evaluate(() => window.COMBINED_APPS);
 check('apps: 8 sanctuary apps listed', await page.locator('#list-nature a').count() === 8);
-check('menu: Combined Sanctuary version 3 is the first sanctuary entry and labelled as the main sanctuary', /Combined Sanctuary version 3: the main sanctuary/.test(await page.locator('#list-nature a').first().innerText()));
+check('menu: Cross-disciplinary Sanctuary version 3 is the first sanctuary entry and labelled as the main sanctuary', /Cross-disciplinary Sanctuary version 3: the main sanctuary/.test(await page.locator('#list-nature a').first().innerText()));
 check('menu: the main sanctuary entry links to the Ultimate Sanctuary app', (await page.locator('#list-nature a').first().getAttribute('href')) === '#app/ultimate-sanctuary');
 check('menu: all eight sanctuary apps are still listed, none removed', ['sound-sanctuary','sound-sanctuary-night-fire','ultimate-sanctuary','city-sanctuary','clock-sanctuary','water-cycle-sanctuary','cosmic-sanctuary-v2','night-fire-clock-ensemble'].every(id => apps.some(a => a.id === id && a.cat === 'nature')));
-check('menu: the main sanctuary explanation is on the Sanctuary screen', /Combined Sanctuary version 3 is the main sanctuary/.test(await page.locator('#view-sanctuary').innerText()) || /Combined Sanctuary version 3 is the main sanctuary/.test(fs.readFileSync(path.join(root, 'index.html'), 'utf8')));
+check('menu: the main sanctuary explanation is on the Sanctuary screen', /Cross-disciplinary Sanctuary version 3 is the main sanctuary/.test(await page.locator('#view-sanctuary').innerText()) || /Cross-disciplinary Sanctuary version 3 is the main sanctuary/.test(fs.readFileSync(path.join(root, 'index.html'), 'utf8')));
 check('ultimate: version 3 files present with the cache name bumped', /us3-shell-v3/.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/sw.js'), 'utf8')) && /version 3/i.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/index.html'), 'utf8')));
 check('apps: 13 lecture apps listed, including The Sealed Letter, both Famous Blind People entries and Imaginative Teachers', await page.locator('#list-lecture a').count() === 13);
 check('apps: Crease by Ear listed', await page.locator('#list-game a').count() === 1);

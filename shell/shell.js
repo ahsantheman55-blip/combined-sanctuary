@@ -99,7 +99,7 @@
     document.querySelectorAll('.nav a').forEach(function (l) {
       if (l.dataset.view === view || (view === 'reader' && l.dataset.view === 'sanctuary')) l.setAttribute('aria-current', 'page'); else l.removeAttribute('aria-current');
     });
-    document.title = 'Combined Sanctuary: ' + (appName || TITLES[view]);
+    document.title = 'Cross-disciplinary Sanctuary: ' + (appName || TITLES[view]);
     var h = $('h-' + view); if (h && route.moved) h.focus();
     if (view === 'home') renderOpen();
   }

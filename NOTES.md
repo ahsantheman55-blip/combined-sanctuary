@@ -1,7 +1,8 @@
-# Combined Sanctuary
+# Cross-disciplinary Sanctuary
 
 One web app that merges Ahsan's sanctuary apps, lecture apps and Crease by Ear. Built 5 December 2026.
-Published at https://ahsantheman55-blip.github.io/combined-sanctuary/. The main sanctuary app (folder apps/ultimate-sanctuary/, same address as before) is named Combined Sanctuary in the page itself. Not yet tried on an iPhone 11 with VoiceOver.
+Published at https://ahsantheman55-blip.github.io/combined-sanctuary/. The main sanctuary app (folder apps/ultimate-sanctuary/, same address as before) is named Cross-disciplinary Sanctuary in the page itself. Not yet tried on an iPhone 11 with VoiceOver.
+Renamed 9 December 2026: the user-facing name changed from "Combined Sanctuary" to "Cross-disciplinary Sanctuary" (page titles, headings, welcome and spoken status, media session, home-screen title, credits pages). Only display text changed: the repository, folders, URLs, localStorage keys (combined.*) and the service worker cache name stay as they were, so links and saved offline data keep working.
 
 ## Open it
     cd /workspace/combined-sanctuary && python3 -m http.server 8080
@@ -50,7 +51,7 @@ Not ported on purpose: the other apps' world-specific sound content and journeys
 Checks: node tests/combined.spec.mjs; node tests/ultimate-sanctuary.spec.mjs chromium|webkit (serve the folder on port 8977 first: python3 -m http.server 8977); crease suites as above.
 
 ## Version 3 (published)
-Combined Sanctuary v3 (the app in apps/ultimate-sanctuary/) builds on v2 (all v2 behaviour kept). SW cache `us3-shell-v3-voice` (still matches the earlier us3-shell-v3 name).
+Cross-disciplinary Sanctuary v3 (the app in apps/ultimate-sanctuary/) builds on v2 (all v2 behaviour kept). SW cache `us3-shell-v3-voice` (still matches the earlier us3-shell-v3 name).
 - Added from other sanctuaries, app-synthesised: noise bed, singing bowl, gong, crystal bowl, didgeridoo, strikes (section "Extras"); bass warmth; stereo balance; presets Gong bath and Bowls and rain.
 - `apps/ultimate-sanctuary/imports.js` (new): Import sounds.
   - File picker (multi-select) and optional web address (CORS limits stated in the UI). IndexedDB storage. 100 MB per file (`IMPORT_MAX_MB`), no batch cap, `navigator.storage.estimate` warning.
@@ -59,15 +60,15 @@ Combined Sanctuary v3 (the app in apps/ultimate-sanctuary/) builds on v2 (all v2
   - Choices: Use trimmed loop (default, focused), Delete repeats (full-decode files only), Keep original; undo. "Auto-trim repeated loops without asking" off by default.
   - Over 20 minutes goes to Lectures unscanned, with Scan anyway.
   - Add to world: any world or the tone group; Balance 0-100 (default 50), own volume, Remove from world. Obeys fade-in, master volume, Stop all sound. My mixes save/rename/delete.
-  - Section "Lectures, fire and clocks together" links the existing lectures in the Combined shell and the fire and clock layers.
+  - Section "Lectures, fire and clocks together" links the existing lectures in the Cross-disciplinary Sanctuary shell and the fire and clock layers.
 - Not present anywhere, so not invented: baby-training tones, a separate crystal-bowl-healing world. Not ported: Sound Sanctuary world journeys and wake-up sessions.
 - Tests: `tests/ultimate-import.spec.mjs` (synthetic WAV fixtures), `tests/ultimate-sanctuary.spec.mjs`, `tests/combined.spec.mjs`.
 
 ## Lectures in the main sanctuary (6 December 2026, published)
-The lecture series from data/lectures/ (432 lectures in 10 series, text read aloud with the phone's speech, Long Passage and Fun modes) now play inside the main sanctuary app, in a Lectures section on the same page. The existing Combined Sanctuary home, lecture apps, Long Passage and Fun reader, and all version 3 sanctuary features are unchanged. The Lectures section reuses the same JSON files and the same listening-mode logic as shell/reader.js. There is no second ambient bed in this section: press Start so the sanctuary worlds can play under the voice. Stop all sound also stops the lecture. The app's user-facing name is Combined Sanctuary (page title, heading, welcome, spoken status, media session and home-screen title). The folder and URL stay apps/ultimate-sanctuary/.
+The lecture series from data/lectures/ (432 lectures in 10 series, text read aloud with the phone's speech, Long Passage and Fun modes) now play inside the main sanctuary app, in a Lectures section on the same page. The existing Cross-disciplinary Sanctuary home, lecture apps, Long Passage and Fun reader, and all version 3 sanctuary features are unchanged. The Lectures section reuses the same JSON files and the same listening-mode logic as shell/reader.js. There is no second ambient bed in this section: press Start so the sanctuary worlds can play under the voice. Stop all sound also stops the lecture. The app's user-facing name is Cross-disciplinary Sanctuary (page title, heading, welcome, spoken status, media session and home-screen title). The folder and URL stay apps/ultimate-sanctuary/.
 
 ## Daniel voice only (6 December 2026, published)
-Lectures in the main sanctuary app and in the Combined home Long Passage and Fun reader request an en-GB voice named Daniel, and no other voice. Enhanced or Premium Daniel is preferred when it is installed; compact Daniel is used only when it is the only Daniel. After voiceschanged and a short retry, if Daniel is not found, nothing is spoken. A message is shown in an assertive alert near the lecture controls: "Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it." Fire, clocks and other Web Audio keep running if the voice is missing. Daniel is Apple's built-in British system voice; the browser cannot bundle it. The breathing guide also stays silent rather than using another voice. Shared picker: shared/voice-picker.js.
+Lectures in the main sanctuary app and in the Cross-disciplinary Sanctuary home Long Passage and Fun reader request an en-GB voice named Daniel, and no other voice. Enhanced or Premium Daniel is preferred when it is installed; compact Daniel is used only when it is the only Daniel. After voiceschanged and a short retry, if Daniel is not found, nothing is spoken. A message is shown in an assertive alert near the lecture controls: "Daniel voice not found. On iPhone, go to Settings, Accessibility, Spoken Content, Voices, English, Daniel, and download it." Fire, clocks and other Web Audio keep running if the voice is missing. Daniel is Apple's built-in British system voice; the browser cannot bundle it. The breathing guide also stays silent rather than using another voice. Shared picker: shared/voice-picker.js.
 
 ## Imaginative Teachers (December 2026)
 A modular spoken library inside the main sanctuary app (section Imaginative Teachers in apps/ultimate-sanctuary/, file teachers.js), also listed as a Long Passage and Fun series. Short, self-contained pieces of 30 seconds to 5 minutes, read by Daniel on iPhone, in the same tab as the sanctuary audio.

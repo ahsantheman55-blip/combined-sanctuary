@@ -374,7 +374,7 @@ function setTimer(leftSec){ if(!engine) return; const c=ctx, p=engine.timerG.gai
  const m=+S.timer.min; if(!m||!playing){ timerEnd=0; renderTimerLeft(); return; } const len=leftSec!=null?leftSec:m*60, fade=Math.min(len,S.timer.fade*60);
  timerEnd=c.currentTime+len; const fa=Math.max(c.currentTime+1.5,timerEnd-fade); p.setValueAtTime(1,fa); p.linearRampToValueAtTime(0.0001,Math.max(fa+0.1,timerEnd)); renderTimerLeft(); }
 function timerLeft(){ return timerEnd&&ctx?Math.max(0,timerEnd-ctx.currentTime):0; }
-function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Combined Sanctuary',artist:[...room.present.keys()].slice(0,3).map(k=>lay(k).name).join(', ')||'Meditation'});
+function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ navigator.mediaSession.metadata=new MediaMetadata({title:'Cross-disciplinary Sanctuary',artist:[...room.present.keys()].slice(0,3).map(k=>lay(k).name).join(', ')||'Meditation'});
  navigator.mediaSession.playbackState=on?'playing':'paused'; navigator.mediaSession.setActionHandler('pause',()=>stop()); navigator.mediaSession.setActionHandler('play',()=>{ if(!playing) start(); }); }catch(e){} }
 
 /* ---------- phone calls and other interruptions: pause, then carry on where it was ---------- */
@@ -611,7 +611,7 @@ function creditsList(){ const out=[]; for(const W of MAN.worlds){ const ul=el('u
   l.credits.forEach(c=>ul.appendChild(el('li',{},[l.name+': ',el('a',{href:c.url,text:'\u201c'+c.title+'\u201d by '+c.author}),', ',el('a',{href:c.licenceUrl,text:c.licence}),'.']))); }); out.push(el('h3',{text:W.name}),ul); } return out; }
 
 /* ---------- boot ---------- */
-async function boot(){ say('Combined Sanctuary version 3. Loading.');
+async function boot(){ say('Cross-disciplinary Sanctuary version 3. Loading.');
  try{ const r=await fetch('manifest.json'); MAN=await r.json(); }catch(e){ say('Sorry, the list of sounds could not be loaded. Check the internet connection and reload.'); return; }
  const bases=window.US_BASES||{}; MAN.worlds.forEach(w=>{ w.base=bases[w.id]||('packs/'+w.id+'/'); WORLD[w.id]=w; }); MAN.layers.forEach(l=>LAY[l.key]=l);
  IMP.hooks.rebuild=()=>build(); IMP.hooks.refreshAll=()=>refreshAll(); await IMP.init();
@@ -621,7 +621,7 @@ async function boot(){ say('Combined Sanctuary version 3. Loading.');
  $('resumeBtn').addEventListener('click',resumeNow); $('resumeLastBtn').addEventListener('click',()=>{ const R=readSession(); if(R) resumeFrom(R); else { $('resumeLast').hidden=true; say('Nothing to resume.'); } });
  $('describeBtn').addEventListener('click',()=>say(roomWords()+(timerEnd?' '+$('timerLeft').textContent:'')));
  if('serviceWorker' in navigator&&location.protocol!=='file:'){ try{ await navigator.serviceWorker.register('sw.js'); }catch(e){ console.warn('service worker not registered',e&&e.message); } }
- const n=invitedKeys().length; say('Combined Sanctuary version 3. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
+ const n=invitedKeys().length; say('Cross-disciplinary Sanctuary version 3. '+(n?n+' doctor'+(n===1?' is':'s are')+' invited. Press Start.':'Choose a preset, or open a world and invite some doctors, then press Start.')); }
 window.__us={get S(){return S;},get MAN(){return MAN;},room,get engine(){return engine;},get ctx(){return ctx;},get playing(){return playing;},start,stop,invite,askToLeave,reconcile,applyPreset,BUILTIN,saveWorld,removeWorld,worldCached,loadErrors,RAW,ENS_BUF,
  layerInfo:()=>{ const o={}; for(const [k,d] of room.present) o[k]=Object.assign({loaded:d.loaded,failed:d.failed,pres:+d.strip.pres.gain.value.toFixed(3)},d.player.info()); return o; },waiting:()=>[...room.waitSince.keys()],timerLeft,setTimer,save,refreshAll,turnTaking};
 document.addEventListener('DOMContentLoaded',boot);

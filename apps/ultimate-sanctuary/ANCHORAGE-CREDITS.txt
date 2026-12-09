@@ -1,5 +1,5 @@
 THE ANCHORAGE: credits and licences
-A sound world in Combined Sanctuary (apps/ultimate-sanctuary). All recordings are from Freesound, high-quality previews, used under the licences below.
+A sound world in Cross-disciplinary Sanctuary (apps/ultimate-sanctuary). All recordings are from Freesound, high-quality previews, used under the licences below.
 Changes made to every recording: sections cut out, a low-cut and a gentle high-cut filter, light compression, loudness matched, crossfades, MP3 at 96 kilobits per second.
 
 ambience boat docked in vancouver with water sloshing at night

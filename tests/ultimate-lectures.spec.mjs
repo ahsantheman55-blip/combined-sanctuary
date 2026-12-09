@@ -42,12 +42,12 @@ async function run(kind){
 
   const title=await p.title();
   const h1=await p.locator('h1').innerText();
-  ok(title==='Combined Sanctuary','page title is Combined Sanctuary',title);
-  ok(h1==='Combined Sanctuary','main heading is Combined Sanctuary',h1);
+  ok(title==='Cross-disciplinary Sanctuary','page title is Cross-disciplinary Sanctuary',title);
+  ok(h1==='Cross-disciplinary Sanctuary','main heading is Cross-disciplinary Sanctuary',h1);
   const apple=await p.evaluate(()=>document.querySelector('meta[name=apple-mobile-web-app-title]')?.content);
-  ok(apple==='Combined Sanctuary','home-screen title is Combined Sanctuary',apple);
-  ok(/Combined Sanctuary version 3/.test(await p.textContent('#status')),'spoken welcome uses Combined Sanctuary');
-  ok(/Combined Sanctuary/.test(await p.textContent('.ver')),'welcome text uses Combined Sanctuary');
+  ok(apple==='Cross-disciplinary Sanctuary','home-screen title is Cross-disciplinary Sanctuary',apple);
+  ok(/Cross-disciplinary Sanctuary version 3/.test(await p.textContent('#status')),'spoken welcome uses Cross-disciplinary Sanctuary');
+  ok(/Cross-disciplinary Sanctuary/.test(await p.textContent('.ver')),'welcome text uses Cross-disciplinary Sanctuary');
 
   const btn=p.locator('#btn-lectures');
   ok(await btn.count()===1,'Lectures section button is present');
