@@ -1,0 +1,302 @@
+[
+ {
+  "id": "p040",
+  "teacher": "feynman",
+  "title": "What a wave is: the cork that stays where it is",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Toss a cork into a still pond, wait for it to settle, and then drop a pebble a little way off.",
+  "bridgeOut": "Each of them has three numbers that describe it, its height, its length and how often it passes, and that is where the mathematics begins.",
+  "body": "Rings of ripples spread out from where the pebble fell, and they reach the cork, and the cork bobs up and down. Then the ripples move on, past the cork, out towards the edge of the pond. And here is the remarkable thing: the cork stays where it is. It goes up, down, maybe a little forward and back, but when the ripples have passed, it is right where it started.\n\nSo what travelled across the pond? Not the water. The water near the cork moved up and down, and a little round in circles, and stayed put. What travelled was a pattern, a disturbance, a shape passed from one bit of water to the next. And with that shape travelled energy, enough to lift the cork.\n\nThat is what a wave is. Something that moves without anything moving very far. You can see it in a football stadium, when the crowd does a Mexican wave. Each person just stands up and sits down. Nobody walks round the stadium. Yet the wave goes racing round, lap after lap.\n\nSome waves wiggle sideways, like a skipping rope shaken at one end, or the ripples on the pond. Others squeeze and stretch along the direction they travel, like a long spring pushed sharply at one end, so that a pulse of crowding runs down the coils. Sound is that second kind. When I speak, I push the air in front of my mouth, and that crowded patch pushes the next patch, and so on, until the push arrives at your ear. The air molecules near my mouth never reach you at all.\n\nWaves are everywhere in physics. Sound, light, the ripples of an earthquake, the swell of the sea, the vibration of a guitar string, and even, in the quantum world, the strange waves that tell an electron where it is likely to be found. And they all share some family habits. They can pass through one another without harm. They can bend round corners. They can add up, crest on crest, to make something bigger, or crest on trough, to cancel into stillness.\n\nOnce you start looking for waves, you see them in everything, from the swaying of wheat in a field to the shimmer of heat above a road on a summer day.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the general idea of a wave as a travelling disturbance that carries energy while the medium only oscillates locally; water particles in deep-water waves move in near circles; the stadium wave as a crowd example; transverse and longitudinal waves."
+ },
+ {
+  "id": "p041",
+  "teacher": "pythagoras",
+  "title": "The blacksmith's hammers and the numbers in a string",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "music",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "They say that I discovered the secret of music while walking past a blacksmith's forge.",
+  "bridgeOut": "When a musician tunes a guitar tonight, listening for the moment when two strings stop quarrelling and agree, she is hearing the small whole numbers, as I heard them, long ago, on a single string, and the mathematics has never stopped singing since.",
+  "body": "The story goes that I heard the hammers ringing on the anvils, some notes sounding sweet together and others harsh, and went in, and weighed the hammers, and found that the sweet-sounding pairs had weights in simple proportions, two to one, three to two, four to three. It is a lovely story, told by writers who lived some six or seven hundred years after me. I am sorry to say that it cannot be true. The note of a hammer striking an anvil depends on the anvil much more than on the hammer, and a heavier hammer does not ring lower in any simple way.\n\nBut the discovery behind the story is perfectly true, and it is one of the oldest and most beautiful in all of science. Take a single string, stretched tight over a wooden box, and pluck it. It sings a note. Now press a finger exactly halfway along it, and pluck one half. The note is higher, but somehow the same note, only brighter, as if it were the first note's younger sister. That is the octave, and it comes from halving the string, a ratio of two to one.\n\nPress at two thirds of the way along, and pluck the longer part. You hear a note that sits beautifully with the first, open and strong, the interval musicians call a fifth. Its ratio is three to two. Press at three quarters, and you have the fourth, four to three. The sweetest harmonies in music, my followers found, all came from the smallest whole numbers.\n\nThink how astonishing that must have been. Music, which moves the heart, which soothes the sleepless and stirs the soldier, turned out to be made of arithmetic. Something felt in the soul was secretly a matter of counting. From this, my followers drew a great idea: that all of nature might be made of numbers, and that the heavens themselves might move in harmonious proportions, making a music of the spheres too pure for mortal ears.\n\nThe music of the spheres was a dream. But the deeper dream, that nature is written in mathematics, turned out to be true, beyond anything we could have hoped. Two thousand years later, Kepler searched for harmonies in the orbits of the planets, and Newton wrote the laws of the heavens in geometry.",
+  "source": "Original writing in the spirit of Pythagoras of Samos, a paraphrase. Basis: the ancient discovery that pleasing musical intervals correspond to simple ratios of string length (octave 2 to 1, fifth 3 to 2, fourth 4 to 3), attributed to Pythagoras and his followers. Doubtful: the story that Pythagoras discovered the ratios by hearing blacksmiths' hammers is told by Nicomachus of Gerasa (second century AD) and later Boethius; it is physically wrong, since the pitch of a hammer on an anvil does not depend simply on the hammer's weight. Nothing written by Pythagoras himself survives."
+ },
+ {
+  "id": "p042",
+  "teacher": "chladni",
+  "title": "Sand on a singing plate",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I was a young lawyer who wanted to be a musician, and I found my true calling by scattering sand on a metal plate.",
+  "bridgeOut": "If you could see the air in your room while music plays, it would be full of such patterns, trembling and changing, quiet lines of stillness threaded through every note, and that is the science of sound in a single picture.",
+  "body": "I took a thin, flat plate of brass, fixed it at its centre on a stand, and sprinkled it evenly with fine sand. Then I drew a violin bow along its edge. The plate rang out with a clear note, and the sand, which had been lying evenly, leapt into the air and danced, and then settled into a pattern. Lines and curves, stars and crosses, rings within rings, as if drawn by an invisible hand.\n\nBow it at a different point, or touch it with a finger somewhere on its edge, and the plate sings a different note, and the sand scurries into a new pattern, more intricate the higher the note. I made hundreds of them and drew them carefully, and published them in my book of seventeen eighty-seven.\n\nWhat is the sand doing? When the plate vibrates, most of it is moving up and down very fast, too fast to see. But along certain lines, the plate is perfectly still. These still lines are called nodes. The sand on the moving parts is thrown about until it happens to land on a still line, and there it stays. So the pattern you see is a map of the stillness within the sound, drawn by the sand.\n\nI travelled all over Europe showing these figures, playing an instrument I had invented myself, and audiences were enchanted. In eighteen hundred and nine, I showed them to the Emperor Napoleon in Paris. He was so taken with them that he asked the Institute of France to offer a prize, a medal of a kilogram of gold, to anyone who could explain the patterns with mathematics.\n\nIt was a hard problem, and many great mathematicians turned it down. The prize was won in the end by a woman, Sophie Germain, who had taught herself mathematics from books in her father's library, and had written to the great Gauss under a man's name. Her first two attempts were rejected. Her third, in eighteen sixteen, won. Her theory was not perfect, but she was the first woman to win a prize from the Paris Academy, and her work opened the way.\n\nI had another idea, by the way, that people laughed at: that the stones which fall from the sky really do come from outer space. They laughed less after a shower of stones fell on a town in Normandy in eighteen hundred and three.\n\nBut it is the sand I am remembered for. Sound made visible.",
+  "source": "Original writing in the spirit of Ernst Chladni. Basis: Chladni's Discoveries in the Theory of Sound (1787), in which he showed the nodal patterns of vibrating plates by bowing the edge of a sand-covered metal plate; his demonstration before Napoleon in 1809, after which the Institut de France offered a prize for a mathematical theory of vibrating plates; Sophie Germain won it in 1816 on her third attempt. Chladni also proposed in 1794 that meteorites come from space, which was then widely doubted."
+ },
+ {
+  "id": "p043",
+  "teacher": "doppler",
+  "title": "The trumpeters on the train",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In eighteen forty-two, I published a paper with a rather grand title about the coloured light of double stars, and in it was an idea that you can hear for yourself the next time an ambulance goes by.",
+  "bridgeOut": "And all of it began with a puzzle about the colours of stars, and a train full of trumpeters in Holland, in the summer of eighteen forty-five, which is now a small and cheerful piece of history.",
+  "body": "Listen to its siren as it approaches. The note is high. Then, at the very moment it passes you, the note drops, sliding down to a lower pitch as it races away. The siren itself has not changed at all. The driver hears the same note the whole time. It is only you, standing still, who hears it rise and fall.\n\nHere is why. A sound is a series of crowded pulses of air, sent out at a steady rate. When the siren is coming towards you, each pulse is sent from a little closer than the one before, so the pulses arrive bunched up, more of them every second. You hear a higher note. When the siren is going away, each pulse is sent from a little further off, so they arrive stretched out, fewer every second, and you hear a lower note. The faster the source moves, the greater the change.\n\nThe idea seemed strange, and it needed testing. In eighteen forty-five, a Dutch scientist named Buys Ballot borrowed a train on the new railway near Utrecht. He put horn players on an open carriage and had them play a steady note as the train passed. Beside the track he stationed musicians with perfect pitch, who wrote down the notes they heard as the train approached and as it went away. The notes changed, as I had predicted. I have always liked to imagine that afternoon: the puffing engine, the horns, the serious men with their notebooks in a Dutch field.\n\nI hoped that the same effect would explain the colours of stars. A star rushing towards us, I thought, would look bluer, and one rushing away would look redder. In this I was mostly wrong, because stars do not move nearly fast enough for their colours to change visibly. But the principle was right. When astronomers later spread starlight into its rainbow and looked closely at the fine dark lines in it, they found those lines shifted, a little towards the blue or the red, revealing how fast each star was moving towards us or away.\n\nAnd in the twentieth century, astronomers found that the light of distant galaxies is shifted towards the red, almost all of them, and the further away they are, the greater the shift. The universe is expanding. My ambulance siren, stretched across the cosmos.\n\nToday, the effect is used by the police to catch speeding cars, by weather forecasters to watch rain inside storm clouds, and by doctors to listen to the flow of blood in an unborn child.",
+  "source": "Original writing in the spirit of Christian Doppler. Basis: Doppler's paper of 1842 On the coloured light of the double stars, predicting that the frequency of a wave changes with the motion of its source or observer; Christophorus Buys Ballot's test in 1845 on the railway near Utrecht, with horn players on a moving train and musicians with perfect pitch listening beside the track; the later use of the effect for starlight, radar and medical ultrasound. Doppler was wrong that the effect explains the colours of most double stars."
+ },
+ {
+  "id": "p044",
+  "teacher": "laplace",
+  "title": "How fast is sound? Newton's error and the warmth of a squeeze",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "On a summer evening, when a storm is passing far away, you see the flash of lightning, and then, after a pause, you hear the long roll of the thunder.",
+  "bridgeOut": "There is a moral in Newton's error that I like: even the greatest of us can miss a small warmth hidden inside a squeeze, and it is the arithmetic, patiently redone, that finds it.",
+  "body": "The light reaches you almost at once. The sound takes its time, about three seconds for every kilometre. So if you count slowly from the flash to the thunder and divide by three, you have the distance of the storm in kilometres. Children are taught this, and it is perfectly sound physics.\n\nIn the seventeenth century, the French priest Marin Mersenne and the philosopher Pierre Gassendi measured the speed of sound in just this way, with cannons instead of lightning. A cannon would be fired on a distant hill, an observer would see the puff of smoke, and count the time until the boom arrived. They found that sound travels at something over three hundred metres a second, and that loud sounds and soft sounds, high notes and low notes, all travel at the same speed. A good thing, too, for otherwise the high notes of a distant band would arrive before the low ones, and music heard from afar would be a muddle.\n\nThen the great Newton tried to calculate the speed of sound from first principles, from the springiness and weight of the air. It was a heroic calculation, and it came out about fifteen percent too slow. Newton, I am afraid, was so attached to his answer that he suggested various reasons the measurements might be wrong, involving particles of dust and the thickness of the air's own particles. It was not his finest hour.\n\nThe true reason, which I set out in eighteen sixteen, is rather lovely. When a sound wave passes, it squeezes the air and lets it go, over and over, very quickly. And when you squeeze air quickly, it warms a little, as a bicycle pump grows warm in your hand. When you let it expand, it cools. These tiny warmings and coolings happen too fast for the heat to flow away. And warm, squeezed air pushes back harder than cool air would. So the air is springier, for a sound wave, than Newton had supposed, and the springier the air, the faster sound travels. Put that warmth into the sum, and the answer comes out right.\n\nSound travels faster in warm air than in cold, faster in water than in air, about four times as fast, and faster still through steel, where it races along at some five kilometres a second. Put your ear to a long iron railing while someone taps the far end, and you will hear the tap twice, once through the iron and once, a little later, through the air.",
+  "source": "Original writing in the spirit of Pierre-Simon Laplace. Basis: early measurements of the speed of sound by Marin Mersenne and Pierre Gassendi in the seventeenth century, timing the flash and the bang of distant guns; Newton's calculation in the Principia, which came out about fifteen percent too low; Laplace's correction of 1816, that the rapid compressions in a sound wave warm the air slightly, making it stiffer. The speed of sound in air is about 343 metres a second at 20 degrees Celsius, roughly a kilometre in three seconds."
+ },
+ {
+  "id": "p045",
+  "teacher": "fourier",
+  "title": "Every sound is a sum of simple waves",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "music",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "I came to the mathematics of sound by way of heat, and by way of Egypt.",
+  "bridgeOut": "Every sound you hear tonight, the wind, the rain, a far-off train, is being quietly unpicked by your ears into simple waves, and that is mathematics working in the dark.",
+  "body": "I had gone with Napoleon's expedition to Egypt as a young man, and I am told that ever afterwards I kept my rooms uncomfortably warm, perhaps missing the desert sun. But my real interest in heat was mathematical. I wanted to understand how warmth spreads through a solid body, through an iron ring heated at one point, or through the ground as the seasons change.\n\nTo solve the problem, I needed a tool, and I found one that has since become one of the most useful ideas in all of mathematics. I claimed that any shape of curve, however jagged, however irregular, could be built by adding together simple, smooth waves, the gentle up and down of a pure tone, in the right amounts. One long slow wave, then one twice as fast, then three times, and so on, each with its own height. Add enough of them, and you can make any shape at all, even a square-edged one, with sharp corners.\n\nWhen I presented this in eighteen hundred and seven, the great Lagrange and other eminent men objected. They did not believe that smooth waves could ever add up to make sharp corners. The argument went on for years, and it took mathematicians most of a century to make my claim perfectly rigorous. But it was right, and it changed how we hear the world.\n\nFor consider sound. When a violin plays a note, the air trembles in a complicated way, a jagged, restless pattern. But my idea says that this pattern is really a sum of pure tones: the note itself, called the fundamental, and above it a ladder of fainter tones at twice, three times, four times the frequency, called overtones or harmonics. A flute has few overtones, and sounds pure and breathy. An oboe has many, and sounds reedy and rich. The difference between the instruments, which musicians call timbre, is simply a different recipe of the same simple waves.\n\nThe German scientist Helmholtz showed that the ear itself works in this way. It does not hear the jagged pattern as a whole. It quietly takes the sound apart into its pure tones, as a prism takes apart white light into colours, and the mind hears the recipe as a single, coloured note.\n\nToday my method is used to compress music into small files, to clean the noise from old recordings, to read the signals of distant stars and to scan the inside of the human body. It began with a hot iron ring, and a man from Auxerre who liked his rooms warm.",
+  "source": "Original writing in the spirit of Joseph Fourier. Basis: Fourier's memoir on the propagation of heat (1807) and his book The Analytical Theory of Heat (1822), which introduced the idea that any reasonable periodic function can be written as a sum of sine waves (a Fourier series); Lagrange and others objected at first; Hermann von Helmholtz later applied the idea to musical tone and the ear (On the Sensations of Tone, 1863). Fourier also accompanied Napoleon to Egypt in 1798."
+ },
+ {
+  "id": "p046",
+  "teacher": "scottrussell",
+  "title": "The wave that would not stop",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In August of eighteen thirty-four, I was riding beside the Union Canal near Edinburgh, watching a boat being drawn along by a pair of horses, when the boat suddenly stopped.",
+  "bridgeOut": "That a canal outside Edinburgh could hold a secret of light in glass fibres is my favourite thing about engineering.",
+  "body": "The water that the boat had been pushing in front of it did not stop. It gathered itself up into a single rounded heap, smooth and well defined, and rolled forward along the canal on its own, leaving the boat behind. It did not break. It did not spread out and fade away, as ordinary waves do. It simply travelled, keeping its shape, as though it were a thing in its own right.\n\nI turned my horse and followed it. I rode beside it along the towpath, at eight or nine miles an hour, and it went on ahead of me, about thirty feet long and a foot or so high, unchanged, for a mile, then two miles, until at last I lost it in the windings of the canal. I called it the wave of translation, and I spent the rest of my career trying to understand it.\n\nI built tanks in my garden and made such waves on purpose. I found that a taller wave travels faster than a shorter one, and that two of them can meet and pass through each other and come out unchanged, like two travellers nodding as they pass on a narrow path. The learned men of the day were sceptical. The great Airy, the Astronomer Royal, did not believe my waves could be what I said they were.\n\nFor more than a century, my wave was a curiosity. Then, in the nineteen sixties, mathematicians using early computers found such waves in their equations, solitary waves that keep their shape and survive collisions, and they gave them a new name: solitons. And then they were found everywhere. In the deep ocean, where great solitary waves travel beneath the surface. In the atmosphere, as long rolling clouds. And in the glass fibres that carry telephone calls and messages under the seas, where pulses of light shaped as solitons can travel great distances without spreading out.\n\nIn nineteen ninety-five, a new aqueduct carrying the Union Canal over a road near Edinburgh was named after me, and on the day it opened, people recreated my wave and followed it along the water, just as I had done on horseback a hundred and sixty years before.\n\nI like to think of that August afternoon. The quiet canal, the sun, the clatter of hooves on the towpath, and a single smooth heap of water rolling on ahead of me, unhurried, unbroken, going about its business, as though it had somewhere to be and all the time in the world to get there.",
+  "source": "Original writing in the spirit of John Scott Russell. Basis: Scott Russell's own account in his Report on Waves to the British Association (1844) of seeing, in August 1834 on the Union Canal near Edinburgh, a single heap of water set off by a boat stopping suddenly, which he followed on horseback for a mile or two at about eight or nine miles an hour; it kept its shape, about thirty feet long and a foot or a foot and a half high. Such waves were named solitons in 1965; an aqueduct on the Union Canal near Heriot-Watt University was named after him in 1995, when the wave was recreated."
+ },
+ {
+  "id": "p047",
+  "teacher": "galileo",
+  "title": "Resonance: the swing, the wine glass and the patient push",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "music",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In my book on two new sciences, written when I was old and under house arrest near Florence, I wrote about how a very small push can make a very large motion.",
+  "bridgeOut": "It is how a radio picks out one station from many, how a guitar body makes a string's note louder, and how a mother, rocking a cradle at just the right pace, can keep it swaying all evening with the lightest touch of her hand, which may be the oldest piece of engineering in history.",
+  "body": "Hang a heavy weight on a long cord, so that it can swing like a pendulum. If you give it one great shove, it will swing. But you can also start it with nothing more than your breath. Blow on it gently when it is moving away from you, and stop when it comes back, and blow again as it moves away, timing each puff to its swing. At first nothing seems to happen. Then, little by little, the swing grows, until the heavy weight is sweeping through a wide arc, driven by puffs of breath that could not have moved it an inch on their own.\n\nThe secret is timing. Every pendulum has its own natural pace, which depends only on the length of its cord. Push it at that pace, and each small push adds to the swing already there. Push it at the wrong pace, and the pushes fight the swing as often as they help it. When the timing matches, we call it resonance.\n\nA child on a swing knows this perfectly. She learns to lean back and tuck in her legs at just the right moments, and up she goes, higher and higher, without anyone pushing her at all.\n\nI also wrote of making a glass sing. Wet your finger and draw it round the rim of a fine wine glass, and the glass gives out a clear, pure note. Your finger catches and slips, catches and slips, very fast, giving the glass a tiny push each time, and if those pushes come at the glass's own natural pace, the glass rings. I noticed that the surface of water in the glass shivers into fine ripples as it sings.\n\nStrings feel resonance too. Pluck one string on a lute, and another string tuned to the same note will begin to hum on its own, though no one has touched it, set trembling by the waves of air from the first. Musicians call it sympathy.\n\nResonance can be gentle and it can be strong. Soldiers crossing a bridge are told to break step, so that their marching feet do not push the bridge at its own natural pace. A suspension bridge near Manchester failed in eighteen thirty-one as a column of soldiers marched across in step, though how much the timing of their feet was to blame is still argued over.\n\nBut mostly, resonance is a gentle thing.",
+  "source": "Original writing in the spirit of Galileo Galilei. Basis: Galileo's Two New Sciences (1638), First Day, which describes setting a heavy pendulum swinging by small puffs timed to its swing, and making a glass sing by rubbing its rim with a wet finger, and the sympathetic vibration of strings; the Broughton suspension bridge near Manchester failed in 1831 while soldiers marched across in step, and armies since have broken step on bridges (how much resonance contributed is debated)."
+ },
+ {
+  "id": "p048",
+  "teacher": "rayleigh",
+  "title": "The whispering gallery of Saint Paul's",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "architecture",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "High up in the dome of Saint Paul's Cathedral in London, there is a circular walkway called the whispering gallery, and it does something that has delighted visitors for three hundred years.",
+  "bridgeOut": "It will travel round the great curve of the dome, hugging the wall, and arrive at the far side, quite softly, in the ear of someone you love, and that is the science of a cathedral.",
+  "body": "If you stand with your face close to the wall and whisper, a friend standing with her ear to the wall on the far side of the gallery, more than thirty metres away, can hear you clearly, as though you were at her shoulder. Yet people standing in the middle of the dome, much closer to you, hear nothing at all.\n\nFor a long time, people supposed that the dome must focus the sound, gathering the whisper and bringing it together at the far side, as a curved mirror gathers light to a point. It was a reasonable guess. But I looked at it more carefully, and I came to a different view, which I still think is right.\n\nThe whisper does not cross the dome at all. It creeps round the wall. When you whisper close to the curved surface, the sound waves strike the wall at a glancing angle and are reflected, and strike it again a little further round, and are reflected again, so that the sound is guided round the curve in a narrow band, hugging the wall, never spreading out into the middle of the dome. It is like a ball rolling round the inside of a bowl, held to the edge. Because the sound does not spread out, it loses very little of its strength, and arrives on the far side almost as loud as when it set off.\n\nI tested this in my laboratory, with a curved strip of metal and a high-pitched whistle, and a little flame that flickered when the sound reached it. I found that the sound clung to the curved wall in a thin layer, and that if I put a narrow screen just a short distance out from the wall, I could stop it entirely.\n\nI do not suppose Sir Christopher Wren intended any of this when he built his dome. The whispering was a happy accident of a beautiful shape. But the physics I worked out has had a curious second life. Today, scientists make tiny rings and spheres of glass, smaller than a grain of sand, in which light creeps round the edge in just the same way, trapped in a whispering gallery of its own, going round and round many thousands of times. They are used to make very pure lasers and very sensitive detectors.\n\nSo the next time you climb those many steps to the whispering gallery, put your face to the cool stone and whisper something kind.",
+  "source": "Original writing in the spirit of Lord Rayleigh. Basis: the whispering gallery in the dome of Saint Paul's Cathedral, London, about 34 metres across, where a whisper against the wall can be heard on the far side; Rayleigh's explanation, in The Theory of Sound (1878) and a paper of 1910, that the sound clings to the curved wall, travelling round it in a narrow band, rather than being focused at a point as had been supposed; the same effect is now used to trap light in tiny glass rings and spheres in optics."
+ },
+ {
+  "id": "p049",
+  "teacher": "lehmann",
+  "title": "The whisper of a distant earthquake, and a ball at the heart of the world",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Nobody has ever been to the centre of the Earth, and nobody ever will.",
+  "bridgeOut": "The ground under your bed tonight sits above that iron heart, quiet and immensely deep, and every great earthquake rings the whole planet like a bell, which is how geography became physics.",
+  "body": "And yet we know that at its heart there is a solid ball of iron, about the size of the Moon, hotter than the surface of the Sun. I am the person who first noticed it.\n\nHow can we know such a thing? By listening. When a great earthquake shakes some distant part of the world, it sends waves through the whole body of the Earth, as a bell rings throughout when it is struck. Seismographs in observatories all over the world record their arrival, as wavering lines on paper. Some waves travel along the surface. Others plunge down through the deep interior and come up on the far side of the globe.\n\nEarlier scientists had found something strange. On the far side of the world from a great earthquake, there was a broad ring where certain waves did not arrive, a shadow. They reasoned that the Earth must have a core of liquid, which bends the waves so strongly that it casts a shadow behind it, as a glass ball casts a shadow of bent light.\n\nBut when I studied the records of earthquakes, including a great one in New Zealand in nineteen twenty-nine, I noticed that faint waves were arriving inside the shadow, where none should be. They were weak, but they were there. I kept the records on cardboard cards, which I sorted in boxes, and I turned them over again and again.\n\nI suggested that inside the liquid core there must be something else: a smaller, inner core, solid, from which the waves were bouncing, so that some of them were thrown into the shadow zone. I published this in nineteen thirty-six, in a paper with what may be one of the shortest titles in science, a single letter and a mark: P prime.\n\nIt took some years for others to agree, but they did. The Earth is like an onion, or perhaps a peach. A thin rocky crust, on which we live. A great mantle of hot rock, flowing very slowly over millions of years. A liquid outer core of molten iron, whose churning makes the Earth's magnetic field. And at the very centre, my solid inner core, slowly growing as the Earth cools, crystal by crystal.\n\nI lived a long life, to one hundred and four, and kept working well into old age. I sometimes think of the quiet patience of it all: sitting at a desk in Copenhagen, reading the faint scratches of distant earthquakes, and seeing in them the shape of a hidden world, six thousand kilometres beneath my feet.",
+  "source": "Original writing in the spirit of Inge Lehmann, a paraphrase and not her own words. Basis: Lehmann's paper of 1936, titled simply P prime, which interpreted faint earthquake waves arriving where the liquid outer core should have cast a shadow as evidence of a solid inner core; the Murchison earthquake in New Zealand in 1929 was among those she studied; the liquid outer core had been inferred by Richard Dixon Oldham (1906) and Beno Gutenberg (1913). Lehmann worked with records on cardboard cards kept in oatmeal boxes, as often told; she lived to 104."
+ },
+ {
+  "id": "p050",
+  "teacher": "spallanzani",
+  "title": "Seeing with sound: the bats, the blind and the echo",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "biology",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In seventeen ninety-three, in Pavia, I asked myself a question that the learned world thought rather foolish.",
+  "bridgeOut": "It is also a way of touching the world at a distance, which bats, and dolphins, and many blind people know very well, and which I, with my wax and my silk threads, only began to guess, and the science of it is still young.",
+  "body": "How does a bat find its way in the dark?\n\nOwls, I knew, cannot fly in total darkness. They need at least a little light. But bats flitted through my darkened rooms without touching the walls, and passed between silk threads I had strung across the space, without brushing them. So I did a cruel experiment, which I would not do now. I covered the eyes of some bats, and found that they flew perfectly well, avoiding every obstacle. Then I plugged their ears with wax, and they blundered into the walls. Whatever the bat was using, it was in the ears.\n\nA Swiss colleague, Louis Jurine, found the same thing. But we could not explain it, because we could hear nothing. The bats seemed to fly in silence. The great naturalist Cuvier suggested that they must feel the walls through the air on their wings, and for more than a hundred years, most people believed him rather than us.\n\nThe answer came in nineteen thirty-eight, when a young American student named Donald Griffin brought bats to a physicist who had built a device that could detect sounds too high for human ears. The bats were shouting. They were giving out rapid cries far above the range of our hearing, and listening to the echoes. From the delay and the direction of each echo, they could tell where a moth was, how big it was, which way it was flying. They were seeing with sound.\n\nNow here is a part of the story I find especially moving. For centuries, people noticed that many blind people could sense a wall or a doorway before touching it. The French writer Diderot wrote of a blind man who could feel nearby objects by the air on his face. People called it facial vision, and thought it might be pressure on the skin. In nineteen forty-four, scientists at Cornell University tested it carefully, covering the faces of blind volunteers, and then their ears. Covering the face changed nothing. Covering the ears took the sense away entirely. Like the bats, the blind travellers had been listening to echoes all along, without always knowing it.\n\nToday many blind people make a soft click with the tongue and listen to the way it returns from walls, cars, trees and doorways. A parked car sounds different from a hedge. An open doorway sounds like a gap in the world. The echo carries the shape of the space back to the ear.\n\nSound, it turns out, is not only for speaking and for music.",
+  "source": "Original writing in the spirit of Lazzaro Spallanzani. Basis: Spallanzani's experiments of 1793 showing that blinded bats could still fly and avoid obstacles, while bats with blocked ears could not (Louis Jurine also worked on this); Donald Griffin and Robert Galambos at Harvard confirmed bat echolocation with ultrasonic detectors in 1938 to 1940; experiments at Cornell University in 1944 (Supa, Cotzin and Dallenbach) showed that blind people's ability to sense obstacles, then called facial vision, depends on hearing; many blind people today use tongue clicks to echolocate. Denis Diderot's Letter on the Blind (1749) discussed a blind man who sensed objects by the air on his face."
+ },
+ {
+  "id": "p051",
+  "teacher": "helmholtz",
+  "title": "The piano inside your ear",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "biology",
+   "music",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Deep inside each of your ears, buried in the hardest bone of the skull, there is a little coiled tube, the shape of a snail's shell, no bigger than a pea.",
+  "bridgeOut": "All this happens in a snail shell the size of a pea, in the dark, in a bath of fluid, while you sleep, quietly keeping watch, ready to wake you if anything calls, and doing it all by mathematics.",
+  "body": "It is called the cochlea, from the Latin word for snail. If you could uncoil it, it would be about three and a half centimetres long. It is filled with fluid, and running along its length is a delicate ribbon of membrane, lined with thousands of tiny cells, each topped by a little tuft of hairs. These hair cells are where sound becomes sensation. When they bend, they send signals to the brain.\n\nIn my book on the sensations of tone, I proposed an idea about how this tiny organ hears music. I suggested that it works rather like a piano. Lift the dampers of a piano and sing a note into it, and you will hear the strings answer you, faintly, the strings tuned to your note and its overtones humming in sympathy, while the others stay silent. I thought that the ribbon inside the cochlea might be like a row of tiny strings, each tuned to a different pitch, so that each note would set a different place trembling.\n\nI was partly right. A century later, a Hungarian scientist named von Bekesy looked into the cochlea of human ears preserved after death, and watched the ribbon move. He found that sound does not make individual strings vibrate. Instead, a wave rolls along the ribbon, from the wide end towards the narrow end, growing as it goes, until it reaches a peak at a particular place, and there it dies away. High notes peak near the start, close to the opening. Low notes travel further, peaking near the tip of the coil. So each pitch does have its own place, as I had guessed, but the ear finds that place by a rolling wave rather than by separate strings.\n\nThink of what this means. When an orchestra plays, the air in your ear trembles in one single, tangled pattern. But along the ribbon in your cochlea, that pattern is spread out into its separate pitches, the deep notes of the cellos rolling far along, the bright notes of the violins peaking near the entrance. Your ear performs, in an instant, the mathematical separation that the Frenchman Fourier worked out with pen and paper, unweaving sound into its simple tones.\n\nAnd then, somehow, the brain weaves it all back together, so that you hear not a list of frequencies but a violin, a voice, a friend saying your name from the next room.",
+  "source": "Original writing in the spirit of Hermann von Helmholtz. Basis: Helmholtz's On the Sensations of Tone (1863), which proposed that the inner ear analyses sound into pure tones, with different parts of the cochlea responding to different pitches; Georg von Bekesy's later experiments (Nobel Prize 1961) showed a travelling wave along the basilar membrane, with high pitches near the base and low pitches near the tip; the human cochlea is a coiled tube about three and a half centimetres long, with about three and a half thousand inner hair cells."
+ },
+ {
+  "id": "p052",
+  "teacher": "pythagoras",
+  "title": "The small gap at the end of the circle of fifths",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "music",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "mathematics",
+  "bridgeIn": "I have a small confession, on behalf of the numbers.",
+  "bridgeOut": "They have learned to live with the gap, to share it out kindly, so that the music can go on in every key, and the small imperfection belongs to everyone equally, which is a very mathematical kind of fairness.",
+  "body": "They do not quite fit together, and musicians have been quietly troubled by it for two and a half thousand years.\n\nYou have heard that the sweetest intervals come from the smallest ratios: the octave from two to one, the fifth from three to two. So let us build a scale from fifths. Start on a low note. Go up a fifth. Then another fifth from there, and another, twelve fifths in all. If you drop each note down by octaves to keep it within easy reach, you visit every one of the twelve notes on a piano keyboard, white and black, and come round at last to the note you started on, many octaves higher. A perfect circle, closing on itself.\n\nExcept it does not close. If you do the arithmetic, twelve perfect fifths overshoot seven perfect octaves by a small amount, about a quarter of a semitone. The circle of fifths is not a circle at all, but a spiral that misses its starting point by a whisker. This little gap is called the Pythagorean comma, which I am told is named after me, and I am not sure whether to feel flattered.\n\nThe reason is simple. Powers of three and powers of two can never be equal. No number of fifths will ever exactly make a whole number of octaves. Arithmetic forbids it.\n\nFor centuries, musicians and tuners hid the gap in different ways. Some kept most of the fifths pure and pushed all the error into one awful interval, which they called the wolf, because it howled. Others spread the error a little among several intervals. Bach wrote his preludes and fugues in every key to celebrate a tuning in which all keys could be played, each with its own slight colour.\n\nThe modern solution, called equal temperament, spreads the gap evenly across all twelve fifths, making each one very slightly narrow, too little for most ears to notice. Every semitone is then exactly the same size, and a piano can play in any key equally well. The price is that no interval except the octave is quite pure. Every fifth on a modern piano is a tiny, tiny bit flat.\n\nI find something comforting in this. Even mathematics, which I thought governed the heavens with perfect harmony, has a small loose thread. And people have not torn up music because of it.",
+  "source": "Original writing in the spirit of Pythagoras of Samos, a paraphrase. Basis: the Pythagorean comma, the small difference between twelve perfect fifths (ratio 3 to 2 each) and seven octaves (2 to 1 each), about a quarter of a semitone (twelve fifths overshoot by a factor of about 1.0136); the many historical tuning systems devised to hide it (meantone, well temperaments); equal temperament, which divides the octave into twelve equal semitones and makes every fifth very slightly flat."
+ },
+ {
+  "id": "p053",
+  "teacher": "young",
+  "title": "The rolled paper that listened to the heart",
+  "mood": "tender",
+  "thread": "wise-things",
+  "subjects": [
+   "medicine",
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "I was a physician as well as a natural philosopher, and so I can tell you with some feeling about one of the simplest and kindest inventions in the history of medicine.",
+  "bridgeOut": "It was invented out of modesty and good manners, and I think that is a fine way for an invention to begin, and a reminder that engineering can be gentle.",
+  "body": "In eighteen sixteen, in Paris, a young doctor named Rene Laennec was called to see a young woman with a disease of the heart. The usual way of listening to the heart was to press one's ear directly against the patient's chest, which, for a young woman, was thought improper, and in any case was not very effective, because of her build.\n\nLaennec remembered something he had seen in the courtyard of the Louvre: children playing with a long wooden beam. One child would scratch one end with a pin, and the others, with their ears pressed to the far end, could hear the scratching clearly, carried along through the wood. So he took a quire of paper, rolled it into a tight tube, and placed one end on the patient's chest and the other to his ear. He was astonished. He could hear the heart more clearly than he had ever heard it with his bare ear.\n\nWhy should a tube of paper help? Sound spreads out in every direction from its source, growing fainter as it spreads. A tube catches the sound at the chest and guides it along a narrow path to the ear, so that it cannot spread out and fade. And the solid walls of the tube can carry vibrations themselves, as the beam carried the children's scratching.\n\nLaennec soon replaced the paper with a hollow wooden cylinder, and he spent the rest of his short life listening. He learned to tell the sounds of healthy lungs from diseased ones, the crackles and wheezes and rubbings that each illness makes. He named his instrument the stethoscope, from Greek words meaning to look at the chest, though of course it lets you listen rather than look. He wrote a great book about it in eighteen nineteen, and it changed medicine.\n\nLaennec himself died of tuberculosis, the disease he had studied so closely, at the age of forty-five.\n\nThe stethoscope that hangs around a doctor's neck today has two earpieces and soft tubes, but the principle is still Laennec's rolled paper. Sound, caught and guided, so that the quiet music of the body can be heard: the steady beat of the heart, the soft rush of breath, all the small signs of a life going on inside.",
+  "source": "Original writing in the spirit of Thomas Young. Basis: Rene Laennec's invention of the stethoscope in Paris in 1816, told in his own treatise On Mediate Auscultation (1819): faced with a young woman with heart trouble and reluctant to put his ear to her chest, he remembered children sending scratches along a wooden beam and rolled a quire of paper into a tube; the first stethoscopes were wooden cylinders; the two-eared version came in the 1850s. Young, also a physician, is an imagined narrator."
+ },
+ {
+  "id": "p054",
+  "teacher": "socrates",
+  "title": "Philosophers versus Historians, round two: if a tree falls and nobody hears, is there a sound? The philosopher's case",
+  "mood": "reflective",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "biology"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "round": "r02",
+  "side": "philosophers",
+  "bridgeIn": "Let us take an old riddle, my friends, and see whether it has an answer: if a tree falls in a forest, and there is no one there to hear it, does it make a sound?",
+  "bridgeOut": "I leave it to you, as you drift towards sleep, to decide whether you think that is sad, or rather wonderful, that every sound you hear needs you to become a sound at all.",
+  "body": "You will be tempted to answer at once. Of course it makes a sound, you will say. The tree crashes, the air is shaken, the waves go out through the forest whether anyone is listening or not. And you would be right, if by sound you mean the shaking of the air. The physicists can tell you exactly what happens: the falling trunk pushes the air, and pressure waves spread out in every direction at a little over three hundred metres a second, growing fainter as they go, and dying away among the leaves.\n\nBut let me ask you another question. What is a sound, when you hear one? Is it a pressure wave? When you hear a friend's voice, do you experience waves of air, crowding and thinning? No. You hear warmth, laughter, a particular voice you would know anywhere. That experience, the heard sound, the loudness and the pitch and the colour of the voice, does not seem to be in the air at all. It seems to be in you, made by your ear and your mind from the waves that reach them.\n\nSome of the philosophers of a later age, Galileo among them, and John Locke, made this distinction carefully. They said that some qualities belong to things themselves: their shape, their size, their motion. Others, such as colour and taste and sound as we hear it, exist only in the meeting between the thing and the one who perceives it. The tree has motion. The air has motion. But the crash, as a crash, needs an ear.\n\nSo the riddle has two answers, depending on what we mean. If sound means waves in the air, then yes, the falling tree makes a sound, and the forest is full of it. If sound means the experience of hearing, then no, for there is no experience where there is no one to have it. The riddle is not really a riddle about trees. It is a riddle about words, and about where the world ends and we begin.\n\nBut I would not have us dismiss it too quickly. For it points to something strange. All the music you have ever loved, all the voices you have ever listened to in the dark, exist as music and voices only in the meeting of the world with a listener. Without ears, the universe would still tremble. But it would be silent.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him, a paraphrase. Basis: the familiar riddle about a tree falling in a forest with nobody to hear it; the distinction, going back to Galileo and John Locke, between primary qualities (shape, motion) and secondary qualities (colour, sound as heard) that depend on a perceiver; the physics of sound as pressure waves in air."
+ },
+ {
+  "id": "p055",
+  "teacher": "herodotus",
+  "title": "Philosophers versus Historians, round two: if a tree falls and nobody hears, is there a sound? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "round": "r02",
+  "side": "historians",
+  "bridgeIn": "I am a historian, and when I hear a famous riddle, I ask who first asked it, and why.",
+  "bridgeOut": "That, too, is history.",
+  "body": "The riddle of the tree falling in the forest is usually laid at the door of an Irish bishop, George Berkeley, who wrote in seventeen ten that for ordinary things, to exist is to be perceived. People say that he asked about the falling tree. He did not. I have searched his writings, as best a ghost can, and the tree is not there.\n\nThe riddle, in something like its modern form, seems to have appeared much later, in American magazines in the eighteen eighties, as a puzzle for readers interested in science and self-improvement. One such magazine, it is reported, asked whether a tree falling on an island where there were no human beings would make any sound, and a scientific magazine soon answered that no, it would not: sound, it said, is the sensation produced through the ear, and without an ear there is only motion in the air. I give you this with some caution, because the trail of who printed it first is not entirely clear.\n\nNotice when this was. The eighteen eighties. It was an age in which the physics of sound had just been made complete, by Helmholtz in Germany and Lord Rayleigh in England, who showed that sound in the air was nothing but waves of pressure, measurable, calculable, with no mystery left in them. And at the same moment, the study of the senses, of how the ear and the brain make hearing, was becoming a science of its own. Two kinds of expert now claimed the word sound, the physicist and the physiologist, and they meant different things by it. The riddle was born in the gap between them.\n\nAs for Bishop Berkeley, he would have answered the riddle without hesitation, and his answer would surprise you both. The tree makes a sound, he would have said, because God is always present in the forest, perceiving everything. Nothing in the world is ever truly unobserved.\n\nSo my case is this. The riddle is not as old as people think, nor as deep. It is a child of a particular moment, when science had just divided itself into specialists who used the same words for different things. Many of philosophy's great puzzles, if you trace them back, turn out to have a birthday, and a family, and a reason for being asked when they were.\n\nBut I will grant the philosopher one thing. The riddle has outlived its birthday by a long time, and people still enjoy turning it over, in forests and in beds.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: the riddle of the tree in the forest is often credited to the philosopher George Berkeley, but he never posed it in this form; something close to it appears in American periodicals of the 1880s, including The Chautauquan (1883) and Scientific American (1884), the details of first appearance are uncertain and are flagged here; Berkeley's own view (1710) that to be is to be perceived, with God perceiving everything."
+ }
+]

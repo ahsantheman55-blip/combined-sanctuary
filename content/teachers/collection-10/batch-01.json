@@ -1,0 +1,240 @@
+[
+ {
+  "id": "p001",
+  "teacher": "newton",
+  "title": "The first law: a body left alone keeps going",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "For nearly two thousand years, almost everyone believed that a thing in motion must be pushed to stay in motion.",
+  "bridgeOut": "Steady motion and stillness are one and the same thing to the laws of nature.",
+  "body": "It is a very reasonable belief. Push a cart along a lane and stop pushing, and the cart stops. Roll a ball across a lawn, and it slows, and settles, and lies still in the grass. The followers of Aristotle said that rest is the natural state of an earthly thing, and that motion is a kind of effort, which runs out unless something keeps it going. Everything in an ordinary afternoon seemed to agree with them.\n\nI came to think the opposite, standing on the shoulders of Galileo, who had rolled his balls down ramps and up again, and of Descartes, who had written of bodies that keep their motion. I set it down at the head of my great book, as the first of my laws, and I give it to you in the English of my translator, Mr Andrew Motte. Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon.\n\nConsider what that sentence quietly overturns. It says that a moving thing needs no pushing at all. A stone set gliding across perfect ice, on a frozen lake with no wind, would glide for ever, in a straight line, at the same speed, until the far shore stopped it. The ball on the lawn does not slow because motion runs out. It slows because the grass is holding it back, blade by blade, and the air is leaning against it.\n\nSo the question changes. We no longer ask why things move. We ask only why they change their motion: why they speed up, or slow down, or turn aside. Every change has a cause, and that cause we call a force. Where nothing changes, nothing needs explaining.\n\nAnd this is why the Moon does not need angels to push it, nor the planets a great crystal wheel. They are not being shoved along their paths. They are falling, endlessly, while their own steady motion carries them forward. Their onward motion is free. Only their turning needs a reason.\n\nI find a kind of rest in this law, which may surprise you. Rest and steady motion are, to nature, the very same condition. A traveller asleep in a smoothly gliding carriage, or in a great ship on a calm sea, cannot feel that he is moving at all. Only the jolts wake him. Only the changes are felt.\n\nSo if you are lying still tonight, you are also, in another sense, travelling through space at a great speed, round the Sun, with the Earth beneath you, and the law says it makes no difference to your rest.",
+  "source": "Original writing in the spirit of Isaac Newton. The first law of motion is quoted word for word from Andrew Motte's translation of the Principia, 1846 edition on Wikisource. The point that Aristotle's followers held that motion needs a continuing mover, and that Galileo and Descartes came close to the law before Newton, is standard history of science.",
+  "quotes": [
+   {
+    "text": "Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon.",
+    "source": "Isaac Newton, Principia (1687), Law I, in Andrew Motte's translation (Motte died 1730, public domain), Wikisource 1846 edition",
+    "of": "newton"
+   }
+  ]
+ },
+ {
+  "id": "p002",
+  "teacher": "newton",
+  "title": "The second law: how a push becomes a change",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Once you accept that steady motion needs no cause, you are free to ask a sharper question: how much does a push change things?",
+  "bridgeOut": "The arithmetic of every push and every turning in nature was written into three small letters.",
+  "body": "My second law answers it, though I wrote it in the long sentences of my age. A modern schoolroom says it more briskly: the force on a thing equals its mass multiplied by its acceleration. I would rather tell it to you as a story about a barrow.\n\nImagine an empty wheelbarrow on a smooth stone yard. You lean on it with a steady, gentle push. It begins to move, and it goes on gaining speed for as long as you push. It does not simply move at a speed fixed by your effort, as the old philosophers thought. A steady push gives a steady gain of speed, a little more with every heartbeat.\n\nNow fill the barrow with wet sand, so that it holds twice the matter it did before, and push with exactly the same strength. The barrow still gathers speed, but only half as quickly. And if you call a friend, so that two of you push the full barrow, the old pace returns. Twice the push, twice the change. Twice the mass, half the change. That is the whole of the law, and it is enough to steer the planets.\n\nNotice the word I chose, mass, rather than weight. Weight is how hard the Earth pulls on a thing. Mass is how stubbornly the thing resists being hurried or slowed or turned. On the Moon your barrow of sand would weigh only a sixth as much, and lifting it would be easy. But pushing it sideways into motion would be just as hard as it is here, because its stubbornness, its mass, goes with it everywhere.\n\nAnd the law cares about direction. A push from behind speeds a thing up. A push from in front slows it down. A push from the side bends its path. When a horse pulls a sledge round a bend, the force does not quicken the sledge at all. It only turns it.\n\nThe beauty of the law is that it lets you work backwards. Watch how a thing changes its motion, and you can read off the force that must be acting on it. I watched the Moon curve round the Earth, and asked what force would bend it so, and found it was the same force that brings an apple to the ground, weakened by distance. The law became a kind of lens, through which hidden forces could be seen by their effects.\n\nLater mathematicians, the Swiss Leonhard Euler above all, wrote it as the short line of symbols that is now taught everywhere. I am content.",
+  "source": "Original writing in the spirit of Isaac Newton. The second law is paraphrased here, not quoted; in the Principia Newton speaks of the change of motion being proportional to the motive force impressed. The modern form, force equals mass times acceleration, came later and is told here in words. Euler gave the law its familiar modern written form in the eighteenth century."
+ },
+ {
+  "id": "p003",
+  "teacher": "newton",
+  "title": "Action and reaction: the rower, the swimmer and the rocket",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "natural philosophy",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "Press a stone with your finger, and the stone presses your finger back.",
+  "bridgeOut": "When you lie down tonight, your body presses on the bed with its weight, and the bed presses back with exactly the same force, holding you up, no more and no less, all night long.",
+  "body": "That was one of my own examples, when I set down my third law. In my translator's words: To every action there is always opposed an equal reaction. Forces, in other words, never come alone. They come in pairs, equal in strength, opposite in direction, acting on two different bodies.\n\nThink of a rower on a still river at dawn. He leans back and draws the oars, pushing the water towards the stern. The water, in return, pushes the oars, and the boat, and the rower, forwards. He moves only because he has pushed something else the other way. A swimmer does the same with every stroke, handing a little of the river backwards so that she may glide on.\n\nWhen you walk, you push the ground behind you with your foot, and the ground pushes you forward. You are pushing the whole Earth backwards a tiny, tiny amount with every step, and the Earth, being so very much heavier, barely notices. Try walking on smooth ice, where your foot cannot grip the ground, and you discover at once how much you depend on that quiet push from beneath.\n\nSome people find the law puzzling. If every push is met by an equal push the other way, how can anything ever move? The answer is that the two forces act on different things. The horse pulls the cart, and the cart pulls back on the horse. But the horse also pushes against the road with its hooves, and the road pushes the horse forward harder than the cart holds it back. Only the forces on any one body decide how that body moves.\n\nThe rocket is the purest example. It carries its own push inside it. It burns its fuel and throws the hot gases out behind at great speed, and the gases, in return, push the rocket forwards. It needs no air to push against. In nineteen twenty, a newspaper in New York scolded an American engineer, Robert Goddard, for supposing a rocket could work in the vacuum of space, saying he lacked the knowledge ladled out daily in high schools. Forty-nine years later, as three men travelled to the Moon, the same newspaper printed a gentle correction.\n\nThere is something almost courteous in this law. Nature keeps every account balanced. Nothing can lean on anything without being leaned on in return.",
+  "source": "Original writing in the spirit of Isaac Newton. The opening of the third law is quoted word for word from Andrew Motte's translation of the Principia, 1846 edition on Wikisource. Newton's own examples in the Principia include pressing a stone with a finger and a horse drawing a stone tied to a rope. The objection that rockets could not work in empty space was made in a New York Times editorial of 1920 about Robert Goddard, and retracted in 1969 during Apollo 11.",
+  "quotes": [
+   {
+    "text": "To every action there is always opposed an equal reaction",
+    "source": "Isaac Newton, Principia (1687), Law III, in Andrew Motte's translation (Motte died 1730, public domain), Wikisource 1846 edition",
+    "of": "newton"
+   }
+  ]
+ },
+ {
+  "id": "p004",
+  "teacher": "feynman",
+  "title": "Momentum: the snooker table keeps its accounts",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "science",
+  "closes": "economics",
+  "bridgeIn": "Here is a quantity that nature never loses, and it is called momentum.",
+  "bridgeOut": "You cannot get it from nothing, and you cannot throw it away; you can only pass it on to somebody else, and the universe has been passing the same total around, from hand to hand, since the very beginning.",
+  "body": "Momentum is just how much stuff is moving times how fast it is going, with the direction counted in. A slow lorry and a fast cricket ball can have the same momentum. A pebble at rest has none.\n\nThe marvellous thing is this. Take any bunch of objects that only push on each other, and add up all their momenta, paying attention to direction, and the total never changes. Things can crash, bounce, stick together, fly apart, and the total stays exactly the same.\n\nWatch a game of snooker. The white ball rolls up and strikes a red one dead centre. The white stops almost completely, and the red rolls away at very nearly the speed the white had. The momentum has been handed over, like a parcel passed from one person to the next. Strike it off centre and the two balls fly apart at an angle, and if you add their motions as arrows, the sum points exactly along the white ball's original path.\n\nYou can see the same thing in that desk toy with a row of steel balls hanging on threads. Lift one at the end and let it fall, and one ball flies off at the other end, while the rest barely shiver. Lift two, and two fly off. The row is keeping its books with perfect honesty.\n\nWhy should nature be such a good accountant? It comes from the third law. Whenever two things push on each other, the pushes are equal and opposite, so whatever momentum one gains, the other loses. Nothing leaks out. And underneath that there is something even deeper, which other teachers in this library have told you about: the laws of physics are the same here as they are over there. That sameness from place to place is what guarantees the books balance.\n\nBack in sixteen sixty-eight, the Royal Society in London asked the best minds of the day to work out the rules of collisions. Christiaan Huygens, John Wallis and Christopher Wren all sent in answers, and they agreed. It was one of those moments when the rules of the game were written down for good.\n\nThere is a kind of economics in it. Momentum is a currency that can be spent and exchanged, but never minted and never destroyed.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: conservation of momentum, which follows from Newton's third law and, more deeply, from the sameness of the laws of physics from place to place. Descartes spoke of a quantity of motion that God keeps constant; Huygens and Wallis and Wren worked out the rules of collisions for the Royal Society in 1668 and 1669. Newton's cradle is a desk toy named long after Newton."
+ },
+ {
+  "id": "p005",
+  "teacher": "somerville",
+  "title": "The skater who draws in her arms",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Picture a skater, alone on a frozen pond under a winter moon, turning slowly on the point of one blade.",
+  "bridgeOut": "Long before anyone wrote down the rule, it was already shaping the history of our own small world.",
+  "body": "Her arms are flung out wide, and she turns at a leisurely pace, a little like a weathervane in a soft breeze. Then, without pushing against anything at all, she draws her arms in close to her body, and she spins faster and faster, until she is almost a blur. Spread her arms again, and she slows. She has added nothing and taken nothing. She has only rearranged herself.\n\nWhat she is showing you is one of the most beautiful rules of nature, the keeping of spin, which the textbooks call the conservation of angular momentum. A turning thing carries with it a certain amount of turning, which depends on how much matter it has, how fast it spins, and how far that matter lies from the centre. Bring the matter closer to the centre, and it must spin faster to keep the total the same.\n\nI spent many years translating the great French astronomer Laplace into English, and this rule runs through his heavens like a silver thread. When a cloud of gas in space slowly falls together under its own weight, any small turning it had at the beginning must quicken as it shrinks, just as the skater quickens. The cloud spins faster and flattens into a disc, and from such a disc, Laplace and the philosopher Kant both suggested, a sun and its planets might be born. That is why the planets all go round the Sun the same way, and lie nearly in one flat plane.\n\nThe same rule explains why a planet races when it swings close to the Sun and dawdles when it is far away, which is Kepler's second law in another dress. It explains why a cat, dropped upside down, can twist itself to land on its feet, by drawing in some limbs and stretching out others. And it explains the strangest stars of all. When a great star dies and its core collapses to the size of a city, its gentle turning becomes a frantic whirl, many times a second. In nineteen sixty-seven, a young radio astronomer in Cambridge noticed such a star ticking like a clock, and at first the team half jokingly wondered whether someone was signalling.\n\nSo the skater on the pond and the dying star are doing the same thing. When I wrote my book on the connexion of the physical sciences, it was moments like this I wanted my readers to feel: a rule learned on a frozen pond, carried up into the sky, and found to hold true in every corner of the heavens.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: conservation of angular momentum, the quantity behind a skater's spin and Kepler's second law; the spinning of a collapsing cloud into a disc in the nebular hypothesis of Kant and Laplace; the fast spin of pulsars (the first was found in 1967). Somerville wrote On the Connexion of the Physical Sciences (1834) and translated Laplace's celestial mechanics as The Mechanism of the Heavens (1831)."
+ },
+ {
+  "id": "p006",
+  "teacher": "foucault",
+  "title": "The pendulum in the Pantheon: seeing the Earth turn",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "In the spring of eighteen fifty-one, Parisians climbed the steps of the Pantheon to watch a heavy ball swing very slowly on a very long wire.",
+  "bridgeOut": "People sometimes ask what the pendulum is really keeping faith with, and nobody has a short answer to that question.",
+  "body": "The wire hung from the top of the great dome, sixty-seven metres above the floor, and at its end was a brass ball the weight of a child. Beneath it, a ring of sand had been laid, and a little point on the bottom of the ball traced a fine line in the sand with each long swing. Each swing took about sixteen seconds, there and back. People stood in silence, as though in church, and watched.\n\nWhat they were waiting for was this. As the hours went by, the line in the sand turned. The pendulum did not seem to swing back and forth along the same line, but crept round, a little further with each swing, like the hand of an enormous clock. In Paris it turns about eleven degrees in an hour.\n\nNow, a pendulum, once set swinging, has no reason at all to change its direction. Nothing pushes it sideways. So if the line of the swing seems to turn, it must be the floor that is turning beneath it. The cathedral, the city, the whole of France was revolving slowly under the ball, and the ball, faithful to the stars, kept swinging the same way.\n\nOf course, everybody already believed the Earth turned. Copernicus had said so three centuries before. But believing is not the same as seeing. Here, for the first time, you could watch the turning of the Earth in a single room, without looking at the sky at all. The story goes that the invitations I sent out asked people to come and see the Earth turn, though the exact words are told in different ways.\n\nThere is a gentle subtlety in it. If you hung the pendulum at the North Pole, the floor would turn right round beneath it once a day. At the equator, the line would not turn at all. Anywhere in between, it turns at an in-between pace, which is why in Paris a full circle takes about thirty-two hours. The pendulum quietly tells you your latitude.\n\nI first tried it in my own cellar, with a short wire, in January of that year, and I remember the shiver when I saw the line move. The pendulum seemed to be listening to something beyond the house, beyond the city, keeping faith with the distant stars while everything I stood on turned away beneath me.",
+  "source": "Original writing in the spirit of Leon Foucault. Basis: Foucault's first pendulum demonstration in his cellar in January 1851, then at the Paris Observatory, then in the Pantheon in March 1851, with a bob of about 28 kilograms on a wire of about 67 metres. At the latitude of Paris the plane of swing turns about 11 degrees an hour, a full circle in about 32 hours; at the poles it takes about 24 hours (a sidereal day), and at the equator it does not turn. Doubtful: the wording of the invitation, often given as an invitation to come and see the Earth turn, is reported in different forms."
+ },
+ {
+  "id": "p007",
+  "teacher": "archimedes",
+  "title": "Give me a place to stand: the lever",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "engineering",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "They tell a story about me, and I am fond of it, though I cannot swear to every word.",
+  "bridgeOut": "The whole of it rests on one small rule of proportion, which is mathematics dressed in wood and rope.",
+  "body": "The story says that I once told King Hiero of Syracuse that, given a place to stand, I could move the Earth. The man who wrote it down, Pappus of Alexandria, lived some six hundred years after me, so you may take it with a little salt. But the idea behind it is entirely sound, and it is the law of the lever.\n\nTake a plank and lay it across a stone, so that it rocks like a seesaw. The stone is the fulcrum. Put a heavy weight close to the stone on one side, and a light weight far from the stone on the other side, and they can balance perfectly. A child sitting far out on one end of a seesaw can hold up a grown man sitting close to the middle on the other.\n\nI proved the rule with geometry, in the way Euclid taught us to prove things, beginning from what nobody would deny. Weights balance when they are in inverse proportion to their distances from the fulcrum. A weight twice as heavy balances at half the distance. Ten times as heavy, at a tenth of the distance. There is no limit to it in principle. With a long enough lever and a firm enough place to stand, a small push can lift anything.\n\nBut notice the price. The far end of the lever, where you push, must travel a long way, while the heavy weight rises only a little. You trade distance for strength. You never get something for nothing. To lift the Earth by a hair's breadth, my hand would have had to sweep through a distance far greater than the whole world, for longer than the life of the stars. Nature always charges the same fee in the end.\n\nPlutarch tells another tale: that the king, wanting to see this power with his own eyes, asked me to move a great ship that a crowd of men had hauled ashore with much labour, loaded with passengers and cargo. And that I sat at a distance and drew the ship towards me smoothly with a system of ropes and pulleys, as though it glided over the sea. Perhaps the tale has grown in the telling.\n\nLook about your house and you will find my lever everywhere: in the door handle, the scissors, the nutcracker, the oars of a boat, the bones of your own arm, where the elbow is the fulcrum.",
+  "source": "Original writing in the spirit of Archimedes of Syracuse, a paraphrase. Basis: the law of the lever, proved in Archimedes' On the Equilibrium of Planes (third century BC). Doubtful: the saying give me a place to stand and I will move the Earth is reported centuries later by Pappus of Alexandria (fourth century AD) and in other forms; Plutarch's Life of Marcellus tells that Archimedes moved a loaded ship single-handed with a system of pulleys for King Hiero, which is a story and may be embroidered."
+ },
+ {
+  "id": "p008",
+  "teacher": "vitruvius",
+  "title": "The crown, the bath and the word eureka",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I am Vitruvius, an architect in the time of Augustus, and I wrote the most famous bath story in the world, so I feel I ought to tell it to you myself.",
+  "bridgeOut": "Whether or not Archimedes ran naked through Syracuse, the gentle lift of the water under every swimmer is perfectly true.",
+  "body": "King Hiero of Syracuse had given a goldsmith a weighed lump of gold to make into a crown for the gods. The crown came back beautiful, and it weighed the right amount. But a rumour reached the king that the smith had kept some of the gold for himself and mixed in silver of the same weight. How could anyone find out without melting the sacred crown?\n\nThe king asked Archimedes. And Archimedes, so I wrote, was turning the problem over in his mind when he stepped into a public bath, and noticed that the more of his body sank into the water, the more water spilled over the edge. At once he saw the answer. He leapt out and ran home through the streets, without his clothes, shouting in Greek, eureka, eureka, which means, I have found it.\n\nHere is the idea. Silver is lighter than gold for its size, so a lump of silver weighing the same as a lump of gold takes up more room. If the crown had silver in it, it would be a little bulkier than a pure gold lump of the same weight, and so it would push aside a little more water. Archimedes filled a vessel to the brim, lowered in a lump of pure gold, then the crown, and measured the spill. The crown spilled more. The smith was found out.\n\nNow I must be honest with you, for I was writing two centuries after the event. Scholars have done the sums, and the difference in spilled water would have been tiny, perhaps a few drops, too little to measure well in a jar. The great Galileo, as a young man, wrote a little essay suggesting that Archimedes more likely hung the crown and the gold from a balance and lowered both into water, so that the bulkier crown would rise. That method uses the principle Archimedes really did write down, in his book on floating bodies.\n\nAnd that principle is the true treasure. Anything put into water is pushed upwards by a force equal to the weight of the water it pushes aside. That is why a steel ship floats: its hollow hull pushes aside a great weight of water. It is why you feel light in the bath, why ice floats, why a balloon rises in the air, which is a sea of its own.",
+  "source": "Original writing in the spirit of Vitruvius. Basis: Vitruvius, On Architecture, Book 9, which tells the story of Archimedes, King Hiero's gold crown and the bath; Archimedes' On Floating Bodies, which states the principle that a body in a fluid is buoyed up by a force equal to the weight of the fluid it displaces. Doubtful: the story is told only by Vitruvius, some two hundred years later, and historians doubt that the simple overflow method would have been precise enough; Galileo, in his short essay The Little Balance (1586), suggested Archimedes more likely used a balance in water."
+ },
+ {
+  "id": "p009",
+  "teacher": "feynman",
+  "title": "Friction, the quiet hand that holds the world still",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Without friction, you could not get out of bed in the morning.",
+  "bridgeOut": "And it has a long history: our ancestors made their first fires by rubbing sticks together, turning patient motion into a glowing ember.",
+  "body": "I mean that quite literally. You would push against the mattress and your hand would slide. You would try to stand, and your feet would shoot out from under you. Your socks would slither off. Knots would untie themselves. The book on your bedside table would glide away at the slightest tilt and never stop. Every nail would slip out of the wood. The whole world would be a kind of slippery chaos, like a skating rink covered in butter.\n\nFriction is the force that resists one surface sliding over another. Most of the time we think of it as a nuisance, the thing that slows the bicycle and wears out the shoes. But it is also the quiet hand that holds the world still. It is what lets a violin bow catch the string and make it sing.\n\nThe first person we know of who studied it carefully was Leonardo da Vinci, around fourteen ninety, in his notebooks, with little sketches of blocks being dragged across tables. He found two surprising rules. The first is that friction does not care how much surface is in contact. A brick slides just as easily on its broad face as on its narrow edge. The second is that friction grows in proportion to how hard the surfaces are pressed together. Leonardo never published these ideas, and two hundred years later a Frenchman named Amontons discovered them all over again.\n\nThat first rule seems absurd. Surely more contact means more grip? The answer came only in the twentieth century, and I find it lovely. Even the smoothest surface, seen under a microscope, is a landscape of hills and valleys. When two surfaces touch, they really touch only at the tips of the highest hills, a few tiny points where the bumps meet. Press harder, and the bumps squash and the true contact grows. Turn the brick on its edge, and fewer bumps touch, but each one is pressed harder. It comes out the same.\n\nAt those tiny points of contact, the atoms of one surface actually stick to the atoms of the other, for a moment, and must be torn apart as you slide. That tearing makes heat, which is why rubbing your hands together warms them on a cold night. Friction is the slow conversion of motion into warmth.\n\nEvery time anything comes to rest, a rolling marble, a gliding boat, a spinning top, friction is the reason. It is the great settler of things.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: Leonardo da Vinci's notebooks (about 1493 onwards) record that friction does not depend on the area in contact and is roughly a quarter of the load for smooth surfaces; Guillaume Amontons rediscovered these rules in 1699 and Charles-Augustin de Coulomb extended them in 1785; the modern explanation in terms of the true contact area at microscopic bumps is due to Frank Philip Bowden and David Tabor in the mid twentieth century."
+ },
+ {
+  "id": "p010",
+  "teacher": "bernoulli",
+  "title": "Why a wing lifts, and why the simple story is wrong",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "In seventeen thirty-eight I published a book about flowing water, and in it was an idea that would one day help lift aeroplanes into the sky.",
+  "bridgeOut": "What pleases me most is that a quiet rule about water in pipes, found by a mathematician in Basel, now carries whole cities of people through the sky every night, high above the clouds, in a long, smooth glide made of air pushed gently downwards.",
+  "body": "The idea is this. Where a fluid flows faster, its pressure is lower. Where it slows, its pressure rises. Fluids, which include water and air, keep a kind of balance between their speed and their pressure, so that one is traded for the other as they flow. Blow gently over the top of a strip of paper held under your lip, and the paper rises into the stream of your breath. The moving air above it presses less than the still air below.\n\nSo when people ask why a wing lifts, the answer is partly mine. The wing is shaped and tilted so that the air passing over its top surface speeds up, and the pressure there falls. The air beneath presses a little harder than the air above, and the wing is pushed upwards. A large aeroplane is held in the sky by a gentle difference in pressure spread across a great area of wing.\n\nNow I must warn you of a pretty story that is not true. Many books say that the air over the top must travel further, round the curved upper surface, and must arrive at the back of the wing at the same moment as the air beneath, and so it must go faster. It is a tidy tale, but air is under no obligation to meet its old companion again. When engineers puffed smoke into wind tunnels and watched, they saw that the air over the top arrives at the back long before the air beneath. It does not merely keep pace. It races ahead.\n\nThere is another way of seeing the same truth, which Sir Isaac Newton would prefer. A wing flies by throwing air downwards. The tilted wing turns the oncoming air, so that a great sheet of it leaves the wing travelling down. By the third law, if the wing pushes the air down, the air pushes the wing up. Both stories, mine about pressure and Newton's about pushing, are true at once. They are two ways of describing the same flow.\n\nYou can feel it yourself, if you hold a flat hand out of the window of a moving car, as a passenger. Tilt your fingers slightly upwards and your hand rises, lifted by air that you have deflected down. Birds have known it since long before any of us.",
+  "source": "Original writing in the spirit of Daniel Bernoulli. Basis: Bernoulli's Hydrodynamica (1738), which connects pressure and speed in a moving fluid. The equal transit time explanation of lift, still found in some books, is false: wind tunnel smoke shows air over the top of a wing arrives at the trailing edge well before the air beneath. Lift is equally well described as the wing turning a large mass of air downwards, by Newton's third law; both descriptions are true at once."
+ },
+ {
+  "id": "p011",
+  "teacher": "newton",
+  "title": "The bucket of water that knew it was spinning",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "natural philosophy",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Hang a bucket of water from a long rope, twist the rope many times, and then let it go.",
+  "bridgeOut": "So when you stir your tea and watch the little whirlpool form, with its surface dipping in the middle, you are watching the oldest unsettled question in mechanics, turning in a china cup.",
+  "body": "At first the bucket begins to spin, but the water inside lies flat and still, for the water has not yet caught up. Then, little by little, the spinning bucket drags the water round with it, and as the water spins, its surface rises at the edges and sinks in the middle, until it is curved into a hollow, like a shallow bowl. At last the water turns as fast as the bucket itself, and the two move together. Then catch hold of the bucket and stop it, and for a while the water goes on spinning, still hollowed, inside a bucket that is now quite still.\n\nI described this simple experiment in my great book, and I meant it to settle a very deep question. Is motion only relative? When I say a ship moves, I mean it moves compared with the shore. Could all motion be like that, only motion compared with other things?\n\nLook at the bucket. At the start, the water spins relative to the bucket, but its surface is flat. At the middle, the water does not spin relative to the bucket at all, yet its surface is hollow. So the curving of the water has nothing to do with how it moves compared with the bucket. The water knows that it is spinning, I argued, not relative to the bucket, but relative to space itself, true and absolute space, the stage on which everything plays.\n\nTwo centuries later, a thoughtful Austrian, Ernst Mach, answered me. He said I had been too hasty. The water does not spin relative to empty space, he suggested, but relative to all the matter in the universe, the Earth and the distant stars. If the whole heavens spun round a still bucket, perhaps the water would hollow just the same. Nobody can perform that experiment, of course. But Mach's thought troubled a young Einstein, and helped to start him on the road to his new theory of gravity.\n\nAnd still, I confess, the question is not quite closed. Philosophers argue about it to this day: what is a spinning thing spinning relative to? The water in my bucket hollows itself with complete confidence. It is we who are unsure what it knows.",
+  "source": "Original writing in the spirit of Isaac Newton. Basis: the bucket argument in the Scholium to the Definitions of the Principia (1687), offered as evidence for absolute rotation; Ernst Mach's reply in The Science of Mechanics (1883), suggesting rotation might be relative to the distant masses of the universe, which influenced Einstein. The question of what rotation is relative to is still discussed by philosophers of physics."
+ },
+ {
+  "id": "p012",
+  "teacher": "stevin",
+  "title": "The wreath of spheres, and wonder that is no wonder",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "engineering",
+   "philosophy",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Imagine a triangular block of wood, resting on its long side, so that it has one long gentle slope and one short steep slope meeting at the top.",
+  "bridgeOut": "Perhaps that is the oldest principle in philosophy: that nothing comes from nothing, and nothing runs for ever without being fed.",
+  "body": "Now drape over it a necklace of fourteen equal balls, threaded on a string, like beads. Let four balls lie along the long gentle slope and two along the short steep slope, and let the rest of the necklace hang below the block in a loose loop, like a festoon.\n\nI asked myself a question about this necklace, in my book of sixteen eighty-six on the art of weighing. Will it move? One might think the four balls on the long slope, being more, would pull the necklace round to that side. Or one might think the two on the steep slope, hanging more nearly straight down, would win.\n\nHere is my answer, and I am rather proud of it. Suppose the necklace did begin to slide round. Then, after a moment, the balls would be in exactly the same arrangement as before, four here, two there, the loop below. And so it would have to go on sliding, for ever, by itself, round and round. That would be perpetual motion, a machine that runs without being fed. And that, I said, is absurd. Nature does not give such gifts.\n\nSo the necklace must stay still. And if it stays still, then the hanging loop beneath, which is symmetrical, balances itself and may be cut away. What remains is four balls on the long slope balancing two balls on the steep slope. From this, without any measurement at all, the whole law of slopes follows. On a gentle incline, a weight is held back easily; on a steep incline, it needs more holding; and how much, depends exactly on the steepness.\n\nI had the picture of the wreath of spheres printed on the title page of my book, and above it a motto in Dutch: wonder en is gheen wonder. Wonder is no wonder. I meant that what seems marvellous becomes plain, once you understand it. But I have come to feel the motto also means the opposite: that even when it is plain, it is still a wonder.\n\nI was an engineer, a bookkeeper, a builder of windmills and sluices for the Prince of Orange, and the man who taught the Dutch to use decimal fractions. But I think this little necklace was the best thing I ever did. A law of nature drawn out of nothing more than the refusal to believe in a free lunch.",
+  "source": "Original writing in the spirit of Simon Stevin. Basis: the wreath of spheres (clootcrans) argument in Stevin's De Beghinselen der Weeghconst (The Elements of the Art of Weighing), Leiden 1586, which derives the law of the inclined plane from the impossibility of perpetual motion; the book's title page carries the motto Wonder en is gheen wonder, wonder is no wonder. Stevin also championed decimal fractions in De Thiende (1585)."
+ }
+]

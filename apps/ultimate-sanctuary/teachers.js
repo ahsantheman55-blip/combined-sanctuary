@@ -19,13 +19,14 @@ const L=()=>window.TeachersLink;
 const SUBJ=['history','philosophy','law','mathematics','literature','science','engineering','economics'];
 const SUBJ_LABEL={history:'History',philosophy:'Philosophy',law:'Law',mathematics:'Mathematics',literature:'English literature',science:'The sciences',engineering:'Inventions and engineering',economics:'Economic and material history'};
 const defaults={ session:30, pause:4, voiceURI:'auto', balance:true, bag:[], seen:[], played:0, round:1, last:null, intro:true, link:{},
-  daniel:{rate:1,vol:1}, backup:{rate:1,vol:1}, weights:{}, axis:0 };
+  daniel:{rate:1,vol:1}, backup:{rate:1,vol:1}, weights:{}, axis:0, only:'', cbags:{} };
 function load(){ let o={}; try{ o=JSON.parse(localStorage.getItem(KEY))||{}; }catch(e){}
   const S=Object.assign({},defaults,o); S.daniel=Object.assign({rate:1,vol:1},o.daniel||{}); S.backup=Object.assign({rate:1,vol:1},o.backup||{});
   S.weights=Object.assign({},o.weights||{}); SUBJ.forEach(s=>{ if(S.weights[s]==null) S.weights[s]=50; }); return S; }
 let S=load();
 function save(){ try{ localStorage.setItem(KEY,JSON.stringify(S)); }catch(e){} }
 
+let collections=[];
 let data=null, byId={}, queue=[], qi=0, playing=false, paused=false, token=0, timer=null, voice=null, voiceKind='', announcedNone=false, sentences=[], si=0, curPiece=null, lastShares=null;
 
 /* ---------- voices ---------- */
@@ -98,10 +99,21 @@ function syncBag(){
   ids.forEach(id=>{ if(!inPlay.has(id)) S.bag.splice(Math.floor(Math.random()*(S.bag.length+1)),0,id); }); /* new collections join this round */
   save();
 }
-function take(id){ const i=S.bag.indexOf(id); if(i>=0) S.bag.splice(i,1); S.seen.push(id); S.played=(S.played||0)+1; S.last=id; if(!S.bag.length){ S.seen=[]; syncBag(); } save(); }
+/* Play from one collection (opt-in, off by default): its own saved shuffle bag, a fresh random order (Math.random) each time the bag
+   is refilled, no repeats until every piece in that collection has played. The all-collections shuffle above is unchanged. */
+function onlyBag(){
+  if(!S.only||!data) return null;
+  const ids=data.lectures.filter(p=>p.meta.collection===S.only).map(p=>p.meta.id); if(!ids.length) return null;
+  S.cbags=S.cbags||{}; const known=new Set(ids); let b=(S.cbags[S.only]||[]).filter(id=>known.has(id));
+  if(!b.length){ b=shuffle(ids.slice()); if(S.last&&b.length>1&&b[0]===S.last) b.push(b.shift()); }
+  S.cbags[S.only]=b; save(); return b;
+}
+function onlyName(){ const c=collections.filter(x=>x.id===S.only)[0]; return c?c.name:''; }
+function take(id){ if(S.cbags&&S.only&&S.cbags[S.only]){ const k=S.cbags[S.only].indexOf(id); if(k>=0) S.cbags[S.only].splice(k,1); }
+  const i=S.bag.indexOf(id); if(i>=0) S.bag.splice(i,1); S.seen.push(id); S.played=(S.played||0)+1; S.last=id; if(!S.bag.length){ S.seen=[]; syncBag(); } save(); }
 function planSession(){
   syncBag();
-  const res=L().plan(S.bag,data.lectures,byId,S.link||{},{target:S.session*60,gap:S.pause,rate:planRate(),balance:S.balance,tune:tune(),shuffle});
+  const res=L().plan(onlyBag()||S.bag,data.lectures,byId,S.link||{},{target:S.session*60,gap:S.pause,rate:planRate(),balance:S.balance,tune:tune(),shuffle});
   lastShares=res.shares;
   return res.pieces.map(o=>{ o.p._match=o.match; return o.p; });
 }
@@ -164,10 +176,10 @@ function play(){
     timer=setTimeout(()=>startPiece(my),900);
   });
 }
-function renderProgress(){ const e=$('tchProgress'); if(!e||!data) return; const n=data.lectures.length; e.textContent='Round '+(S.round||1)+': '+(n-S.bag.length)+' of '+n+' pieces heard. No piece repeats until all '+n+' have played.'; }
+function renderProgress(){ const e=$('tchProgress'); if(!e||!data) return; const ob=onlyBag(); if(ob){ const m=data.lectures.filter(p=>p.meta.collection===S.only).length; e.textContent='Playing only '+onlyName()+': '+(m-ob.length)+' of '+m+' pieces heard. A fresh shuffled order, with no repeats until all '+m+' have played.'; return; } const n=data.lectures.length; e.textContent='Round '+(S.round||1)+': '+(n-S.bag.length)+' of '+n+' pieces heard. No piece repeats until all '+n+' have played.'; }
 let sumTimer=null;
 function summarise(){ clearTimeout(sumTimer); sumTimer=setTimeout(()=>{ const e=$('tchTuneSummary'); if(!e||!data) return;
-  const res=L().plan(S.bag.length?S.bag:data.lectures.map(p=>p.meta.id),data.lectures,byId,S.link||{},{target:S.session*60,gap:S.pause,rate:planRate(),balance:S.balance,tune:tune(),shuffle});
+  const ob=onlyBag(); const res=L().plan(ob||(S.bag.length?S.bag:data.lectures.map(p=>p.meta.id)),data.lectures,byId,S.link||{},{target:S.session*60,gap:S.pause,rate:planRate(),balance:S.balance,tune:tune(),shuffle});
   e.textContent=L().describe(res.shares,tune()); },350); }
 
 /* ---------- UI ---------- */
@@ -193,6 +205,8 @@ function voicePair(key,name){ return [
 function section(h){
   const el=h.el;
   const vsel=el('select',{id:'tchVoice'}); vsel.addEventListener('change',()=>{ S.voiceURI=vsel.value; save(); const c=chooseVoice(allVoices(),S.voiceURI); voice=c.voice; voiceKind=c.kind; showVoiceInfo(c); });
+  const onlySel=el('select',{id:'tchOnly'}); onlySel.appendChild(new Option('All collections, the usual shuffle',''));
+  onlySel.addEventListener('change',()=>{ S.only=onlySel.value; save(); renderProgress(); summarise(); status(S.only?'Playing only '+onlyName()+'. Press Play session.':'Playing from all collections. Press Play session.'); });
   const tuneKids=SUBJ.map(s=>range('tchW-'+s,SUBJ_LABEL[s]+' weight',0,100,5,()=>S.weights[s],v=>{ S.weights[s]=v; },wtxt,onTune));
   const kids=[
     el('p',{class:'hint',text:'Imagined teachers from Gilgamesh of Uruk to Bill Gates, in short self-contained pieces of 30 seconds to 5 minutes. History leads and drifts into philosophy, law, mathematics, literature and the sciences. Press Play session: the order is shuffled and carries on across nights, with no repeats until you have heard everything. Press Start at the top first if you want the sanctuary to play underneath.'}),
@@ -222,7 +236,9 @@ function section(h){
     el('h4',{text:'Daniel'})
   ],voicePair('daniel','Daniel'),[el('h4',{text:'Backup voice, used when the voice is not Daniel'})],voicePair('backup','Backup voice'),[
     el('h3',{text:'Shuffle'}),
-    el('p',{},[B('tchReset','Start a fresh shuffle',()=>{ S.bag=[]; S.seen=[]; S.played=0; S.round=1; S.link={}; syncBag(); renderProgress(); status('Fresh shuffle ready. Every piece is new again.'); })]),
+    el('p',{},[B('tchReset','Start a fresh shuffle',()=>{ S.bag=[]; S.seen=[]; S.played=0; S.round=1; S.link={}; S.cbags={}; syncBag(); renderProgress(); status('Fresh shuffle ready. Every piece is new again.'); })]),
+    el('div',{class:'field'},[el('label',{for:'tchOnly',text:'Play from'}),onlySel]),
+    el('p',{class:'hint',text:'Choose one collection to hear only its pieces, in a fresh shuffled order that carries on across nights with no repeats until all of them have played. All collections is the usual shuffle.'}),
     el('h3',{text:'Collections'}),
     el('ul',{id:'tchCollections'}),
     el('h3',{text:'Text on screen'}),
@@ -237,6 +253,8 @@ function loadData(){
   const j=u=>fetch(u).then(r=>{ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); });
   return j(MANIFEST).then(m=>Promise.all(m.collections.map(c=>j(DATA_DIR+c.file).then(d=>({c,d}))))).then(list=>{
     const lectures=[]; const ul=$('tchCollections'); if(ul) ul.textContent='';
+    collections=list.map(({c})=>({id:c.id,name:c.name,pieces:c.pieces}));
+    const os=$('tchOnly'); if(os){ while(os.options.length>1) os.remove(1); collections.forEach(c=>os.appendChild(new Option(c.name+', '+c.pieces+' pieces',c.id))); if(S.only&&!collections.some(c=>c.id===S.only)) S.only=''; os.value=S.only||''; }
     list.forEach(({c,d})=>{ lectures.push(...d.lectures); if(ul){ const li=document.createElement('li'); li.textContent=c.name+': '+c.pieces+' pieces, about '+mins(c.minutes*60)+'.'; ul.appendChild(li); } });
     data={lectures}; byId={}; lectures.forEach(p=>{ byId[p.meta.id]=p; });
     syncBag(); renderProgress(); summarise();
@@ -248,5 +266,5 @@ function loadData(){
 window.USTeachers={ section, isActive(){ return playing; }, stopAll(){ if(playing) finish('Stopped. The shuffle remembers what you have heard.'); },
   chooseVoice, planSession:()=>planSession(), state(){ return JSON.parse(JSON.stringify(S)); }, data(){ return data; }, play, loadData,
   get voice(){ return voice; }, get voiceKind(){ return voiceKind; }, activePair(){ return pairName(voice); }, speechVol, rate(){ return pair().rate; },
-  queue(){ return queue.map(p=>p.meta.id); }, plan(){ return queue.map(p=>({id:p.meta.id,opens:p.meta.opens,closes:p.meta.closes,thread:p.meta.thread,match:p._match})); }, shares(){ return lastShares; } };
+  queue(){ return queue.map(p=>p.meta.id); }, only(){ return S.only; }, plan(){ return queue.map(p=>({id:p.meta.id,opens:p.meta.opens,closes:p.meta.closes,thread:p.meta.thread,match:p._match})); }, shares(){ return lastShares; } };
 })();

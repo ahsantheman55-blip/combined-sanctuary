@@ -1,0 +1,269 @@
+[
+ {
+  "id": "p026",
+  "teacher": "boltzmann",
+  "title": "What temperature really is",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "When you hold a warm cup of tea in both hands on a cold evening, what exactly is it that you are feeling?",
+  "bridgeOut": "Whether the crowd is the real thing, or the atoms are, is a question for the philosophers, and it is a good one to fall asleep on.",
+  "body": "For most of history, warmth seemed to be a quality, like colour or sweetness, something a thing simply had. Hot things had more of it, cold things less. Then, in the nineteenth century, a handful of us came to a stranger and more beautiful answer. Warmth is motion. It is the restless trembling of the atoms and molecules of which everything is made.\n\nIn the tea in your cup, the molecules of water are tumbling over one another, sliding, spinning, colliding, never still. In the china of the cup, the atoms are fixed in place, but they shiver and vibrate where they stand, like the strings of an instrument after it has been played. And when you hold the cup, the trembling of the china jostles the molecules of your skin, and makes them tremble a little faster, and the nerves in your fingers report this trembling to your brain as warmth.\n\nThe temperature of a thing is a measure of how vigorously, on average, its tiny parts are moving. In the air of your room, the molecules of nitrogen and oxygen are flying about at several hundred metres a second, about as fast as a rifle bullet, each one striking others billions of times every second, so that its path is a zigzag of countless tiny collisions. Warm the room, and they fly faster. Cool it, and they slow.\n\nI spent my life arguing that this picture was true, at a time when many respected men doubted that atoms existed at all. They said atoms were a convenient fiction, a way of doing sums. I thought they were as real as the chair I sat on, and that the laws of heat could be understood by counting the ways in which countless tiny things might move. It was not an easy argument to win, and I did not live to see it won.\n\nBut notice what this means for the word average. No single molecule has a temperature. A molecule only has a speed, fast or slow. Temperature belongs to the crowd. It is like the mood of a great city, which belongs to no one citizen but to all of them together. The fastest molecule in your cold bedroom is moving faster than the slowest molecule in your hot tea.\n\nSo the warmth you feel in your hands is not a substance flowing into you. It is a message passed by touch, from one trembling crowd to another, and the crowd in your hands is quietly agreeing to tremble along.",
+  "source": "Original writing in the spirit of Ludwig Boltzmann, a paraphrase and not his own words. Basis: the kinetic theory of matter, developed by Clausius, Maxwell and Boltzmann in the mid nineteenth century, in which the temperature of a gas measures the average energy of motion of its molecules; air molecules at room temperature move at several hundred metres a second, roughly the speed of a bullet from a rifle, and collide billions of times a second."
+ },
+ {
+  "id": "p027",
+  "teacher": "kelvin",
+  "title": "Absolute zero, the floor beneath all cold",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In eighteen forty-eight, when I was a young professor of twenty-four in Glasgow, I wrote a short paper proposing a new way of measuring temperature.",
+  "bridgeOut": "I find it rather peaceful to think of that floor, beneath all the cold in the universe, quietly waiting, untouched.",
+  "body": "The scales in use, Fahrenheit's and Celsius's, were set by convenient marks: the freezing of water, the boiling of water, the warmth of the human body. They were useful, but arbitrary, like measuring the height of mountains from the level of a particular pond. I wanted a scale that began from nature's own starting point. And there is such a point, the coldest cold there can be.\n\nHere is the idea. If warmth is the trembling of molecules, then as you cool a thing, its molecules tremble less and less. Cool it further and further, and you approach a state in which they can give up no more of their energy at all. That is the bottom. Nothing can be colder. We call it absolute zero, and it lies at about two hundred and seventy-three degrees below the freezing point of water.\n\nOn my scale, which now carries my name, temperatures are measured upwards from that floor. Water freezes at about two hundred and seventy-three kelvin, a warm summer day is about three hundred, and the surface of the Sun is nearly six thousand.\n\nWhat is the coldest place in the universe? Space itself, far from any star, is not quite at zero. It is filled with a faint glow left over from the birth of the universe, which warms everything to a little under three degrees above absolute zero. A cloud of gas called the Boomerang Nebula, rushing outwards from a dying star, has cooled itself to about one degree, colder than the empty space around it, which is a strange and lovely fact.\n\nBut the coldest places of all are here on Earth, in laboratories, where physicists use lasers and magnets to slow atoms down until they are colder than a billionth of a degree above the floor. In such places, matter does wonderful things. Liquids flow up the walls of their containers, and crowds of atoms begin to behave as though they were one single atom.\n\nAnd yet the floor itself can never quite be reached. Each step closer is harder than the last, like a staircase whose steps keep halving in height, so that you descend for ever and never touch the ground. Nature allows us to approach absolute zero as closely as our patience permits, but never to stand upon it.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: Thomson's paper of 1848 proposing an absolute temperature scale; absolute zero at minus 273.15 degrees Celsius; the cosmic microwave background at about 2.7 kelvin; the Boomerang Nebula, measured at about 1 kelvin, the coldest known natural place; laboratory gases cooled below a billionth of a degree above absolute zero (for example at MIT in 2003). The unit kelvin is named after him."
+ },
+ {
+  "id": "p028",
+  "teacher": "carnot",
+  "title": "The motive power of fire",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In eighteen twenty-four, I published a small book that almost nobody read.",
+  "bridgeOut": "Still, a small book about French industry turned out to contain a law of the universe.",
+  "body": "I was a young French engineer, the son of a famous general and minister of the Revolution, and I was troubled by a question of national importance. The English had steam engines everywhere, pumping their mines and driving their mills, and France was falling behind. Engineers improved their engines by trial and error, here a bigger boiler, there a different valve. But nobody had asked the deep question: how much work can be got from heat, at the very most? Is there a limit?\n\nI found there is, and that it is beautifully simple. Think of a mill wheel turned by a waterfall. The work the wheel can do depends on how much water falls and how far it falls, from the top of the cliff to the pool below. In the same way, I said, an engine works by letting heat fall from a hot body to a cold one, from the furnace to the cold water of the condenser, and on its way the heat turns the engine, as falling water turns a wheel.\n\nFrom this picture came my great result. The most work you can get from a quantity of heat depends only on the two temperatures, the hot and the cold. Not on whether you use steam or air or alcohol. Not on the cleverness of the valves. Only on how far the heat falls. And no engine, however perfect, can turn all its heat into work. Some must always flow on, into the cold.\n\nI imagined an ideal engine, one that wasted nothing to friction or leaks, and could even be run backwards. No real engine can beat it. Every motor car, every power station, every refrigerator in your world is still measured against my imaginary engine.\n\nI was wrong about one thing. I believed heat was a fluid, caloric, which passed through the engine without being used up, as water passes through a mill. Mr Joule and others later showed that some of the heat is truly consumed, turned into work. But my main result survived that correction, because it never depended on the details.\n\nMy book sold very few copies. An engineer named Clapeyron rescued it ten years later, and then Kelvin and Clausius found in it the seed of the second law of thermodynamics. I did not see any of this. I died of cholera in eighteen thirty-two, at thirty-six, and much of my writing was burned with my clothes, as was the custom with that disease.",
+  "source": "Original writing in the spirit of Sadi Carnot. Basis: Carnot's Reflexions sur la puissance motrice du feu (Reflections on the Motive Power of Fire), Paris 1824, which showed that the greatest work an engine can get from heat depends only on the temperatures of the hot and cold bodies, and compared heat falling through an engine to water falling through a mill wheel. The book sold few copies; Emile Clapeyron restated it in 1834, and Kelvin and Clausius built on it. Carnot died of cholera in 1832 at the age of thirty-six, and many of his papers were burned with his belongings."
+ },
+ {
+  "id": "p029",
+  "teacher": "kelvin",
+  "title": "Heat flows downhill: the second law",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Put a hot cup of tea on a cold table, and you know without thinking what will happen.",
+  "bridgeOut": "And so it is the law that philosophers turn to when they wonder why time has a direction at all.",
+  "body": "The tea will cool. The table, just beneath the cup, will warm a little. And after a while, both will be at the same temperature as the room, and nothing more will happen at all. What will never happen, not in the whole history of the world, is the opposite: a lukewarm cup of tea on a lukewarm table, in which the tea spontaneously grows hot and the table grows cold.\n\nThat simple observation is one of the deepest laws we know. The German physicist Rudolf Clausius put it in eighteen fifty. Heat does not of its own accord pass from a colder body to a hotter one. A year later, I put the same law another way: no engine can take heat from a single source and turn it all into work, without letting some of it flow onwards into something colder. These are two faces of one law, and we call it the second law of thermodynamics.\n\nNotice the words of its own accord. A refrigerator does move heat from cold to hot. It takes warmth out of the milk and the butter and pumps it out of the back of the cabinet, which is why the coils there feel warm. But it can only do so because you are paying for it with electricity. Heat can be carried uphill, but never for free, just as water can be pumped up a hill, but never flows up by itself.\n\nThe first law of thermodynamics says that energy is never lost. The second law says that, even so, it is always running down. The energy in the hot tea is not destroyed when the tea cools. It is all still there, spread out through the table and the air. But it has become useless. It can no longer make anything happen. The difference in temperature, which could have driven a tiny engine, has gone.\n\nI wrote a paper in eighteen fifty-two about what I called a universal tendency in nature to the dissipation of mechanical energy. Everywhere I looked, useful energy was spreading out and running down: the friction in every machine, the cooling of every fire, the slow loss of the tides. It seemed to me a law with a direction, a law that knows the difference between before and after.\n\nMost of the laws of motion work equally well run backwards. A film of a swinging pendulum looks the same in reverse. But a film of tea warming up on a cold table would look like magic. The second law is the one that tells the film which way to run.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: the second law of thermodynamics as stated by Rudolf Clausius (1850: heat does not of itself pass from a colder to a hotter body) and by Thomson (1851: no engine working in a cycle can take heat from a single source and turn it all into work); the refrigerator as a heat pump that moves heat uphill at the cost of work. Thomson's 1852 paper On a Universal Tendency in Nature to the Dissipation of Mechanical Energy."
+ },
+ {
+  "id": "p030",
+  "teacher": "boltzmann",
+  "title": "Counting the ways: why things spread out",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Open a bottle of perfume in the corner of a quiet room, and after a while you can smell it everywhere.",
+  "bridgeOut": "Whether that makes the world less certain, or only more honest, is a question that philosophers still turn over.",
+  "body": "Nobody blew the perfume across the room. The molecules simply wandered, each one jostled this way and that by the molecules of the air, in a random dance. And yet, though each molecule wanders aimlessly, the perfume as a whole spreads out, steadily and reliably, from the corner into the whole room. And it never, ever gathers itself back into the bottle. Why not?\n\nMy answer was to count. Think of all the ways the perfume molecules could be arranged in the room. In a tiny number of those arrangements, all of them are crowded into the corner near the bottle. In a vast, overwhelming number, they are spread more or less evenly through the room. Each individual arrangement is just as likely as any other. But there are so many more spread-out arrangements than crowded ones that, as the molecules wander, they almost certainly end up in one of the spread-out ones, and stay there.\n\nThink of a deck of cards fresh from the box, in perfect order, ace to king, suit by suit. Shuffle it once, and the order is broken. Shuffle it again and again, and it is mixed. Could you shuffle a mixed deck and get back to perfect order? You could, in principle. But there is only one perfect order and an unimaginably large number of mixed ones, more than the number of atoms in the Earth. You could shuffle for the lifetime of the universe and never see it happen.\n\nThe German physicist Clausius had already given a name to the quantity that always grows, entropy, from a Greek word meaning transformation. What I showed is that entropy is really a way of counting. The entropy of a state measures how many hidden arrangements of the atoms look the same from outside. A spread-out perfume has high entropy, because so many arrangements look like it. Perfume in the bottle has low entropy.\n\nSo the second law of thermodynamics, which seemed so absolute, turns out to be a law of overwhelming likelihood. It is not impossible for the perfume to gather in the corner, only so unlikely that it will never be seen. The universe moves from the rare to the common, from order to mixture, simply because there are so many more ways to be mixed.\n\nMy formula for this is carved on my tombstone in Vienna. I like to think it is a good thing to have over one's head: a quiet reminder that the great laws may be, at bottom, the arithmetic of chance.",
+  "source": "Original writing in the spirit of Ludwig Boltzmann, a paraphrase and not his own words. Basis: Boltzmann's statistical explanation of entropy (1870s), in which entropy measures the number of microscopic arrangements that look the same from outside; the formula S equals k log W carved on his tombstone in the Central Cemetery in Vienna (the notation is Max Planck's); Clausius coined the word entropy in 1865 from a Greek word for transformation."
+ },
+ {
+  "id": "p031",
+  "teacher": "maxwell",
+  "title": "The demon at the little door",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "engineering",
+   "computing"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In eighteen sixty-seven, I wrote a letter to my friend Tait with a little puzzle in it, about a very small and very observant being.",
+  "bridgeOut": "I am rather glad the demon lost, but I am glad it played.",
+  "body": "Imagine a box of air, divided into two halves by a wall, and in the wall a tiny trapdoor, so small that it can let through a single molecule at a time. And sitting by the trapdoor, imagine a creature so small and so quick that it can see each molecule coming, and judge its speed.\n\nNow the molecules in the box are not all moving at the same speed. Some are fast, some slow, though they average out to the temperature of the air. My little being watches the trapdoor. When a fast molecule comes towards it from the left, it opens the door and lets it through to the right. When a slow molecule comes from the right, it lets it through to the left. Otherwise, it keeps the door shut.\n\nAfter a while, all the fast molecules are on the right, and all the slow ones on the left. The right side is hot, the left side is cold. The being has made heat flow from cold to hot, without doing any work, just by opening and closing a frictionless door at the right moments. That would break the second law of thermodynamics.\n\nI did not think the law was in danger. I meant the puzzle to show that the second law is a law of crowds, true for us because we cannot see or handle individual molecules, and might fail for a being who could. My friend Thomson, Lord Kelvin, gave the creature its name: a demon. I would have preferred a more good-natured word, for it is not a wicked creature, only a very efficient doorkeeper.\n\nThe demon troubled physicists for a hundred years. The answer, when it came, was a surprising one, and it involves information. To sort the molecules, the demon must know their speeds. It must measure them, and remember what it saw, at least for a moment. And it turns out that information is a physical thing. Every time the demon forgets one observation to make room for the next, it must give off a little heat. In the twentieth century, men named Szilard, Landauer and Bennett showed that this cost always at least cancels the demon's gain. The law survives.\n\nSo my little doorkeeper led, by a long road, to a new idea: that knowing and forgetting have a price in energy. Every computer in your world pays a tiny version of the demon's fee, in warmth, each time it clears its memory.",
+  "source": "Original writing in the spirit of James Clerk Maxwell. Basis: Maxwell's thought experiment, first described in a letter to Peter Guthrie Tait in December 1867 and in his Theory of Heat (1871), of a being who sorts fast and slow molecules through a trapdoor; William Thomson named it a demon in 1874; Leo Szilard (1929), Rolf Landauer (1961) and Charles Bennett (1982) showed that gathering and erasing the demon's information costs at least as much as it gains, so the second law survives."
+ },
+ {
+  "id": "p032",
+  "teacher": "galileo",
+  "title": "Why ice floats: a quarrel in Florence",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the summer of sixteen eleven, at a dinner in Florence, I found myself in an argument about ice.",
+  "bridgeOut": "And it was ice, a humble thing at a dinner table, that helped teach Florence to test its philosophy against the world.",
+  "body": "Some learned gentlemen, followers of Aristotle, maintained that ice was water that had been condensed and made heavier by the cold, and that it floated only because of its broad, flat shape, which could not cut downwards through the water. A thin flat sliver of ebony, they said, will float on water, while a ball of ebony sinks. Shape, not substance, decides.\n\nI said no. Ice floats because it is lighter than water, bulk for bulk, not heavier. If ice were denser than water, it would sink whatever its shape, and if you pushed a flat piece of ice to the bottom and let go, it would stay there. Try it, I said, and you will see it rise. The quarrel grew so warm that the Grand Duke himself took an interest, and I wrote a whole book about bodies in water to settle it.\n\nI was right about the ice, as it happens, and the reason is one of the loveliest oddities in nature. Nearly every substance shrinks as it cools, and becomes denser, and its solid form sinks in its own liquid. Solid wax sinks in melted wax. Solid iron sinks in molten iron. But water is different. As it cools towards freezing, it shrinks until it reaches about four degrees above freezing, and then, strangely, it begins to swell again. And when it freezes, it swells still more, by about a tenth, because its molecules link arms in a delicate, open pattern of hexagons, with empty space in the middle, like a honeycomb.\n\nThink what this means for a lake in winter. As the air chills the surface, the cold water sinks, until the whole lake is at four degrees. Then the surface water, cooled further, becomes lighter, and stays on top, and freezes there. The ice forms a lid, a floating roof, and beneath it the water stays liquid, at a steady four degrees, all winter long. The fish swim slowly in the dark, and wait for spring.\n\nIf ice sank, lakes and seas would freeze from the bottom up, layer by layer, and in a hard winter might freeze solid. Much of the life of the world would be very different.\n\nThose gentlemen at dinner thought they were arguing about shapes. They were really arguing about the reason a pond full of sleeping fish survives the winter.",
+  "source": "Original writing in the spirit of Galileo Galilei. Basis: the dispute over floating bodies in Florence in 1611 and 1612, in which Galileo argued against Lodovico delle Colombe and other Aristotelians that ice floats because it is less dense than water, not because of its flat shape; Galileo's Discourse on Bodies in Water (1612). Modern facts: water is densest at about 4 degrees Celsius, and ice is about 9 percent less dense than liquid water because its molecules lock into an open hexagonal lattice, so lakes freeze from the top down."
+ },
+ {
+  "id": "p033",
+  "teacher": "tyndall",
+  "title": "The ice that will not warm: hidden heat",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Put a pan of crushed ice on a gentle flame, with a thermometer standing in it, and watch.",
+  "bridgeOut": "A glass of iced water on a summer afternoon stays cold for a long time, because the ice is quietly drinking the warmth of the day, without a single degree to show for it, and that is how history and kitchens and steam engines all came to share one idea.",
+  "body": "You might expect the thermometer to rise steadily, as heat pours in from the flame. It does not. As long as there is any ice left in the pan, the thermometer stays stubbornly at the freezing point, not rising a single degree, though the flame is burning away beneath it the whole time. Only when the last sliver of ice has melted does the water begin to warm.\n\nWhere is the heat going? It is going into the melting. To turn ice into water, you must pull the molecules out of their tidy, locked arrangement and set them free to slide past one another, and that takes energy. A great deal of it. The heat that melts a pan of ice would be enough to warm the same water from freezing to a comfortable bath. And this heat does not show on the thermometer. It is hidden in the change itself.\n\nThe man who first understood this was Joseph Black, a professor of medicine and chemistry at Glasgow, around seventeen sixty-one. He noticed that snow on the hills does not melt all at once on the first warm day, but slowly, over weeks, and he reasoned that if melting needed no extra heat, the snows would vanish in a flood. He called this hidden heat latent heat, from the Latin for lying hidden.\n\nBoiling is the same. A kettle on the boil stays at the boiling point however fiercely you heat it; all the extra heat goes into turning water into steam. And the steam carries that hidden heat with it, which is why a scald from steam is so much worse than from boiling water. When the steam touches your skin and turns back into water, it gives up all its hidden heat at once.\n\nIn Glasgow at the same time there was a young instrument maker to the university, James Watt, who repaired a model steam engine and was struck by how much steam it wasted. He knew Black, and understood hidden heat, and saw that the old engines threw it away by cooling the cylinder at every stroke. His separate condenser saved it, and so latent heat played its part in the age of steam.\n\nIt plays its part in your life every day. Sweat cools you because evaporating it takes hidden heat from your skin. The sea warms the coast in winter by giving back hidden heat as it slowly cools.",
+  "source": "Original writing in the spirit of John Tyndall. Basis: Joseph Black's discovery of latent heat at Glasgow around 1761, that melting ice absorbs heat without rising in temperature, and that boiling water likewise absorbs heat while staying at its boiling point; James Watt, instrument maker to the University of Glasgow, knew Black and his work while improving the steam engine. Tyndall's lectures Heat a Mode of Motion (1863) made such ideas popular."
+ },
+ {
+  "id": "p034",
+  "teacher": "lucretius",
+  "title": "Motes in a sunbeam",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Have you ever lain in bed on a still morning and watched the dust drifting in a shaft of sunlight through a gap in the curtains?",
+  "bridgeOut": "When you next see dust floating in a sunbeam, you may think of me, and of a Scottish botanist at his microscope, and of the long road from a Roman poem to the science of atoms.",
+  "body": "I wrote about that sight in my long poem on the nature of things, some two thousand years ago in Rome. In the English of my translator, it reads: The sun's light and the rays, let in, pour down Across dark halls of houses: thou wilt see The many mites in many a manner mixed Amid a void in the very light of the rays, and battling on, he says, as in eternal strife.\n\nI wanted my readers to see in those dancing motes a picture of something they could not see at all: the atoms, the tiny, uncuttable seeds of things, that I believed, with my master Epicurus, were always in motion in the void. The motes, I said, are jostled by blows from bodies smaller still, which are themselves jostled by smaller ones, down and down to the atoms. Their restless dance is the visible surface of an invisible storm.\n\nNow, honesty compels me to tell you what the later philosophers discovered. The motes you see swirling in a sunbeam are mostly carried by gentle currents of air, warm air rising, cool air sinking, a breath from the door. They are too large to be shoved about by single molecules. So my example was not quite right.\n\nBut my idea was. In eighteen twenty-seven, a Scottish botanist, Robert Brown, looked through his microscope at tiny particles released from grains of pollen, floating in water. They jiggled. They trembled and darted, never stopping, though the water was perfectly still. He thought at first they might be alive, and then found that specks of powdered stone did the same.\n\nThe answer waited nearly eighty years. In nineteen hundred and five, a young clerk in the Swiss patent office, Albert Einstein, showed that the jiggling was exactly what you would expect if the particles were being struck, unevenly, by the molecules of the water, which are far too small to see. A few years later, a Frenchman, Jean Perrin, measured the dance carefully, and from it worked out the size of molecules. After that, almost nobody doubted that atoms were real.\n\nSo the dance I described in my poem, though I chose the wrong dancers, was a true picture of the world. Beneath every still surface, the seeds of things are restless.",
+  "source": "Original writing in the spirit of Lucretius. Direct quotation from On the Nature of Things, Book 2, in William Ellery Leonard's verse translation, checked word for word against Project Gutenberg ebook 785. Basis: Lucretius's argument that the dancing motes in a sunbeam show the hidden motion of atoms; the modern caution that the visible swirling of dust in a sunbeam is driven mostly by air currents, while true Brownian motion of microscopic particles was described by Robert Brown in 1827, explained by Einstein in 1905 and measured by Jean Perrin in 1908.",
+  "quotes": [
+   {
+    "text": "The sun's light and the rays, let in, pour down Across dark halls of houses: thou wilt see The many mites in many a manner mixed Amid a void in the very light of the rays,",
+    "source": "Lucretius, On the Nature of Things, Book 2, tr. William Ellery Leonard (1916; Leonard died 1944, public domain), Project Gutenberg 785",
+    "of": "lucretius"
+   }
+  ]
+ },
+ {
+  "id": "p035",
+  "teacher": "tyndall",
+  "title": "The invisible blanket: Foote, Tyndall and the warming gases",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the spring of eighteen fifty-nine, in my laboratory at the Royal Institution in London, I set out to find whether the air could catch heat.",
+  "bridgeOut": "The history of that blanket begins with a lady's glass jars in the sunshine, and a brass tube in London.",
+  "body": "I built a long brass tube, closed at each end with plates of rock salt, which lets radiant heat pass freely. At one end I placed a source of warmth, a cube of boiling water. At the other, a sensitive instrument that could measure the faint heat arriving through the tube. Then I filled the tube with one gas after another, and watched how much heat came through.\n\nThe results astonished me. Oxygen and nitrogen, which make up nearly all of the air, were almost perfectly transparent. The heat streamed through them as through empty space. But a little water vapour, or a little carbonic acid gas, which you now call carbon dioxide, caught the heat strongly and held it. Even a small amount made a great difference.\n\nI was not the first to notice something of the kind. Three years earlier, an American, Mrs Eunice Foote, had set glass cylinders in the sunshine, filled with different gases, and found that the one filled with carbon dioxide grew warmest of all. Her paper was read to a scientific meeting in America by a gentleman, as was the custom then, and for a long time her work was forgotten. It is only fair that she should be remembered now.\n\nWhat did it mean? The Sun's light passes easily through our clear air and warms the ground. The warm ground then glows, not with visible light, but with invisible heat rays. And these, as I had found, are caught by the water vapour and carbon dioxide in the air, which act like a blanket wrapped around the Earth. The French mathematician Fourier had guessed at something like this some decades before. Without that blanket, the nights would be bitterly cold everywhere, and the whole Earth would be frozen.\n\nI wrote that the vapour in our air is more necessary to the life of plants than clothing is to man, or something to that effect. I had in mind the warm, damp nights of a summer garden, and the frosts that come on clear, dry nights in the mountains, when the blanket is thin.\n\nIn your century, people have learned that adding more of these gases thickens the blanket and warms the world, and that is a serious matter for the waking hours. But tonight I only want you to picture the invisible blanket itself, holding the day's warmth close to the sleeping Earth.",
+  "source": "Original writing in the spirit of John Tyndall. Basis: Eunice Newton Foote's experiments with glass cylinders in sunlight, reported in 1856 (her paper was read at the American Association for the Advancement of Science by Joseph Henry), showing that a cylinder of carbon dioxide warmed more than one of air; Tyndall's experiments at the Royal Institution from 1859 measuring the absorption of radiant heat by gases, finding water vapour and carbon dioxide strong absorbers while oxygen and nitrogen are nearly transparent; Joseph Fourier's earlier suggestion (1820s) that the atmosphere keeps the Earth warmer than it would otherwise be."
+ },
+ {
+  "id": "p036",
+  "teacher": "bernoulli",
+  "title": "The pressure of a gas is a rain of tiny blows",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Blow up a balloon and tie it, and ask yourself what is holding it out so round and tight.",
+  "bridgeOut": "That a law of the air could be got from a picture of particles, and a little arithmetic, was the part that pleased me most.",
+  "body": "In my book of seventeen thirty-eight, I offered an answer that was a hundred years ahead of its time. Air, I said, is made of a vast number of tiny particles, moving very fast in every direction. The pressure of the air on the walls of a vessel is nothing but the endless drumming of these particles striking the walls and bouncing off. Each blow is tiny. But there are so many, striking so often, that together they make a steady push, as a heavy rain falling on a tent makes a steady weight, though it is made of separate drops.\n\nThe inside of your balloon is being drummed upon by more blows every second than there are grains of sand on all the beaches of the world. That drumming holds the rubber out against its own stretching.\n\nFrom this picture, I could explain a law the English philosopher Robert Boyle had found by experiment. Squeeze a gas into half its space, and its pressure doubles. Why? Because now the same particles are crowded into half the room, and each patch of wall is struck twice as often. Twice the blows, twice the pressure.\n\nAnd I could explain why heating a gas raises its pressure. Warm the gas, and the particles move faster. They strike the walls more often and more forcefully. That is why a tyre pumped up on a cold morning feels harder after a long drive on a hot afternoon, and why a sealed tin thrown on a fire may burst.\n\nIt is a beautiful explanation, and it was almost entirely ignored. In my time, most natural philosophers preferred to think of air as a kind of springy substance, whose particles pushed one another apart like coiled springs. My rain of tiny blows seemed too fanciful. It was not until a century later that Clausius in Germany, Maxwell in Scotland and Boltzmann in Austria took up the idea again and built it into the kinetic theory of gases, which is now taught in every school.\n\nI do not mind having been early. Ideas, like seeds, sometimes lie a long time in dry ground. The important thing is that the picture was true. Every breath you take is a little storm of particles, flying and colliding, and the gentle pressure of the air on your skin right now is their countless soft knocking.",
+  "source": "Original writing in the spirit of Daniel Bernoulli. Basis: chapter ten of Bernoulli's Hydrodynamica (1738), which explained the pressure of a gas as the impacts of its moving particles on the walls of its container, and derived Boyle's law from this picture; the idea was largely neglected until the kinetic theory of Clausius, Maxwell and Boltzmann in the mid nineteenth century."
+ },
+ {
+  "id": "p037",
+  "teacher": "feynman",
+  "title": "A drop of water that dances on a hot pan",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Here is a strange thing you may have seen in a kitchen.",
+  "bridgeOut": "So the next time you are cooking, and you see a drop of water dancing on a pan, you are watching a little piece of physics first written down in Germany two and a half centuries ago, by a doctor who had noticed something odd and wondered why.",
+  "body": "Heat a frying pan until it is just warm, and flick a few drops of water onto it, and they sit there, fizz, and boil away in a few seconds. Now heat the pan much hotter, really hot, and flick the drops on again. You would think they would vanish even faster. Instead, they skitter across the pan like little glass beads, rolling and dancing, and they can last for a minute or more before they disappear.\n\nThis was described by a German doctor named Leidenfrost, back in seventeen fifty-six, and it still carries his name. What is going on?\n\nWhen the drop lands on a pan that is much hotter than boiling, the bottom of the drop boils instantly, and makes a thin layer of steam. That layer of steam lifts the rest of the drop up, off the metal, and the drop floats on a cushion of its own vapour, like a tiny hovercraft. Now, steam is a poor carrier of heat, much worse than direct contact with hot metal. So the drop is actually insulated from the pan by its own breath. It boils away slowly from underneath, constantly renewing the cushion that protects it.\n\nAnd because it is floating, there is almost no friction, so the drop skates about at the slightest tilt or puff of air. Cooks sometimes use this to judge when a pan is hot enough: if a drop of water dances, the pan is ready.\n\nI love this because it is a case where the obvious guess is wrong. Hotter should mean faster, but past a certain point, hotter means slower. Nature has a way of putting a twist in the plot.\n\nYou can see the same effect when liquid nitrogen is spilled on a floor, and little beads of it race across, buoyed by vapour, though the floor is at room temperature, which, to liquid nitrogen, is fearsomely hot. Engineers have to think about it when they design boilers and the cooling systems of power stations, because a layer of vapour can suddenly stop the heat from flowing where it should.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the Leidenfrost effect, described by the German doctor Johann Gottlob Leidenfrost in 1756, in which a liquid drop on a surface much hotter than its boiling point floats on a thin cushion of its own vapour; for water on metal the effect sets in above roughly 200 degrees Celsius; the same effect protects a wet finger briefly dipped near molten lead, a trick shown by some demonstrators, which should never be tried."
+ },
+ {
+  "id": "p038",
+  "teacher": "johnson",
+  "title": "A letter of resignation from caloric",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "science"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "I received, some time ago, a letter, which I reproduce here for the instruction of the young.",
+  "bridgeOut": "In my Dictionary, I might have defined caloric as a fluid much esteemed by chemists, and shortly to be dismissed by them, and that is the whole lesson of scientific progress.",
+  "body": "Sir, it began. I write to tender my resignation from the list of chemical elements, a position I have held with honour since the year seventeen eighty-nine, when the great Monsieur Lavoisier did me the kindness of placing me upon his table, between light and oxygen.\n\nFor many years, the letter went on, I performed my duties faithfully. I was the invisible fluid of heat. I flowed from hot bodies into cold ones, out of the fire and into the kettle. I swelled things when I entered them and let them shrink when I departed. I was weightless, which spared me much embarrassment at the scales. I repelled my own particles, which is why I spread out so readily, and I was attracted to ordinary matter, which is why I soaked into it. I explained a great deal, and the chemists were fond of me.\n\nThen, the writer continued, with evident pain, there came a Count, of American birth and Bavarian employment, who bored cannons with blunt drills and claimed to have boiled water with horses. He said that I came out of the brass without end, as no honest fluid could. I paid him little attention. But then there came a brewer's son from Manchester, with a paddle wheel and a thermometer, who insisted that I could be manufactured by stirring. I cannot be manufactured, Sir. I am an element.\n\nAnd now, it said, I hear from Vienna and Edinburgh that I am to be replaced by a mere jostling of particles, a motion rather than a substance. I am informed that I am not a thing at all, but a way that other things move. I find this hard to bear, and I wish to retire before I am pushed.\n\nThe letter was signed: your obedient fluid, Caloric. And there was a postscript. I ask only, it said, that I be remembered kindly, for I was wrong in the most useful way. Monsieur Carnot used me to find the law of engines, and the law outlived me.\n\nI have considered the letter carefully, and I find in it much that is admirable. It is not every theory that knows when to leave the stage. Many a learned doctrine has lingered long after its usefulness, like a guest who will not take his hat. Caloric at least departed with dignity, and left behind it a good law and a fine set of measurements.",
+  "source": "Original writing in the spirit of Samuel Johnson; gentle satire. Basis: the caloric theory of heat, which treated heat as a weightless self-repelling fluid, introduced in its mature form by Antoine Lavoisier, who listed caloric among the chemical elements in his Traite elementaire de chimie (1789); its decline after the work of Rumford (1798), Joule (1840s) and the kinetic theory. The letter is invented; Johnson died in 1784, before Lavoisier's list was published."
+ },
+ {
+  "id": "p039",
+  "teacher": "kelvin",
+  "title": "Carnot's waterfall and Joule's paddle wheel",
+  "mood": "reflective",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "with": [
+   "carnot",
+   "joule"
+  ],
+  "bridgeIn": "For three years, from eighteen forty-seven to eighteen fifty, I lived with a contradiction, and it gave me no rest.",
+  "bridgeOut": "That is how the two laws of heat were born, out of an argument that turned into a friendship of ideas, and became part of history.",
+  "body": "On one side stood Sadi Carnot, the young Frenchman, already dead, whose little book I had hunted for in the bookshops of Paris and could not find, and read at last in another man's summary. Carnot said that heat passing through an engine is like water passing through a mill wheel. The water is not used up. Just as much reaches the pool at the bottom as left the top of the fall. The work comes from the fall, not from consuming the water.\n\nOn the other side stood my new friend James Joule, the brewer of Salford, with his paddle wheel and his warm water. Joule said that heat and work are two forms of one thing. When an engine does work, some heat must disappear, consumed, turned into motion, as surely as motion turned into heat in his copper vessel.\n\nBoth men had excellent arguments. Carnot's theory gave correct results about the efficiency of engines, and I had used it myself to set up my absolute scale of temperature. Joule's measurements were careful and consistent, and I could not wave them away. Yet if Joule was right, Carnot's waterfall was wrong, for the water of heat did not all reach the bottom.\n\nI wrote a paper in eighteen forty-nine, still siding, with some discomfort, with Carnot. Meanwhile, in Germany, Rudolf Clausius saw the way through, and published it in eighteen fifty. Then I came to the same view myself. The answer was that both men were right about different things. Joule was right that some heat is truly turned into work, so that energy as a whole is conserved. That became the first law. Carnot was right that heat must flow from hot to cold to make an engine run, and that the greatest possible work depends only on the two temperatures. That became the second law.\n\nCarnot's theory had been built on a false picture, the fluid called caloric. But its central truth did not depend on that picture, and it survived when the picture was replaced. I find this one of the most hopeful things in the history of science. A good argument can outlive the mistaken ideas of the man who made it.\n\nI sometimes imagine introducing them: the shy young French engineer, dead of cholera at thirty-six, and the earnest brewer from Salford, with his thermometers. I think they would have understood each other at once, and each would have been a little surprised to find the other right.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: Thomson's papers of 1848 to 1851, in which he struggled to reconcile Carnot's theory (heat passing through an engine unconsumed, like water through a mill) with Joule's experiments (heat converted into work); his 1849 paper still sided with Carnot; Clausius in 1850 and Thomson in 1851 resolved the conflict by keeping Carnot's main result and Joule's equivalence, which became the first and second laws of thermodynamics."
+ }
+]

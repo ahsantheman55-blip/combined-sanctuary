@@ -1,0 +1,392 @@
+[
+ {
+  "id": "p076",
+  "teacher": "gilbert",
+  "title": "The little Earth: a magnet the shape of the world",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "medicine",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I was a physician in London, and in the year sixteen hundred, I published a book that told sailors why their compasses point north.",
+  "bridgeOut": "That is the heart of good natural philosophy: a small, patient model that tells the truth about something very large.",
+  "body": "Before my time, people had all kinds of explanations. Some said the compass needle was drawn by the Pole Star. Others said there were great magnetic mountains or islands somewhere in the far north, pulling every needle towards them. Sailors told stories of ships whose iron nails were pulled out by such mountains, so that the hulls fell apart.\n\nI preferred to experiment. I took a piece of lodestone, the natural magnetic rock, and had it carefully ground into a sphere, a little round model of the Earth, which I called a terrella, a little Earth. Then I moved a tiny compass needle, balanced on a pivot, over its surface.\n\nThe needle behaved exactly as compasses behave on our great Earth. It pointed always towards one pole of the little sphere. Near the equator of the terrella, it lay flat. But as I moved it towards one of the poles, it tilted downwards, dipping its point towards the surface, more and more, until at the pole itself it stood straight up. Sailors had noticed this dipping of the needle in their own voyages, the further north they went, and could not explain it. My little Earth explained it perfectly.\n\nSo I drew the conclusion that seemed obvious to me, though it was a large one. The Earth itself is a great magnet. Its magnetism comes from within, not from the stars or from mountains. The compass points north because the whole world beneath our feet is gently pulling it.\n\nIn the same book, I wrote about another kind of attraction: the way a piece of amber, rubbed with cloth, will pick up small bits of straw and chaff. I found that many other things, glass and sulphur and certain gems, did the same, and I gave this power a name from the Greek word for amber, elektron. I called such substances electrica. From that word comes your electricity, which I could hardly have imagined.\n\nWe now know that the Earth's magnetism is made by the slow churning of molten iron in the deep core, thousands of kilometres beneath us, and that it is a living thing, always slowly shifting. The north magnetic pole wanders, and every so often, over hundreds of thousands of years, the whole field flips, north becoming south. The rocks of the ocean floor have kept a record of these flips, like a striped tape.\n\nI like to think of the little round stone on my table, and the needle trembling over it, telling me the shape of the whole world.",
+  "source": "Original writing in the spirit of William Gilbert. Basis: Gilbert's De Magnete (1600), which reported experiments with a terrella, a sphere of lodestone, showing that a small compass needle behaves over its surface as a compass does over the Earth, including the dip of the needle; Gilbert concluded that the Earth itself is a great magnet, and coined the Latin word electricus, from the Greek elektron for amber, for substances that attract light things when rubbed. He was physician to Queen Elizabeth I."
+ },
+ {
+  "id": "p077",
+  "teacher": "franklin",
+  "title": "The kite, the key and a careful doubt",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Everyone has heard that I flew a kite in a thunderstorm, and I must tell you that the story is both truer and less dramatic than you think.",
+  "bridgeOut": "I am glad to have been useful, which is the most an experimenter can hope for in history.",
+  "body": "In seventeen fifty, I proposed an experiment. I suspected that lightning was the same thing as the electric fire that we made in our parlours by rubbing glass tubes, the little sparks that crackled from a charged jar. To test this, I suggested putting a tall iron rod on top of a high building, with a man standing in a sentry box beneath it, insulated from the ground, to see whether he could draw sparks from the rod when a storm cloud passed overhead.\n\nI did not get to try it first. A Frenchman named Dalibard read my proposal and carried it out near Paris in May of seventeen fifty-two, and drew sparks from his iron rod during a storm. It made me rather famous in France before I knew anything about it.\n\nMeanwhile, in Philadelphia, impatient for a church steeple tall enough to hold my rod, I thought of a kite. A kite could go higher than any steeple. I made one from a large silk handkerchief and two crossed sticks, with a sharp wire at the top, and a long string of hemp, and at the bottom of the string, a key, and a silk ribbon to hold, kept dry, so the electricity would not pass into my hand.\n\nWhen a storm came, I went out with my son and raised the kite. For a long time, nothing happened. Then I noticed the loose threads of the hemp string standing up and spreading apart, as hairs do when they are charged. I put my knuckle near the key, and a spark leapt across. The rain had wetted the string, and the electric fire came down it freely. Lightning and the electricity of the laboratory were one and the same.\n\nI must be honest with you. The only accounts of the kite come from a letter I wrote some months later, and from a book by my friend Priestley, written fifteen years afterwards. Some historians have wondered whether it happened quite as told. And I must also say plainly that it was dangerous. I was fortunate. A scientist in Russia was killed the next year trying something similar. No one should ever repeat it.\n\nWhat came of it was the lightning rod, a pointed iron rod on top of a building, joined by a wire to the ground, which gives the lightning a safe road down. Within a few years, they were going up on churches and houses all over America and Europe. Many a steeple, struck year after year, stopped burning.",
+  "source": "Original writing in the spirit of Benjamin Franklin. Basis: Franklin's proposal (1750) of a sentry-box experiment to draw electricity from storm clouds, carried out successfully by Thomas-Francois Dalibard at Marly-la-Ville near Paris on 10 May 1752; Franklin's kite experiment, described in his letter of October 1752 and in Joseph Priestley's account of 1767, placed in June 1752; the lightning rod. Doubtful: the date and details of the kite experiment rest on these later accounts, and some historians have questioned whether it happened as told; it was dangerous, and the Swedish-born physicist Georg Richmann was killed in 1753 attempting a related experiment."
+ },
+ {
+  "id": "p078",
+  "teacher": "galvani",
+  "title": "The frog's legs in Bologna",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "biology",
+   "medicine",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I was a doctor and a professor of anatomy in Bologna, and one evening in my laboratory, a dead frog moved.",
+  "bridgeOut": "All I can say is that the twitch of a frog's leg on a table in Bologna opened two doors at once, one into the battery and one into the electric life inside us, and science walked through both.",
+  "body": "We had been preparing frogs for study, and one of them lay on a table near an electrical machine, a device that made sparks by rubbing. When one of my assistants touched a nerve in the frog's leg with the point of a scalpel, at the very moment that a spark was drawn from the machine across the room, the leg kicked sharply, as if it were alive.\n\nI was astonished, and I spent years afterwards trying to understand it. I found that frog legs would twitch during thunderstorms, if hung on an iron railing with brass hooks. And I found, most strangely of all, that I did not need any machine or storm. If I simply joined the nerve and the muscle with an arc made of two different metals, copper and iron, say, the leg would jump.\n\nI came to believe that I had found animal electricity: a kind of electric fluid made by living creatures themselves, stored in their muscles and carried by their nerves. The metals, I thought, only provided a path for it to flow. I published my findings in seventeen ninety-one, and all of Europe began twitching frogs.\n\nMy friend and countryman, Alessandro Volta, read my work with great interest and then disagreed with it. He said the electricity did not come from the frog at all. It came from the two different metals touching, and the frog's leg was merely a very sensitive detector, twitching whenever a current passed through it. We argued, politely and less politely, for years.\n\nThe strange thing is that we were both right, in a way. Volta was right that two different metals, joined by a moist substance, make an electric current, and from that idea he built the first battery, which changed the world. And I was right that living things are electrical. Every thought you have, every heartbeat, every twitch of a finger, is carried by tiny electrical signals running along your nerves and through your muscles. Doctors now record the electricity of the heart and the brain every day.\n\nMy nephew, Giovanni Aldini, toured Europe giving rather ghoulish demonstrations, making the bodies of animals and even executed criminals twitch with batteries. I am told that such stories helped inspire a young English writer, Mary Shelley, to imagine a creature brought to life by a spark, in her novel Frankenstein. I would not have wished for that kind of fame, but I understand why the idea took hold.",
+  "source": "Original writing in the spirit of Luigi Galvani. Basis: Galvani's experiments in Bologna in the 1780s, published in 1791 as De viribus electricitatis in motu musculari, showing that frog legs twitched when touched by metal instruments during electrical experiments and when nerve and muscle were joined by an arc of two different metals; his theory of animal electricity; Alessandro Volta's objection that the electricity came from the contact of different metals, which led to the battery; modern physiology confirms that nerves do carry electrical signals."
+ },
+ {
+  "id": "p079",
+  "teacher": "volta",
+  "title": "A pile of coins and wet card: the first battery",
+  "mood": "playful",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "chemistry",
+   "engineering",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In the spring of eighteen hundred, I wrote a long letter to Sir Joseph Banks in London, describing an apparatus that I suspected would surprise him.",
+  "bridgeOut": "Sometimes it begins with a stack of small discs, piled up on a table in Como.",
+  "body": "It was very simple. I took a number of small discs of zinc, and the same number of discs of copper, or of silver, which works better, a few silver coins will do. And I cut discs of card or cloth, and soaked them in salt water. Then I piled them up in a column: zinc, copper, wet card, zinc, copper, wet card, again and again, twenty or thirty times, until the pile stood as tall as a hand or more.\n\nWhen I touched the top of the pile with one wet finger and the bottom with another, I felt a little shock. Not a single spark, as from the old electrical machines, which give one crack and are spent, but a steady, continuous tingling, which went on and on as long as I touched it. The pile was making electricity by itself, without any rubbing, flowing steadily like water from a spring. I had made the first battery.\n\nThis had grown out of my long argument with my friend Galvani, about his twitching frogs. I believed that the electricity came from the meeting of two different metals with something moist between them. My pile was the proof: a frog without the frog, two metals and salt water, stacked up so that their small effects added together.\n\nI tested it in every way I could think of, including some I would not recommend to you. I placed wires from the pile against my tongue and tasted a sharp, sour taste. I touched them near my eyes, and saw flashes of light. I put them in my ears and heard a crackling. I was rather a reckless experimenter.\n\nWhat I had given the world was a steady current, and that changed everything. Within weeks of my letter reaching England, two men in London dipped wires from a pile into water and watched bubbles of two gases rise, hydrogen and oxygen. They had split water into its elements with electricity. A few years later, Humphry Davy used a great pile to discover new metals, sodium and potassium, which no one had ever seen. A whole new chemistry began.\n\nIn eighteen hundred and one, I showed my pile to Napoleon in Paris, and he made me a count. Today, the unit of electric push, the volt, is named after me. Every battery in every torch and clock and hearing aid in the world is a descendant of my pile of coins and wet card.\n\nEngineering does not always begin with grand machines.",
+  "source": "Original writing in the spirit of Alessandro Volta. Basis: Volta's letter to Sir Joseph Banks, President of the Royal Society, dated 20 March 1800, describing the pile: alternating discs of zinc and copper or silver separated by card or cloth soaked in brine, which gave a continuous electric current; his demonstration to Napoleon in 1801; within weeks, William Nicholson and Anthony Carlisle used a pile to split water into hydrogen and oxygen; the unit volt is named after him. Volta noted he could feel the current on his tongue and see flashes when touching his eyes, which should not be tried."
+ },
+ {
+  "id": "p080",
+  "teacher": "oersted",
+  "title": "The compass needle that twitched during a lecture",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "For many years, I had believed that electricity and magnetism must be connected, though no one had ever shown it.",
+  "bridgeOut": "I believe the philosophers were right that nature is one, and I had the pleasure of watching it say so.",
+  "body": "I was a professor in Copenhagen, and I was much influenced by the philosophy of my time, which taught that all the forces of nature are expressions of one underlying unity. Electricity and magnetism both attract and repel, both have two kinds, positive and negative, north and south. Surely, I thought, they are two faces of one thing. But every experiment people had tried had failed. A magnet laid beside a battery did nothing. A compass near a charged jar did nothing.\n\nIn April of eighteen twenty, I was giving an evening lecture on electricity, and I had on my table a battery, a thin platinum wire, and a compass. I had had the idea of trying whether a current running through a wire might affect a compass placed beside it, with the wire running alongside the needle, not across it. I had not yet had time to try it before the lecture. So I tried it there, in front of my audience.\n\nWhen I connected the wire, the needle moved. Not much, a small twitch, turning away from north, and settling at an angle. When I disconnected it, the needle swung back. I am told the audience was not much impressed, as the effect was so small. But I was very excited indeed. Some say it was more of an accident than I have described it, and the memories of those present differ a little.\n\nI spent the summer studying it carefully. I found something very strange. The needle did not point towards the wire, or away from it. It turned across it, at right angles. The magnetic force from a current runs in circles around the wire, like rings round a finger. No one had ever seen a force behave like that.\n\nI published my results in July, in a short pamphlet in Latin, and sent it to scientists across Europe. It caused an astonishing stir. Within weeks, in Paris, Ampere had worked out the mathematics of currents and magnets, showing that two wires carrying currents attract or repel each other. And in London, a young man named Faraday began the experiments that would lead to the electric motor and the dynamo.\n\nSo a small twitch of a compass needle, on a lecture table in Copenhagen, joined two great forces of nature into one, which you now call electromagnetism, and opened the door to the electric age.\n\nI have always thought it fitting that it happened in a lecture, in front of students, as though nature had chosen to make its announcement to the young.",
+  "source": "Original writing in the spirit of Hans Christian Oersted. Basis: Oersted's discovery in April 1820 in Copenhagen that an electric current in a wire deflects a nearby compass needle, published in a short Latin pamphlet of 21 July 1820; Andre-Marie Ampere's rapid development of the mathematics of electric currents and magnetism in the following weeks. Doubtful: accounts differ on whether the first observation happened during a lecture before students or in preparation for one; Oersted's own later account says it was during a lecture, and one student's later recollection makes it more of an accident than Oersted did."
+ },
+ {
+  "id": "p081",
+  "teacher": "faraday",
+  "title": "A wire that walked round a magnet: the first motor",
+  "mood": "playful",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "On the third of September, eighteen twenty-one, in my laboratory in the basement of the Royal Institution, I made a wire go round and round a magnet, and it did not stop.",
+  "bridgeOut": "I like to think the wire danced for all the apprentices who ever wondered what the books meant, and that engineering is a door open to anyone.",
+  "body": "The year before, a Danish professor named Oersted had shown that an electric current makes a compass needle turn aside. The magnetic force from a current, he found, runs in circles round the wire. I was thirty, still an assistant, and I had been asked to write a review of all the work that followed. As I repeated the experiments, a thought came to me. If the force from a current runs in circles, then perhaps a current-carrying wire, free to move, would be pushed round a magnet in a circle, and keep going.\n\nSo I set up a simple apparatus. A bowl of mercury, which is a liquid metal and carries electricity. In the middle of the bowl, a bar magnet, standing upright. Hanging from above, a wire, loosely hooked so that it could swing, with its lower end dipping into the mercury. I connected a battery so that the current ran down the wire, through the mercury, and back.\n\nThe wire began to move. It swung round the magnet, its tip tracing a circle in the mercury, round and round, as long as the battery lasted. Reverse the current, and it went round the other way. My brother-in-law, who was with me, remembered that I danced round the table with delight. I can well believe it.\n\nIt was the first time that electricity had been turned into continuous motion. Not a single twitch, like the compass needle, but steady turning, the beginning of every electric motor in the world.\n\nIt was not yet a useful machine. A wire wandering round in a bowl of mercury cannot pump water or turn a mill. It would be many years before engineers built practical electric motors, and many more before they were everywhere. But the principle was there, in my bowl.\n\nThink of how many motors there are in a house today. In the fridge, the washing machine, the fan, the hair dryer, the clock. Electric trains, and lifts, and the little motor that makes a telephone buzz. Each one, at its heart, is a current pushed round by a magnet, as my wire was pushed round in its bowl of mercury, on a September day long ago.\n\nI was a bookbinder's apprentice once, with no schooling to speak of, who read the science books he was binding.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday's experiment of 3 September 1821 at the Royal Institution, in which a wire hanging into a bowl of mercury, with a bar magnet standing in the middle, rotated continuously round the magnet when a current passed, the first conversion of electric current into continuous motion; his brother-in-law George Barnard recalled him dancing round the table. Practical electric motors came decades later."
+ },
+ {
+  "id": "p082",
+  "teacher": "faraday",
+  "title": "Making electricity from magnetism",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "If electricity can make magnetism, I asked myself for ten years, why can magnetism not make electricity?",
+  "bridgeOut": "The uses came later, and they came in floods, and the world's whole economy now hums along on the principle of a magnet pushed into a coil.",
+  "body": "Oersted had shown that a current makes a magnet's needle turn. It seemed only natural that the reverse should be possible too. Many people tried, putting magnets near wires and waiting for a current to appear. Nothing ever did. I tried myself, again and again, and failed.\n\nOn the twenty-ninth of August, eighteen thirty-one, I tried something new. I took a thick ring of soft iron and wound two separate coils of copper wire round it, one on each side, not touching. One coil I connected to a battery. The other I connected to a delicate needle that would show if any current flowed. If I passed a current through the first coil, it would make the iron ring into a magnet. Would that magnet make a current flow in the second coil?\n\nWhen I connected the battery, the needle jumped. Then it settled back to zero, though the battery was still connected and the ring was still a magnet. When I disconnected the battery, the needle jumped again, the other way, and settled.\n\nThat was the secret everyone had missed. A steady magnet makes no current. Only a changing magnet does. It is not the magnetism that matters, but its change, its coming and going.\n\nThat autumn, I proved it in the simplest way. I pushed a bar magnet into a coil of wire, and the needle moved. I pulled it out, and the needle moved the other way. Held still inside the coil, the magnet did nothing. Move it, and electricity flows. Then I turned a copper disc between the poles of a great magnet, and drew a steady current from its edge, as long as I kept it turning. That was the first dynamo.\n\nEvery power station in the world works by this principle. Coal, gas, water, wind, the splitting of atoms, all are used to turn great coils of wire past magnets, or magnets past coils, and the changing magnetism makes the electricity that lights your house and boils your kettle.\n\nThere is a story that a minister of the government once asked me what use my discovery might be, and that I answered, why, sir, one day you will be able to tax it. It is a good story, and I wish I had said it, but it appears to have been invented long after my death.\n\nWhat I would have said, I think, is that I did not know what it was for, and did not need to. I wanted to know how nature works.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday's discovery of electromagnetic induction on 29 August 1831 with two coils wound on an iron ring, where a current flickered in one coil only when the current in the other was switched on or off; his experiments of October 1831 moving a magnet in and out of a coil, and his rotating copper disc between the poles of a magnet, the first dynamo. Doubtful: the story that a statesman (variously Gladstone or Peel) asked what use electricity was and Faraday replied that one day he would be able to tax it first appears long after Faraday's death and is probably invented."
+ },
+ {
+  "id": "p083",
+  "teacher": "faraday",
+  "title": "Iron filings on a sheet of paper",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Lay a sheet of white paper over a bar magnet, and sprinkle iron filings on the paper, and tap it gently with a finger.",
+  "bridgeOut": "When I look at the curving pattern of the filings, I see the shape of an idea that was nearly called fanciful, and turned out to be the foundation of a whole philosophy of nature.",
+  "body": "The filings, which were scattered at random, leap into a pattern. They form curving lines, running out from one end of the magnet, sweeping round in great loops, and coming back in at the other end. Near the ends, the lines crowd together thickly. Further out, they spread apart and fade. It is as though the magnet had been drawing a picture of itself, of the invisible influence that surrounds it.\n\nI called these the lines of force, and I spent much of my life thinking about them.\n\nTo most of the philosophers of my day, the filings were simply a pretty demonstration. The real thing, they thought, was a force acting directly between the magnet and each piece of iron, at a distance, across empty space, as Newton's gravity was thought to act between the Sun and the Earth. The lines were just a way of drawing it.\n\nI came to believe the opposite. I thought the lines were real. The space around a magnet, I suggested, is not empty at all, but filled with a kind of tension, a state of strain, running along those curving lines. The magnet does not reach across nothing to grab the iron. It changes the space all around it, and that changed space pushes on the iron where it sits. I had no mathematics to speak of, for I had never been schooled in it, so I thought in pictures, in lines and curves and tensions.\n\nI went further, perhaps too far for some. In eighteen forty-six, I was asked to give an evening lecture at short notice, when the speaker ran away, and I found myself speculating aloud that light might be a vibration of these lines of force, a trembling running along them, like a ripple running along a stretched rope. I had no proof. People thought it a strange idea.\n\nThen a young Scotsman, James Clerk Maxwell, took my pictures seriously. He had all the mathematics I lacked, and he turned my lines into equations. And from those equations, he found that ripples in the electric and magnetic field would travel at exactly the speed of light. My wild speculation turned out to be true. Light is a wave in the field.\n\nSo the filings on your paper are showing you something deep. All of space is filled with fields, invisible but real, and everything that happens, every pull of a magnet, every flash of light, is a disturbance in them.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday's lines of force, shown by sprinkling iron filings on paper over a magnet, which he came to regard as physically real, describing the space round a magnet or charge as full of activity; his papers On Some Points of Magnetic Philosophy and Thoughts on Ray-Vibrations (1846), where he speculated that light might be a vibration of lines of force; James Clerk Maxwell later turned these ideas into mathematics."
+ },
+ {
+  "id": "p084",
+  "teacher": "maxwell",
+  "title": "The equations that turned out to be light",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "In the summer of eighteen sixty-one, I was at home at Glenlair, our family house in the hills of Galloway, working on a model of the electric and magnetic field.",
+  "bridgeOut": "It still seems to me a wonderful thing, that a few symbols written in a quiet house in Galloway should turn out to describe the starlight overhead, and that mathematics can see further than the eye.",
+  "body": "I had been trying for some years to give Faraday's beautiful lines of force a mathematical form. Faraday saw everything in pictures, curving lines and tensions in space, and I wanted to write those pictures down in equations, so that they could be calculated and tested. I had built in my mind a rather elaborate imaginary mechanism, a space filled with little spinning cells, with tiny wheels between them, like ball bearings, all turning and pushing on one another, to represent how electric and magnetic forces might pass through space.\n\nIt was a strange model, and I did not think the world was really built like that. It was a scaffold to help me think. But when I had finished building it, I noticed something about it. My imaginary space could carry waves, ripples of electric and magnetic disturbance travelling through it. And from the properties of the model, I could calculate how fast those waves would go. The speed depended only on two numbers, which had been measured in the laboratory, by careful experimenters in Germany, using electric charges and currents, coils and jars, with no thought of light at all.\n\nI had no books with me at Glenlair, so I had to wait until I returned to London in the autumn to look up the numbers and do the sum. When I did, the speed of my waves came out at almost exactly the speed of light, as measured by Fizeau with his spinning wheel.\n\nI wrote that we can scarcely avoid the conclusion that light consists of waves in the same medium which causes electric and magnetic effects. Light, which had been studied for thousands of years as its own separate mystery, was an electric and magnetic wave. Optics, electricity and magnetism were all one subject.\n\nIn eighteen sixty-five, I threw away the little wheels and cells, and wrote the theory in a cleaner form, as a set of equations that needed no mechanism at all. In their modern form, they are four short lines, which describe everything that electricity and magnetism do: how charges make fields, how currents make magnetism, how changing magnetism makes electricity, and how changing electricity makes magnetism. And from those four lines, light falls out, as a wave that sustains itself, electricity making magnetism making electricity, rolling forward through empty space for ever.\n\nMy equations also suggested that there should be other such waves, longer and shorter than visible light, invisible to the eye. I did not live to see them found. I died at forty-eight. But eight years later, a young German named Hertz made them in his laboratory.",
+  "source": "Original writing in the spirit of James Clerk Maxwell. Basis: Maxwell's papers On Physical Lines of Force (1861 to 1862), in which a mechanical model of the electromagnetic field gave a wave speed close to the measured speed of light (using Weber and Kohlrausch's electrical measurements), and A Dynamical Theory of the Electromagnetic Field (1865); Maxwell concluded that light is an electromagnetic wave. He did much of the calculation at his family estate, Glenlair, in Galloway, and checked the figures on returning to London. The four equations in their modern compact form are due to Oliver Heaviside."
+ },
+ {
+  "id": "p085",
+  "teacher": "hertz",
+  "title": "Sparks across a room: catching the invisible waves",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In the autumn of eighteen eighty-six, in my laboratory at Karlsruhe, I made a spark in one place, and saw a tiny answering spark in another, without any wire between them.",
+  "bridgeOut": "A tiny spark in a darkened room, seen through a magnifying glass, became the voice of the whole world, and engineering has never been quiet since.",
+  "body": "Maxwell's equations had said, more than twenty years before, that there should be invisible waves of electricity and magnetism, like light but with much longer wavelengths. Nobody had ever made one, or detected one. Many physicists in Germany were not even sure that Maxwell's theory was right. I set out to find out.\n\nMy apparatus was simple. On one side of the room, two brass rods with a small gap between them, connected to an induction coil, which made a rapid series of sparks jump across the gap. Each spark, if Maxwell was right, would set electricity sloshing back and forth in the rods very fast, many millions of times a second, and that sloshing should send out waves into the room.\n\nOn the other side of the room, I placed a simple loop of wire, almost a complete circle, but with a tiny gap in it, so small I had to watch it through a magnifying glass, in a darkened room. If waves were crossing the room, they should make electricity slosh in the loop too, and a tiny spark should jump across its little gap.\n\nI made the spark on one side. And on the other, in the darkness, peering through my lens, I saw the faintest little spark, a pinprick of light. The waves were there.\n\nOver the next two years, I tested them in every way. I showed that they travelled in straight lines, that they could be reflected from a sheet of zinc on the wall, focused with great curved mirrors, bent by a prism made of pitch, and blocked by a grid of wires in one direction but not another, all exactly like light. I measured their length, a few metres from crest to crest, and their speed, which was the speed of light. Maxwell was right. Light and these new waves were the same thing, differing only in size.\n\nMy students asked me what use these waves might be. I am remembered as saying that they were of no use whatever, that they merely proved Maestro Maxwell right. I am not sure I put it quite like that, and the recollection came later. But it is true that I did not foresee what was coming.\n\nWithin a few years of my death, at only thirty-six, a young Italian named Marconi was sending messages across the Atlantic with my waves. You now call them radio waves. They carry your music and your news, your telephone calls, the signals of satellites, the pictures from distant spacecraft. The unit of frequency, the number of waves per second, carries my name.",
+  "source": "Original writing in the spirit of Heinrich Hertz. Basis: Hertz's experiments at Karlsruhe from 1886 to 1888, in which a spark gap driven by an induction coil produced electromagnetic waves, detected by tiny sparks in a separate loop of wire across the room; he showed the waves could be reflected, focused and polarised like light and measured their wavelength, confirming Maxwell's theory; he died in 1894 aged 36; the unit of frequency, the hertz, is named after him. Doubtful: the remark often attributed to him, that the waves were of no use whatever, comes from later recollections of a conversation with students."
+ },
+ {
+  "id": "p086",
+  "teacher": "kelvin",
+  "title": "The first paid message sent through the air",
+  "mood": "wry",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "I spent a great part of my life on the telegraph cable that runs beneath the Atlantic Ocean, and so I took a particular interest when a young Italian began sending messages without any cable at all.",
+  "bridgeOut": "I paid my shilling to prove the point, and I have rarely spent a shilling better, for it bought a small piece of history.",
+  "body": "The cable had been a hard-won thing. The first one, in eighteen fifty-eight, worked for a few weeks and then failed, partly because the engineers ignored my advice and pushed too much electricity through it. It took eight more years, and much grief, and the great ship Great Eastern, before a lasting cable was laid in eighteen sixty-six. I was knighted for my part in it. Messages that had once taken ten days by ship now crossed the ocean in minutes.\n\nThen, in the eighteen nineties, Guglielmo Marconi, barely out of his teens, began sending signals by Hertz's invisible waves, with no wire at all. He came to England, and set up stations on the coast. I admit I was at first doubtful that the thing would ever be useful over great distances.\n\nIn June of eighteen ninety-eight, I visited his station at the Needles, on the Isle of Wight, and I asked to send messages, and I insisted on paying for them, a shilling each. I sent one to my old friend Professor Stokes in Cambridge. I wished to make the point that this was no longer a laboratory curiosity, but a service that could be bought and sold. I am told these were among the first paid messages ever sent through the air.\n\nThree years later, in December of nineteen hundred and one, Marconi sat in a hut on Signal Hill in Newfoundland, with a wire held aloft by a kite in a gale, and listened through an earpiece for a signal sent from Cornwall, across the whole width of the ocean. He reported hearing three faint clicks, the letter S in Morse code, repeated. Some have since wondered whether he truly heard it, through all the crackling of the storm, and the question is not entirely settled. But within a few years, wireless messages were crossing the Atlantic regularly, and ships at sea could call for help.\n\nMy cable lay on the floor of the ocean, a great iron snake, costing a fortune. Marconi's messages flew over it through the empty air, for the price of some masts and wires. I was not too proud to admire it.\n\nThe waves Hertz caught in his darkened room, which he thought of no use whatever, became a business within ten years.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: Guglielmo Marconi's wireless telegraph stations in the late 1890s, including the station at the Needles on the Isle of Wight, from which Kelvin sent paid messages on 3 June 1898, often described as the first paid wireless telegrams (one was to the physicist George Gabriel Stokes); Marconi's reception at Signal Hill, Newfoundland, on 12 December 1901, of the Morse letter S sent from Poldhu in Cornwall (some historians have doubted whether the signal was truly heard); Kelvin's earlier work on the transatlantic telegraph cable of 1858 and 1866."
+ },
+ {
+  "id": "p087",
+  "teacher": "feynman",
+  "title": "The electrons in your wires move slower than a snail",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "When you flick a light switch, the light comes on instantly.",
+  "bridgeOut": "So the next time you switch on a light, you can picture the electrons, all along the wires in the walls, shuffling politely back and forth, while the energy rushes past them at nearly the speed of light, which is a fine bit of engineering by nature.",
+  "body": "So you might think the electricity is racing along the wire at enormous speed. Here is a surprise: the electrons themselves are crawling.\n\nIn an ordinary copper wire carrying the current for a lamp, the electrons drift along at something like a fraction of a millimetre per second. Slower than a snail. If you could watch a single electron leave the switch, it might take hours to reach the bulb.\n\nSo how does the light come on at once? Think of a long garden hose, already full of water. When you turn the tap, water comes out of the far end immediately. Not the water that just left the tap; that water is still near your end. It is the water that was already sitting at the nozzle, pushed out by the push that travelled down the hose. The push travels fast. The water moves slowly.\n\nA wire is like that hose, full of electrons from end to end. When you close the switch, a push travels along the wire, carried by the electric field, at a large fraction of the speed of light. All the electrons along the whole wire start drifting almost at once, and the ones already in the bulb's filament start moving straight away, and the bulb lights.\n\nAnd in your house, with alternating current, the electrons are not even going anywhere. They jiggle back and forth fifty times every second, a tiny dance, going nowhere at all. The energy flows into the lamp, but the electrons mostly stay home.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the drift velocity of electrons in a typical household copper wire carrying a few amperes is of the order of a fraction of a millimetre per second, while the electromagnetic signal travels along the wire at a large fraction of the speed of light; in alternating current, the electrons mostly jiggle back and forth fifty times a second (in Britain) and barely travel at all."
+ },
+ {
+  "id": "p088",
+  "teacher": "jjthomson",
+  "title": "The corpuscle: the first particle smaller than an atom",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In April of eighteen ninety-seven, at the Royal Institution in London, I told an audience that the atom could be broken into pieces, and that I had found one of the pieces.",
+  "bridgeOut": "It began with a glowing glass tube in Cambridge, and a stubborn question about what was flying through it, and it ended by changing the philosophy of matter.",
+  "body": "For two thousand years, the atom had been the smallest thing there was. Its very name, from the Greek, means uncuttable. Chemists treated atoms as hard, simple little balls, different for each element, which could not be divided.\n\nBut there was a puzzle in my laboratory in Cambridge. When you take a glass tube, pump out nearly all the air, and pass electricity between two metal plates sealed inside, a strange glow appears, and rays stream from the negative plate, which is called the cathode. They make the glass at the far end glow green. They cast shadows. What were these cathode rays? Some thought they were a kind of light, a wave in the ether. Others thought they were particles.\n\nI set out to find out, by pushing on them. I found I could bend them with a magnet, and bend them with an electric field, between two charged plates inside the tube. Light cannot be bent like that. These were charged particles, negatively charged, flying through the tube. And by balancing the electric push against the magnetic push, I could measure how much charge each particle carried compared with its mass.\n\nThe answer was astonishing. These particles were enormously light, about a thousand times lighter than the lightest atom, hydrogen, or even lighter. And they were the same whatever metal I used for the cathode, whatever gas was left in the tube. They seemed to be a part of every kind of matter.\n\nI called them corpuscles. The world soon came to call them electrons. They were the first particles ever found that were smaller than atoms. The atom was not uncuttable after all. It had parts, and the electron was one of them. I am told that some of my audience at first thought I was having a joke at their expense.\n\nI imagined the atom as a sphere of positive charge with electrons scattered through it, like currants in a pudding. That picture turned out to be wrong, as my own student Rutherford showed some years later. But the electron itself was right, and it has been at the heart of everything since.\n\nEvery electric current is a flow of electrons. Every chemical bond is a sharing of electrons between atoms. The light from a bulb, the signal in a computer, the reason a metal shines, the reason you can see at all: all of it is electrons, doing what they do.",
+  "source": "Original writing in the spirit of J. J. Thomson, a paraphrase and not his own words. Basis: Thomson's experiments on cathode rays at the Cavendish Laboratory, Cambridge, announced at the Royal Institution on 30 April 1897, showing that the rays are made of negatively charged particles, which he called corpuscles, with a mass about a thousandth or less of a hydrogen atom (now known to be about one eighteen-hundred-and-thirty-sixth); the name electron, coined earlier by George Johnstone Stoney, was soon adopted; Thomson's Nobel Prize of 1906. Doubtful: the story that some of the audience thought he was pulling their legs comes from his own later recollection."
+ },
+ {
+  "id": "p089",
+  "teacher": "onnes",
+  "title": "The mercury that lost all resistance",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In July of nineteen hundred and eight, in my laboratory at Leiden, we made liquid helium for the first time, colder than anything that had ever existed on Earth.",
+  "bridgeOut": "The motto of my laboratory was through measurement to knowledge, and I have never regretted a single careful measurement, nor the history it made.",
+  "body": "Helium was the last of the gases that had refused to become liquid. Oxygen, nitrogen, hydrogen, all had been cooled and squeezed until they turned to liquid. But helium held out, needing a temperature only four degrees above absolute zero. It took us years of work, a great apparatus of pumps and pipes and glass vessels, and a team of skilled glassblowers and instrument makers, whom I trained in a school of my own. On the day we succeeded, there was so little of it, sitting in its glass vessel, so clear and still, that at first we could hardly see it.\n\nNow we had a cold bath like no other, and I wanted to know how things behave in it. One question that interested many people was what happens to the electrical resistance of metals as they get very cold. Resistance is the way a metal resists the flow of electricity, turning some of it into heat. Everyone knew that resistance falls as a metal cools. But what happens at the very bottom? Some thought it would fall smoothly to zero. Some thought it would rise again, as the electrons froze in place.\n\nWe chose mercury, because it could be made very pure. And in April of nineteen eleven, as we cooled a thin thread of frozen mercury in liquid helium, we watched its resistance fall gently, and then, at about four degrees above absolute zero, it dropped suddenly to nothing. Not to a small amount. To nothing at all, so far as we could measure.\n\nAt first we suspected a fault in the apparatus, a short circuit somewhere. We checked and checked again. It was real. Below a certain temperature, the mercury carried electricity with no resistance whatsoever. I called it the supraconductive state. You call it superconductivity.\n\nLater, we did something still more remarkable. We started a current flowing round a closed ring of superconducting metal, and then removed the battery. The current went on flowing, round and round, with nothing to push it, and no loss, for as long as the ring was kept cold. In later laboratories, such currents have been kept flowing for years.\n\nIt took nearly fifty years for anyone to explain how it works. It turns out to be a quantum effect, in which electrons pair up and move together through the metal in a single, orderly crowd, too well organised to be scattered.\n\nToday, superconducting magnets, kept cold with liquid helium, are inside the scanners in hospitals that look inside the human body.",
+  "source": "Original writing in the spirit of Heike Kamerlingh Onnes. Basis: Kamerlingh Onnes's liquefaction of helium at Leiden on 10 July 1908, reaching about 4 kelvin; the discovery on 8 April 1911, with Gilles Holst and the laboratory's technicians, that the electrical resistance of mercury vanished below about 4.2 kelvin; superconductivity, explained in 1957 by Bardeen, Cooper and Schrieffer; persistent currents in superconducting rings that flow for years; modern uses in MRI scanners. Onnes's laboratory motto was Door meten tot weten, through measurement to knowledge."
+ },
+ {
+  "id": "p090",
+  "teacher": "somerville",
+  "title": "The northern lights: the Sun's breath on the sky",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "On a clear winter's night in the far north, if you are fortunate, the sky begins to glow.",
+  "bridgeOut": "I find it very lovely that the Sun, ninety million miles away, should breathe upon the Earth, and that our planet's hidden magnetism, born in its molten iron heart, should catch that breath and turn it into light, silently, high above the sleeping towns of the north, as it has done throughout history.",
+  "body": "At first it may be only a faint green arc, low over the horizon, like a cloud lit from within. Then it brightens and rises, and begins to move: curtains of green light, folded and rippling, as though stirred by a wind high above, with fringes of pink and violet at their hems. They brighten and fade, drift and gather, sometimes for hours, in perfect silence. The people of the north have watched them for thousands of years, and told many stories about them.\n\nIn my own lifetime, natural philosophers suspected that the aurora had something to do with magnetism. Compass needles were seen to tremble and wander when the aurora was bright, and the lights seemed to arrange themselves around the magnetic pole. On the first of September, eighteen fifty-nine, an English astronomer named Carrington, sketching sunspots, saw two brilliant patches of white light flare up on the face of the Sun, and fade within minutes. The next night, auroras blazed across the skies of the world, seen as far south as the Caribbean, and the telegraph wires crackled and sparked.\n\nWe now know what happens. The Sun is always breathing out a thin wind of charged particles, streaming outwards in all directions, a solar wind. When this wind reaches the Earth, most of it is turned aside by our magnetic field, which wraps around the planet like an invisible shield, the very field that Gilbert found in his little magnetic sphere. But near the poles, where the lines of the field dip down into the Earth, some of the particles are guided inwards, down into the thin air high above the ground, a hundred kilometres up and more.\n\nThere they strike the atoms of the air and make them glow, just as electricity makes the gas glow in a neon sign. Oxygen glows green, and higher up, where the air is thinnest, a deep red. Nitrogen glows blue and violet. The shimmering curtains trace the shape of the Earth's magnetic field, drawn in coloured light.\n\nWhen the Sun is especially stormy, flinging out great clouds of particles, the aurora can spread far from the poles, and people in England, and sometimes much further south, may look up and see the northern sky turn green and red.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: the aurora, caused by charged particles from the Sun, carried by the solar wind and guided by the Earth's magnetic field into the upper atmosphere near the poles, where they make oxygen glow green (about 100 to 250 kilometres up) and red (higher), and nitrogen blue and purple; Kristian Birkeland's terrella experiments in the early 1900s; the solar flare seen by Richard Carrington on 1 September 1859, followed by auroras seen as far south as the Caribbean. Somerville wrote on terrestrial magnetism in On the Connexion of the Physical Sciences."
+ },
+ {
+  "id": "p091",
+  "teacher": "curie",
+  "title": "Why a magnet is a magnet, and the heat that undoes it",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Why is a lump of iron magnetic, while a lump of copper is not?",
+  "bridgeOut": "But I have always loved this simpler thing: that heat and order are rivals, and that a rock can remember the direction of north for millions of years, which makes geology a kind of magnetic history.",
+  "body": "It is a deeper question than it seems, and I spent some of my happiest years on it.\n\nEvery atom of iron is, in a sense, a tiny magnet, with its own north and south. This comes from the electrons inside it, which behave as though they were spinning, each one a minute magnet of its own. In most substances, the electrons pair up, spinning opposite ways, and their magnetism cancels out. In iron, some of them do not pair, and so each iron atom keeps a little magnetism.\n\nBut that is not enough. In an ordinary iron nail, the tiny atomic magnets are not all pointing the same way. A Frenchman named Weiss suggested, a few years after my work, that iron is divided into many small regions, called domains, each one containing millions of atoms all pointing the same way, a little magnet in itself. But the domains point every which way, so that, in an ordinary nail, they cancel one another out, and the nail as a whole is not magnetic.\n\nStroke the nail with a magnet, and the domains begin to line up, all turning to face the same way, and their magnetism adds together, and the nail becomes a magnet. It is like a crowd of people in a square, all facing in different directions, who suddenly all turn to face a band as it begins to play.\n\nIn my doctoral work, I studied what heat does to magnetism. I heated iron and other substances in a furnace and measured their magnetism as they grew hotter. And I found that at a certain temperature, for iron about seven hundred and seventy degrees, the magnetism suddenly vanishes. The heat makes the atoms tremble so violently that they can no longer stay lined up. The orderly crowd breaks into a jostling mob. Let the iron cool below that temperature again, and the alignment can return. That temperature is now called the Curie point, after me.\n\nThere is a beautiful consequence. When lava pours out of a volcano and cools, the iron-bearing minerals inside it pass through their Curie point, and as they do, their tiny magnets line up with the Earth's magnetic field of that moment, and are frozen in place. The rock becomes a record of which way north was, on the day it cooled. Geologists have read these records in rocks all over the world, and found that the Earth's magnetic field has flipped, north and south trading places, many times over the ages.\n\nMy wife, Marie, and I later turned to radioactivity, and that is the work for which we are best remembered.",
+  "source": "Original writing in the spirit of Pierre Curie. Basis: Curie's doctoral work of 1895 on magnetism at different temperatures, showing that ferromagnetic materials lose their strong magnetism above a certain temperature, now called the Curie point (about 770 degrees Celsius for iron); Pierre Weiss's theory of magnetic domains (1907); the origin of magnetism in the spin of electrons, understood with quantum mechanics in the 1920s; volcanic rocks record the Earth's field as they cool through the Curie point."
+ },
+ {
+  "id": "p092",
+  "teacher": "volta",
+  "title": "The torpedo fish and the artificial electric organ",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "When I built my pile of metal discs and wet card, I gave it a second name, which few people remember.",
+  "bridgeOut": "Many of the best inventions are like that, a careful imitation of something nature already knew how to do, turned into engineering.",
+  "body": "I called it an artificial electric organ.\n\nI was thinking of a fish. In the warm seas around Italy lives a flat, round fish, a kind of ray, called the torpedo. If you touch it, you receive a numbing shock, strong enough to make your arm go dead. The ancient Greeks and Romans knew it well, and Roman doctors even laid live torpedoes on the heads of patients suffering from headaches, hoping the shock would cure them.\n\nIn seventeen seventy-two, an Englishman named John Walsh showed that the torpedo's shock was electrical, the same kind of thing as the sparks from a charged jar. And when anatomists opened the fish, they found inside it two great organs, one on each side, made of stacks of thin, flat cells, piled on top of one another in columns, hundreds of them, like stacks of coins.\n\nWhen I built my pile, I saw the resemblance at once. My column of discs, zinc, copper, wet card, zinc, copper, wet card, was a crude copy of the torpedo's columns of cells. In both cases, the trick was the same: many small electrical effects, stacked one on top of another, adding up to a powerful one. Each cell in the fish makes only a tiny voltage, like each pair of discs in my pile. But a column of hundreds adds them together.\n\nThe most powerful of all electric fish is the electric eel of South America, which can give a shock of several hundred volts. A great traveller, Alexander von Humboldt, described in eighteen hundred how fishermen in Venezuela drove horses into a muddy pool full of eels, so that the eels would exhaust their shocks on the horses, and could then be caught safely. He wrote that the eels pressed themselves against the bellies of the horses, and that several horses were stunned and drowned. For two hundred years, many people thought he must have exaggerated.\n\nBut recently, a careful American scientist found that electric eels, when threatened, really do leap up out of the water and press their chins against whatever is threatening them, so that their shock passes more powerfully into it. Humboldt, it seems, had told the truth.\n\nI find it wonderful that the first battery, which began the electrical age, was partly inspired by a fish. Nature had been building electric organs in the sea for millions of years before I stacked my first coins. I only noticed, and copied, and called my copy by the fish's name.",
+  "source": "Original writing in the spirit of Alessandro Volta. Basis: the electric organs of the torpedo ray and the electric eel, known since antiquity (Roman doctors used torpedo shocks for headaches); John Walsh's demonstration in 1772 that the torpedo's shock is electric; Volta's letter of 1800 describing his pile as an artificial electric organ, modelled on the stacked cells of the torpedo; Alexander von Humboldt's account of electric eels attacking horses in a pool near Calabozo, Venezuela, in 1800, long doubted but supported by Kenneth Catania's experiments (2016) showing eels leap from the water to shock."
+ },
+ {
+  "id": "p093",
+  "teacher": "blackstone",
+  "title": "The lightning rod that went to court",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "science"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "bridgeIn": "It is not often that a lawsuit turns on a point of natural philosophy, and so I record with interest a case from the town of Saint-Omer, in the north of France, concerning a man, his house and a pointed iron rod.",
+  "bridgeOut": "The lesson for lawyers is this: when a court must judge a question of science, it should hear the science, and the law will follow it.",
+  "body": "In seventeen eighty, a gentleman of that town, Monsieur de Vissery, a lawyer with a taste for the sciences, read of Dr Franklin's lightning rods, and resolved to protect his house with one. He erected an iron rod upon his chimney, with a gilded point and a sword blade, I am told, as decoration, and ran a conductor down to the ground.\n\nHis neighbours were alarmed. They believed that the rod would draw the lightning down upon the town, and set them all alight. They petitioned the magistrates, who ordered the rod to be taken down. Monsieur de Vissery, a man of spirit, refused, and appealed to the higher council of the province at Arras.\n\nThe case came on in seventeen eighty-three, and he was represented by a young advocate of that city, aged twenty-five, named Maximilien de Robespierre. The young man argued, with great eloquence and at great length, that the lightning rod was a triumph of reason and science, that it had been proved safe and useful in many countries, and that to forbid it was to bow to superstition and ignorance. The council found in favour of the rod. The young advocate had his speech printed, and sent a copy to Dr Franklin himself.\n\nThe point of law is a fine one. A man may do with his own house what he pleases, so long as he does no injury to his neighbours. The neighbours claimed the rod endangered them, by inviting the lightning. The defence replied that, far from inviting it, the rod offered it a safe road to the ground, and so protected not only the house but the street. The question of injury was therefore a question of fact, and the facts were the facts of electricity. The court was obliged to become, for an afternoon, a court of natural philosophy.\n\nI note, too, that the neighbours' fear was not entirely foolish. A pointed rod does attract the lightning, in a sense, to itself. That is its purpose. The question was whether being attracted to the rod was safer than striking the chimney. It is.\n\nThe young advocate later became famous for very different reasons, in the stormier politics of his country, and that is no part of my commentary. But on this one occasion, I think he argued well, and for the right side.",
+  "source": "Original writing in the spirit of Sir William Blackstone. Basis: the lightning rod affair of Saint-Omer in northern France: in 1780 Charles Dominique de Vissery de Bois-Vale put up a lightning rod on his house; frightened neighbours petitioned, and the town authorities ordered it removed; he appealed to the provincial council at Arras, where in 1783 the young lawyer Maximilien de Robespierre argued successfully for the rod, on the grounds of science and reason; Franklin was sent a copy of Robespierre's printed speech. Blackstone died in 1780, so his commentary here is imagined."
+ },
+ {
+  "id": "p094",
+  "teacher": "johnson",
+  "title": "The Abbe Nollet's leaping monks",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "religion",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "I have heard many accounts of the experiments of the natural philosophers, but none has given me more quiet satisfaction than that of the Abbe Nollet and his monks.",
+  "bridgeOut": "But I shall always picture the line of brown-robed brothers, rising from the ground as one, and settling back down in perfect silence, as the finest leap ever made in the cause of science.",
+  "body": "The Abbe was a French cleric of great ingenuity, and a lecturer on natural philosophy to the King of France. In the year seventeen forty-six, a new contrivance had been brought from Holland, the Leyden jar, a glass jar coated inside and out with metal, which could store a great charge of electricity, and release it all at once, in a single violent shock. The Dutch professor who first received one wrote that he would not take a second such shock for the whole kingdom of France.\n\nThe Abbe, being French, was less easily deterred. He wished to know how fast the electric fire travels. And so, before the King at Versailles, he arranged one hundred and eighty soldiers of the guard in a line, each holding hands with the next, and discharged a Leyden jar through the first. The entire line leapt into the air at the same instant. His Majesty was greatly diverted.\n\nNot content with soldiers, the Abbe then persuaded the brothers of a Carthusian monastery in Paris to stand in a line, about two hundred of them, each joined to the next by a length of iron wire, so that the line stretched for something like a mile. The jar was discharged. And, as one, two hundred monks, men of a silent order, devoted to contemplation, sprang into the air together, without a word.\n\nI have thought much about this scene. There is a moral in it, though I am not certain which. Perhaps it is that the electric fire travels faster than any man can observe, for not one monk could be seen to jump before his neighbour. Perhaps it is that a vow of silence is no protection against natural philosophy. Or perhaps it is that the Church and the sciences, so often thought to be at odds, may on occasion move together, with remarkable unanimity, when sufficiently encouraged.\n\nI confess I should like to have heard the conversation in the refectory that evening, had there been any conversation, which, the order being silent, there was not. I imagine a great deal of meaningful looking.\n\nThe experiment showed, in its way, something true and important: that electricity passes along a conductor almost instantly, over a great distance, which in time would lead to the telegraph, and to messages crossing the world in a moment.",
+  "source": "Original writing in the spirit of Samuel Johnson; gentle satire. Basis: the demonstrations of the Abbe Jean-Antoine Nollet, who in 1746 sent the discharge of a Leyden jar through a line of 180 royal guards before King Louis XV at Versailles, and then through a line of about 200 Carthusian monks in Paris, joined by iron wires and stretching about a mile, who all jumped at once, showing that electricity travels very fast; the Leyden jar was invented in 1745 and 1746 by Ewald von Kleist and Pieter van Musschenbroek. Johnson's commentary is invented."
+ },
+ {
+  "id": "p095",
+  "teacher": "socrates",
+  "title": "Philosophers versus Historians, round three: is a field real, or only a way of doing sums? The philosopher's case",
+  "mood": "reflective",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "round": "r03",
+  "side": "philosophers",
+  "bridgeIn": "Let us ask, my friends, whether a field is a real thing, or only a clever way of doing sums.",
+  "bridgeOut": "But tonight, when you feel the warmth of a lamp on your skin, you may say to yourself, with a philosopher's caution, that you are being touched by a field.",
+  "body": "A physicist tells you that around every magnet there is a magnetic field, filling the space, invisible, with a certain strength and direction at every point. You cannot see it, or touch it, or weigh it. You see only what it does: the compass needle turns, the iron filings arrange themselves, the paperclip leaps to the magnet. Why, then, should we say that the field itself exists, and not merely the magnet and the paperclip?\n\nOne might say: the field is a bookkeeping device. If I want to know how a magnet will push on a piece of iron placed somewhere, I can calculate the field at that spot, and the field tells me the push. It is like a map. A map of the weather tells you where it will rain, but no one thinks the lines on the map are floating in the sky.\n\nBut consider this. Light, I am told, is a ripple in the electric and magnetic field. When the Sun sends out light, it takes about eight minutes to reach the Earth. During those eight minutes, where is the light? It has left the Sun. It has not yet reached the Earth. The Sun might, in that time, go dark, and the light would still be on its way. The light is not in the Sun or in the Earth. It is in the space between, travelling.\n\nAnd this travelling thing carries energy. When it arrives, it warms your face and grows the wheat. Energy, we are told, cannot be created or destroyed. So during those eight minutes, the energy must be somewhere. And the only place it can be is in the field itself, in the trembling of the empty space between Sun and Earth.\n\nSo here is the philosopher's case. A thing that carries energy, that travels from place to place, that takes time to arrive, that can push and be pushed, seems to me to have every mark of being real. If the field is only a map, then it is a map that warms you in the sunshine. Faraday thought the lines of force were real, and his intuition was good.\n\nAnd yet I do not want to close the question too firmly. The physicists today tell me that even fields may not be the final story, that underneath them there may be something stranger. Every generation finds that what it thought was the bedrock has another layer beneath. Perhaps reality is not a thing we arrive at, but a direction we keep walking in.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him, a paraphrase. Basis: the debate over whether electric, magnetic and gravitational fields are physical things or calculating devices; Faraday's view of lines of force as real; the field carrying energy and momentum, so that light travels across empty space carrying energy for eight minutes between the Sun and the Earth; the question of realism in the philosophy of science."
+ },
+ {
+  "id": "p096",
+  "teacher": "herodotus",
+  "title": "Philosophers versus Historians, round three: is a field real, or only a way of doing sums? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "round": "r03",
+  "side": "historians",
+  "bridgeIn": "I am a historian, and when I am asked whether something is real, I like to look at how people's opinions about it have changed over time.",
+  "bridgeOut": "What we call real seems to depend, rather a lot, on when we happen to be living, and that is what makes it history.",
+  "body": "And the field, I can tell you, has had a most changeable career.\n\nIn the days of Newton, there were no fields at all. There were bodies, and forces between them, acting at a distance across empty space. Newton himself was uneasy about this, and thought it absurd that one body should act on another through a vacuum without anything in between. But he could not find the go-between, and he refused to invent one.\n\nThen, in the eighteen thirties and forties, a bookbinder's boy named Faraday began drawing lines of force, curving round magnets and charges. Most learned men thought these lines were a pretty picture, a crutch for a man who could not do mathematics. They were polite about it, but they did not take them literally.\n\nThen Maxwell came. At first, he did not think fields were things in themselves either. He imagined that space was filled with a kind of jelly, or a machinery of tiny wheels and spinning cells, an ether, and that the field was a state of strain in this ether, as a wave is a state of the water. So for Maxwell, at first, the real thing was the ether, and the field was only how the ether was behaving.\n\nFor forty years, physicists searched for the ether. They expected the Earth to be moving through it, as a ship moves through the sea, and they tried to measure the ether wind. They found nothing. In nineteen hundred and five, a young man named Einstein said, in effect, that there is no ether, and no need for one. The field can exist by itself, in empty space, with nothing underneath.\n\nSo the field, which began as a picture, became a state of a substance, and then, when the substance vanished, became a substance in its own right. And in the twentieth century, physicists went further, and said that even the particles of matter, the electrons and the rest, are ripples in fields. Now the field is not only real; it is almost the only thing that is.\n\nMy case, then, is this. Whether a field is real is not a question with one answer for all time. Each age has given a different answer, and each answer was reasonable given what was known. The field has been demoted and promoted more often than a general in a long war.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: the history of the field idea: Newton's unease about action at a distance; Faraday's lines of force (1830s to 1850s), regarded by many contemporaries as a pictorial aid; Maxwell's mechanical models of the ether (1861) and his later field equations (1865); the long belief in a luminiferous ether as the medium of the field, abandoned after Michelson and Morley (1887) and Einstein (1905); quantum field theory in the twentieth century. Historians of science such as Mary Hesse (Forces and Fields, 1961) have traced this history."
+ }
+]

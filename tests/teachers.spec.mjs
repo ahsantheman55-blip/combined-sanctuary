@@ -167,6 +167,33 @@ console.log('\n=== Imaginative Teachers');
   await p.click('#tchStop'); await cx.close();
 }
 
+console.log('\n=== Play from one collection (opt-in shuffle)');
+{
+  const { p, cx, errs } = await open('iphone');
+  ok(await p.evaluate(() => document.getElementById('tchOnly').value === '' && window.USTeachers.only() === ''), 'Play from defaults to all collections');
+  const opts = await p.evaluate(() => [...document.getElementById('tchOnly').options].map(o => o.value));
+  ok(opts.length === manifest.collections.length + 1, 'Play from lists every collection', opts);
+  const target = manifest.collections[manifest.collections.length - 1].id;
+  await p.selectOption('#tchOnly', target);
+  await p.fill('#tchSession', '90'); await p.dispatchEvent('#tchSession', 'input');
+  const ids1 = await p.evaluate(() => window.USTeachers.planSession().map(x => x.meta.id));
+  ok(ids1.length > 0 && ids1.every(id => id.startsWith(target + '.')), 'a session plan uses only the chosen collection', ids1.slice(0, 5));
+  ok(/^Playing only /.test(await p.textContent('#tchProgress')), 'progress line says which collection is playing');
+  const st = await p.evaluate(() => window.USTeachers.state());
+  const n = manifest.collections.find(c => c.id === target).pieces;
+  ok(st.only === target && st.cbags[target].length === n && new Set(st.cbags[target]).size === n, 'the collection has its own saved bag with every piece once', { len: st.cbags[target].length, n });
+  const { p: p2, cx: cx2 } = await open('iphone');
+  await p2.selectOption('#tchOnly', target);
+  const bag2 = await p2.evaluate(() => window.USTeachers.state().cbags);
+  ok(JSON.stringify(bag2[Object.keys(bag2)[0]]) !== JSON.stringify(st.cbags[target]), 'a fresh session shuffles the collection into a different order');
+  await cx2.close();
+  await p.selectOption('#tchOnly', '');
+  const ids3 = await p.evaluate(() => window.USTeachers.planSession().map(x => x.meta.id));
+  ok(new Set(ids3.map(id => id.split('.')[0])).size > 1, 'All collections goes back to the usual mixed shuffle', ids3.slice(0, 5));
+  ok(errs.length === 0, 'no page errors (play from)', errs);
+  await cx.close();
+}
+
 await b.close(); server.close();
 console.log('\n' + pass + ' passed, ' + fail + ' failed');
 process.exit(fail ? 1 : 0);

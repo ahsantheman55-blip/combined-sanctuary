@@ -1,0 +1,255 @@
+[
+ {
+  "id": "p013",
+  "teacher": "chatelet",
+  "title": "Brass balls in soft clay: the quarrel over living force",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the early seventeen twenties, a Dutch professor called 's Gravesande dropped brass balls into a tray of soft clay, and measured the dents they made.",
+  "bridgeOut": "The science of motion, it turns out, was also a lesson in how to disagree well.",
+  "body": "He dropped them from different heights, so that they struck the clay at different speeds. And he found something that ought to have been simple, but which split the learned world of Europe in two for half a century. A ball striking the clay twice as fast did not make a dent twice as deep. It made a dent four times as deep. Three times as fast, and the dent was nine times as deep.\n\nI read of these experiments at my house at Cirey, in the east of France, where I worked through the nights with my books and candles and my good friend Voltaire. And I saw at once what they meant. There was a great quarrel in those days. The followers of Descartes and of Newton said that the true measure of a moving body's force was its mass times its speed. The followers of Leibniz said it was the mass times the speed multiplied by itself again, the speed squared. They called this second quantity vis viva, living force.\n\nThe clay took the side of Leibniz. Whatever it is that a moving ball carries, the thing that can dig, and crush, and do work, grows with the square of the speed. Double the speed of a cart, and it can do four times the damage. I put this into my book on physics in seventeen forty, and I was proud to have the clay on my side, even though it meant contradicting some very great men.\n\nAs it turned out, both parties were partly right, as happens in so many quarrels. Mass times speed is momentum, and it is perfectly conserved, as Newton's followers said. Mass times speed squared is, apart from a half that later teachers put in front, what we now call kinetic energy, the energy of motion, and Leibniz's followers were right that it is the measure of what a moving body can do. They were talking about two different treasures, and each was real.\n\nI spent my last years translating Newton's great book from Latin into French, adding my own commentary, working in a race against time while expecting a child. I finished it, and I died a few days after the birth, in seventeen forty-nine. My translation was published ten years later, and it is still the standard French translation today.\n\nWhen you hear a speed limit near a school, think of the clay. A car going at forty carries not twice but four times the living force of a car at twenty. The brass balls of 's Gravesande are quietly behind every road sign that asks us to slow down.",
+  "source": "Original writing in the spirit of Emilie du Chatelet, a paraphrase. Basis: Willem 's Gravesande's experiments of about 1722, dropping brass balls into soft clay; du Chatelet's Institutions de physique (1740), which defended Leibniz's vis viva (mass times speed squared) against the Newtonian quantity of motion; her French translation of Newton's Principia, published in 1759, ten years after her death in 1749. The modern resolution is that momentum and kinetic energy are both real and both conserved in their own ways."
+ },
+ {
+  "id": "p014",
+  "teacher": "joule",
+  "title": "The paddle wheel and the warm water",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I was a brewer's son from Salford, near Manchester, and I spent my evenings measuring very small rises in temperature.",
+  "bridgeOut": "The falling weight and the warm water are the same treasure in two different coins.",
+  "body": "My question was a simple one. When you stir a liquid, does it get warmer? And if it does, how much warmer, for how much stirring? Everybody knew that rubbing things together makes heat. But nobody had measured exactly how much heat a given amount of work would make.\n\nSo I built an apparatus. A brass paddle wheel sat inside a closed copper vessel full of water. Its axle was wound with string, and the string ran over pulleys to two lead weights. When the weights fell, slowly, through a measured height, they turned the paddles, and the paddles churned the water. Fixed vanes inside the vessel stopped the water from simply swirling round, so that all the motion was turned into a kind of churning disorder.\n\nThen I wound the weights up and let them fall again, twenty times over, and read my thermometer, which I could read to a small fraction of a degree. The water grew warmer. Not by much, about half a degree Fahrenheit after all those falls, but always by the same amount for the same fall. A certain weight falling through a certain height always made a certain quantity of heat. Work and heat were two forms of the same thing, and could be traded at a fixed rate of exchange.\n\nWhen I first presented this at the British Association in Oxford in eighteen forty-seven, the chairman asked me to be brief, and I expected the paper to pass without comment. Then a young man in the audience, William Thomson, stood up and asked questions, and that was the beginning of everything. He later became Lord Kelvin, and he and I became friends and worked together for years.\n\nThomson told a story about me, that on my honeymoon in the Alps that same summer, I carried a thermometer to measure whether the water at the bottom of a waterfall was warmer than at the top, as it ought to be, since the falling water is stirred into heat by its landing. It is a charming story, though I would not put too much weight on it. The waterfall, I believe, was too full of spray to give a fair reading.\n\nToday, the unit of energy carries my name. Every time you read the energy content on a packet of food, in kilojoules, you are using my paddle wheel. When you brew a cup of tea tonight, think of the water warming in my copper vessel, stirred by falling weights.",
+  "source": "Original writing in the spirit of James Prescott Joule. Basis: Joule's experiments of the 1840s, especially the paddle-wheel apparatus (1845 onwards) in which falling weights stirred water and warmed it; his report at the British Association meeting in Oxford in 1847, where William Thomson (later Lord Kelvin) was in the audience. Doubtful: the story that Joule took thermometers on his honeymoon in 1847 to measure the temperature at the top and bottom of a waterfall near Chamonix comes from Thomson's later recollection and may be embroidered."
+ },
+ {
+  "id": "p015",
+  "teacher": "rumford",
+  "title": "Boring cannons in Munich: heat is a kind of motion",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "I have had a life of adventure: born in Massachusetts, a soldier for the King, then a minister of the Elector of Bavaria, and a count of the Holy Roman Empire.",
+  "bridgeOut": "And the philosophers, who had built a whole system on an invisible fluid, had to learn again that an idea is only as good as its last experiment.",
+  "body": "But I think the thing I am proudest of happened in a factory in Munich, where cannons were made.\n\nA cannon in those days was cast as a solid lump of brass, and then a hole was bored down its middle with a great steel drill, turned by horses walking round and round. I was in charge of the arsenal, and I noticed that the cannons became astonishingly hot while they were being bored, and so did the brass shavings that fell from them.\n\nThe learned men of my day said that heat was a fluid, which they called caloric. Caloric was thought to be an invisible, weightless substance that soaked into things and flowed out of them. When you drill a cannon, they said, you squeeze the caloric out of the brass, as you squeeze water out of a sponge.\n\nI did not believe it. So I made an experiment. I took a deliberately blunt borer, which would make very few shavings, and pressed it hard against the bottom of a hole in a cannon. I surrounded the whole thing with a box of cold water and set the horses walking. After an hour, the water was noticeably warmer. After two hours, it was hot. And after about two and a half hours, it boiled. I recorded that the bystanders were amazed to see so much cold water heated and made to boil without any fire.\n\nNow here is the point. The heat kept coming, as long as the horses kept walking. It seemed quite inexhaustible. A sponge runs dry. If heat were a substance squeezed from the brass, the brass would sooner or later run out of it. It never did. Whatever heat was, it seemed to be made by the motion itself, and anything that can be made without limit by motion, I argued, cannot be a material substance. It must be a kind of motion.\n\nI was right, though it took another fifty years, and Mr Joule's paddle wheel, before most people agreed. Heat is the jostling of the tiny parts of things. When you rub your hands together, you are making their particles dance.\n\nI like to think the horses deserve some of the credit. They walked in patient circles for hours, while a whole theory of nature quietly collapsed beside them.",
+  "source": "Original writing in the spirit of Count Rumford, Benjamin Thompson, a paraphrase. Basis: Rumford's paper An Experimental Enquiry Concerning the Source of the Heat which is Excited by Friction (Philosophical Transactions, 1798), describing a blunt borer turned by horses inside a brass cannon barrel in the Munich arsenal, which boiled a quantity of water in about two and a half hours, to the astonishment of bystanders, as he reports. He concluded heat could not be a material substance, against the caloric theory."
+ },
+ {
+  "id": "p016",
+  "teacher": "huygens",
+  "title": "The pendulum's long sigh: height and speed trading places",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Lift a pendulum to one side and let it go, and watch what it does with its height.",
+  "bridgeOut": "The arithmetic of height and speed is one of the sweetest little sums in all of mathematics.",
+  "body": "At the top of its swing, for one brief instant, the bob is perfectly still. It has height, but no speed. Then it falls, curving down, and as it loses height it gains speed, until at the very bottom it is rushing fastest and is lowest. Then it climbs the other side, slowing as it rises, until at the top it is still once more, at the same height as it began.\n\nHeight has become speed, and speed has become height again. Two different things, trading places, back and forth, like breath going in and out.\n\nI noticed long ago, working on my clocks, a rule that governs this trading. A body that slides down any smooth path, steep or gentle, straight or curved, will reach the bottom with exactly the speed it would have gained by simply falling straight down from the same height. And if it then runs up another smooth slope, it will climb back to exactly the same height it started from, no higher and no lower. The shape of the path does not matter at all. Only the heights matter.\n\nGalileo knew something like this. He showed that a ball rolling down one ramp would climb up another to its starting height, even if the second ramp were gentler and the ball had further to go. And he wondered what would happen if the second ramp were laid quite flat. Then the ball, never reaching its height, would roll on and on.\n\nLater generations gave names to the two things being traded. The stored possibility of the height is called potential energy, and the energy of the motion is called kinetic energy. Their sum, in a perfect pendulum, never changes. The pendulum is simply moving its energy from one pocket to the other and back again.\n\nOf course, a real pendulum slowly dies away. The air rubs against it, the pivot creaks with a little friction, and each swing is a little shorter than the last. But the energy is not lost. It has gone into warming the air and the pivot by an amount too tiny to feel. That is why my clocks needed a falling weight, to give the pendulum a small push each swing and make up what the air had taken.\n\nA child on a swing in a park knows all of this without knowing any of it. She goes up, she comes down, she rushes through the bottom with her stomach turning over, and she rises again, almost weightless at the top, before the long fall back.",
+  "source": "Original writing in the spirit of Christiaan Huygens. Basis: the exchange of potential and kinetic energy in a swinging pendulum and on a curved track; Huygens's own result, in Horologium Oscillatorium (1673) and earlier work, that a body sliding down a smooth path can rise again to the height it started from, whatever the shape of the path; his work on colliding bodies, in which he noticed that the sum of mass times speed squared was kept in elastic collisions."
+ },
+ {
+  "id": "p017",
+  "teacher": "johnson",
+  "title": "I sell here what all the world desires: power",
+  "mood": "wry",
+  "thread": "wise-things",
+  "subjects": [
+   "literature",
+   "history",
+   "economics",
+   "engineering"
+  ],
+  "opens": "literature",
+  "closes": "engineering",
+  "bridgeIn": "My friend Mr Boswell, a young man with a great appetite for the remarkable, once went to see the works of Mr Matthew Boulton at a place called Soho, near Birmingham.",
+  "bridgeOut": "Every engine since has measured itself against a horse, and found the comparison flattering to both.",
+  "body": "I was not with him, and he wrote that he wished I had been. He came back with a sentence that I have never forgotten, and I give it you as he wrote it down. Mr Boulton, showing him the engines, said: I sell here, sir, what all the world desires to have. And the thing he sold was power.\n\nNow power, in the language of the natural philosophers, is a very particular word. It is not the same as energy, nor the same as force. Power is how fast energy is used, or how quickly work is done. A man may carry a ton of coal up a hill in a week, a basket at a time, or a steam engine may lift it in a minute. The work is the same; the power is very different. Power is work divided by time.\n\nMr Boulton's partner, Mr James Watt, a quiet and anxious Scotsman, had made the steam engine far thriftier, so that it burned much less coal for the same work. And when he came to sell his engines, he needed a way to tell a mill owner how much labour a machine would replace. What did the mill owner know? He knew horses. So Mr Watt is said to have watched horses turning mill wheels, and worked out how much a horse could do in a minute, and called it one horsepower. The exact horses he watched, and how generous he was to them, are matters of some dispute.\n\nI confess I find it delightful that the measure of the new machines was taken from the oldest servant of mankind. It is as though the engine, in its first years, had to introduce itself politely by saying how many horses it was worth.\n\nA hundred years later, the men of science named their unit of power after Mr Watt himself. A light bulb uses so many watts; a kettle uses a few thousand; a person climbing the stairs briskly works at a few hundred. A horse, I am told, can manage seven hundred and fifty or so, for a short while, which is roughly one horsepower. Mr Watt was not so far wrong.\n\nIn my Dictionary, I defined many words as they were used in my day. I did not foresee that a Birmingham merchant would take the plain word power and sell it by the yard, and that the whole world would buy.",
+  "source": "Original writing in the spirit of Samuel Johnson. Basis: James Watt's improvements to the steam engine (separate condenser, patented 1769) and his partnership with Matthew Boulton at the Soho Manufactory near Birmingham; Watt's horsepower, set in the early 1780s at about 33,000 foot-pounds per minute, said to be based on observations of mill horses (the exact basis is uncertain); the watt, the modern unit of power, named for him in 1882. The Boulton quotation is checked word for word against Boswell's Life of Johnson as printed in Project Gutenberg ebook 13520; Johnson was not present at the visit in 1776.",
+  "quotes": [
+   {
+    "text": "I sell here, sir, what all the world desires to have",
+    "source": "Matthew Boulton to James Boswell at Soho, 1776, in Boswell's Life of Johnson (1791; Boswell died 1795, public domain), Project Gutenberg ebook 13520"
+   }
+  ]
+ },
+ {
+  "id": "p018",
+  "teacher": "einstein",
+  "title": "The little equation: energy asleep inside mass",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In the autumn of nineteen hundred and five, I sent a little paper of three pages to a journal in Berlin, a sort of afterthought to the bigger paper on motion I had sent that summer.",
+  "bridgeOut": "Whether that makes the world more solid or less solid, I leave to the philosophers to decide.",
+  "body": "It asked a modest question. If a body gives out energy, say by glowing and sending out light, does it become lighter? Not lighter in colour, but lighter in mass, less stubborn when you push it?\n\nThe answer, following from my ideas about light and motion, was yes. A body that loses energy loses mass, and the amount is the energy divided by the speed of light multiplied by itself. Turn it round, and you have the little equation that now appears on T-shirts and coffee mugs: energy equals mass times the speed of light squared.\n\nWhat does it mean, in plain words? It means that mass is a kind of energy, asleep. Every lump of matter, a pebble, a pear, your own hand, holds within it a vast store of energy, simply by being there. And because the speed of light is so enormous, and squared it is more enormous still, a tiny scrap of mass is worth a staggering amount of energy. The mass of a single paperclip, if it could be wholly turned into energy, would keep a large power station running for most of a day.\n\nYou may ask why we do not notice this. It is because in ordinary life the energy stays locked away. When you burn a candle, the wax and the air lose a minute amount of mass as they give off heat and light, far too little to weigh on any scale. The energy that escapes is a tiny ripple on the surface of a deep, still sea.\n\nBut the stars have found the key. In the heart of the Sun, hydrogen is pressed into helium, and the helium weighs a little less than the hydrogen that made it. The missing mass becomes sunlight. Every second, the Sun turns about four million tonnes of itself into light and warmth, and has been doing so for four and a half billion years, and has barely begun to grow thin.\n\nI find a deep calm in this thought. Matter and energy, which seemed to be two different kinds of thing, turn out to be one. The heavy, solid world and the weightless light are made of the same stuff. The chair you sit on is, in a sense, a frozen flash of light.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his own words. Basis: Einstein's short paper of September 1905, Does the inertia of a body depend upon its energy content?, which showed that a body giving off energy loses mass in proportion; the familiar form E equals m c squared. The Sun turns about four million tonnes of its mass into energy every second, a standard modern figure. A gram of mass corresponds to about ninety trillion joules, roughly a day's output of a large power station."
+ },
+ {
+  "id": "p019",
+  "teacher": "blackstone",
+  "title": "Blackstone hears a petition for a machine that runs for ever",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "It falls to me, as a humble commentator on the laws of England, to report an unusual petition heard one wet Tuesday in Michaelmas term.",
+  "bridgeOut": "The petitioner took the judgment with grace, and was last seen designing a self-filling flask, which the court looks forward to hearing in due course, should it ever arrive under its own power.",
+  "body": "The petitioner, a gentleman of Lincolnshire, had built a wheel. Around its rim were hinged arms, each with a lead ball at its tip, so arranged that on one side the arms swung outwards and on the other they folded in. The petitioner argued, with great warmth and a large drawing, that the outward balls on one side would always outweigh the folded balls on the other, so the wheel must turn for ever, without wind, water or horse. He asked the court for a patent, a fourteen year monopoly, and for an order restraining his neighbour from building a similar wheel.\n\nThe court first inquired whether the wheel was in court. It was, and a cloth was lifted from it. The court then asked whether it was turning. The petitioner explained that it had been turning very nicely in his barn until Saturday, but had become shy during the journey.\n\nCounsel for the neighbour rose to make a submission. He reminded the court that the French Academy of Sciences, as long ago as seventeen seventy-five, had resolved to examine no more machines of perpetual motion, having examined a great many and found that all of them, sooner or later, became shy.\n\nThe court consulted the natural philosophers. They explained, kindly, that nature keeps a strict account. A wheel can only give out work if something feeds it energy, whether a falling weight, a flowing stream or a horse. The balls that swing out on one side are further from the centre, it is true, but there are fewer of them, and the account balances exactly. The wheel will rock a little and come to rest, as a matter of law.\n\nThe court therefore found, firstly, that the petitioner had built a very handsome wheel. Secondly, that the said wheel was entitled to remain at rest, as all bodies are, unless compelled to change that state by forces impressed thereon. Thirdly, that no patent could issue for a machine that defies the general law of nature, nature being a higher court than this one. And fourthly, that the neighbour might build as many still wheels as he pleased.",
+  "source": "Original writing in the spirit of Sir William Blackstone; gentle satire. Basis: the long history of proposed perpetual motion machines (the overbalanced wheel, the self-filling flask), the refusal of scientific academies to examine them (the Paris Academy of Sciences resolved in 1775 to stop examining perpetual motion proposals), and the practice of patent offices of treating such claims with special scepticism; the conservation of energy, which forbids a machine that does work without being fed. The petitioner and the hearing are invented."
+ },
+ {
+  "id": "p020",
+  "teacher": "young",
+  "title": "Who named energy?",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "The word energy is an old Greek word, energeia, which Aristotle used to mean something like being at work, or activity.",
+  "bridgeOut": "The word now belongs to every branch of science that counts what nature keeps.",
+  "body": "For two thousand years it drifted through philosophy and rhetoric, meaning vigour, force of expression, the liveliness of a speech. A preacher might be praised for his energy. In my lectures at the Royal Institution, at the beginning of the nineteenth century, I borrowed the word for something much more precise.\n\nThere was, as Madame du Chatelet and others had shown, a quantity that mattered in moving bodies: the mass multiplied by the speed squared. People called it living force, vis viva, which seemed to me a misleading name, since it was not really a force at all. In my course of lectures published in eighteen hundred and seven, I suggested that the word energy might be applied to it, with great propriety. I did not imagine how far the word would travel.\n\nFor a while, not much happened. Then, in the eighteen forties, several people, working separately, came to the same astonishing conclusion. A German doctor, Julius Robert Mayer, noticed on a voyage to the tropics that the blood of sailors was a brighter red there, and began to wonder about heat and the body. Mr Joule in Manchester measured heat made by falling weights. A young German physiologist, Hermann von Helmholtz, wrote a long paper arguing that the total of all these powers, heat, motion, electricity, chemical action, is kept constant in nature.\n\nWhat was needed was a word for that total. In the eighteen fifties, William Thomson and his colleagues in Scotland took up my word. A Scottish engineer, William Rankine, invented the phrase potential energy, for the energy stored in a raised weight or a bent bow. Thomson and Tait spoke of kinetic energy, for the energy of motion. And so my little suggestion grew into one of the master ideas of science.\n\nIt is a curious history. We had the word before we knew quite what it meant. Then we found that it meant something deeper than anyone had guessed: a single, unchanging quantity, passing through many disguises, from sunlight to sugar, from sugar to muscle, from muscle to the swing of a hammer, and from the hammer into warmth.\n\nI was also a physician, and I worked on the eye, and on colour, and on the stripes of light that betray its waves, and I helped begin the reading of the Egyptian hieroglyphs. But I think my most widely used invention may have been a single word.",
+  "source": "Original writing in the spirit of Thomas Young. Basis: Young's A Course of Lectures on Natural Philosophy and the Mechanical Arts (1807), where he used the word energy for what we now call kinetic energy (mass times speed squared, without the half); the later naming of kinetic and potential energy by William Thomson, Peter Guthrie Tait and William Rankine in the 1850s; the conservation of energy stated by Julius Robert Mayer (1842), James Joule and Hermann von Helmholtz (1847)."
+ },
+ {
+  "id": "p021",
+  "teacher": "feynman",
+  "title": "Where the bounce goes",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "Drop a rubber ball on a hard floor and count the bounces.",
+  "bridgeOut": "The ball on the floor is perfectly still now, but it is a little warmer than it was, and the bounce is hiding in the warmth.",
+  "body": "It goes up nearly as high as you dropped it from, then a little lower, then lower, bounce, bounce, bounce, faster and smaller, until it is trembling on the floor, and then it is still. So where did the bounce go?\n\nWe have a law that says energy is never created and never destroyed. So the energy the ball had when you held it up high cannot simply vanish. It must be hiding somewhere. Let us go and look for it.\n\nSome of it went into sound. Every bounce made a little thump, and a thump is the air being pushed and squeezed, sending out a wave that carries energy away to your ears and to the walls. A very small amount, but not nothing.\n\nMost of it went into heat. When the ball squashes against the floor, its rubber is bent and stretched, and rubber does not spring back perfectly. The molecules rub against one another, like a crowd jostling in a doorway, and that jostling is heat. The floor, too, gets jostled a little. After a hundred bounces, the ball and the patch of floor are very slightly warmer than they were. If you have ever played squash, you know the ball comes out of the box dead and cold and has to be thumped about for a while to warm it up, after which it bounces much better.\n\nSo the energy is not lost. It is spread out. It started as one tidy lump of energy in a ball held high, and it ended up as a tiny extra jiggle in countless molecules of rubber, floor and air, much too spread out ever to gather back together and throw the ball up again. Nobody has ever seen a ball lying on the floor suddenly cool down and leap into the air. That would not break the law of energy. It would break another law, about spreading out, which other teachers in this library will tell you about.\n\nThis is the lovely thing about the conservation of energy. It turns every disappearance into a detective story. When something seems to vanish, we know that it went somewhere, and we can go and look for it. A whole particle was once discovered, the neutrino, just because energy seemed to go missing, and physicists refused to believe it.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: conservation of energy in a bouncing ball, where kinetic energy goes partly into sound and partly into heat in the ball and the floor (inelastic collisions); a squash ball warms noticeably during play and bounces higher when warm; the coefficient of restitution of real balls is less than one."
+ },
+ {
+  "id": "p022",
+  "teacher": "somerville",
+  "title": "Coal is old sunlight",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "biology",
+   "economics"
+  ],
+  "opens": "science",
+  "closes": "economics",
+  "bridgeIn": "Almost every warmth in your life tonight began as sunlight.",
+  "bridgeOut": "The whole economy of the world, its farms and its factories, its markets and its meals, is at bottom a way of sharing out the sunlight.",
+  "body": "Consider the bread on your table. The wheat grew in a field, drinking in light through its green leaves, and with that light it took carbon from the air and water from the ground and wove them into sugars and starch. When you eat the bread, your body unweaves those sugars again, joining them with the oxygen you breathe, and the energy that the wheat stored from the sunlight is released inside you, to warm you, to beat your heart, to move your thoughts. You are, in a sense, running on last summer's light.\n\nThe coal that warmed the hearths of my youth was sunlight too, only much older. Some three hundred million years ago, vast swamps of giant ferns and tree-like plants covered great parts of the world. They grew, they died, they fell into still water where they could not rot, and were buried, layer upon layer, and pressed and warmed over ages into seams of black rock. When a miner digs coal and a fire burns it, the light of a Sun that shone on those ancient forests is released again in a grate in Edinburgh or London. George Stephenson, the railway engineer, is said to have called the power of his locomotives bottled sunshine, though the exact words vary in the telling.\n\nThe wind is sunlight too. The Sun warms the land and the sea unequally, and the warm air rises and the cooler air rushes in, and that is a breeze. The rain is sunlight, lifted. The Sun evaporates water from the oceans and carries it up into clouds, and when it falls on the hills and runs down the rivers, it is giving back the energy the Sun spent lifting it. Every mill wheel that ever turned was turned by sunshine, at second hand.\n\nThere are only a few exceptions. The tides draw their energy from the motion of the Moon and the turning Earth. The warmth deep in the rocks comes partly from the slow decay of radioactive atoms. And the nuclear power stations of a later age release energy locked in heavy atoms since before the Sun was born.\n\nBut for nearly everything else, from the candle to the cornfield, the account is the same. The Sun spends itself, and the Earth catches a little of the spending, and passes it on, from leaf to animal, from forest to coal, from cloud to river.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: the flow of energy from the Sun through photosynthesis into plants and food; the formation of coal from the remains of plants, many of them from the Carboniferous period, about 360 to 300 million years ago; wind, rain and rivers powered by sunlight warming air and lifting water; the exceptions, nuclear, geothermal and tidal energy. Doubtful: the saying that coal is bottled sunshine is attributed to George Stephenson by his biographer Samuel Smiles in a reported conversation, and the exact words vary."
+ },
+ {
+  "id": "p023",
+  "teacher": "tyndall",
+  "title": "Two chemists climb the Faulhorn on an empty stomach",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "biology",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In August of eighteen sixty-five, two German professors climbed a mountain in Switzerland on purpose, having had almost nothing to eat for a day.",
+  "bridgeOut": "Ever since, the energy written on the side of a biscuit packet has been a cousin of the energy needed to climb a hill.",
+  "body": "Their names were Adolf Fick and Johannes Wislicenus, and I, who have spent many happy days among the Alps, cannot think of a more curious way to enjoy the view. The mountain was the Faulhorn, above the lake of Brienz, and they climbed nearly two thousand metres from the shore to the summit. Before the climb, and during it, they ate only starch, sugar and fat, no meat, no eggs, no cheese, nothing with protein in it.\n\nThey wanted to answer a question that had troubled physiologists for years. Where does a muscle get its energy? The great German chemist Liebig had taught that muscles burn their own substance, their protein, as they work, so that a labourer needs meat to replace what he wears away. Fick and Wislicenus suspected otherwise.\n\nHere was their plan. When the body burns protein, it leaves behind nitrogen, which comes out in the urine. So by measuring the nitrogen they passed during the climb, they could work out how much protein their bodies had used. And because they knew their own weights, and the height of the mountain, they could work out the least amount of work their muscles must have done to lift them to the top.\n\nThe chemist Edward Frankland, in London, had been burning foods in a sealed vessel to measure the energy each one contained. Using his figures, they found that the protein they had burned could not possibly have supplied even the work of lifting their own bodies up the mountain, let alone the heat of their bodies and the beating of their hearts. The energy must have come from somewhere else: from the starch and sugar and fat. Muscles are not burning themselves. They are engines, and they burn fuel.\n\nI love this experiment because it took the conservation of energy, the new law of falling weights and paddle wheels, and carried it up a mountain inside two hungry men. Their bodies obeyed the same accounts as Mr Joule's copper vessel. Every metre of height they gained had to be paid for, in a fixed amount of energy, drawn from the food they had eaten.\n\nI am told they descended safely and dined well that evening. And the experiment is still taught, because it showed that a human body, for all its mystery, keeps its accounts in the same coin as a steam engine.",
+  "source": "Original writing in the spirit of John Tyndall. Basis: the experiment of Adolf Fick and Johannes Wislicenus in August 1865, who climbed the Faulhorn in the Bernese Oberland from Lake Brienz, about 1,950 metres of ascent, having eaten no protein, and measured the nitrogen in their urine to estimate how much protein they had burned; Edward Frankland measured the energy content of foods; the result showed that protein alone could not have supplied the work, so fats and carbohydrates fuel the muscles. Tyndall, an alpinist, wrote and lectured on the conservation of energy, but his presence as a narrator here is imagined."
+ },
+ {
+  "id": "p024",
+  "teacher": "socrates",
+  "title": "Philosophers versus Historians, round one: is energy a real thing? The philosopher's case",
+  "mood": "reflective",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "round": "r01",
+  "side": "philosophers",
+  "bridgeIn": "Let us begin, my friends, by asking what energy is, and let us not be satisfied too quickly.",
+  "bridgeOut": "I only notice that the greatest of all physical laws is a law about something nobody has ever seen, touched or poured into a jar, and I think that is worth wondering about before we go to sleep.",
+  "body": "You will tell me that energy is what a moving ball has, and a raised weight, and a hot kettle, and a stick of dynamite, and a slice of cake, and a beam of light. Very well. But these things are not alike. The ball moves, the weight is still. The kettle is warm, the cake is cold. Light weighs nothing, dynamite sits quietly in its box. What is the one thing that all of them share?\n\nThe physicists will answer: in each case, we can calculate a number, by a different rule for each kind. For the ball, half the mass times the speed squared. For the weight, its weight times its height. For the kettle, its warmth times so much. And when we add all these numbers together, for any closed system, the total never changes.\n\nNotice what they have told us. They have not shown us a substance. There is no little fluid of energy flowing from the cake into your muscles. There is only a rule of arithmetic, which gives the same answer before and after. One of their own wise men, a Frenchman named Poincare, said something close to this: that the law of energy comes down to the statement that there is something which stays the same. And they cannot quite say what the something is.\n\nSo I ask you, is energy a real thing, like a stone or a river? Or is it a way of keeping accounts, like a sum of money in a ledger, which exists because we agree to count it? A banker can tell you exactly how much money is in your account, but you will never find the money, as a single thing, anywhere inside the bank. It is spread across ledgers, loans, coins in other people's pockets.\n\nPerhaps the philosophers' case is this. Energy is real in the way that a number is real, or a law, or a pattern. It is not a stuff, but it is not nothing either. The universe behaves as though it were keeping a careful book, and we have learned to read the book. Whether there is a bookkeeper, or only the book, I do not claim to know.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him, a paraphrase. Basis: the common teaching, found in many introductions to physics (Richard Feynman's lectures among them), that energy is not a substance or a mechanism but an abstract number calculated in many different ways whose total stays constant; Henri Poincare's remark, in Science and Hypothesis (1902), that the principle of conservation of energy may be stated as there is something which remains constant, is paraphrased here."
+ },
+ {
+  "id": "p025",
+  "teacher": "herodotus",
+  "title": "Philosophers versus Historians, round one: is energy a real thing? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "economics",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "round": "r01",
+  "side": "historians",
+  "bridgeIn": "I am an old traveller, and when I am told that something is real, I like to ask where it came from, and who first saw it, and what they were doing at the time.",
+  "bridgeOut": "The law of energy may be eternal, but our knowing of it is barely two hundred years old, and that too is history.",
+  "body": "So let me tell you where energy came from. Not the thing itself, which the philosopher thinks may not be a thing at all, but the idea. And the remarkable fact is this. Between about eighteen thirty and eighteen fifty, more than a dozen people in different countries, most of whom had never heard of one another, came to the same idea at almost the same time. A German ship's doctor in the East Indies. A brewer's son in Manchester. A Danish engineer in Copenhagen. A young army surgeon in Potsdam. A lawyer in London who lectured on the correlation of physical forces. A modern historian, Thomas Kuhn, once counted them, and called it one of the great cases of simultaneous discovery.\n\nWhy then? Why all at once? When I find the same story told independently in Egypt and in Persia, I suspect that something in the world itself has prompted it. And here is what was in the world. Steam engines, everywhere, turning heat into motion, and engineers anxiously counting how much coal bought how much work. Batteries, newly invented, turning chemistry into electricity. Electric currents that made magnets, and magnets that made currents. Wherever a man turned, something was being converted into something else, and somebody was paying for it by the ton.\n\nIn other words, energy was discovered by people who had bills to pay. The French engineer Sadi Carnot wrote his book about the motive power of fire because France was falling behind English industry. Mr Joule's family brewery cared very much about the cost of running its engines. The idea of a single, conserved quantity, exchanged at fixed rates, is the idea of a merchant's ledger, written large across nature.\n\nSo, to the philosopher's question: is energy a real thing? I answer as a historian. It is real enough that a dozen people found it independently, which is the best evidence we ever have that something is out there and not only in one man's head. But it is also a thing with a birthplace and a birthday, born among the furnaces and counting houses of the nineteenth century. Every idea we have, even the most universal, was first thought in a particular town, by a particular person, on a particular afternoon.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: the historian Thomas Kuhn's essay Energy Conservation as an Example of Simultaneous Discovery (1959), which lists a dozen or so people in the 1830s and 1840s who reached the idea independently, and links it to the spread of steam engines, the study of conversion processes such as electrochemistry, and German philosophy of nature; Sadi Carnot's study of steam engines (1824); the names Mayer, Joule, Colding, Helmholtz and Grove."
+ }
+]

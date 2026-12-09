@@ -1,0 +1,396 @@
+[
+ {
+  "id": "p056",
+  "teacher": "newton",
+  "title": "The prism in the darkened room",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "music"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "When I was a young man at Cambridge, I made a small hole in the shutter of my darkened room, so that a single beam of sunlight came in and fell upon the opposite wall.",
+  "bridgeOut": "Every white thing you have ever seen, the snow, the moon, a page of paper, holds within it the whole rainbow, folded away, waiting for a prism, and science has never quite stopped finding it.",
+  "body": "In the path of that beam, I placed a triangular prism of glass. I am told I had bought it at a country fair, though I would not swear to that now. The beam passed through the glass and fell on the wall, and instead of a small round spot of white light, there appeared a long band of colours, red at one end, violet at the other, and between them orange, yellow, green and blue, flowing into one another without any boundary. It was a very pleasing spectacle, and I gazed at it for some time.\n\nNow the learned opinion of the day was that white light was pure and simple, and that colours were made by changing it, darkening it or mixing it with shadow. The prism, they supposed, stained the light. I suspected the opposite: that the white light was itself a mixture, and that the prism did not create the colours at all, but only sorted them, bending each colour by a different amount, red least and violet most, so that they fanned out across the wall.\n\nTo decide between these views, I made what I called the crucial experiment. I let the band of colours fall on a board with a small hole in it, so that only one colour, say a pure blue, passed through. Then I sent that blue light through a second prism. If the prism stained the light, the second prism should change the blue into something else. It did not. The blue was bent again, by the same amount as before, but it stayed blue, perfectly unchanged. The colours were not made by the glass. They were in the sunlight all along.\n\nThen I did the reverse. I gathered the spread-out colours together again with a lens, and where they met, they made white. The rainbow went in and white light came out.\n\nI named seven colours in the band, red, orange, yellow, green, blue, indigo and violet, though in truth they shade into one another without any divisions, and I chose seven partly because there are seven notes in the musical scale, and I hoped, like the old Pythagoreans, that light and sound might share a hidden harmony. That was perhaps a fancy. But the colours were real.\n\nWhen I sent my account to the Royal Society, Mr Hooke disputed it vigorously, and I found the quarrel so disagreeable that I resolved to publish as little as I could. But the prism has long outlived the quarrel.",
+  "source": "Original writing in the spirit of Isaac Newton. Basis: Newton's experiments with prisms in the mid 1660s, reported in his letter to the Royal Society of February 1672 (New Theory about Light and Colours) and in Opticks (1704): sunlight through a hole in a shutter spread by a prism into an oblong spectrum; the experimentum crucis, in which a single colour passed through a second prism was bent again but not changed in colour; his choice of seven named colours, partly by analogy with the seven notes of the musical scale. Doubtful: the story that he bought his first prism at Stourbridge Fair near Cambridge comes from later recollections."
+ },
+ {
+  "id": "p057",
+  "teacher": "descartes",
+  "title": "Forty-two degrees: why the rainbow is where it is",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Have you ever noticed that a rainbow is always found opposite the Sun, and never anywhere else?",
+  "bridgeOut": "Each of us carries our own, centred on our own shadow, which is perhaps the most private thing in all of philosophy.",
+  "body": "Stand with the Sun low behind you, on an evening after a shower, and look at the falling rain in front of you, and there it will be, a great arc of colours. Turn round to face the Sun, and you will never find one. The rainbow seems to know where you are standing.\n\nThe first part of the secret was found three hundred years before me, around thirteen hundred and five, by a German friar, Theodoric of Freiberg, and at about the same time by a scholar in Persia, Kamal al-Din. Theodoric filled a round glass globe with water, as a large model of a single raindrop, and traced how the sunlight passed through it. He saw that light enters the drop, is bent, bounces once off the back of the drop, and comes out again, bent a second time, towards the person looking.\n\nIn sixteen thirty-seven, I took up the problem with geometry. I traced the paths of many rays, one after another, entering a drop at different heights. And I found that although the light comes out in all sorts of directions, a great many of the rays crowd together, coming out at very nearly the same angle, about forty-two degrees from the line that runs from the Sun through your head to the shadow of your head on the ground. That crowding makes a bright ring.\n\nSo the rainbow is a circle of light, forty-two degrees around the point directly opposite the Sun. You usually see only the top part, because the ground is in the way. From an aeroplane, or a high mountain, one can sometimes see the whole circle.\n\nAnd the colours appear because, as Newton later showed, each colour bends by a slightly different amount. Red light comes out at a little over forty-two degrees, violet at a little under forty-one, so the red is on the outside of the bow and the violet on the inside.\n\nSometimes, outside the first bow, there is a second, fainter one, at about fifty-one degrees, with its colours in the reverse order, red on the inside. It is made by light that bounces twice inside each drop. And between the two bows, the sky is noticeably darker, a band named after a Greek philosopher, Alexander, who described it some seventeen hundred years ago.\n\nHere is the part I find most beautiful. The rainbow you see is made by one particular set of raindrops, at just the right angle from your eye. The person standing beside you sees a rainbow made by a slightly different set of drops. No two people ever see quite the same rainbow.",
+  "source": "Original writing in the spirit of Rene Descartes, a paraphrase and not his own words. Basis: Theodoric of Freiberg's experiments with water-filled glass globes (about 1304 to 1310), and independently Kamal al-Din al-Farisi in Persia, showing that each raindrop refracts and reflects light; Descartes's Les Meteores (1637), which traced rays through a drop and found the primary bow at about 42 degrees from the point opposite the Sun and the secondary bow at about 51 degrees with colours reversed; the darker band between them is called Alexander's band after Alexander of Aphrodisias (about AD 200)."
+ },
+ {
+  "id": "p058",
+  "teacher": "somerville",
+  "title": "Keats, Lamb and the toast against Newton",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "On the evening of the twenty-eighth of December, eighteen seventeen, a painter named Haydon gave a dinner in his studio in London, beneath an enormous unfinished canvas of Christ entering Jerusalem.",
+  "bridgeOut": "They are both trying to tell the truth about the world, in different languages, and the rainbow is wide enough for both of them, and for science too.",
+  "body": "The guests included the poets Wordsworth and Keats, and the essayist Charles Lamb, who became, as the evening went on, rather merry. According to Haydon's account, written years later, Lamb began to mock Newton, whose face Haydon had painted into the crowd in his picture. Newton, said Lamb, was a fellow who believed nothing unless it was as clear as the three sides of a triangle. And Keats agreed that Newton had destroyed all the poetry of the rainbow, by reducing it to the prismatic colours. They raised their glasses and drank to Newton's health, and confusion to mathematics.\n\nTwo years later, Keats wrote it into a poem, Lamia, and I give you his own words. Do not all charms fly At the mere touch of cold philosophy? Philosophy, he wrote, will clip an angel's wings, and empty the haunted air, and then, in a line of its own: Unweave a rainbow.\n\nI have spent my life among both the poets and the mathematicians, and I understand the fear. If the rainbow is only light bent through drops of water at forty-two degrees, has it not been made smaller, ordinary, a lesson in a schoolroom?\n\nBut I have never felt it so. When I look at a rainbow now, I see more than Keats did, not less. I see each raindrop catching the sunlight, bending it, reflecting it, and sending it to my eye, millions of drops each playing its part. I know that the bow is a circle, centred on my own shadow, and that the person beside me sees a different rainbow made by different drops. I know that the white light of the Sun has been unfolded into its hidden colours, which Newton found waiting there. And I know that the same law of bending that makes the rainbow also lets a lens bring the distant stars close, and lets spectacles give sight back to the old. To me, the rainbow is not emptied. It is filled.\n\nKeats was a young man, and a very great poet, and he died young, so he never had time to change his mind. I like to think that if he had lived, he might have come to see what I see: that understanding a thing does not unweave it. It weaves it into everything else.\n\nThe poets and the philosophers are not enemies.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: the so-called immortal dinner given by the painter Benjamin Robert Haydon on 28 December 1817, attended by Wordsworth, Keats and Charles Lamb, at which, according to Haydon's later account, Lamb mocked Newton and the company drank to Newton's health and confusion to mathematics; Keats's poem Lamia (1820), quoted word for word from Project Gutenberg ebook 2490. Somerville's presence as narrator is imagined.",
+  "quotes": [
+   {
+    "text": "Do not all charms fly At the mere touch of cold philosophy?",
+    "source": "John Keats, Lamia, Part 2 (1820; Keats died 1821, public domain), Project Gutenberg 2490"
+   },
+   {
+    "text": "Unweave a rainbow",
+    "source": "John Keats, Lamia, Part 2 (1820; Keats died 1821, public domain), Project Gutenberg 2490"
+   }
+  ]
+ },
+ {
+  "id": "p059",
+  "teacher": "rayleigh",
+  "title": "Why the sky is blue, and the sunset red",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "On a clear day, look up, away from the Sun, and the whole sky glows a deep and gentle blue.",
+  "bridgeOut": "So every blue afternoon and every red evening is the same simple law at work, the short waves scattered, the long waves passing on.",
+  "body": "Why blue, and not white, or black, or any other colour?\n\nThe light of the Sun is white, a mixture of all the colours. As it passes through the air, a little of it is caught by the molecules of the air themselves, the nitrogen and oxygen, and sent off in new directions. We call this scattering. When you look at a part of the sky away from the Sun, the light you see is sunlight that has been scattered towards you by the air.\n\nIn eighteen seventy-one, I worked out how this scattering depends on colour. When light meets particles very much smaller than its own wavelength, as air molecules are, the shorter waves are scattered far more strongly than the longer ones. Blue light, with its short waves, is scattered several times more than red light, with its long ones. So as sunlight crosses the sky, the blue is sprayed out in all directions, while the red and yellow pass more nearly straight through. The sky glows with scattered blue.\n\nMy friend John Tyndall had shown a version of this in his laboratory a couple of years before, making a blue haze in a glass tube, and for a while we all thought dust and droplets did the scattering. In fact, the air itself is enough. Even the purest air, high on a mountain, is blue.\n\nYou may ask why the sky is not violet, since violet has even shorter waves than blue. Partly because the Sun gives out less violet than blue, partly because some of it is absorbed high in the air, and partly because our eyes are much less sensitive to violet. The colour we see is a mixture, and our eyes call it sky blue.\n\nNow think of sunset. When the Sun is low on the horizon, its light must pass through a great thickness of air to reach you, far more than at noon. Along that long journey, nearly all the blue is scattered away, out to the sides, to make someone else's sky. What reaches your eyes is the light that is left: the yellows, oranges and deep reds. So the setting Sun turns red, and the clouds around it glow pink and gold. The blue has gone to be the daytime sky for people further west, where the Sun is still high.\n\nFrom space, astronauts see the sky as black, because there is no air to scatter the light. The Sun is a white disc in darkness, and the Earth below wears a thin, glowing blue film, which is all the sky there is.",
+  "source": "Original writing in the spirit of Lord Rayleigh. Basis: John Tyndall's experiments of 1869 producing a blue haze from fine particles in a tube; Rayleigh's papers of 1871 explaining that light scattered by particles much smaller than its wavelength is scattered far more strongly at short wavelengths (in proportion to the inverse fourth power of the wavelength), so blue is scattered several times more than red; later work showed the air molecules themselves do the scattering; the sky looks blue rather than violet because sunlight contains less violet and our eyes are less sensitive to it."
+ },
+ {
+  "id": "p060",
+  "teacher": "feynman",
+  "title": "The green flash",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "literature",
+  "bridgeIn": "Sometimes, on a very clear evening, if you watch the last sliver of the setting Sun slip below a flat sea horizon, you may see it turn bright green, for a second or two, and then vanish.",
+  "bridgeOut": "I like even more that the real explanation is just as pretty, and that it can be found in a story.",
+  "body": "It is called the green flash, and it is real, though many people who look for it never see it.\n\nWhat is happening is that the air acts like a very weak prism. It bends the light of the setting Sun, lifting the Sun's image a little higher than it really is. And it bends the colours by slightly different amounts, the blue and green more than the red. So the image of the Sun near the horizon is really a stack of slightly separated suns, a red one lowest and a green and blue one a little higher. Most of the time they overlap and you just see a reddish Sun. But at the very last moment, when the red sun has already set below the horizon, the green one, lifted slightly higher, is still peeping over the edge. The blue has mostly been scattered away by the long path through the air, so what remains is a flash of green.\n\nThe French novelist Jules Verne wrote a whole romance about it, in which a young woman refuses to marry until she has seen the green ray, because legend says that whoever sees it can never be deceived in matters of the heart.\n\nI like that legend.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the green flash, a brief green colour at the top edge of the Sun just as it sets or rises over a clear, distant horizon, caused by the atmosphere bending shorter wavelengths more strongly than longer ones and by mirage effects; it usually lasts a second or two; Jules Verne's novel Le Rayon Vert (1882) made it famous."
+ },
+ {
+  "id": "p061",
+  "teacher": "alhazen",
+  "title": "Light enters the eye: a scholar in Cairo",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "For more than a thousand years, many wise men believed that we see by sending out rays from our eyes.",
+  "bridgeOut": "When you think about it, sight is the gentlest of all philosophies, the world quietly sending its light to us, asking nothing in return.",
+  "body": "Euclid wrote of it, and Ptolemy. The eye, they said, sends out a cone of visual rays, which travel outwards and touch the things we see, like the fingers of a blind man feeling his way. It was an elegant idea, and it explained some things well, especially the geometry of sight, the way distant things look small.\n\nBut I was troubled by it. When you look at the Sun, it hurts your eyes. Why should it hurt, if the rays come from you? And when you open your eyes at night, you see the distant stars at once, the instant your eyelids part. Could rays from your eye really travel to the stars so fast?\n\nSo I proposed the opposite. Light comes from the Sun, or from a lamp, and falls on things, and each point of every object sends light out in all directions. A little of that light enters the eye, and that is how we see. The eye is not a lantern. It is a window.\n\nI did not stop at argument. I tested my ideas with experiments, which was not the usual way of philosophers in my time. I made a dark room with a tiny hole in one wall, and showed that the light from several lamps outside passed through the hole and made separate spots of light on the far wall, each spot opposite its lamp, the light travelling in straight lines and not mixing in the hole. In such a room, an image of the world outside appears on the wall, upside down. You call it a camera obscura, a dark room.\n\nI wrote seven books on optics, on light and colour, on reflection from mirrors, curved and flat, on the bending of light in water and glass, and on the eye itself, its parts and how they work.\n\nThere is a story about me which you should take with caution. They say that I boasted I could control the floods of the Nile, and that the Caliph al-Hakim, a dangerous man, summoned me to do it. When I saw the size of the river, I knew I could not, and to escape his anger I pretended to be mad, and was kept in my house until he died, and there I wrote my books. It is told by biographers who came later, and may be more legend than fact.\n\nMy books were translated into Latin and read by Roger Bacon in Oxford, and by Kepler, who finally understood how the lens of the eye makes an upside-down image on the back of the eye, as in my dark room.",
+  "source": "Original writing in the spirit of Ibn al-Haytham, a paraphrase and not his own words. Basis: Ibn al-Haytham's Book of Optics (Kitab al-Manazir), written in Cairo about 1011 to 1021, which argued that vision happens when light from objects enters the eye, against the ancient theory that the eye sends out rays; his experimental method, the camera obscura, and his work on reflection and refraction; the book was translated into Latin and influenced Roger Bacon, Kepler and others. Doubtful: the story that he feigned madness to escape a commission from the Caliph al-Hakim to dam the Nile, and wrote much of his optics while confined to his house, comes from later biographers."
+ },
+ {
+  "id": "p062",
+  "teacher": "romer",
+  "title": "The moons of Jupiter run late",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the sixteen seventies, I worked at the Paris Observatory, and one of my jobs was to time the moons of Jupiter as they slipped into Jupiter's shadow.",
+  "bridgeOut": "So when you look at Jupiter tonight, if it is up, remember that you are seeing it as it was, over half an hour ago, when the light set out, and even the moons keep their appointments only after a delay, which is a lovely thing for a science of exact timings to discover.",
+  "body": "Galileo had discovered four moons circling Jupiter, and the innermost, which we call Io, goes round once every forty-two and a half hours, as regular as a clock. Every time it passes behind Jupiter, it vanishes into the planet's shadow, an eclipse. Astronomers hoped to use these eclipses as a clock in the sky that sailors anywhere could read, to find their longitude at sea. So the eclipses were timed carefully, and tables were made.\n\nBut there was a problem. The eclipses did not keep perfect time. When the Earth, in its yearly journey round the Sun, was on the same side as Jupiter, the eclipses came a little early. When the Earth was on the far side of the Sun from Jupiter, they came a little late. The difference built up over the months to many minutes.\n\nI thought about this, and came to a conclusion that seemed bold at the time. The moon was keeping perfect time. It was the light that was late. When the Earth is far from Jupiter, the light from Io must travel further to reach us, and if light takes time to travel, the news of each eclipse arrives later.\n\nMost people then thought light travelled instantly, in no time at all. Descartes had been sure of it. So in September of sixteen seventy-six, I made a prediction to the Academy of Sciences: that an eclipse of Io due in November would be about ten minutes later than the tables said. On the night, the astronomers watched. The eclipse was late, by about the amount I had said.\n\nI estimated that light takes about twenty-two minutes to cross the whole width of the Earth's orbit round the Sun. That was too long; the true figure is about sixteen and a half minutes, and my error came from the uncertain clocks and distances of my day. But the great thing was that light had a speed at all. My friend Huygens did the arithmetic and found an enormous speed, some two hundred thousand kilometres every second, the right sort of size.\n\nNot everyone was convinced at once. It took another fifty years, and other evidence, before the matter was settled. But I am content.",
+  "source": "Original writing in the spirit of Ole Romer. Basis: Romer's work at the Paris Observatory on the timing of eclipses of Jupiter's moon Io; in 1676 he predicted that an eclipse due in November would be about ten minutes late, and explained the delay by the finite speed of light; he estimated about 22 minutes for light to cross the diameter of the Earth's orbit (the modern figure is about 16 and a half minutes); Christiaan Huygens used the result to estimate a speed of light of roughly 220,000 kilometres a second."
+ },
+ {
+  "id": "p063",
+  "teacher": "foucault",
+  "title": "A spinning mirror and the speed of light",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "Measuring the speed of light on Earth is like trying to time a race that is over before you can blink.",
+  "bridgeOut": "Precision is a kind of patience, and engineering is patience made of brass.",
+  "body": "Light travels so fast that it could go round the world seven times in a single second. To time it over any distance you could manage on the ground, you need a clock that can split a second into tens of thousands of pieces. In the eighteen forties there was no such clock. So my friend and rival Hippolyte Fizeau and I had to invent one, made of spinning things.\n\nFizeau went first, in eighteen forty-nine. He set up a lamp and a toothed wheel, like a cogwheel with hundreds of teeth, in a house at Suresnes, and placed a mirror on the hill of Montmartre in Paris, more than eight kilometres away. Light passed through a gap between two teeth, flew to the mirror, and came back. If the wheel were still, it would come back through the same gap. But if the wheel were spinning fast enough, by the time the light returned, a tooth would have moved into the way, and the light would be blocked. By spinning the wheel faster and faster and noting the speed at which the returning light vanished, Fizeau could work out how long the round trip took.\n\nI used a turning mirror instead. Light struck a mirror spinning hundreds of times a second, flew to a fixed mirror and back, and struck the spinning mirror again. In the brief moment of its journey, the spinning mirror had turned a tiny angle, so the returning light was thrown back slightly to one side. From that tiny shift, measured with a microscope, I could work out the time of the journey. My apparatus fitted into a single room.\n\nIn eighteen fifty, I used it to settle a great question. I passed the light through a tube of water, and showed that it travels more slowly in water than in air. Newton's theory, that light is made of tiny particles, had predicted that light should go faster in water. The wave theory predicted slower. The water spoke for waves.\n\nAnd in eighteen sixty-two, I found the speed of light to be about two hundred and ninety-eight thousand kilometres a second, very close to the true value. Today that speed is known so precisely that it has been fixed by law, and the metre itself is now defined by how far light travels in a small fraction of a second.\n\nI find it delightful that the speed of the fastest thing in the universe was first caught by spinning wheels and mirrors in a Parisian room, by men with steady hands and very good eyesight.",
+  "source": "Original writing in the spirit of Leon Foucault. Basis: Hippolyte Fizeau's measurement of the speed of light in 1849 with a rapidly turning toothed wheel and a mirror about 8.6 kilometres away (Suresnes to Montmartre), giving about 313,000 kilometres a second; Foucault's rotating-mirror experiments, in 1850 showing light travels more slowly in water than in air (evidence for the wave theory), and in 1862 giving about 298,000 kilometres a second; the modern value is exactly 299,792,458 metres a second, fixed by definition since 1983."
+ },
+ {
+  "id": "p064",
+  "teacher": "fermat",
+  "title": "The bent spoon and the shortest time",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Put a spoon in a glass of water and look at it from the side, and the spoon seems to be bent, or broken, just where it enters the water.",
+  "bridgeOut": "I was only a lawyer with a hobby, but I like to think I gave nature a philosophy of efficiency.",
+  "body": "The spoon is perfectly straight, of course. It is the light that is bent, as it passes from the water into the air on its way to your eye. Light changes direction when it crosses from one clear substance into another. This bending is called refraction, and the rule that governs it was found by several people in different countries: a scholar in Baghdad named Ibn Sahl, an Englishman named Harriot, and a Dutchman named Snell. Descartes published it, with an explanation I did not believe.\n\nI was a lawyer in Toulouse by profession, and a mathematician for pleasure, and I asked a different kind of question. Not how light bends, but why. And I found an answer that I still think is one of the most beautiful ideas in all of natural philosophy.\n\nImagine a lifeguard standing on a beach, who sees a swimmer in trouble out in the sea, some way along the shore. The lifeguard can run fast on the sand, but swims slowly in the water. What is the quickest way to reach the swimmer? Not a straight line, for that would mean too much slow swimming. Nor running along the beach until directly opposite the swimmer and then swimming straight out, for that means too much running. The quickest path is somewhere in between: run along the beach a little way, at a slant, and then enter the water and swim at a steeper angle. The path bends at the water's edge.\n\nLight, I proposed, behaves exactly like a sensible lifeguard. It travels more slowly in water and glass than in air, and of all the possible paths from one point to another, it takes the one that needs the least time. When I worked out the mathematics, out came the very law of bending that Snell had found. The spoon looks broken because light is in a hurry.\n\nSome people found this troubling. How does light know which path will be quickest, before it sets out? Does it try them all? It seemed to give light a kind of foresight, a purpose, which natural philosophers were trying to banish from nature.\n\nThe puzzle has never quite gone away. In later centuries, mathematicians found that a great many laws of nature can be written this way, as nature choosing the path of least something, the principle of least action. And in the quantum age, Richard Feynman suggested that light really does, in a sense, try every path at once, and the paths near the quickest one reinforce each other while the rest cancel out.",
+  "source": "Original writing in the spirit of Pierre de Fermat. Basis: the law of refraction, found by Ibn Sahl in Baghdad (about 984), Thomas Harriot (1602) and Willebrord Snellius (1621) and published by Descartes (1637); Fermat's principle of least time (1662), which derives it from the idea that light takes the quickest path; the lifeguard analogy is a modern teaching illustration; the principle was later generalised into the principle of least action."
+ },
+ {
+  "id": "p065",
+  "teacher": "galileo",
+  "title": "The spyglass and the four new stars",
+  "mood": "dreamy",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "astronomy",
+   "engineering",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In the summer of sixteen nine, a rumour reached me in Venice that a Dutch spectacle maker had made a tube with glass at both ends, through which distant things looked near.",
+  "bridgeOut": "That small tube of lead and glass changed what humanity believed about its place in the universe, and it began as a piece of practical engineering.",
+  "body": "I did not have one, and I had not seen one, but I knew enough about lenses to guess how it might work. Within a day, I had made one of my own, with a lead tube and two lenses, one curved outwards and one curved inwards. It made things look three times nearer. Within weeks I had improved it, grinding my own lenses, until I had one that made things look eight or nine times nearer, and I showed it to the senators of Venice from the top of the bell tower of Saint Mark's. They saw ships coming into harbour two hours before they could be seen with the naked eye, and they doubled my salary.\n\nBut I did not keep my spyglass pointed at ships. That autumn, I turned it to the sky.\n\nI looked at the Moon, and saw that it was not the perfect, polished sphere that the philosophers had taught. It had mountains and valleys, and I could see the shadows of the mountains lengthening as the sun set on them, and the bright peaks catching the light before the plains below them. I looked at the Milky Way, that pale river across the night, and saw that it was made of countless stars, too faint and too close together to see one by one.\n\nAnd in January of sixteen ten, I looked at Jupiter, and saw three small stars near it, in a line. The next night, they had moved. Over the following nights, I found a fourth, and watched them shift from one side of Jupiter to the other, and I understood that they were going round it, as the Moon goes round the Earth. Here were heavenly bodies that did not go round the Earth at all. I named them after my patrons, the Medici, and published my discoveries in a little book called The Starry Messenger, in March of that year. It caused a sensation.\n\nThe telescope was not my invention. It was made by spectacle makers in Holland, who had been grinding lenses for the eyes of the old for three hundred years. But I was the one who turned it to the heavens and wrote down what I saw, night after night.\n\nI think it is one of the great truths about inventions that the person who makes a thing is not always the person who sees what it is for. The Dutch made a toy for looking at ships. I found that it was a door to the sky.",
+  "source": "Original writing in the spirit of Galileo Galilei. Basis: the patent application for a spyglass by the spectacle maker Hans Lipperhey in The Hague in October 1608; Galileo's own improved telescopes of 1609, reaching about twenty times magnification; Sidereus Nuncius (The Starry Messenger), March 1610, reporting mountains on the Moon, countless stars in the Milky Way, and four moons of Jupiter, which he named the Medicean stars after the Medici family."
+ },
+ {
+  "id": "p066",
+  "teacher": "rogerbacon",
+  "title": "Glass for old eyes: the invention of spectacles",
+  "mood": "tender",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "religion"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "In my great work for the Pope, in twelve sixty-seven, I wrote that if a person looks at letters or other small things through a piece of glass shaped like a part of a sphere, laid with its flat side down on the page, the letters will appear larger, and clearer.",
+  "bridgeOut": "A small curved glass, on a tired nose, by candlelight, was one of the kindest gifts that engineering ever gave.",
+  "body": "And I wrote that such a glass would be useful to the old and to those with weak eyes, for they could then read small letters.\n\nI was not the first to notice that a rounded glass enlarges. The ancients had seen it in globes of water, and the scholar Ibn al-Haytham, whose books on optics I studied with great care, had written about the bending of light. But I tried to explain it with geometry, and I saw its use.\n\nAnd then, within a generation or so, someone in Italy, we do not know who, made the great step. Instead of a heavy stone laid on the page, they ground two small lenses of clear glass, curved outwards on both sides, set them in rims of bone or wood or metal, joined them with a rivet, and balanced them on the nose. The first spectacles.\n\nA friar preaching in Florence in thirteen hundred and six told his congregation that it was not yet twenty years since the art of making eyeglasses had been found, one of the best and most necessary arts in the world. He said he had seen the man who first made them, and spoken with him. Alas, he did not tell us the man's name.\n\nConsider what this meant. In those days, a scholar or a scribe or a merchant or a monk, at the age of forty or forty-five, would find the letters swimming on the page, as the eye's own lens stiffens with age. For many, this was the end of their working life. Their learning, gathered over decades, could no longer be used. Spectacles gave them back perhaps twenty years of reading and writing. Some historians think they did as much as any invention of the age to spread learning across Europe.\n\nThe first spectacles helped only those whose eyes could no longer focus on near things. Lenses for those who could not see far away, which are curved inwards, came later, in the fourteen hundreds. And it was spectacle makers in Holland, grinding these lenses, who would one day put two of them in a tube and make the telescope.\n\nI spent my life arguing that we should learn about nature by experiment, and not only by reading ancient books. It pleases me that one of the fruits of the science of optics was a way of helping people go on reading books for longer.",
+  "source": "Original writing in the spirit of Roger Bacon. Basis: Bacon's Opus Majus (1267), which describes how a segment of a glass sphere laid on a page makes letters appear larger and suggests it would help the old and those with weak sight; a sermon by the Dominican friar Giordano da Pisa in Florence in February 1306, which says the art of making eyeglasses had been discovered less than twenty years before; the first spectacles were convex lenses for long sight, riveted together and balanced on the nose; lenses for short sight came later, in the fifteenth century."
+ },
+ {
+  "id": "p067",
+  "teacher": "young",
+  "title": "Soap bubbles and peacock feathers: colour from thin layers",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "biology",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "Blow a soap bubble on a still evening and watch its colours as it drifts.",
+  "bridgeOut": "The colour of a soap bubble is light quarrelling and agreeing with itself, in a skin thinner than a breath, and nature has been painting with that trick for millions of years.",
+  "body": "Swirls of magenta and green and gold slide across its surface, changing as it turns, chasing one another round like weather on a tiny planet. And yet soap and water have no colour at all. Where do the colours come from?\n\nI came to the answer around eighteen hundred and one, and it was part of my long argument that light is a wave. A soap bubble is a very thin skin of water, much thinner than a hair. When light falls on it, some is reflected from the outer surface of the skin, and some passes through and is reflected from the inner surface. These two reflections travel back to your eye together, but one has gone a little further than the other, down through the skin and back.\n\nNow if light is a wave, those two reflected waves may arrive in step, crest with crest, and add together into a brighter light. Or they may arrive out of step, crest with trough, and cancel each other out. Which happens depends on the thickness of the film and on the wavelength of the light, which is different for each colour. So at a place where the film has just the right thickness, red light may be strengthened while blue is cancelled, and that spot looks red. A little thicker, and the green is strengthened. As the film flows and thins under its own weight, the colours shift.\n\nJust before a bubble bursts, the top of it often turns quite black. That is because the film has become so thin, much thinner than any wavelength of light, that the two reflections cancel almost completely, and nothing is reflected at all.\n\nThe same principle paints some of the most beautiful colours in the living world. The eye of a peacock's tail feather contains no blue or green dye. Its shimmering colours come from tiny, regular structures inside the feather, layers and lattices so small and so evenly spaced that they strengthen some colours and cancel others, just as the soap film does. That is why the colours change as the peacock turns, and why they never fade, unlike dyes. Butterflies, beetles, hummingbirds and the inside of an oyster shell all play the same trick.\n\nNewton had seen coloured rings where a curved lens touched a flat glass, and measured them beautifully. But he did not explain them with waves, and many thought it disrespectful of me to disagree with him. I said that I revered Newton, but that I was not obliged to believe that he was infallible.",
+  "source": "Original writing in the spirit of Thomas Young. Basis: Newton's rings (Opticks, 1704); Young's explanation of the colours of thin films by the interference of light waves reflected from the two surfaces (Bakerian lecture 1801 and later); the structural colours of peacock feathers, butterfly wings and beetles, caused by microscopic layered or lattice structures rather than pigments (studied in detail in the twentieth century); a soap film turns black just before it bursts when it becomes much thinner than a wavelength of light."
+ },
+ {
+  "id": "p068",
+  "teacher": "maxwell",
+  "title": "The tartan ribbon: three colours make them all",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "biology",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In May of eighteen sixty-one, in the lecture theatre of the Royal Institution in London, I showed the audience something that had never been seen before: a colour photograph.",
+  "bridgeOut": "The colours of the world are, in a sense, a conversation between the light and three small kinds of cell at the back of each eye, which Young guessed at, and a tartan ribbon showed, and science has confirmed.",
+  "body": "It was not much to look at by your standards. A tartan ribbon, tied in a bow, projected on a screen, rather blurry and dim. But it was in colour, and it showed a great truth about our eyes.\n\nThe idea was not mine at first. My hero, Thomas Young, had suggested at the beginning of the century that the eye does not have a separate sensor for every colour of the rainbow. That would be impossible; there are too many colours. Instead, he guessed, the eye has only three kinds of sensor, sensitive to three broad bands of light, roughly red, green and blue. Every colour we see is the brain's reading of how strongly each of the three is stirred. Yellow light stirs the red and green sensors together. White light stirs all three. And so a mixture of red and green light, though it contains no yellow at all, looks exactly as yellow as the yellow of the rainbow.\n\nI had spent years testing this, with spinning tops painted in coloured segments, and with a box that mixed coloured lights, and I was convinced it was right. And I saw that it pointed to a way of making colour photographs. Take three black and white photographs of the same scene, one through a red filter, one through green and one through blue. Then project them, each through its own coloured filter, one on top of another, on a screen. The eye should see the scene in its true colours.\n\nThe photographer Thomas Sutton took the three pictures of the ribbon for me, and on the night, we projected them with three lanterns. And there, on the screen, was the tartan, red and green and blue, recognisably itself.\n\nNow I must be honest. The photographic plates of that time were scarcely sensitive to red light at all. A hundred years later, a careful scientist worked out that our red picture had succeeded partly by luck, because the red dyes in the ribbon also reflected ultraviolet light, which the plates could see. So nature helped us a little. But the principle was entirely sound.\n\nEvery colour screen you have ever used, every television and telephone, works in exactly this way. Look very closely at one, with a magnifying glass, and you will find no yellow, no orange, no purple. Only tiny dots of red, green and blue, glowing in different strengths, and your three kinds of sensor do the rest.",
+  "source": "Original writing in the spirit of James Clerk Maxwell. Basis: Thomas Young's suggestion (1802) that the eye has three kinds of colour receptor, developed by Helmholtz; Maxwell's colour experiments in the 1850s; his lecture at the Royal Institution on 17 May 1861 at which the photographer Thomas Sutton's three photographs of a tartan ribbon, taken through red, green and blue filters, were projected together to make the first colour photograph. Doubtful or subtle: the photographic plates of the day were barely sensitive to red light, and later study (Ralph Evans, 1961) suggested the red record succeeded partly because the red dyes in the ribbon also reflected ultraviolet."
+ },
+ {
+  "id": "p069",
+  "teacher": "fraunhofer",
+  "title": "The dark lines in sunlight",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "When I was fourteen years old, an orphan apprenticed to a glass maker in Munich, the house I lived in collapsed, and I was buried in the rubble.",
+  "bridgeOut": "History is kind to opticians, sometimes.",
+  "body": "They dug for hours, and pulled me out alive. The Prince-Elector of Bavaria came to see the rescue, and he was so moved that he gave me money, and with it I bought books and an optical grinding machine, and was able to leave my harsh master. So my whole life in science began with a fallen house.\n\nI became an optician, making the finest glass in Europe for telescopes and lenses, at a monastery workshop in Benediktbeuern in the Bavarian Alps. To make good lenses, I needed to know exactly how much each kind of glass bent each colour of light. And to measure that, I needed fixed marks in the spectrum, points I could find again and again.\n\nSo in eighteen fourteen, I let sunlight through a narrow slit and spread it with a fine prism, and looked at the band of colours through a small telescope. And I saw something I had not expected. The rainbow band was crossed by dark lines, many of them, some strong and black, some faint and fine. A man named Wollaston had glimpsed a few of them a dozen years before, but had thought them simply the gaps between colours. I counted more than five hundred, and drew a careful map of them, labelling the strongest with letters of the alphabet, A, B, C, D and so on. Opticians and astronomers still use some of my letters today.\n\nThe lines were always in the same places in sunlight, whether I looked at the Sun directly or at sunlight reflected from the Moon or the clouds. In the light of some other stars, I saw lines too, but in different patterns. I did not know what they were. I used them as marks for measuring my glass, and wondered.\n\nThe answer came after I was gone. In eighteen fifty-nine, two Germans in Heidelberg, Kirchhoff and Bunsen, showed that every chemical element, when heated, gives out light only at certain particular colours, and that when light passes through a cooler gas of that element, those same colours are absorbed, leaving dark lines. My dark lines were the fingerprints of the elements in the Sun's own atmosphere: sodium, iron, calcium, hydrogen, each one leaving its own pattern of shadows in the sunlight.\n\nThat was astonishing. A philosopher had once declared that we could never know what the stars are made of, since we can never go there. Yet with a prism and my lines, we could read the chemistry of the Sun and the stars from their light alone.\n\nI died young, at thirty-nine, probably poisoned slowly by the heavy metals in my glass furnaces. On my gravestone in Munich, they wrote a line in Latin that I would have liked: he brought the stars closer.",
+  "source": "Original writing in the spirit of Joseph von Fraunhofer. Basis: Fraunhofer's survival of the collapse of his master's workshop in Munich in 1801, after which the Prince-Elector Maximilian Joseph gave him money; his work as an optician at the Benediktbeuern glassworks; his mapping in 1814 of 574 dark lines in the solar spectrum, which he labelled with letters still used today; William Hyde Wollaston had seen a few lines in 1802; Gustav Kirchhoff and Robert Bunsen explained them in 1859 as absorption by elements in the Sun's atmosphere. Fraunhofer died in 1826, aged 39."
+ },
+ {
+  "id": "p070",
+  "teacher": "rayleigh",
+  "title": "An element found in the Sun before it was found on Earth",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "chemistry",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In August of eighteen sixty-eight, there was a total eclipse of the Sun over India, and astronomers travelled there from all over Europe with their new instruments for spreading light into its colours.",
+  "bridgeOut": "Both discoveries came from the same habit, which I commend to anyone: noticing, very quietly, when something does not quite fit, and refusing to let history forget it.",
+  "body": "When the Moon covered the bright face of the Sun, great pink flames could be seen leaping from its edge, the prominences. A French astronomer, Pierre Janssen, turned his spectroscope on them, and saw bright lines of colour, the fingerprints of hot gases. Most of them could be matched to elements known on Earth, especially hydrogen. But there was one bright yellow line that matched nothing.\n\nIn England that autumn, Norman Lockyer saw the same line, and after studying it with the chemist Edward Frankland, he made a bold suggestion. It must belong to an element unknown on Earth, which existed in the Sun. He named it helium, after the Greek word for the Sun. Many chemists thought this was going too far. An element known only from a yellow line in sunlight?\n\nFor twenty-seven years, helium lived only in the Sun. Then in eighteen ninety-five, my colleague William Ramsay heated a uranium mineral called cleveite, and collected a gas that came out of it. When he looked at its light through a spectroscope, there was the yellow line. Helium was on Earth after all, trapped inside rocks, made, as we later learned, by the slow radioactive decay of uranium and thorium deep underground.\n\nI had my own part in this kind of story. In the early eighteen nineties, I was weighing nitrogen very carefully, and I noticed that nitrogen taken from the air was always a little heavier than nitrogen made from chemicals. The difference was tiny, about half of one percent, but it would not go away. Ramsay and I worked on it together, and found that the air contains another gas, mixed with the nitrogen, heavier and utterly unreactive, which no one had noticed in all the centuries of chemistry. We called it argon, from the Greek for lazy. It makes up nearly one percent of every breath you take.\n\nI love these two stories together. One element found by looking at the Sun across a hundred and fifty million kilometres of space, in a single yellow line. Another found under our very noses, in the air itself, by refusing to ignore a small discrepancy in the third decimal place.\n\nHelium is now the gas that lifts party balloons, and cools the great magnets in hospital scanners, and makes a person's voice go squeaky. Not bad for an element that was first discovered on the Sun.",
+  "source": "Original writing in the spirit of Lord Rayleigh. Basis: the total solar eclipse of 18 August 1868, observed from India by Pierre Janssen, who saw a bright yellow line in the light of the solar prominences; Norman Lockyer saw the same line in October 1868 and, with Edward Frankland, attributed it to a new element, named helium from the Greek for Sun; William Ramsay found helium on Earth in 1895 in the mineral cleveite; Rayleigh and Ramsay discovered argon in 1894 by noticing that nitrogen from air was slightly heavier than nitrogen from chemicals (Rayleigh's Nobel Prize, 1904)."
+ },
+ {
+  "id": "p071",
+  "teacher": "huygens",
+  "title": "The crystal that doubles the world, and the light that has a direction",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "biology"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In sixteen sixty-nine, a Danish professor named Bartholin described a strange clear crystal brought back from Iceland.",
+  "bridgeOut": "I would like to think they did, out on the grey northern sea, holding a clear stone up to the clouds and turning it slowly, reading the hidden direction of the light, as the bees do, and as history half remembers.",
+  "body": "If you laid it on a page of writing, every letter appeared twice, two images side by side, one slightly raised above the other. And if you turned the crystal, one image stayed still while the other went round it, like a moon circling a planet. It was called Iceland spar, and it puzzled everyone who saw it.\n\nI studied it for many years, and in my treatise on light, I explained much of its behaviour with my theory that light is a wave, spreading out like ripples. I found that inside the crystal, light splits into two kinds of wave, travelling at different speeds in different directions, and so each beam is bent two ways, making two images. But there was something I could not explain. If I passed the light through two crystals, one after the other, the second crystal treated the two beams differently, depending on how it was turned. It was as though the light had sides, as though it remembered a direction.\n\nMore than a hundred years later, a French engineer named Malus was looking through a piece of Iceland spar at the sunset reflected in the windows of the Luxembourg Palace in Paris. As he turned the crystal, one of the two images of the reflected sun grew dim and then bright again. The reflected light had a direction built into it. He named this property polarisation.\n\nWe now understand that light is a wave that shakes from side to side as it travels, like a rope shaken by a hand. Ordinary sunlight shakes in all directions at once. But light reflected from water or glass, or scattered by the blue sky, shakes mostly in one direction. Polarising sunglasses block that direction, which is why they cut the glare from a wet road or the surface of a lake.\n\nOur eyes can barely tell polarised light from ordinary light. But bees can. They see a pattern of polarisation spread across the blue sky, and use it as a compass, finding the direction of the Sun even when it is hidden behind a cloud, as long as a patch of blue remains. Many insects and birds have the same gift.\n\nThere are stories in the old Norse sagas of a sunstone, which sailors could hold up to a cloudy sky to find where the Sun was hiding. Some people think it may have been a crystal of Iceland spar, used in just the way the bees use the sky. Experiments in recent years suggest it could have worked, but nobody can be sure that the Vikings really did it.",
+  "source": "Original writing in the spirit of Christiaan Huygens. Basis: Erasmus Bartholin's description in 1669 of the double images seen through Iceland spar (calcite); Huygens's Treatise on Light (1690), which analysed the double refraction with his wave theory; Etienne-Louis Malus's discovery in 1808, looking through calcite at sunlight reflected from the windows of the Luxembourg Palace in Paris, that reflected light is polarised; Karl von Frisch's work on bees using the polarisation of skylight. Doubtful: the sunstone mentioned in Norse sagas may have been a calcite crystal used to find the Sun through cloud; some modern experiments suggest this was possible, but it is not proven."
+ },
+ {
+  "id": "p072",
+  "teacher": "herschel",
+  "title": "The thermometer beyond the red",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I came to England from Hanover as a young musician, and I became an astronomer almost by accident, grinding my own telescope mirrors in my house in Bath, with my sister Caroline reading to me and feeding me by hand as I polished, for the work could not stop for hours at a time.",
+  "bridgeOut": "I sometimes think of that thermometer, lying in the darkness just past the red, rising quietly, telling me there was more to the world than I could see, which is the oldest lesson in all of history.",
+  "body": "In seventeen eighty-one, I found a new planet, the first discovered since ancient times, which is now called Uranus. But the discovery I want to tell you about tonight was a quieter one, made with a few thermometers on a sunny day in eighteen hundred.\n\nI was looking at the Sun through coloured glasses, to protect my eyes, and I noticed that some colours of glass grew hotter than others. I wondered whether the different colours of sunlight carry different amounts of heat. So I made a simple experiment. I spread sunlight into its rainbow with a prism, and laid thermometers with blackened bulbs in the different colours, with another thermometer to one side, in the shade, to compare.\n\nThe thermometer in the violet rose a little. In the green, a little more. In the red, more still. The heat increased steadily from the violet end towards the red. And then, out of curiosity, I moved a thermometer beyond the red end of the spectrum, into the dark, where there was no visible light at all. I expected it to fall back to the temperature of the room. Instead, it rose higher than any of them.\n\nThere was something there. Invisible rays, coming from the Sun, bent by the prism a little less than red light, carrying heat but no colour that the eye can see. I called them calorific rays. You call them infrared, which means below the red.\n\nThe next year, a German named Ritter went to the other end of the spectrum. He used a chemical, silver chloride, which darkens in light, and found that it darkened fastest beyond the violet, where again the eye sees nothing. There were invisible rays at that end too, which you call ultraviolet.\n\nSo the rainbow we see is only a small window, a narrow band in a much larger range of light that stretches far beyond our sight in both directions. We now know that range runs from radio waves, longer than houses, through infrared and visible light and ultraviolet, to X-rays and gamma rays, shorter than atoms. All of them are the same kind of thing, light, differing only in the length of their waves.\n\nWhen you feel the warmth of a fire on your face, much of what you are feeling is infrared, the very rays my thermometer found in the dark. Your skin can sense a light your eyes cannot see.",
+  "source": "Original writing in the spirit of William Herschel. Basis: Herschel's experiments of 1800 at Slough, in which thermometers placed in the spectrum of sunlight showed a temperature rise increasing towards the red, and greatest beyond the red where no light was visible, the discovery of what we now call infrared; Johann Wilhelm Ritter's discovery in 1801 of invisible rays beyond the violet that darken silver chloride (ultraviolet). Herschel was also a musician and the discoverer of Uranus (1781); his sister Caroline Herschel was an astronomer in her own right."
+ },
+ {
+  "id": "p073",
+  "teacher": "feynman",
+  "title": "A photon complains about its commute",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "economics"
+  ],
+  "opens": "science",
+  "closes": "economics",
+  "satire": true,
+  "bridgeIn": "I recently heard from a photon that had just arrived on Earth, and it had some complaints, which I pass on as faithfully as I can.",
+  "bridgeOut": "So the light that warms your face is ancient on the inside and fresh on the outside, and the economics of its journey are, I agree, ridiculous.",
+  "body": "It was born, it told me, in the very heart of the Sun, where hydrogen is pressed into helium at fifteen million degrees, and it set off at once at the speed of light, which is the only speed a photon knows. It expected to be out of the Sun in a couple of seconds. The Sun is big, but not that big.\n\nIt was not out in a couple of seconds. It had barely travelled the width of a pinhead when it ran into a charged particle and was absorbed, and then sent off again in a completely random direction. Then it bumped into another one. And another. The inside of the Sun is so crowded that a photon can only go a tiny distance before being stopped and sent off somewhere else, sideways, backwards, anywhere. It was like trying to leave a packed station at rush hour, where every person you meet spins you round and sends you off in a new direction.\n\nSo its journey out was not a straight line. It was a stagger, a drunken walk, forward a little, back a little, round in circles, gradually, very gradually, drifting outwards. The photon said it felt like many thousands of years. Physicists who study such things agree, though they disagree about how many thousands, and some say more than a hundred thousand. The photon said it had stopped counting.\n\nI should mention, in fairness, that strictly speaking it was not the same photon all the way. Each time it was absorbed, a new photon was sent out, so the energy that left the core is the traveller, not any single photon. But the photon asked me not to mention that, as it felt it spoiled the story, so please forget I said it.\n\nAt last it reached the outer layers, where the gas is thin and clear, and it burst out into space, free. And then, after all those thousands of years of shuffling, the rest of the journey, a hundred and fifty million kilometres across empty space to the Earth, took just over eight minutes.\n\nThe photon was rather bitter about this. Thousands of years to get out of the building, it said, and eight minutes for the whole journey. Somebody should look at the management of the Sun's interior.\n\nI tried to cheer it up. I told it that it had arrived on a summer morning, landed on a leaf, and helped to make a little sugar, which a caterpillar would eat. It seemed rather pleased with that.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words; gentle satire. Basis: energy made by fusion in the Sun's core takes a very long time to random-walk out through the dense interior, by repeated absorption and re-emission, with modern estimates ranging from about ten thousand to over a hundred thousand years, depending on assumptions (flagged as uncertain here); strictly, the same photon does not survive the journey, so the complaining photon is a convenient fiction; light then takes about 8 minutes 20 seconds to reach the Earth."
+ },
+ {
+  "id": "p074",
+  "teacher": "newton",
+  "title": "Wave or particle: Newton and Huygens on what light is",
+  "mood": "reflective",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "with": [
+   "huygens"
+  ],
+  "bridgeIn": "My friend Christiaan Huygens, whom I respected greatly, believed that light is a wave.",
+  "bridgeOut": "Nature had been patiently showing both of us different faces of the same thing, and philosophy is still deciding what to call it.",
+  "body": "I believed, on the whole, that it is a stream of tiny particles. We were both partly right, which neither of us could have imagined.\n\nHuygens pictured light spreading out like the ripples from a stone dropped in a pond, through a fine invisible medium that filled all space. He had a beautiful way of thinking about it: every point on a spreading wave, he said, acts as a new little source, sending out its own tiny ripples, and the next position of the wave is where all these little ripples touch. With this idea, he explained reflection and the bending of light in glass, and much of the strange doubling of Iceland spar.\n\nI had my doubts. Waves bend round corners. Sound, which is a wave, can be heard round the side of a building. But light, it seemed to me, travels in perfectly straight lines, casting sharp shadows. That seemed more like a stream of small particles, fired out like tiny shot. And the different colours, I thought, might be particles of different sizes.\n\nAnd yet I was not entirely sure. I had studied the coloured rings that appear where a curved lens rests on flat glass, and I had measured them carefully, and found that they come in regular repeating patterns, which suggested something periodic, like a wave. So I proposed that my particles go through regular fits, alternately easy to reflect and easy to transmit, which was a rather awkward way of putting a wave inside a particle.\n\nAfter I was gone, my name lent great weight to the particle view, perhaps more weight than I would have wished. For a century, most natural philosophers followed me. Then, around eighteen hundred, Thomas Young in England and Augustin Fresnel in France showed that light does bend round corners, only very slightly, because its waves are so very small, and that light can interfere with itself, crest cancelling trough, making stripes of darkness. Monsieur Foucault showed that light travels slower in water, as the waves predicted. Huygens was vindicated.\n\nBut the story had another turn. In nineteen hundred and five, Einstein showed that light also comes in little packets of energy, which behave in some ways like particles. And today, I am told, physicists say that light is neither a wave nor a particle, but something new, which behaves like a wave when it travels and like a particle when it arrives.\n\nSo I think, if Huygens and I could meet again, we would shake hands, each a little humbled, each a little vindicated.",
+  "source": "Original writing in the spirit of Isaac Newton. Basis: Huygens's Treatise on Light (written 1678, published 1690), describing light as a wave spreading through an ether, with each point of a wavefront acting as a new source; Newton's Opticks (1704), which leaned towards light as a stream of particles while also proposing periodic fits of easy reflection and transmission; Thomas Young and Augustin Fresnel's revival of the wave theory after 1800; Foucault's water experiment of 1850; Einstein's light quanta of 1905, which brought back a kind of particle."
+ },
+ {
+  "id": "p075",
+  "teacher": "johnson",
+  "title": "And all was light: a couplet for Newton",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "science"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "Mr Alexander Pope, who could put more into two lines of verse than most men can put into a volume, wrote an epitaph for Sir Isaac Newton, and I confess it is one of the few epitaphs I have never wished to improve.",
+  "bridgeOut": "The dark, the laws hidden in it, and then the light, and history has not found a better pair of lines for him since.",
+  "body": "It runs thus. Nature and Nature's laws lay hid in night: God said, \"Let Newton be!\" and all was light.\n\nEvery reader of the Bible hears at once what Mr Pope has borrowed. In the beginning, in the first chapter of Genesis, we read: And God said, Let there be light: and there was light. Pope takes the first act of creation and makes Newton a second one. It is a bold compliment, perhaps a little too bold for a church, and indeed it was never carved on the monument in the Abbey. But it is very well turned.\n\nWhat I admire most is the double meaning of light. Newton illuminated the laws of nature, in the sense that he made them clear, as a lamp makes a dark room clear. And he also explained light itself, its colours and its bending, with his prism in a darkened room. The night that he dispelled was both a night of ignorance and the night of a shuttered chamber, broken by a single beam.\n\nI have known many men who were praised extravagantly in their epitaphs, and I have said that in lapidary inscriptions a man is not upon oath. But here, I think, the praise is not so very far from the truth.\n\nIt is pleasant to fall asleep on a couplet like that.",
+  "source": "Original writing in the spirit of Samuel Johnson. The couplet is Alexander Pope's Epitaph intended for Sir Isaac Newton, checked word for word against the text given on Wikiquote; Pope wrote it for a memorial in Westminster Abbey, though it was not used there; it echoes Genesis 1:3 in the King James Version, also quoted word for word (Project Gutenberg ebook 10).",
+  "quotes": [
+   {
+    "text": "Nature and Nature's laws lay hid in night: God said, \"Let Newton be!\" and all was light.",
+    "source": "Alexander Pope, Epitaph intended for Sir Isaac Newton (1730; Pope died 1744, public domain), as printed on Wikiquote"
+   },
+   {
+    "text": "And God said, Let there be light: and there was light.",
+    "source": "Genesis 1:3, King James Version (1611, public domain), Project Gutenberg 10"
+   }
+  ]
+ }
+]
