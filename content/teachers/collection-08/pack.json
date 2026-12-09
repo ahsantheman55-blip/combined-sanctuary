@@ -1,0 +1,38 @@
+{
+ "id": "gravity",
+ "name": "Gravity, from Aristotle's falling stone to the ripples of space",
+ "date": "2026-12-09",
+ "description": "The Gravity collection: intuition over equations, from Aristotle's natural places and Galileo's falling bodies through Kepler's ellipses, Newton's universal law and his unease about action at a distance, the discovery of Neptune and Mercury's stubborn wobble, to Einstein's equivalence principle and curved spacetime, Eddington's 1919 eclipse, black holes, gravitational waves and LIGO, and what might break Einstein next, with a wise-things thread on gravity inventions, cross-commentary between teachers, two Philosophers versus Historians rounds, and four gentle satires.",
+ "teachers": [
+  "aristotle",
+  "philoponus",
+  "galileo",
+  "kepler",
+  "hooke",
+  "newton",
+  "halley",
+  "cavendish",
+  "leibniz",
+  "faraday",
+  "michell",
+  "leverrier",
+  "einstein",
+  "wheeler",
+  "eddington",
+  "schwarzschild",
+  "hawking",
+  "weiss",
+  "feynman",
+  "harrison",
+  "rogerbacon",
+  "herodotus",
+  "socrates"
+ ],
+ "threads": [
+  "core",
+  "wise-things",
+  "cross-commentary",
+  "contest"
+ ],
+ "targetMinutes": 120
+}

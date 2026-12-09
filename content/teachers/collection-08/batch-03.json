@@ -1,0 +1,206 @@
+[
+ {
+  "id": "t016",
+  "teacher": "newton",
+  "title": "Newton's unease: how can the Sun pull the Earth across empty space?",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "religion",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "People call my theory of gravity a triumph, and it was, but it left me with a worry that I never got rid of.",
+  "bridgeOut": "I left the question open, and the next great thinker would have to close it.",
+  "quotes": [
+   {
+    "text": "the cause of gravity is what I do not pretend to know",
+    "source": "Newton, letters to Richard Bentley, January and February 1692 to 1693 (Newton died in 1727, so his own words are in the public domain); text checked against the passages as printed on Wikisource, in the introduction to Kinetic Theories of Gravitation, in the spelling and punctuation given there.",
+    "of": "newton"
+   },
+   {
+    "text": "one body may act upon another at a distance, through a vacuum, without the mediation of anything else",
+    "source": "Newton, letters to Richard Bentley, January and February 1692 to 1693 (Newton died in 1727, so his own words are in the public domain); text checked against the passages as printed on Wikisource, in the introduction to Kinetic Theories of Gravitation, in the spelling and punctuation given there.",
+    "of": "newton"
+   },
+   {
+    "text": "so great an absurdity, that I believe no man who has in philosophical matters a competent faculty of thinking can ever fall into it",
+    "source": "Newton, letters to Richard Bentley, January and February 1692 to 1693 (Newton died in 1727, so his own words are in the public domain); text checked against the passages as printed on Wikisource, in the introduction to Kinetic Theories of Gravitation, in the spelling and punctuation given there.",
+    "of": "newton"
+   },
+   {
+    "text": "hitherto I have not been able to discover the cause of those properties of gravity from phænomena, and I frame no hypotheses",
+    "source": "Newton, Principia, General Scholium, translated by Andrew Motte, 1729 (Motte died in 1730, so the translation is in the public domain); text checked against the Wikisource edition. Newton died in 1727.",
+    "of": "newton"
+   },
+   {
+    "text": "to us it is enough, that gravity does really exist, and act according to the laws which we have explained",
+    "source": "Newton, Principia, General Scholium, translated by Andrew Motte, 1729 (Motte died in 1730, so the translation is in the public domain); text checked against the Wikisource edition. Newton died in 1727.",
+    "of": "newton"
+   }
+  ],
+  "source": "Original writing in the spirit of Newton, with quotations from the Bentley letters and the General Scholium (see the quotation sources).",
+  "body": "The pull of the Sun holds the Earth in its year. It does so across ninety-three million miles of nothing. The Earth does not touch the Sun, no rope joins them, and nothing visibly passes between them. When I thought about it honestly, it troubled me, and I said so, in private.\n\nA clergyman named Richard Bentley wrote to me in 1692, wanting to use my book in sermons. He had assumed that I thought gravity was something built into matter, a power that things simply have. I wrote back in a hurry to correct him. In my own words, \"the cause of gravity is what I do not pretend to know.\"\n\nAnd a month later I went further, and I will read you the heart of it. I said that for gravity to be natural to matter, \"so that one body may act upon another at a distance, through a vacuum, without the mediation of anything else,\" was, in my words, \"so great an absurdity, that I believe no man who has in philosophical matters a competent faculty of thinking can ever fall into it.\"\n\nThat is a strong thing to say about the very idea that I am famous for. Yet I held both thoughts at once. The law was beyond doubt. It predicted the Moon, the tides and the comets. And I could not believe that nothing was between the bodies. I thought that some agent must be at work, material or not, and I admitted that I did not know which.\n\nI should explain why this mattered so much to me. I was a religious man, and I thought that the world needed more than blind matter. A pull that crossed the emptiness by itself, with no cause, seemed to me to leave out the very thing that held everything together, whatever that was. I preferred to confess a gap than to fill it with a word.\n\nWhen I came to close my great book, I put it as plainly as I could. I wrote that \"hitherto I have not been able to discover the cause of those properties of gravity from phænomena, and I frame no hypotheses.\" A hypothesis, to me, was a guess that you cannot test, and I did not want my law to depend on a guess. And I added that \"to us it is enough, that gravity does really exist, and act according to the laws which we have explained.\"\n\nThat is a good rule for working. It is not quite a rule for resting. I did try, in later years, to imagine a subtle fluid or an ether that carried the pull, but I could not make it work, and I never published a firm answer.\n\nI mention this because people think of me as someone who explained gravity. I did not. I described it, with great precision, and I knew where my explanation stopped. I would like to be remembered for the first and honoured for admitting the second."
+ },
+ {
+  "id": "t017",
+  "teacher": "leibniz",
+  "with": [
+   "newton"
+  ],
+  "title": "Leibniz to Newton: a perpetual miracle in the sky",
+  "mood": "sparring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "religion",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Sir Isaac, your law of gravity is splendid arithmetic, and I think it hides an enormous problem.",
+  "bridgeOut": "Newton's followers shrugged and used the law, and the shrug lasted two hundred years.",
+  "source": "Original writing in the spirit of Leibniz, addressing Newton. Basis: Leibniz's letters to Princess Caroline and the Leibniz and Clarke correspondence of 1715 and 1716, in which Leibniz called attraction at a distance an occult quality and a perpetual miracle, and Roger Cotes's preface to the second Principia (1713). Paraphrase only.",
+  "body": "You will forgive me if I put the matter bluntly, because we are both too old to be polite. I am a philosopher, and I believe that things act on one another by touching, or by something that passes between them. A wheel turns a wheel. A push goes through a rod. That is how nature works, in my view, and nobody has ever shown me otherwise.\n\nYour gravity does not do this. The Sun, you say, pulls the Earth through empty space, with nothing in between. To me, that is not an explanation. It is a name for a mystery. In the schools of my youth, they used to say that a certain drug puts one to sleep because it has a sleep-giving power. We laughed at that, and quite right. I fear that saying a planet is moved because of a pull across nothing is the same joke, told with better sums.\n\nI went further in my letters to your friend Samuel Clarke. I said that if the Sun acts at a distance without a cause, then every orbit would be a standing miracle, with God reaching out each moment to keep it going. A good theory, I think, ought to need no such continuing miracle. I would rather have the world run by its own rules than require the Creator to be a busy attendant.\n\nYou told your correspondent Bentley, I am told, that you did not hold gravity to be innate in matter. I am glad. But your disciple Roger Cotes, in his preface to your second edition, declared that gravity is a primary property of matter, like size or shape. That is exactly what I cannot accept.\n\nI do not deny that your law predicts. Of course it does. I deny only that predicting is the same as understanding.\n\nNow, I may be unfair. Perhaps a law of nature can be a bare fact, and there may be no mechanism beneath it. But I would say that every time science has left a bare fact standing, a later age has been uneasy about it. I suspect it will be uneasy again."
+ },
+ {
+  "id": "t018",
+  "teacher": "faraday",
+  "with": [
+   "newton"
+  ],
+  "title": "Faraday on Newton's worry: the answer might be a field",
+  "mood": "tinkering",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "philosophy",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Sir Isaac, I think I can show you where I would look for your missing something between the bodies.",
+  "bridgeOut": "I did not find it, but I did not stop believing in it either.",
+  "source": "Original writing in the spirit of Michael Faraday, addressing Newton. Basis: Faraday's lines of force and fields; his 1846 speculation that forces might travel as vibrations; his 1849 to 1850 experiments dropping weights past coils to find a link between gravity and electricity, which gave a null result; Faraday died in 1867. Paraphrase only; no words quoted.",
+  "body": "You worried that gravity reaches across a void, with nothing to carry it. I understand you entirely, because I felt the same worry about magnets and electricity.\n\nTake a magnet and some iron filings on a sheet of paper. Tap the paper, and the filings arrange themselves in curving lines, from one pole to the other. I came to believe that those lines are real, in a sense. The space around a magnet is not empty. It is filled with a condition, a kind of tension, and a piece of iron placed in it feels what the space is doing at that spot. I called it a field.\n\nThis changes the question. The magnet does not leap across the gap to the iron. It alters the space around itself, and the space then acts on the iron where it sits. Action is local, just as you wanted, and nothing needs to reach across a void. The void is not void.\n\nCould gravity be the same? I thought it very likely. If there were a gravitational field, then the Earth would make a condition in the space around it, and the stone would fall because of what the space is doing where the stone is. That would remove your absurdity.\n\nI tried to test it. I thought that if gravity and electricity were related, then a falling weight ought to make a current in a coil of wire, as a moving magnet does. I dropped lumps of lead from the top of the lecture room at the Royal Institution through a coil, and watched a galvanometer for the slightest quiver. Nothing came. I recorded the result as negative, and said honestly that it did not shake my feeling that a connection exists.\n\nI had no mathematics to describe a field, and so I asked my friend Maxwell, a young Scotsman, to turn my pictures into numbers. He did, and a few years later, he found that a changing field travels at a particular speed, which is the speed of light. So fields were real enough to carry light, at least.\n\nFor gravity, someone else was needed, and he would not be born for twelve years after my death. But I believe he would have recognised the idea."
+ },
+ {
+  "id": "t019",
+  "teacher": "michell",
+  "title": "The Yorkshire clergyman who imagined a dark star",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "mathematics",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Two centuries before anyone said the words black hole, a rector in Yorkshire wondered whether a star could be too heavy for its own light to leave.",
+  "bridgeOut": "It was an idea that waited for a new theory of gravity to turn it from a curiosity into a certainty.",
+  "source": "Original writing in the spirit of John Michell. Basis: Michell's paper to the Royal Society, read in November 1783, suggesting that a star five hundred times the Sun's width and of the same density would hold back light, which he thought was made of particles; Laplace had a similar idea in 1796. Michell died in 1793. Paraphrase only.",
+  "body": "I was John Michell, the rector of a village called Thornhill in West Yorkshire, and I liked to wonder about large things. I also made earthquake theories, magnets and the torsion balance that my friend Cavendish later used.\n\nIn 1783 I wrote a paper for the Royal Society with a curious thought in it. Newton believed that light was made of tiny particles. Particles have weight, I said, or at least are pulled by gravity. So light from a star ought to be slowed a little by the star's own pull as it climbs away, in the same way as a stone thrown upwards is slowed.\n\nNow think about the stone. On Earth, you can throw a stone up so fast that it never comes back. There is a speed above which you escape entirely. A bigger world needs a higher escape speed. The Sun needs more than the Earth does. So I asked: could there be a star so large that its escape speed is greater than the speed of light? Then light itself would be pulled back down, and the star would be dark.\n\nI did a calculation. A star of the same density as the Sun, but five hundred times as wide, would be such a star. Nobody had ever seen one, but I said that we should not conclude that they do not exist just because we cannot see them. And I added a suggestion that is still good. If there were a dark star orbiting with a bright one, we might notice the bright one wobbling, and work out that something unseen was tugging on it.\n\nMy idea had a flaw, and I shall be candid about it. If light is a particle, then it could climb away more slowly and fall back. But when light came to be understood as a wave, my argument looked silly, and was forgotten for a century and a half. A Frenchman called Laplace made a similar suggestion later and then dropped it.\n\nI would only say that I was not wrong about the principle. Something may be too heavy for light to leave. I simply did not have the right theory of gravity, and neither did Newton."
+ },
+ {
+  "id": "t020",
+  "teacher": "leverrier",
+  "title": "Le Verrier and the planet found with a pen",
+  "mood": "proud",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "The greatest moment of Newton's gravity came nearly a hundred and sixty years after the Principia, and it was a planet found on a sheet of paper.",
+  "bridgeOut": "Newton's law had done something no theory had ever done: it had pointed a finger at an unseen world.",
+  "source": "Original writing in the spirit of Urbain Le Verrier. Basis: the irregularities in the orbit of Uranus (discovered by Herschel in 1781); Le Verrier's calculation of 1846; his letter to Johann Galle of the Berlin Observatory, who found Neptune on 23 September 1846, within about one degree of the predicted place; the independent work of John Couch Adams in England. The remark attributed to Arago that Le Verrier found a planet with the point of his pen is reported, not checked. Paraphrase only.",
+  "body": "I am Urbain Le Verrier, and in 1846 I did something that astonished Europe: I told the astronomers where to look for a planet nobody had seen.\n\nThe story begins with Uranus, which Herschel had found in 1781. Astronomers tracked it for decades, and it never kept to Newton's schedule. It strayed ahead of its calculated place, and then lagged behind. Either Newton's law failed far from the Sun, or there was something unseen out there, tugging.\n\nI took the second view, which I thought was the likelier. I asked: if there were an eighth planet beyond Uranus, how large would it be, and where, to cause exactly these errors? It was a hard sum, worked backwards, with many unknowns and no certainty that the answer would be unique. I spent months at it. In August 1846 I published a position, and I wrote to Johann Galle at the Berlin Observatory, asking him to point the great refractor at that spot and look for something that appeared as a small disc.\n\nGalle received my letter on the afternoon of the twenty-third of September. That very night, with a young student, Heinrich d'Arrest, he looked at the place I had given. Within an hour they found a faint star that was not on the chart. It was the planet, within about one degree of where I had said. We call it Neptune.\n\nI should say that I was not alone. A young Englishman, John Couch Adams, had done similar sums a year earlier, and his results were not acted on promptly in England, which led to an unseemly quarrel about credit that I have always regretted. Both of us were right, and the credit has been shared.\n\nIt was said by Arago, my colleague, that I had discovered a planet with the point of my pen. I cannot vouch for his exact words, but I was not displeased.\n\nThink what this meant. Newton's law was not merely a description of what we could see. It could reach beyond the sky to find a world that no telescope had noticed. When people ask whether science really knows anything, I like to tell them about that night in Berlin."
+ },
+ {
+  "id": "t021",
+  "teacher": "leverrier",
+  "title": "Mercury's wobble, and the planet that was never there",
+  "mood": "searching",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "astronomy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "After Neptune, I thought I had found the formula for solving every mystery in the sky, and Mercury soon proved me wrong.",
+  "bridgeOut": "I died believing that Vulcan was out there, and it was a gentler error than a closed mind.",
+  "source": "Original writing in the spirit of Le Verrier. Basis: Le Verrier's 1859 paper on the advance of Mercury's perihelion (about 38 seconds of arc a century unexplained, later refined to about 43); Edmond Lescarbault's claimed sighting of a transit on 26 March 1859 and Le Verrier's visit to him; the proposed planet Vulcan; Le Verrier died in 1877. Paraphrase only.",
+  "body": "Mercury is the closest planet to the Sun, and it moves in an ellipse, as Kepler said. But the ellipse itself does not stay still. The long axis of Mercury's path turns slowly, a little each orbit, like a spinning top that slowly wobbles. That is natural, because the other planets tug on it. I calculated the turning that all the other planets together would cause, using Newton's law.\n\nIt did not match. The observations showed that Mercury's path turns faster than my sums allowed, by about forty seconds of arc in a century. That is a minute fraction of a degree, and astronomers now put it at forty-three. If you waited three million years, it would make a whole extra turn. A small matter, you might say. But Newton's law had never failed by anything so small that could be measured, and I felt it had to be explained.\n\nThe obvious answer was the one that had worked before. A planet. There must be another body, or a ring of small bodies, inside Mercury's orbit, pulling it, and invisible in the glare of the Sun. In 1859 I published my argument and invited astronomers to look.\n\nWithin weeks a country doctor and amateur astronomer called Lescarbault wrote to say that he had seen a small round dark spot crossing the Sun that spring. I took the train to see him. He showed me his shed and his notes, and I was convinced. We named the planet Vulcan, and the doctor was given a medal.\n\nIt was never seen again. For twenty years, reports came from across the world of dark spots here and there on the Sun. I died in 1877, still hoping, and the hunt went on without me, until at the eclipse of 1878 several people thought they had seen it. None of the sightings agreed with one another, and none was confirmed.\n\nI want you to notice something about what I did. I reached for the explanation that had worked before: a missing body. It was reasonable. But the real answer was not a missing thing. It was a missing idea, and that idea would not appear for fifty-six years."
+ },
+ {
+  "id": "t022",
+  "teacher": "leverrier",
+  "title": "Vulcan, the planet that kept not turning up",
+  "mood": "droll",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "history",
+   "literature",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "At the Paris Observatory, a very important planet had been expected for some time.",
+  "bridgeOut": "Vulcan, for its part, sends its apologies, and says it will try to be there next time.",
+  "source": "Original satire. Vulcan is personified, and the dialogue is invented. Basis: Le Verrier's search for an intra-Mercurial planet, never found, and the many unconfirmed claims of sightings made between 1859 and 1878.",
+  "body": "Le Verrier was seated at the end of a long table in the observatory, with a list in front of him.\n\n\"Number one,\" he said. \"Vulcan. Orbit inside Mercury's. Expected for several years. Has it arrived?\"\n\n\"It has not,\" said an assistant.\n\n\"Has anyone seen it?\"\n\n\"Yes, sir. Several people. A doctor, a clergyman, a gentleman in Brussels, and an astronomer in America.\"\n\n\"And what do they say?\"\n\n\"They each saw a small dark spot crossing the Sun, sir. At different times. Of different sizes. In places that do not agree.\"\n\n\"And these are all Vulcan?\"\n\n\"It is thought that some of them may be sunspots, sir, and some may be birds.\"\n\nLe Verrier took off his spectacles. \"A planet that appears to some observers and not to others, and that looks like a sunspot, or a bird, or nothing. Do you know what this reminds me of?\"\n\n\"A planet, sir?\"\n\n\"A very shy planet.\"\n\nThere was a knock at the door, and into the room, with a faint scorching smell, came a small figure, not quite visible.\n\n\"You are Vulcan?\" said Le Verrier.\n\n\"I believe so,\" said the figure, rather unclearly.\n\n\"Where have you been?\"\n\n\"Well,\" said Vulcan, \"I am not certain I was ever asked. I am only a calculation, you see. A rather hopeful one. I think the real trouble with Mercury is at the other end of the telescope, and nobody has told you.\"\n\n\"Which end?\"\n\n\"The one with the clever idea in it. It will not be along for a while.\"\n\nLe Verrier made a note: \"Vulcan, to be expected.\" It would turn out to be the longest-running expectation in astronomy."
+ },
+ {
+  "id": "t023",
+  "teacher": "einstein",
+  "title": "The happiest thought of my life",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "I was sitting in a chair at the patent office in Bern when a very simple thought arrived, and it kept me busy for eight years.",
+  "bridgeOut": "That one small thought took apart Newton's pull and left something stranger in its place.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: Einstein's own later recollections of 1907, in lectures and notes, of the thought that a person falling freely would not feel his own weight, which he called the happiest thought of his life; the detail of seeing a man fall from a roof comes from retellings and is uncertain. His reported phrase is paraphrased here and flagged as reported.",
+  "body": "It was 1907, and I was twenty-eight, a patent clerk who had written some papers that did not yet make me famous. I had been asked to write a long review of special relativity, and I was trying to see how gravity might fit into it. And one day, in the patent office, an idea arrived.\n\nI am telling you this from memory, many years later. I told the story myself, and I called it the happiest thought of my life, though I should say that this is how I remember it, and the details may have grown with retelling. Some tellers say that I had just seen a man fall from a roof, and I am not sure about that part.\n\nThe thought was this. If a person falls freely, he does not feel his own weight.\n\nThink about it. You are in a lift, and the cable breaks. For a few moments, you and everything in the lift are falling together. You would float. A pen released from your hand would not drop. It would hang there, beside you. Nothing in the lift would tell you that you were in a gravitational field at all.\n\nNow here is why I was so happy. Newton had noticed that all things fall alike, and he had shrugged. The heavy and the light, the gold and the feather, fall together, because the pull is exactly in proportion to the sluggishness. For him this was a coincidence, a curious fact. To me, it was the whole key. If everything falls alike, then falling is not something that happens to the things. It is something about the place they are in. And if you fall freely, you are not being pulled at all. You are doing, simply, what is natural.\n\nTurn it round. Suppose you are in a rocket far from any planet, and the rocket accelerates, and you stand on the floor. You feel your weight. The floor is pushing you up. You cannot tell, by any experiment inside the rocket, whether you are in a gravitational field or being accelerated. They feel precisely alike. I called this the principle of equivalence.\n\nIt sounds modest. But it said that gravity and acceleration are, at bottom, the same thing, and that was the first step to taking the pull away altogether."
+ },
+ {
+  "id": "t024",
+  "teacher": "einstein",
+  "title": "The lift that bends light, and the 1914 expedition that never was",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "astronomy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Once gravity and acceleration were the same, I could ask a question that Newton never could: what does gravity do to light?",
+  "bridgeOut": "Sometimes the best thing that a war can do for a theory is to stop it being tested too early.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: the 1911 paper in which Einstein predicted that starlight passing the Sun would be bent, by about 0.83 seconds of arc (half the value he found in 1915); the German astronomer Erwin Freundlich's planned expedition to Crimea in 1914, cut short by the outbreak of the First World War.",
+  "body": "Picture a rocket in empty space, accelerating upwards. A beam of light enters through a small hole in one wall, and crosses the rocket to the opposite wall. While the light is crossing, the rocket is going faster and faster upwards. So, from inside, the beam hits the opposite wall a little lower than where it entered. To the passenger, the light's path has curved downwards.\n\nNow use the principle of equivalence. A rocket accelerating upwards is the same as standing in a gravitational field. So light must also bend in a gravitational field. A beam of starlight, grazing the Sun, should curve a little towards it.\n\nI worked out how much, in 1911, and I was somewhat pleased. The shift was tiny, a bit under one second of arc, which is like a small coin seen from several kilometres away. But it could be measured, if you could see the stars near the Sun, which is possible only in a total eclipse, when the Moon blocks the glare. Newton's own picture, with light made of small particles, would give the very same bend, as a German astronomer had noticed long before, so it was a fair test of the old idea against the new.\n\nI wrote to astronomers asking whether they could look. A German astronomer, Erwin Freundlich, took it up with energy. In the summer of 1914 he went to Crimea with a party and cameras, to photograph the eclipse of the twenty-first of August.\n\nWar broke out, and Freundlich was arrested by Russian authorities as an enemy. The expedition never took its pictures. He was later released in an exchange of prisoners.\n\nI am afraid I was relieved, later. In 1911 I had not understood the full theory. The number I had predicted was in fact half the truth. If the eclipse had been photographed, the plates would have shown a bend nearly twice as large, and my theory as it then stood would have been judged wrong. Not wrong in spirit, but wrong in the sum.\n\nIt took me four more years to find the complete theory. I think that the war gave me the time to get it right, and it is an odd thing to say, and I do not like to say it. But I am a scientist, and I try to report things as they were."
+ }
+]

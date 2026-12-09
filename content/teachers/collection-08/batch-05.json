@@ -1,0 +1,212 @@
+[
+ {
+  "id": "t035",
+  "teacher": "feynman",
+  "title": "The one force that will not become quantum",
+  "mood": "musing",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There is a crack in physics, and everybody knows where it is, and nobody has mended it.",
+  "bridgeOut": "If you want to be the one who breaks Einstein, this is the door to knock on, and it has no handle yet.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, not his words. Basis: the standard account that the electromagnetic, weak and strong forces have successful quantum theories, while a quantum theory of gravity built in the same way gives uncontrollable infinities at very short distances; the Planck length of about 10 to the minus 35 metres; string theory and loop quantum gravity, both untested. The picture is as of the mid 2020s.",
+  "body": "Physics has two great theories, and they do not get along. One is quantum theory, which describes the very small, atoms and light and the particles inside them. The other is Einstein's gravity, which describes the very large, planets and stars and the shape of the universe. Each works wonderfully. Each has passed every test that anyone has thought of. And together they fall apart.\n\nLet me say where. Three of the four forces of nature, electricity and magnetism, and the two forces inside the nucleus, have been successfully described in a quantum way. That means that the force is carried by particles, such as the photon for light, which are exchanged between things. You can calculate with them, very accurately. I helped to do that for electricity and light, and I was rather proud of it.\n\nThe obvious thing to try with gravity is the same trick. Say that gravity is carried by a particle, which we may call the graviton, and calculate in the same way. And when people did that, the answers came out as infinity. In the older theories, there were infinities too, but there was a trick, which I and others invented, to tidy them away. With gravity, the trick does not work. The infinities keep multiplying, and you cannot make them go.\n\nWhy does that matter? In almost every situation, it does not. Gravity is so weak, between small things, that nobody can tell. The trouble only arrives when you ask about extremely small distances, about a hundred billion billion times smaller than a proton, and extremely high energies. That is the place at the middle of a black hole, or the very first moment of the universe. These are exactly the places where we most want an answer.\n\nThere are ideas. String theory says the basic things are tiny vibrating strings, and one of the ways they vibrate looks like a graviton. Another approach says that space itself is made of tiny loops or grains. Both are beautiful. Neither has been tested, and I am not sure whether either of them can be, in our lifetimes.\n\nI mention all this partly because I think it is healthy to say so. It is also possible that gravity is not quantum at all, and that we have the wrong idea of what the puzzle is. I cannot tell you.\n\nWhat I can say is that nobody who has worked in this field has found it dull."
+ },
+ {
+  "id": "t036",
+  "teacher": "leverrier",
+  "title": "Neptune or Vulcan? The two ways that the dark could be explained",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "astronomy",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I am an old man in a very old coat, and I have come back to look at the galaxies, because they remind me of Uranus.",
+  "bridgeOut": "Whether the answer is a missing thing or a missing idea, history says to be ready for either.",
+  "source": "Original paraphrase in the spirit of Le Verrier, imagined as a visitor from the nineteenth century. Basis: Fritz Zwicky's 1933 study of the Coma cluster; Vera Rubin and Kent Ford's rotation curves of galaxies in the 1970s; Mordehai Milgrom's modified-gravity proposal of 1983 (MOND); the Bullet Cluster observations of 2006; the continuing failure to detect a dark matter particle directly. The matter is unsettled.",
+  "body": "Galaxies, I am told, turn too fast. The stars at the edge of a spiral galaxy are moving at nearly the same speed as those near the centre. If only the stars and gas that we can see were doing the pulling, then the outer ones ought to move much slower, as Neptune moves slower than Mercury. But they do not. A Swiss astronomer, Fritz Zwicky, noticed something like this for whole clusters of galaxies in 1933, and an American, Vera Rubin, and her colleagues made it undeniable for galaxies in the seventies.\n\nI know this problem. It is Uranus again. The motion does not agree with the law. There are two ways out.\n\nThe first is mine, from 1846. The law is right, and something we cannot see is doing the pulling. In my day it was a planet, and a night's telescope work proved it. Today they call it dark matter: some invisible stuff, five times as plentiful as ordinary matter, spread through and around galaxies in great haloes. They have good evidence. When two clusters of galaxies collided, in what they call the Bullet Cluster, the gravity seemed to be centred where the stars were, not where the hot gas was, and that suggests a stuff that passes through itself.\n\nThe second way is mine as well, but from 1859. The law is wrong, and something deeper needs to be found. That was Mercury. I looked for a planet, and I was mistaken. The answer was a change in gravity itself. An Israeli physicist, Mordehai Milgrom, suggested in 1983 that gravity might behave differently when it is very weak, as it is at the edge of a galaxy. His idea fits many galaxies surprisingly well. It does not fit everything, especially the clusters, and it has no handsome theory behind it yet.\n\nSo we have a missing thing, and a missing idea, and I am the only man who has tried both. I confess that I was right once and wrong once. I cannot tell you which is right this time.\n\nWhat I would say is that those who search for the missing thing, with great underground tanks of liquid, have so far found nothing after forty years. That proves nothing, but it makes me less sure. And the people who change the law have not yet managed to explain everything at once.\n\nIt could even be both. I should not like to bet. I should like only to be there when someone finds out."
+ },
+ {
+  "id": "t037",
+  "teacher": "einstein",
+  "title": "The constant that came and went and came back",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I made one change to my equations in 1917, and I spent the rest of my life half regretting it, and I may have been wrong to regret it.",
+  "bridgeOut": "The universe was still handing out surprises, and I suspect that it is not yet finished.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: the cosmological constant added in 1917 to make a static universe; Hubble's evidence of expansion in 1929; the report, in George Gamow's memoir of 1970, that Einstein called it his greatest blunder (unconfirmed); the 1998 discovery by two teams that the expansion is speeding up (Nobel Prize 2011); the large mismatch between the observed value and simple quantum estimates; early hints in the mid 2020s that dark energy may change with time, not settled; Einstein's later decades spent seeking a unified theory.",
+  "body": "In 1917, I applied my new theory of gravity to the whole universe. And I got an answer that I did not like. The theory said that the universe could not sit still. It must be either expanding or contracting. At that time everyone, myself included, believed that the universe was static and eternal.\n\nSo I changed the equations. I added a term, which I called the cosmological constant, a kind of gentle repulsion in empty space itself that balanced the pull of gravity and let the universe hold steady. It was ugly, and it did the job.\n\nTwelve years later, Edwin Hubble found that the galaxies are moving apart, and that the farther away they are, the faster. The universe was expanding after all. I had added a term for a mistake. I was embarrassed, and I dropped the constant. The physicist George Gamow wrote, much later, that I had called it the biggest blunder of my life. I cannot vouch for that. It may be true, and it may be a good story, and he was a great teller of good stories.\n\nNow the odd thing. In 1998, two teams of astronomers measured the light of exploding stars in distant galaxies, and found that the expansion is not slowing down, as gravity should make it. It is speeding up. Something is pushing space apart. A constant in the equations is exactly what that would look like. They call it dark energy, and it seems to make up about seven tenths of everything.\n\nSo the constant may have been a gift. There are puzzles, however. When you try to estimate its size from quantum theory, the answer is wrong by a very large factor, perhaps the worst mismatch in all of physics. And recently, in the mid twenty-twenties, some surveys have hinted that dark energy may not be perfectly constant, but may weaken over time. That is not established. If it were, my equations would need some adjusting, and I am prepared for it.\n\nFor thirty years I tried to unite gravity and electricity into one grand theory, and I failed. I was working alone, and the young were exploring the quantum world, which I did not accept. I do not regret the attempt.\n\nIf you ask me what might break the theory I made, I would say, with a smile, that I should like it to be something I had left out on purpose."
+ },
+ {
+  "id": "t038",
+  "teacher": "harrison",
+  "title": "The clocks in orbit, and the day that GPS would go wrong",
+  "mood": "practical",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "I made clocks that could tell a ship where it was, and I am delighted to learn that my great-grandchildren sit in the sky.",
+  "bridgeOut": "The sea clock and the satellite clock are the same idea, a hundred years apart in the telling.",
+  "source": "Original writing in the spirit of John Harrison. Basis: the GPS satellites orbit at about 20,200 kilometres; their clocks run faster by about 45 microseconds a day because gravity is weaker there, and slower by about 7 because of their speed, a net of about 38 microseconds a day; uncorrected, this would build up an error of roughly 10 kilometres a day. Harrison's marine chronometers solved the longitude problem in the eighteenth century.",
+  "body": "I spent my life trying to make a clock that would keep time on a rolling ship, because a ship that knows the time at home can find its longitude by comparing it with the Sun. The Board of Longitude would pay a great prize, and it took a good part of forty years to persuade them that I had earned it.\n\nNow I am told that a modern ship, or a car, or a telephone, finds its position from a set of clocks that are far above the Earth, about twenty thousand kilometres up. Each satellite sends out a signal saying what time it is, and where it is. Your device listens to several, and works out from the tiny differences in arrival time how far it must be from each. Light travels three hundred thousand kilometres a second, so an error of a millionth of a second means an error of three hundred metres.\n\nYou might think that is only a matter of making the clocks good. But here is the part that I find most remarkable. These clocks run at the wrong rate, according to Einstein, and they must be corrected in advance.\n\nTwo things matter. First, the satellites are moving fast, and fast clocks tick slow. That makes each satellite clock lose about seven millionths of a second every day. Second, they are far above the Earth, where gravity is weaker, and in Einstein's theory, clocks run faster in weaker gravity. That makes them gain about forty-five millionths of a second a day. The sum is that the satellite clocks run fast by about thirty-eight millionths of a second a day, as seen from the ground.\n\nThat sounds nothing. But if no one corrected it, the position given by the system would go wrong by about ten kilometres a day, and in a week your car would be in the next county. So the engineers set the clocks slightly slow before they launch them, so that they are right when they get up there.\n\nI would have loved to see this. I had no theory at all to guide me, only wheels and springs and patience. But I did know that gravity matters to a clock, and that a clock matters to a ship, and it is quite something that the same two facts have come full circle, and are now in your pocket."
+ },
+ {
+  "id": "t039",
+  "teacher": "rogerbacon",
+  "title": "Michelson's ruler of light: the instrument behind the ripples",
+  "mood": "workmanlike",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Some of the best instruments are only a way of asking two beams of light to compare notes.",
+  "bridgeOut": "A machine built to find the wind of the ether ended by finding the ripples of space.",
+  "source": "Original writing in the spirit of Roger Bacon, as the scientist-monk voice of the wise-things thread. Basis: Albert Michelson's interferometer; the Michelson and Morley experiment of 1887 at Cleveland, which found no ether wind; Michelson's Nobel Prize in 1907; the use of the same arrangement in the LIGO detectors.",
+  "body": "I am an old friar who spent his life saying that you should find out by experiment, and not by quotation. I am therefore well pleased to tell you of an instrument that was built to answer a question, and that gave a most astonishing answer.\n\nThe instrument is called an interferometer, and it was brought to perfection by an American, Albert Michelson. The idea is a simple one. Take a beam of light and split it in two, with a piece of glass that is half silvered. Send the two halves off at right angles, along two long arms. At the end of each arm, put a mirror, and bring the beams back to join together again.\n\nLight is a wave, and when two waves meet, their crests may line up, and give a bright light, or a crest may meet a trough, and give darkness. Which one you see depends on how far each beam has travelled, to a tiny fraction of the width of a wave. So if one arm is just a little longer than the other, you see the pattern change. The instrument is a ruler whose marks are the waves of light themselves, about half a millionth of a metre apart.\n\nWhy did Michelson build it? In his day, people believed that light travelled through an invisible medium called the ether, and that the Earth, moving through it, must feel an ether wind. If so, light going with the wind and across the wind would take different times. In 1887, Michelson and a colleague, Edward Morley, set up their instrument on a block of stone, floating in a trough of mercury, in Cleveland, Ohio, and watched for a shift. They found none. There was no wind. That puzzling result was one of the signs that something was wrong with the old picture, and Einstein's relativity later explained it.\n\nFor his work with light, Michelson received the Nobel Prize in 1907, and it was the first to go to an American in science.\n\nNow I will tell you the second part of the story. When people wanted to detect the ripples of space, they did not invent a new device. They took Michelson's, and made it four kilometres long in each arm. It is the same two arms, the same split beam, the same patient comparison, and a few lasers and mirrors as perfect as any ever made.\n\nAn invention should be judged by what it will do for those who come after, and none of us can tell what that will be."
+ },
+ {
+  "id": "t040",
+  "teacher": "galileo",
+  "title": "A telescope made of gravity",
+  "mood": "delighted",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "engineering",
+   "history",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I made telescopes from glass, and I find that nature has made some from gravity itself.",
+  "bridgeOut": "Every great instrument begins as a good idea about light, and ends as a way to see something you did not expect.",
+  "source": "Original writing in the spirit of Galileo. Basis: Einstein's 1936 note that gravitational lensing by a star was unlikely ever to be observed; Fritz Zwicky's 1937 suggestion that galaxies could act as lenses; the first lensed quasar found in 1979; the Einstein cross of 1985; rings and arcs from clusters; the use of lensing to map dark matter. Paraphrase only.",
+  "body": "In 1609 I heard of a Dutch spyglass that makes far things seem near, and I made a better one. I turned it on the Moon, on Jupiter and on the Milky Way, and it showed me more in a night than the old astronomers had in a thousand years.\n\nA telescope works because a curved piece of glass bends light and brings it to a point. Einstein's theory says that gravity bends light too. And if the bending is strong enough and the arrangement lucky, then a heavy thing in the sky can act as a lens.\n\nImagine a very distant galaxy, and between it and us a nearer one, lying exactly on the line of sight. The light of the far galaxy, travelling past the near one on all sides, is bent inwards, and arrives from several directions at once. We see the far galaxy smeared into a ring, or an arc, or split into several copies. A perfect alignment gives a ring, which is called an Einstein ring, though he did not think he would ever see one.\n\nHe wrote about it in 1936, to say that a star acting as a lens was most unlikely to be observed. He was right about the stars. A Swiss astronomer, Fritz Zwicky, saw a year later that whole galaxies are heavy enough, and so were clusters. It took until 1979 for astronomers to find the first one, a pair of images of the same quasar, side by side. Later came four images round a galaxy, the Einstein cross, and giant arcs. Space telescopes now show us rings of light in their dozens.\n\nThere is a use that I particularly like. A lens bends light according to the mass in it, however dark. So by studying how the images of faraway galaxies are warped, astronomers can map the mass that lies between, including the dark matter that no telescope sees. A lens that nobody built has become a scale for weighing the invisible.\n\nI would add that I had a quarrel in my life about what a telescope was for. Some said it was a toy that told lies. The universe has been kind enough to build a bigger one, to show that the toy was telling the truth."
+ },
+ {
+  "id": "t041",
+  "teacher": "leibniz",
+  "with": [
+   "newton"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: did Einstein overthrow Newton? The philosopher's case",
+  "mood": "combative",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a contest about whether Einstein overthrew Newton, and the philosophers speak first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of Leibniz. Basis: the Leibniz and Clarke correspondence of 1715 and 1716 on absolute and relative space and time; Einstein's replacement of absolute space and time by spacetime, and of gravitational force by geometry. Paraphrase only.",
+  "body": "The question is whether Einstein overthrew Newton, and I say that he did, and that it was no small matter of adjusting a few numbers.\n\nLook at what Newton's theory said about the world, not just about the sums. It said that space is a fixed, absolute container, which would exist even if nothing were in it. It said that time flows at one pace for everyone, everywhere, whether or not anything happens. It said that gravity is a force that acts instantly, across any distance.\n\nEach of those statements has been taken out of the theory, and the replacement does not look like the original. Space and time are no longer a stage but a changeable thing, joined together, which stretches and bends. Clocks run at different rates. There is no single moment that is now across the whole universe. And gravity is no longer a force at all. It is the shape of spacetime.\n\nYou may say that the equations of Newton are still used. So they are. But a theory is not only its equations. It is also what it tells you the world is made of. If the world is made of something different, then the theory has been overthrown, even if its arithmetic survives, in the way that a map of a flat Earth can still be used for a walk to the next village.\n\nI am a little vain on this point, because in my letters to Samuel Clarke I said that space is not a thing, but only an order of things that exist together, and that time is only an order of things that happen one after another. Newton's friends called that nonsense. The theory that replaced Newton's has spacetime itself tied up with the matter in it, and it does not claim an empty absolute stage. I say that the argument went to me.\n\nWhether this is a revolution or a repair depends on what you think a theory is for. If it is for calculating, then Einstein only improved Newton. If it is for telling us what exists, Einstein threw him out. And I would remind the court that the question of what exists is the more important one."
+ },
+ {
+  "id": "t042",
+  "teacher": "herodotus",
+  "with": [
+   "einstein"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: did Einstein overthrow Newton? The historian's case",
+  "mood": "judicious",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The philosophers have told you what a theory is, and I shall tell you what happened.",
+  "bridgeOut": "I report what I am told, and I mark the places where I doubt it, and I doubt the word overthrown.",
+  "source": "Original writing in the spirit of Herodotus. Basis: the continued use of Newtonian gravity in space flight; the fifty-six years between the discovery of Mercury's anomaly and its explanation; the slow acceptance of general relativity after 1919; Max Planck's remark, in his scientific autobiography, that new ideas win when their opponents die and a new generation grows up familiar with them, which is paraphrased and not quoted.",
+  "body": "I am a historian, and I look at what people did, not just what they said afterwards. Let us look at what people did.\n\nWhen Einstein published his theory in 1915, did Newton's gravity disappear from the physics books? It did not. Engineers kept using it, and they do to this day. The men who sent a ship to the Moon, in 1969, worked out their paths with Newton's law, and with exceedingly good results. The spacecraft that carry out the grand tours of the outer planets do the same. Newton was not overthrown. He was reduced to a special case, a very good and very useful one, and kept at work.\n\nNow look at the stories that are told afterwards. We are told that the eclipse of 1919 turned the world upside down in a day. The newspapers said so. But the record is messier than that. The measurements were hard, and many astronomers argued about them for years. The eclipse of 1922 was needed to make the result more secure. Many physicists of the old school never accepted the theory at all. Max Planck, a great scientist, wrote that a new idea wins less by convincing its opponents than because they die, and a new generation grows up used to it. That is a historian's remark as much as a physicist's.\n\nConsider also Mercury. Le Verrier found the trouble in 1859, and it was fifty-six years before an answer came. During those years, people did not conclude that Newton was refuted. They looked for a missing planet. Nobody threw anything over.\n\nSo I say that overthrow is a word we use when the story is finished, and the details are forgotten. At the time it was a slow business, in which the old and new theories lived side by side, with the new one gradually taking over the hard cases.\n\nI have no quarrel with the philosophers about meaning. A change in what the world is made of can be a revolution in thought. But when you ask what happened in the laboratories and observatories, the answer is a long, untidy and rather polite succession."
+ },
+ {
+  "id": "t043",
+  "teacher": "socrates",
+  "with": [
+   "einstein"
+  ],
+  "round": "r02",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round two: can one eclipse prove a theory? The philosopher's case",
+  "mood": "playful",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "logic",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "A second contest, and again the philosophers begin, with a question about swans.",
+  "bridgeOut": "Let the historians say what really happened after the eclipse.",
+  "source": "Original writing in the spirit of Socrates, a Socratic dialogue in the manner of Plato's, without quotations. Basis: the logic of testing a general claim, in which one counter-example refutes a universal statement while any number of confirmations cannot prove it; the 1919 eclipse results. Paraphrase only.",
+  "body": "Let me ask a few questions, as is my habit, and perhaps you will find that you know more than you thought.\n\nSuppose that someone says that all swans are white. And suppose you have seen a thousand swans, and all were white. Has the claim been proved?\n\nNo, you say, there could be another swan.\n\nQuite right. And what if the next swan you see is black?\n\nThen the claim is false.\n\nSo one black swan does what a thousand white ones cannot. Now apply this to a theory of the heavens. Einstein says that starlight bends by a certain amount near the Sun. Newton's way gives half that. An eclipse comes, and the plates show the bend, and it is Einstein's amount. Has Einstein's theory been proved?\n\nI think, you say, that it has not been proved, but that it has passed a hard test.\n\nA hard test, yes, and let us be clear why it is hard. The theory said that the light would bend by an amount. It could have been wrong. It was exposed to being wrong. If the stars had stayed where they were, the theory would have been in grave difficulty. That is quite different from a theory that fits everything, and that no result could trouble.\n\nSo the eclipse tells us something very valuable. It tells us that the theory was brave enough to be wrong, and was not. A theory that takes such a risk and survives deserves more trust than one that never risks anything. But we should be careful not to say that it proves the theory true for ever. It shows that, so far, the theory has not been caught out.\n\nAnd what of the same test the other way round? If the eclipse had shown no bending, would Einstein have been refuted?\n\nYou say, perhaps, that it would have shown that something was wrong, but not necessarily what. A camera might be at fault, or a calculation.\n\nYou see, my friends, that even a single failure is not so simple. But I think we agree that testing is the honest way, and that one good test is a beginning, not an end."
+ },
+ {
+  "id": "t044",
+  "teacher": "herodotus",
+  "with": [
+   "eddington"
+  ],
+  "round": "r02",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round two: can one eclipse prove a theory? The historian's case",
+  "mood": "amused",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "science",
+   "politics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The philosophers asked their questions about swans, and I will tell you what happened to the eclipse.",
+  "bridgeOut": "I am told that the philosopher and I agree, and I record it with some surprise.",
+  "source": "Original writing in the spirit of Herodotus. Basis: the 1922 eclipse at Wallal in Australia observed by a team from the Lick Observatory, which gave a result close to Einstein's; later tests, including the Pound and Rebka experiment of 1959, radar echoes from planets in the 1960s, and gravitational waves in 2015; the 1919 results were examined again by later researchers, who largely support Eddington. Paraphrase only.",
+  "body": "I have heard the philosopher. He is a good questioner, though I notice that he asked no one whether the swans had been counted properly. That is where a historian begins.\n\nHere is what the record says. The eclipse of 1919 gave a result that agreed with Einstein, and not with Newton. But the data was thin. The plates were few, the sky had been cloudy, and one set had to be set aside. A fair number of scientists said that it was not decisive. There was an argument about whether the astronomers had chosen the pictures that suited them. Later researchers re-examined the plates with modern methods and concluded that the choices had been sound. But in 1919, no one could be sure.\n\nSo what did the world do? It did what people do, which was to try again. In 1922 there was another eclipse, visible from the western coast of Australia, and a team from California made new measurements, with more stars, and again the light bent about as Einstein said. Later eclipses and, in the nineteen-sixties, radio waves from distant sources passing near the Sun, added more. The first test was a promise. It took many to make a fact.\n\nAnd there were other kinds of test. In 1959 two physicists at Harvard measured that light climbing a tower, twenty-two metres high, loses a tiny amount of energy, just as the theory said. Radar signals bounced off planets were delayed as they passed the Sun. Clocks on aircraft ran a little differently from clocks on the ground. And, in 2015, the ripples of space were heard.\n\nYou may say that this is what the philosopher said, and I confess that it is. A theory stays alive because it keeps taking tests and passing them, and one eclipse is not enough. A historian would add the reason that the eclipse was so famous: it was the first, it was dramatic, and it arrived just after a terrible war. People wanted a story about nations working together to look at the sky. The truth was fewer plates and many more arguments."
+ }
+]

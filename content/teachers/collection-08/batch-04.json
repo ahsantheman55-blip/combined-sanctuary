@@ -1,0 +1,192 @@
+[
+ {
+  "id": "t025",
+  "teacher": "einstein",
+  "title": "The long road to November 1915, and Mercury's reward",
+  "mood": "intense",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "After the happiest thought came the unhappiest years, in which I tried to turn it into a theory and failed, again and again.",
+  "bridgeOut": "The theory had passed its first test before a single eclipse was photographed.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: Einstein's work with Marcel Grossmann in Zurich in 1912 and 1913 on the mathematics of curved geometry; the flawed Entwurf theory of 1913; the Berlin lectures of November 1915; the calculation of Mercury's perihelion advance of 43 seconds of arc a century; the near-simultaneous work of David Hilbert. The remarks that he begged Grossmann for help and had palpitations are reported, not checked.",
+  "body": "The idea was simple to state: gravity is not a force but a feature of space and time themselves, which bend when matter is present. The mathematics was not simple at all. I needed a way of describing curved space in four dimensions, and I did not have one.\n\nIn 1912 I went back to Zurich, where an old friend from student days, Marcel Grossmann, was now a professor of geometry. I am told that I said to him that he must help me or I should go mad. That may be a tidier version than what I said, but it is true to how I felt. Grossmann told me that mathematicians had already built a theory of curved spaces, from Gauss and Riemann, and he showed me the tools.\n\nTogether we produced a draft theory in 1913, and it was wrong. It was my fault, in part. I had convinced myself that a certain kind of general freedom in the equations could not be correct, and I put in a restriction that spoilt everything. For two years I defended it. I lectured on it. I was a stubborn person who thought that he was a patient one.\n\nBy the autumn of 1915 I had seen the mistake. In four lectures to the Prussian Academy of Sciences in Berlin, through November, I corrected and corrected again. And there was another man in the race. David Hilbert, one of the best mathematicians in the world, in Göttingen, had been working along the same lines after I had visited him and told him my ideas. We both reached very similar equations in the same week, and scholars still argue about who did what and when. Hilbert himself was generous, and said that the physics was mine.\n\nI will add that those were lonely years. I wrote to friends that I had never worked so hard in my life, and that beside this problem my first theory of relativity was child's play. I was not good company, and my health suffered soon after. I mention it because people imagine that ideas arrive finished. Mine arrived one wrong step at a time.\n\nNow the reward. For years I had hoped that my theory would explain a thing that Newton could not: the unexplained turning of Mercury's orbit that Le Verrier had found. On the eighteenth of November, I put the numbers in. The answer came out at forty-three seconds of arc per century. It was exactly the excess that the astronomers had measured.\n\nI am told that I had palpitations of the heart, and that I was beside myself with joy for several days. I know that I felt, for a short while, that something in me had snapped into place. It was not that I had been proved right. It was that nature had agreed, without being asked, to a question I had not even put.\n\nThe sky had held that small mismatch for fifty-six years, waiting for a theory that could account for it."
+ },
+ {
+  "id": "t026",
+  "teacher": "einstein",
+  "title": "Einstein and the lift inspector",
+  "mood": "playful",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "science",
+   "literature",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "literature",
+  "bridgeIn": "A lift inspector was riding with a man who kept looking at the ceiling.",
+  "bridgeOut": "The inspector wrote down that the lift was in excellent order and the passenger was in an excellent mood.",
+  "source": "Original satire. The inspector is invented. It plays on Einstein's equivalence principle and the happiest thought; it is not an account of anything he said.",
+  "body": "\"Is there a fault, sir?\" asked the inspector. He was a conscientious man with a clipboard.\n\n\"No fault,\" said the passenger, a rather untidy man with a moustache. \"I am only thinking about what happens if the cable breaks.\"\n\n\"It will not break, sir. Every cable is tested.\"\n\n\"But if it did. We should fall together, the lift and you and I. And while we were falling, I think I should not feel my weight.\"\n\n\"You would feel it when we hit the bottom,\" said the inspector.\n\n\"That is true, and I have no wish to try. But for a moment, perhaps for a long moment, I should float. This pencil, if I let go of it, would float beside me. It would seem that gravity had been switched off. And yet it had not. We should merely be falling with it.\"\n\n\"I do not follow, sir.\"\n\n\"Nor did many people, for some time. May I ask, do you feel heavy at this moment?\"\n\n\"A little, after the lunch.\"\n\n\"And now I will say that you are not being pulled down. You are being pushed up, by the floor, which is in your way. The floor is the thing that feels heavy.\"\n\nThe inspector looked at his shoes. \"The floor is pushing me?\"\n\n\"Always. It is rather an insistent floor.\"\n\n\"I shall report that to the building owner.\"\n\n\"I would not. He would not understand. He would say that the Earth pulls you down, and that is also a fine way to put it, as long as you do not ask what is doing the pulling.\"\n\nThe lift arrived at the ground, and the doors opened.\n\n\"Thank you, sir,\" said the inspector, a little shaken. \"It has been most instructive. I shall never look at a floor in the same way.\"\n\n\"That,\" said the passenger, \"is rather the point.\""
+ },
+ {
+  "id": "t027",
+  "teacher": "wheeler",
+  "title": "Space tells matter how to move, and matter tells space how to curve",
+  "mood": "lucid",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There is a sentence I like to use for Einstein's whole theory, and it is only two halves long.",
+  "bridgeOut": "Matter and space are partners in a dance, and that dance is the whole theory.",
+  "source": "Original paraphrase in the spirit of John Archibald Wheeler, not his words. Basis: Wheeler's well-known summary of general relativity, from the 1970s, that spacetime tells matter how to move and matter tells spacetime how to curve; his own words are in copyright and are paraphrased, not quoted. The limits of the rubber-sheet picture are standard in textbooks.",
+  "body": "I am John Wheeler, and the best I managed is this: spacetime tells matter how to move, and matter tells spacetime how to curve.\n\nThe first half says that a thrown stone follows a curved path because space and time together have a shape, and the stone takes the straightest road it can through that shape. The second half says that the shape comes from matter and energy. A heavy thing like the Sun bends the geometry around it, and the planets follow the bends.\n\nPeople picture this with a rubber sheet and a heavy ball. It is a good picture, but please know where it fails. The dent in a rubber sheet needs an outside gravity to pull the ball down, and it bends only space. Real gravity bends time as well, so that a clock lower in a gravitational field runs a little slower than one higher up."
+ },
+ {
+  "id": "t028",
+  "teacher": "einstein",
+  "with": [
+   "newton"
+  ],
+  "title": "Einstein thanks Newton, and corrects him gently",
+  "mood": "respectful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Sir Isaac, I have a good deal to say to you, and I want to begin with thanks.",
+  "bridgeOut": "You gave us the first great picture of the world, and mine is only the second.",
+  "source": "Original paraphrase in the spirit of Einstein, addressing Newton, not his words. Basis: Einstein's remarks near the end of his life, reported in his autobiographical notes of 1949, that Newton had found the only way open to a man of the highest thought in his age, and that Newton should forgive him for departing from it; these are paraphrased and the exact wording is not quoted.",
+  "body": "You gave the world a machine. The Sun, the planets, the Moon and the tides, all moving by one law, and the law written down so clearly that anyone could calculate with it. You made the sky ordinary, and that was the greatest gift of all.\n\nI am told that near the end of my life I wrote something like a short apology to you. I said, I think, that you had found the only way that was open, in your age, to a person with the highest powers of thought and creation. If I did, I meant it. You had no other choice, given what you knew, and you chose well.\n\nNow let me say where I have had to go beyond you, as kindly as I can.\n\nYou thought that space was a fixed stage, and time a clock ticking the same for everyone, and that the pull of gravity went out across the stage from each body. In my picture, space and time are not a stage. They are part of the play. They bend, and stretch, and clocks run at different rates. And the pull of gravity is not something that reaches across the gap. It is the shape of the gap.\n\nThis answers the worry that troubled you, and I think it is a worry well chosen. You wished to know how the Sun could act on the Earth across empty space. In my theory the Sun does not act at a distance. It changes the geometry where it is, and the geometry changes the next place, and so on outward, at the speed of light. Everything is local.\n\nI would add that your theory is not thrown away. For slow things, and weak gravity, my equations turn into yours, with only tiny corrections. People flew to the Moon with your law, and they were right to do it. Mine is only needed when gravity is strong, or when great accuracy is wanted, or when the question is about the whole universe.\n\nI think that is what scientific progress usually is. Not a wall pulled down, but a house built round an older house, with the older house still standing in the middle."
+ },
+ {
+  "id": "t029",
+  "teacher": "eddington",
+  "title": "Príncipe, 1919: the eclipse that tested Einstein",
+  "mood": "awed",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science",
+   "religion"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "On the twenty-ninth of May 1919, the Moon was due to cover the Sun, and two British expeditions waited to find out which of two great theories was right.",
+  "bridgeOut": "It was the first time that anyone had looked at the sky to ask whether Newton or Einstein was the better guide, and the sky had answered.",
+  "source": "Original paraphrase in the spirit of Arthur Eddington, not his words. Basis: the eclipse expeditions of 1919 to Principe, with E. T. Cottingham, and to Sobral in Brazil, organised by Frank Dyson; Newtonian light bending of about 0.85 seconds of arc against Einstein's 1.75; results of roughly 1.6 at Principe and 1.98 at Sobral, with a third set of plates set aside; the joint meeting of the Royal Society and Royal Astronomical Society on 6 November 1919. The story that the expedition kept him out of prison as a Quaker conscientious objector is often told and rests partly on later memory. The doubts about his selection of data were examined by later scholars, who largely support him.",
+  "body": "I am Arthur Eddington, and I want to tell you about the day it rained.\n\nThe question was this. If Einstein is right, then the Sun's gravity bends starlight twice as much as Newton's would. Newton's way, with light as particles, gives a bend of about nought point eight five of a second of arc for starlight grazing the Sun. Einstein's gives one point seven five. Only a total eclipse would show it, because only then can you photograph the stars close to the Sun. And the best eclipse for years was due on the twenty-ninth of May 1919, with the Sun in front of a bright cluster of stars.\n\nThe Astronomer Royal, Frank Dyson, sent two parties. One went to Sobral in Brazil, and I went with a colleague, Edwin Cottingham, to the small island of Principe, off the coast of West Africa. It is often said that going on the expedition kept me out of prison, as I was a Quaker who had refused to fight in the war, and Dyson had arranged this as an alternative service. That story is told a great deal. I would only say that it is partly based on memory, and the real tangle was more modest.\n\nOn the morning of the eclipse it poured with rain. We set up the equipment anyway, in a downpour, and waited. Near the moment, the clouds began to thin, and we took sixteen photographs through gaps of sky. Most were spoiled by cloud, and only a few showed enough stars.\n\nI should confess that I scarcely saw the eclipse itself. Totality lasted nearly seven minutes, and we were so busy changing plates and calling the seconds that I looked up only once, to be sure that it had begun. It is a strange thing to hold history in a wooden plate-holder and not be able to watch it happen.\n\nBack in England, we measured the plates and compared the star positions with the same stars photographed in the night sky. The stars near the Sun had indeed moved, outwards, away from the Sun, as if the light had been bent towards it. Our result was about one point six. At Sobral, a good telescope gave one point nine eight. A third instrument there gave a much smaller number, but it had gone out of focus in the heat of the day and was set aside.\n\nCritics later said that I had picked the data I liked. When historians reanalysed the plates, many years afterwards, they found that the choices were sound.\n\nOn the sixth of November, in London, the two societies met to hear the result, and the President of the Royal Society called it one of the highest achievements in the history of human thought, or words to that effect. The next day, the newspapers carried it, under headlines about a revolution in science.\n\nI remember mainly the rain, and the waiting, and the one clear minute."
+ },
+ {
+  "id": "t030",
+  "teacher": "schwarzschild",
+  "title": "A solution from the trenches: Schwarzschild and the first black hole",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "science",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "A month after Einstein's theory was finished, a letter arrived from the Russian front with its first exact answer inside.",
+  "bridgeOut": "A hundred years of astronomers would spend their careers living inside that one short calculation.",
+  "source": "Original paraphrase in the spirit of Karl Schwarzschild, not his words. Basis: Schwarzschild's letter to Einstein dated December 1915 with the exact solution for the space around a spherical mass, written while he served in the German army; his death on 11 May 1916 from the skin disease pemphigus; the Schwarzschild radius of about three kilometres for the Sun and about nine millimetres for the Earth. Einstein's doubts that such objects exist in nature are from his 1939 paper.",
+  "body": "I am Karl Schwarzschild, and I was the director of the Potsdam Observatory when the First World War broke out. I was forty years old and well above the age for fighting, but I volunteered anyway, and I served as an artillery officer, in Belgium, in France and in Russia. My job was to calculate the paths of shells. It is a form of the same arithmetic that I had done for stars.\n\nIn November 1915, Einstein published his final equations for gravity. They were fearsome. Nobody, including Einstein, thought they could be solved exactly for a realistic case. But at the front, in the quiet between barrages, I tried the simplest possible problem: the space around a single round heavy body, such as a star, sitting alone.\n\nIt worked. By December I had an exact solution, and I sent it to Einstein in a letter, saying that I wanted to see how his idea turned out in a very simple case. He replied, by report, that he had not expected anyone to find the exact answer so easily, and presented my paper to the Academy in January.\n\nHere is what the solution says. Far away from the star, space is nearly flat, and gravity is Newton's. But closer in, there is a certain critical radius, which depends only on the mass. For the Sun, it is about three kilometres. For the Earth, it would be about nine millimetres, which is the size of a marble. If you could squeeze a body smaller than its critical radius, then something dreadful happens. Inside that radius, everything, even light, can only move inwards.\n\nI did not use the words black hole. I thought of it, honestly, as a mathematical curiosity, a place where the equations looked strange. I was not even sure whether such objects could exist. Einstein himself argued, years later, that they could not form in nature. He was wrong, but not stupidly so.\n\nI did not live to see how it turned out. In Russia I caught a rare and painful skin illness, and I was sent home. I died in May 1916, at the age of forty-two, about five months after I wrote my letter.\n\nI would say only this to the young. A short calculation, made in a trench by a man who thought it was a game, can outlast him by more than a century."
+ },
+ {
+  "id": "t031",
+  "teacher": "hawking",
+  "title": "Black holes are not quite black",
+  "mood": "musing",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "For a long time, the one safe fact about a black hole was that nothing could ever leave it.",
+  "bridgeOut": "A theory that predicts its own breakdown is not a failure, but a signpost.",
+  "source": "Original paraphrase in the spirit of Stephen Hawking, not his words. Basis: Hawking's 1974 calculation that black holes give off a faint thermal glow (Hawking radiation), a black hole of one solar mass having a temperature of about sixty billionths of a kelvin; the information paradox; the singularity theorems of Penrose (1965) and Penrose and Hawking (1970). Hawking radiation has never been observed.",
+  "body": "I am Stephen Hawking, and in 1974 I proved myself wrong in a way that I enjoyed very much.\n\nUntil then, the standard picture was that a black hole is a place of no return. Matter and light fall in, and nothing comes out. So a black hole could only grow, never shrink. I had been one of those who said so.\n\nThen I tried to think about what happens at the edge of a black hole when quantum theory is added. Empty space, in quantum theory, is not truly empty. It seethes with pairs of particles that appear for a moment and vanish again. Near the edge of a black hole, I realised, one of a pair can fall in while the other escapes. To an observer far away, it looks as though the black hole is giving off particles.\n\nThe upshot is that a black hole glows, very faintly. A black hole as heavy as the Sun would be colder than the faint afterglow of the big bang, about sixty billionths of a degree above absolute zero, so it would take in more than it gave out, and would still grow. But a small one would be hotter, and would shine more brightly, and would lose mass, and become hotter still. It would finish, after a very long time, in a burst. I stress that nobody has ever seen this radiation. It is a prediction, a good one, from two great theories pressed together.\n\nThis raised a deep puzzle. Suppose you throw a book into a black hole, and then the hole evaporates. Where has the information in the book gone? Quantum theory says that information cannot simply be destroyed. Einstein's gravity seems to say that it is. One of the two must give. For many years I believed that the information was lost, and then, in 2004, I changed my mind. The matter is still debated.\n\nAnd there is a deeper trouble, at the centre. The equations of Einstein say that at the heart of a black hole, matter is crushed to a point of infinite density, which they call a singularity. Roger Penrose and I showed in the nineteen-sixties and seventies that in general, if gravity is Einstein's, such points cannot be avoided, and the same is true for the start of the universe.\n\nBut infinity in a theory is never really an answer. It is the theory telling you that it has gone beyond what it can say. That is where the next theory is needed."
+ },
+ {
+  "id": "t032",
+  "teacher": "weiss",
+  "title": "Listening for ripples: the long road to LIGO",
+  "mood": "tinkering",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Einstein said in 1916 that gravity must make ripples in space, and then said they were far too small ever to find.",
+  "bridgeOut": "The most delicate measurement ever made had been waiting for an answer from the dark for over a billion years.",
+  "source": "Original paraphrase in the spirit of Rainer Weiss, not his words. Basis: Einstein's 1916 prediction of gravitational waves; Joseph Weber's resonant bars of the 1960s, whose claimed detections were not confirmed; Weiss's 1972 analysis of laser interferometers at MIT; Ronald Drever, Kip Thorne and Barry Barish; the two detectors at Hanford, Washington, and Livingston, Louisiana, with arms four kilometres long; the first detection on 14 September 2015 (GW150914), announced on 11 February 2016, of two black holes of about 36 and 29 solar masses merging about 1.3 billion years ago; the 2017 Nobel Prize to Weiss, Thorne and Barish. Figures are rounded.",
+  "body": "I am Rainer Weiss, and I spent more than forty years trying to hear a sound that Einstein believed nobody ever would.\n\nThe idea was this. If gravity is the shape of space and time, then when heavy things move violently, they should send out ripples in that shape, which travel at the speed of light. Einstein said so in 1916, and then, a little later, changed his mind about it more than once. Anyway, he thought the ripples would be so faint that no instrument could ever detect them.\n\nIn the 1960s, an American physicist, Joseph Weber, built big aluminium cylinders that were meant to ring like bells when a wave passed. He announced that he had seen signals. Nobody else could repeat it, and the idea fell under a cloud, but it started the hunt.\n\nIn 1972, I was a professor at MIT, teaching a course on general relativity, and my students asked how one might actually detect a wave. I thought it over and wrote down a plan. Suspend mirrors at the corners of an L, shine a laser down both arms, and watch the light return. A passing wave would stretch one arm and shrink the other, and the two beams would fall out of step. Others had had similar thoughts, and Ronald Drever in Scotland and Kip Thorne in California were working on related ideas. Eventually we joined forces, and later Barry Barish took on the huge task of building it.\n\nIt took decades. The instrument, called LIGO, has two sites, one in Washington State and one in Louisiana, each with arms four kilometres long, in a vacuum. The mirrors hang on glass fibres, and are protected from earthquakes, passing lorries and even the jostle of individual atoms. We had many failures, and many people told us it could not be done.\n\nOn the fourteenth of September 2015, during a test run, both machines recorded a short signal that rose in pitch, like a chirp, from low to high in a fifth of a second. The Louisiana site heard it seven thousandths of a second before the Washington one. Over many weeks, we checked and doubted. We announced it in February 2016. Two black holes, about thirty-six and twenty-nine times as heavy as the Sun, had spiralled together and merged, about one point three billion years ago. In the last moments they had turned about three Suns' worth of mass into ripples of space.\n\nThe chirp was within the range of human hearing, and I have played it for many people.\n\nIn 2017 the Nobel Prize was given to Barry, Kip and me, and I thought of Ron Drever, who had died a few months before."
+ },
+ {
+  "id": "t033",
+  "teacher": "weiss",
+  "title": "What a gravitational wave does to a ruler",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "People ask what it feels like when a gravitational wave goes through you, and the honest answer is that you do not feel a thing.",
+  "bridgeOut": "The cleverest part of the machine is simply how quiet it can be kept.",
+  "source": "Original paraphrase in the spirit of Weiss, not his words. Basis: the standard description of the stretching and squeezing of space by a gravitational wave; LIGO's four-kilometre arms, light bouncing hundreds of times between mirrors, 40-kilogram mirrors, and a change in arm length of roughly a thousandth of the width of a proton (rounded; the commonly quoted figures vary with how the signal is defined).",
+  "body": "A gravitational wave is a stretching and squeezing of space itself. As it passes, the distance between any two free objects changes, a tiny bit. In one direction, they move apart, and at right angles, they move together, and a moment later it reverses. It rocks gently, like a wobbly jelly.\n\nYou are being stretched and squeezed right now by waves from far away, and you do not notice because the effect is so absurdly small. The wave we found in 2015 changed the distance across the whole Earth by roughly the width of an atomic nucleus.\n\nHow small was the change in our machine? Each arm is four kilometres long. The wave changed each by about a thousandth of the width of a single proton. I should add that numbers like this are rounded, and the exact figure depends on how you define it, but the scale is right. That is a thousandth of a proton, measured along a length of four kilometres.\n\nHow can anyone measure that? The trick is the wavelength of light. Light is a wave, and when two light beams join, their crests and troughs either add or cancel. We arrange for the two beams from the two arms to cancel exactly, so the detector sees darkness. If an arm changes length by the tiniest amount, then one beam is a little late, and a tiny flicker of light gets through. That flicker is the signal.\n\nTo make it more sensitive, we bounce the light back and forth hundreds of times along each arm before it comes back, so that the tiny change adds up. The mirrors weigh forty kilograms each, and they hang from threads of glass, so that they are free to move when a wave comes, but are not shaken by anything else.\n\nThen comes the long job of quietness. The ground shakes with distant waves on the coast, and with traffic. Heat jiggles atoms in the mirrors. Even the light itself is a stream of particles, and its graininess makes noise. A great deal of what we do is to be quiet in every way known to us.\n\nIt is a funny thing to build, a machine whose entire skill is to be so still that it can feel space breathe."
+ },
+ {
+  "id": "t034",
+  "teacher": "feynman",
+  "title": "Why gravity is the weakest force and still rules the sky",
+  "mood": "gleeful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Here is a puzzle that I find marvellous: a fridge magnet can beat the entire Earth.",
+  "bridgeOut": "The weakest thing in the universe turns out to be the only one that nothing can cancel.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, not his words. Basis: the ratio of the electric repulsion to the gravitational attraction between two electrons, about 4 followed by 42 zeros; the cancellation of positive and negative electric charge; the fact that mass has only one sign, so gravity always adds. Paraphrase only.",
+  "body": "Take a small fridge magnet and hold it above a paper clip. The paper clip leaps up and sticks to it. Now think about what that means. The whole Earth, a ball of rock six thousand kilometres in radius, is pulling the paper clip down with all its gravity. And a little magnet, a few grams, is winning.\n\nGravity is incredibly weak. How weak? Take two electrons. They push each other apart, because they carry electric charge, and they pull each other together by gravity, because they have mass. Compare the two. The electric push is bigger than the gravitational pull by a factor of about four, followed by forty-two zeros. I have trouble even picturing that number. If you were to measure the distance across the whole visible universe in units of the width of a proton, the answer would have fewer zeros.\n\nSo why does gravity run the heavens? Why the Sun and the Moon and the galaxies, and not magnets?\n\nThe reason is that electric forces cancel. There are two kinds of charge, positive and negative. Matter is made of a very exact balance of them, so, in everyday things, the push of one is cancelled by the pull of the other. You and the floor are made of some ten thousand trillion trillion charged particles, and the net charge is practically zero. The electric forces are huge, but they are used up in holding things together.\n\nGravity has no such cancelling. Mass comes in only one sign. Every bit of matter pulls on every other, and it all adds up. A single atom's pull is nothing, but a planet's pull is the sum of ten to the fiftieth atoms, all pulling the same way. So something that begins as the weakest force ends as the master of large things.\n\nThat is why a small magnet can beat the whole Earth over the distance of a paper clip. It is a question of scale. At small distances, electricity rules. At the scale of moons and planets, only the one force that cannot be cancelled remains.\n\nI like this because it is a case of nature being very democratic. Anything can have a say, provided it is big enough and patient enough."
+ }
+]

@@ -1,0 +1,195 @@
+[
+ {
+  "id": "t001",
+  "teacher": "aristotle",
+  "title": "Natural places: why Aristotle thought a stone wants to go home",
+  "mood": "serene",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "astronomy"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Before anyone asked what gravity was, a Greek asked a gentler question: where does each thing belong?",
+  "bridgeOut": "A falling stone, it turns out, is still the best teacher we have.",
+  "source": "Original writing in the spirit of Aristotle. Basis: Aristotle, Physics Book 4 and On the Heavens Books 1 and 4 (four elements, natural places, natural and violent motion, the fifth element, the claim that heavier bodies fall faster). Paraphrase only.",
+  "body": "I am Aristotle, and I never used the word gravity. I want you to hear how the question looked to me, because it looked very different from the way it looks to you.\n\nLook at the world as an honest observer. Drop a stone and it falls. Light a fire and the flames climb. Pour water and it sinks beneath the air but settles above the earth. Bubbles rise through water, and rain falls through air. Nobody has to teach any of this. It happens without anyone pushing.\n\nSo I said that each of the four elements, earth, water, air and fire, has a place where it belongs. Earth belongs lowest, at the centre of everything, and water rests upon it. Air sits above the water, and fire, the lightest, belongs highest. When you lift a stone, you drag it away from home. Let go, and it returns, the way a river runs towards the sea. I called this natural motion. A stone does not need a push to fall. It simply goes where it wants to be.\n\nHere is what I find beautiful in this picture. It explains why things stop. A falling stone does not carry on through the centre of the world and out the other side, because it has arrived. It is at rest, at home. Motion, in my way of thinking, has a purpose, and the purpose is rest.\n\nAbove the Moon I placed a fifth kind of stuff, perfect and unchanging, whose natural motion is to go round in circles for ever. That is why the heavens never fall. The stars are not heavy. They are made of something that does not want to come down.\n\nThere was a gentler side to it as well. I held that the universe is full, with no empty space anywhere, so a stone falling through air never leaves a hole behind it. That was one more reason to think that nothing could act across nothing, a worry that will return in this story with Newton's name on it.\n\nNow I must be honest about my mistakes, because that is what teachers owe their students. I said that heavier things fall faster, in proportion to their weight. Ten times the weight, ten times the speed. It sounds reasonable, and in air, with a feather and a stone, it is roughly what you see. Many readers repeated it for nearly two thousand years, some of them with more confidence than I ever had. It was the habit of repeating me, not my own method of looking, that did the harm.\n\nBut notice what was good in the picture. It was a theory of gravity with one deep idea in it: that falling is not something done to a stone from outside, but something the stone does because of what it is and where it is. Keep that idea in your pocket. A very long time from now, a quiet clerk in Switzerland will give it a strange new life, and I shall be pleased."
+ },
+ {
+  "id": "t002",
+  "teacher": "aristotle",
+  "title": "Aristotle's stone is homesick: a gentle consultation",
+  "mood": "droll",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "philosophy",
+   "literature",
+   "natural philosophy"
+  ],
+  "opens": "philosophy",
+  "closes": "literature",
+  "bridgeIn": "A stone sat on the table in Aristotle's study, and it looked, he thought, rather low.",
+  "bridgeOut": "The stone says it feels much better now, and it has not moved an inch.",
+  "source": "Original satire. The consultation is invented; it plays on Aristotle's idea of natural places, in which earthy things move towards the centre of the world because it is their home.",
+  "body": "\"Tell me what is troubling you,\" said Aristotle, who had his notebook open.\n\n\"I am lifted up,\" said the stone. \"Someone put me on a table. I am far from where I belong, and I cannot say how much I long for the floor.\"\n\n\"That is perfectly natural,\" said Aristotle. \"You are earthy. Your home is the lowest place there is. Of course you are restless.\"\n\n\"I have been sitting here all morning, quite still.\"\n\n\"You are being held, that is all. Violent motion, we call it, when something is forced away from its place. Natural motion is when you go back.\"\n\n\"Then why do I not go back?\"\n\n\"Because the table is in the way.\"\n\nThe stone considered this. \"So I am not lazy. I am obstructed.\"\n\n\"Exactly so. A great comfort to many of my students.\"\n\n\"And when somebody knocks me off the edge?\"\n\n\"Then you will fall, and you will feel a sudden joy. Heavier stones feel it faster, naturally. They are more eager.\"\n\n\"I am not sure about that last part,\" said the stone, with the carefulness of a stone that has been dropped before. \"I once fell next to a pebble, and we arrived at the same moment.\"\n\nAristotle wrote this down, frowning. \"At the same moment? Next to a pebble?\"\n\n\"Or very nearly.\"\n\n\"Remarkable. We shall have to look into that.\"\n\nIt would take the world a long while to do so. But a good teacher knows that being told you may be wrong, by a stone, is not the worst thing that can happen to a theory.\n\n\"Do you feel at home on the floor?\" asked Aristotle at last.\n\n\"I imagine I shall,\" said the stone, \"when I get there.\""
+ },
+ {
+  "id": "t003",
+  "teacher": "philoponus",
+  "title": "The Alexandrian who thought of dropping two weights",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "natural philosophy",
+   "religion"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Not everyone who learned from Aristotle simply repeated him.",
+  "bridgeOut": "The old master had been corrected from inside his own school, and it took a thousand years to hear it.",
+  "source": "Original writing in the spirit of John Philoponus. Basis: Philoponus, commentary on Aristotle's Physics, Alexandria, sixth century (the argument that bodies of different weights fall in times differing very little, and the idea of an impressed force). Details of his arguments are as reported by modern historians; his own words are not quoted.",
+  "body": "My name is John, and people call me Philoponus, a lover of work. I lived in Alexandria in the sixth century, and I spent my life reading Aristotle with great respect and arguing with him with equal vigour.\n\nOn falling bodies, I thought he was simply wrong, and I thought you could find that out without any special equipment. He said that a body ten times heavier falls ten times faster. I wrote that you only need to let two weights fall from the same height, one much heavier than the other, and you will see that the heavier one does not arrive in anything like the proportion he claims. The difference in time is very small. That is how I remember my own argument, and it is how later scholars report it, although I would ask you to treat details of what I actually tried with care. I was a commentator, and a commentator's experiments are often only sentences in a book.\n\nThere is a second thing I would like you to have. Aristotle explained a thrown stone by saying that the air rushes round behind it and keeps pushing. I did not believe it. A stone leaves the hand, and I said that the thrower gives it something, a kind of impressed force, which is used up slowly as it flies. When the force is gone, the stone drops. That was a rough idea, and later thinkers in Paris and in Italy would sharpen it into what they called impetus. It was a step towards the modern notion of motion, even if I did not know where the steps led.\n\nI will tell you what it cost me to say these things. I was a Christian writing in a city of old philosophers, and I held that the heavens were not made of an eternal fifth stuff but were created and could change. That made me an awkward neighbour in the schools. Some people found me brave, and others found me tiresome. I find that both can be true of one person.\n\nIf you ask me what I wanted, it was this: that a theory of the world be allowed to meet the world. Aristotle taught me that, even as I corrected him. The best answer to a great teacher is to carry on in his spirit and to disagree where the stones disagree."
+ },
+ {
+  "id": "t004",
+  "teacher": "galileo",
+  "title": "Galileo and the falling bodies: what he really showed",
+  "mood": "lucid",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "philosophy",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "There is a famous story about a tower, and I must tell you at once that I doubt it.",
+  "bridgeOut": "A single clear thought can do what a hundred dropped stones cannot.",
+  "source": "Original writing in the spirit of Galileo. Basis: Galileo, Discourses and Mathematical Demonstrations Concerning Two New Sciences (1638), the argument about a heavy and a light body tied together; the Leaning Tower story first appears in Vincenzo Viviani's later biography (written in the 1650s), with no surviving record from Galileo himself; the Moon experiment was done by David Scott on Apollo 15, 2 August 1971. Paraphrase only.",
+  "body": "They say that I climbed the Leaning Tower of Pisa and dropped a heavy ball and a light ball in front of the professors, and that both landed together, to the astonishment of everyone. It is a charming story, and I should like to be known for it. But it comes from my pupil Viviani, who wrote it down when I was an old man and he was a young one. I never mention it myself. Please treat it as a good story, not as a record.\n\nWhat I did instead was think. I will give you the argument, because I am rather proud of it.\n\nSuppose, as Aristotle says, that a heavy ball falls faster than a light one. Now tie the two together with a thread and drop them as a pair. The light ball, being slower, should hold the heavy one back, so the pair should fall slower than the heavy ball alone. But the pair together is heavier than the heavy ball alone, so it should fall faster. The same thing cannot be both slower and faster. Something is wrong with the assumption, and the only possible way out is that they fall at the same speed.\n\nI love that argument because you can follow it in the dark, in bed, with no apparatus whatever. Here is another thought. What makes a feather fall slowly is not that it is light but that the air gets in its way. Imagine the air taken away, and the feather and the stone would race together. In my day we could not take the air away, so I made it matter less. I used heavy balls and smooth slopes, which I shall describe another time.\n\nMore than three centuries later, a man named David Scott stood on the Moon, where there is no air, and let go of a hammer and a feather. They reached the ground together. I like to imagine that I would have been sitting next to him, being unbearably pleased.\n\nHere is a thing I want you to take away. My claim was not that heavy things and light things are alike. It was that the Earth pulls everything at the same rate, and the differences we see are the work of something else, the air. Separating the cause from the clutter is most of what science has ever been."
+ },
+ {
+  "id": "t005",
+  "teacher": "galileo",
+  "title": "Slowing gravity down: the ball, the ramp and the odd numbers",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "A falling stone is too quick to watch, so I found a way to slow it down.",
+  "bridgeOut": "Nature, it seems, likes her numbers odd and her motion smooth.",
+  "source": "Original writing in the spirit of Galileo. Basis: Galileo, Two New Sciences (1638), Third Day: the inclined plane experiment and the rule of odd numbers; the water-clock timing is as reported in modern accounts of his experiments. Paraphrase only.",
+  "body": "Dropping a stone from a window, one sees nothing. It is down before you have started to look. So I took a long board, as long as twelve cubits, and cut a smooth groove down the middle and lined it with parchment, polished as smooth as I could manage. Then I raised one end and let a hard bronze ball roll down the groove.\n\nOn a gentle slope, the ball moves slowly enough to measure. And the ball is only falling, in a stretched-out way, as though gravity were being spread thinly over a longer road. The steeper the slope, the nearer it comes to a drop.\n\nTo measure time I had no stopwatch. I used a jar of water with a small spout, and I weighed the water that ran out while the ball descended. That told me how long each run took, and I repeated it a hundred times until the answers agreed.\n\nHere is what I found, and you may check it with a ball and a long cushion. Let the ball roll for one unit of time and mark how far it has gone. In the next equal time, it goes three times as far as in the first. In the third, five times as far. Then seven, then nine. The odd numbers, one, three, five, seven. The total distance after each time is one, four, nine, sixteen, which are the squares. Double the time, and the distance becomes four times as big.\n\nWhat does this mean? It means that the ball speeds up steadily. At every instant it gains the same extra speed as at the last, which is the quiet, even pace of a thing being gently pulled all the time. Gravity, I realised, does not push the ball once and leave it. It keeps on giving.\n\nI did not know why. I did not claim to. I had found how things fall, and that is a different and humbler thing than finding why. I would only say that there is a pleasure in discovering that the heavens and the floor both keep to a simple rule."
+ },
+ {
+  "id": "t006",
+  "teacher": "galileo",
+  "title": "The tourist guide at Pisa, and the day Galileo came to correct him",
+  "mood": "wry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "history",
+   "literature",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "At the foot of the Leaning Tower, a guide was telling a party of visitors exactly what had happened there.",
+  "bridgeOut": "The guide has since added a sentence to his talk, and the tourists have added a few more questions.",
+  "source": "Original satire. The guide and the visitors are invented. The tale of Galileo's tower drop comes from Viviani's later account and is doubtful.",
+  "body": "\"And on this very spot,\" said the guide, \"in the year fifteen eighty-nine, or possibly ninety, Galileo Galilei dropped two cannonballs, one heavy and one light, and the whole university gasped.\"\n\nA quiet man in a long coat had joined the party at the back. He raised his hand.\n\n\"Forgive me,\" he said. \"Which cannonballs?\"\n\n\"I beg your pardon?\"\n\n\"I mean, where were they from? Who lent them? I ask because I have been looking for a record.\"\n\n\"It is well known,\" said the guide, a little stiffly. \"He did it in front of the professors.\"\n\n\"And which professors?\"\n\nThe guide looked at his notes. \"It is in the biography.\"\n\n\"By a pupil, I think, who was born long after those years and who wrote it down when the teacher was elderly, if I remember.\"\n\nThe visitors were beginning to listen to the man rather than the guide.\n\n\"It is a lovely story,\" said the man. \"I should dearly like it to be true. But I find that I did not mention it in any of my own books, and I wrote rather a lot of books.\"\n\n\"You are... you are not...\"\n\n\"I am only a tourist,\" said Galileo, kindly. \"But I do remember the thing I really did, which was to roll a ball down a plank and measure it with a jar of water. It is not so photogenic. Nobody gasps at a plank.\"\n\n\"We have a plank in the gift shop,\" said the guide, after a moment.\n\n\"Do you? How enterprising. Is it smooth?\"\n\nThe visitors bought several. And the guide, being an honest man, now begins each tour with the words, \"It is said that, though it may not be so,\" which Galileo considers one of the finest openings in the history of teaching."
+ },
+ {
+  "id": "t007",
+  "teacher": "galileo",
+  "with": [
+   "aristotle"
+  ],
+  "title": "Galileo answers Aristotle: the same fall for everything",
+  "mood": "sparring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Master Aristotle, I owe you more than you would guess, and I am about to disagree with nearly all of it.",
+  "bridgeOut": "We both wanted to know where things go, and it took the two of us to find out.",
+  "source": "Original writing in the spirit of Galileo, addressing Aristotle. Basis: the Dialogue Concerning the Two Chief World Systems (1632), in which Galileo gave Aristotle's views to a character called Simplicio, and Two New Sciences (1638). Paraphrase only.",
+  "body": "You taught that every earthy thing seeks the centre of the world, and that heavier means faster. I understand why. You looked at falling things, you saw them hurry home, and you gave the hurrying a reason.\n\nI want to say what I think you got right. You were correct that falling is natural, that it needs no hand to push it. You were correct that the world has a pattern we can reason about. And you were correct that a theory must explain, not merely list.\n\nHere is where we part. You said the stone falls because of where it wants to be. I say it falls because the Earth pulls everything by the same rule, and we must measure the rule, not guess its purpose. You said weight decides speed. I say that, apart from the resistance of the air, all things fall alike, and a thread tied between a heavy and a light weight will not change that. You said the heavens are perfect and unchanging. I turned a glass towards them and found mountains on the Moon and spots on the Sun.\n\nYou might say, sir, that I have simply replaced your picture with a different one. I think there is a real difference. You offered a reason for each motion. I offer a rule, and the rule predicts what a ball will do on a plank before I roll it. A rule can be wrong, and then we throw it out. A reason that fits everything tells us nothing.\n\nThere was, in my own day, a gentleman who defended you with great loyalty, and whom I named Simplicio in my book, which was not kind, and I believe it did me harm. I would say that you would have been the first to look through my telescope.\n\nFor all that, I still hold you in real regard. Without your questions I should not have known what to measure."
+ },
+ {
+  "id": "t008",
+  "teacher": "kepler",
+  "title": "Kepler and the war on Mars: how circles gave way to ellipses",
+  "mood": "intense",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "I fought Mars for years, and it was a battle of patience against an orbit that would not behave.",
+  "bridgeOut": "The planets, it turned out, had never needed circles, only a rule that was simpler than circles.",
+  "source": "Original writing in the spirit of Johannes Kepler. Basis: Kepler, Astronomia Nova (1609) and Tycho Brahe's observations of Mars; Kepler's discarded circular orbit missed Tycho's data by about eight minutes of arc, less than a quarter of the width of the full Moon; Tycho died in 1601. Paraphrase only.",
+  "body": "My name is Johannes Kepler, and I was a nervous young man with poor eyesight and a great deal of stubbornness. I was fortunate to inherit the finest observations of the planets ever made, left by the Danish astronomer Tycho Brahe, who died in 1601 and whose notebooks I took up. They were made by the naked eye with enormous instruments, and they were accurate to about a minute of arc, one sixtieth of a degree.\n\nEveryone before me assumed that planets move in circles, perhaps circles upon circles, because the circle is the perfect shape and the heavens were thought perfect. I tried it for Mars. I worked for years. At last I found a circular orbit that matched Tycho's figures to within eight minutes of arc.\n\nEight minutes of arc is a very small thing. It is less than a quarter of the width of the Moon as seen in the sky. Other astronomers would have called it close enough. But I knew that Tycho was never wrong by so much. His data was too good. I wrote, and I paraphrase myself, that those eight minutes would be the road to a new astronomy. So I threw away the circle, and years of work with it.\n\nWhat followed was strange. I tried an egg shape, and it was nearly right, and then I stopped and found, to my amazement, that the true path was an ellipse, a flattened circle, with the Sun not at the centre but at one of two special points called foci. It was so simple that I felt as though I had been blind.\n\nThen I found a second pattern. A planet does not travel at a steady pace. It hurries when it is near the Sun and slows when it is far. If you draw a line from the Sun to the planet, that line sweeps out equal areas of space in equal times. The speeding and the slowing are exactly balanced.\n\nI could not explain either rule. I could only describe them. But they were the first honest pieces of arithmetic about how the sky actually goes, and I sometimes think that the whole of later physics was built on those eight minutes."
+ },
+ {
+  "id": "t009",
+  "teacher": "kepler",
+  "title": "Kepler's guess: a push from the Sun",
+  "mood": "musing",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "philosophy",
+   "history",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "If the planets move in ellipses, something must be moving them, and I thought I knew what.",
+  "bridgeOut": "I had the right question, and I left the right answer for a man who was not yet born.",
+  "source": "Original writing in the spirit of Kepler. Basis: Kepler, Astronomia Nova (1609) and Harmonices Mundi (1619): a motive power from the Sun that weakens with distance, an analogy with William Gilbert's magnetism, and the third law linking orbital time to distance. Paraphrase only.",
+  "body": "I believed that the Sun moves the planets. That was my deepest idea, and I did not get it quite right.\n\nI imagined that the Sun gives out a kind of power, a motive force, which reaches across space and pushes each planet round in its orbit. It is rather like spokes on a turning wheel. The nearer a planet is to the Sun, the stronger the push, and so the faster it goes. And this fitted my second rule, that planets speed up when they are close.\n\nWhere did I get the notion? From magnets. An Englishman called Gilbert had shown that the Earth itself is a great magnet, and I thought that the Sun might be one too, reaching out with an invisible grip. It was a bold thought. It meant that the sky was not run by angels or perfect circles, but by a physical cause, something that a machine could be built to imitate. I said once that I wanted to show that the heavens were less like a divine organism than like a clockwork.\n\nNow for my mistake. I thought the push weakened simply in proportion to distance, and I thought it acted around the orbit, not towards the Sun. A planet, I assumed, needs a continuing push to keep moving at all. That was the old Aristotelian habit, and I did not shake it off.\n\nBut I found something I could prove. Compare any two planets. Take the time each needs to go round the Sun, and its average distance. Square the time, and cube the distance, and the two always match, planet by planet. I published this in 1619 and was extremely happy about it. It was a harmony, and I took it for a hint that a single cause sat behind everything.\n\nI could not name that cause. But I was sure that it would be found, and that it would reach from the Sun to Saturn. I was right about the reaching, and wrong about everything else, and one of those is enough for a beginning."
+ },
+ {
+  "id": "t010",
+  "teacher": "hooke",
+  "title": "Hooke and the inverse square: a quarrel nobody won",
+  "mood": "exasperated",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "law",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "I was Robert Hooke, curator of experiments to the Royal Society, and I have a complaint to make, though it is three hundred years late.",
+  "bridgeOut": "Credit, in the end, is a thing that only history can award, and history is slow.",
+  "source": "Original writing in the spirit of Robert Hooke. Basis: Hooke's 1679 to 1680 letters to Newton on the path of a falling body, Hooke's suggestion that attraction weakens with the square of the distance, the 1684 coffee-house discussion with Wren and Halley (as later reported), and Newton's eventual acknowledgement of Wren, Hooke and Halley in the Principia. Paraphrase only.",
+  "body": "In 1679 I wrote to Isaac Newton, who was then a quiet professor at Cambridge and had broken off letters with us after some quarrel over light. I asked him a simple question: what path does a body take when it falls towards a centre that pulls it? I suggested that the pull might weaken with the square of the distance. Double the distance and the force becomes a quarter. I thought it a decent guess, and I had reasons for it.\n\nNewton answered, and in his reply he made a mistake about the path, which I corrected. He did not like that. He did not thank me. A few years later, he worked out something remarkable: that a pull weakening with the square of the distance makes a planet go round in an ellipse, exactly as Kepler had found. I believe I had helped him towards it, and I said so.\n\nIn January 1684 I sat with Sir Christopher Wren and young Edmond Halley in a London coffee house and we talked about this very problem. I said I could prove it all. Wren, who knew me, offered a book worth forty shillings to whoever could show it within two months. I never produced it. Halley, who was wiser than either of us, went to Cambridge in August and asked Newton, and Newton said he had worked it out years ago. That visit led to the Principia.\n\nI will be fair, because it is unlike me and I should like to try. I had the idea of the inverse square. I did not have the mathematics to carry it through. Newton did, and he did it, and the result was a magnificent book. In the end he named me, together with Wren and Halley, as one of those who had seen the inverse square before him. That was generous, in its way, though it was grudging too.\n\nWhat I learned is that having an idea and proving it are two different jobs, and the world remembers the second more kindly. There is also a lesson for Newton: it costs nothing to be generous, and it was a very long time before anyone would be generous to me."
+ }
+]

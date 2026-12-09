@@ -1,0 +1,38 @@
+[
+ {
+  "id": "t045",
+  "teacher": "kepler",
+  "title": "Kepler's three laws, in words you can say on a walk",
+  "mood": "brisk",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "Here are my three laws of the planets, in words you can say on a walk.",
+  "bridgeOut": "Three small rules, and Newton would later show that they carried the whole sky.",
+  "source": "Original writing in the spirit of Kepler. Basis: Kepler's laws of planetary motion (1609 and 1619); Jupiter is about 5.2 times as far from the Sun as the Earth and has a year of about 11.9 Earth years. Paraphrase only.",
+  "body": "First, a planet's path is an ellipse, a slightly squashed circle, with the Sun at one of two special points inside it, and not at the middle.\n\nSecond, a planet moves fast when it is near the Sun and slowly when it is far. Draw a line from the Sun to the planet, and in equal times that line sweeps out equal areas.\n\nThird, the farther a planet is from the Sun, the longer its year, and in a very exact way. Jupiter is a little over five times as far as the Earth, and its year is almost twelve of ours. Cube the distance and square the year, and the two answers match, for Jupiter and for every other planet.\n\nI could not say why. I only knew that it was true, and that it was too neat to be an accident."
+ },
+ {
+  "id": "t046",
+  "teacher": "weiss",
+  "title": "How fast does gravity travel?",
+  "mood": "lucid",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "If the Sun suddenly vanished, how soon would the Earth know?",
+  "bridgeOut": "Newton had been wrong about the speed, and the clue to the right answer had been in the sky all along.",
+  "source": "Original paraphrase in the spirit of Rainer Weiss, not his words. Basis: the neutron star merger GW170817 on 17 August 2017, about 130 million light-years away, whose gravitational waves and gamma rays arrived about two seconds apart, showing that gravity and light travel at the same speed to within about one part in a thousand trillion.",
+  "body": "In Newton's picture, the pull of the Sun acts at once, across any distance. If the Sun vanished, the Earth would swerve that very instant. In Einstein's picture, changes in gravity spread outwards at the speed of light. If the Sun vanished, the Earth would carry on in its orbit for about eight minutes, until the news arrived, and then it would fly off in a straight line.\n\nWe have tested this. On the seventeenth of August 2017, our detectors caught the ripples from two neutron stars colliding about a hundred and thirty million light-years away. About two seconds later, space telescopes saw a flash of gamma rays from the same event. The ripples and the light had travelled together for over a hundred million years, and arrived within two seconds of each other.\n\nSo gravity and light travel at the same speed, to within a tiny, tiny fraction."
+ }
+]

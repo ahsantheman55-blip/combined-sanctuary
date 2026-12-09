@@ -1,0 +1,103 @@
+[
+ {
+  "id": "t011",
+  "teacher": "newton",
+  "title": "Newton and the falling Moon",
+  "mood": "precise",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "The great idea, as I came to see it, was not that the apple falls, but that the Moon does.",
+  "bridgeOut": "The same simple rule held on the ground and in the sky, and the sums agreed.",
+  "source": "Original writing in the spirit of Isaac Newton. Basis: Newton's Moon test, as described in his later recollections and in John Conduitt's memoir; the Moon is about sixty Earth radii away, so an inverse-square pull is 3,600 times weaker there; the Moon moves about a kilometre sideways in a second and drops about one and a half millimetres below a straight line. The story that he first tried it in 1666 and was put off by a poor value for the size of the Earth comes from his later accounts and is doubted by some historians.",
+  "body": "I am Isaac Newton. Let me tell you the thought that changed my life, and let me begin by saying what it was not. It was not a surprise about apples.\n\nI asked myself: why does the Moon stay up? It does not fly away, and it does not come crashing down. The old answer was that the heavens are a different place, with different rules. I did not believe that. I wondered whether the very same pull that brings a stone to the ground might reach as far as the Moon, only weakened by distance.\n\nHere is the test, and you can follow it without a single equation. The Moon is about sixty times as far from the centre of the Earth as we are standing on its surface. If the pull weakens as the square of the distance, so that twice as far means a quarter, then at sixty times the distance it is sixty times sixty weaker, which is three thousand six hundred times.\n\nOn the ground, a stone falls about five metres in its first second. At the Moon's distance, the same pull would make something fall one three-thousand-six-hundredth of that, about a millimetre and a half. Now think of the Moon. In one second it moves a kilometre sideways, along its path. If nothing pulled it, it would fly off in a straight line. What the pull does is bend the path, so the Moon drops, each second, about a millimetre and a half below the straight line it would have followed.\n\nAnd that is just what we see. The Moon is falling all the time, and missing the Earth, because it is also going sideways so fast.\n\nI should warn you about the story. I told friends in my old age that I first had the thought in the plague year of sixteen sixty-six, at my mother's house in Lincolnshire, and that the sum came out nearly but not quite right, because I used a poor figure for the size of the Earth. Some scholars think my memory made it tidier than it was. What I am sure of is that years later, with better measurements, the numbers agreed. And what I took from it was not a trick but a principle: that the sky and the ground obey one law."
+ },
+ {
+  "id": "t012",
+  "teacher": "newton",
+  "title": "The apple: what we actually know",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "Let me deal with the apple, since everyone asks.",
+  "bridgeOut": "The tree is a good story, but the Moon was the real teacher.",
+  "source": "Original writing in the spirit of Newton. Basis: William Stukeley's Memoirs of Sir Isaac Newton's Life (written 1752, recalling a conversation of April 1726), John Conduitt's memoir, and Voltaire's 1727 account. None says that the apple hit him on the head. The story is probably true in a small form and exaggerated in the telling.",
+  "body": "I told the story myself, a few weeks before I died. A young friend, William Stukeley, dined with me, and afterwards we sat in the garden under some apple trees. I said it had been just so when the idea of gravity first came to me, prompted by seeing an apple fall.\n\nThat is nearly all there is. Stukeley wrote it down years later. My niece's husband, John Conduitt, remembered something similar, and Voltaire put it in a book.\n\nNotice what is missing. Nobody says the apple struck my head. That was added later, by people who liked a funnier ending. And nobody says it all came in a flash. I worked on the idea for years.\n\nIs it true? A small version probably is. But treat it as a story told by an old man, remembered by a friend, and polished by everyone since."
+ },
+ {
+  "id": "t013",
+  "teacher": "newton",
+  "title": "The cannonball that never lands, and why everything falls together",
+  "mood": "rapt",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Imagine a very high mountain and a very strong cannon.",
+  "bridgeOut": "The sky and the stone are not two things, and I find that a comfort.",
+  "quotes": [
+   {
+    "text": "in this void a bit of fine down and a piece of solid gold descend with equal velocity",
+    "source": "Newton, Principia, General Scholium, translated by Andrew Motte, 1729 (Motte died in 1730, so the translation is in the public domain); text checked against the Wikisource edition. Newton died in 1727.",
+    "of": "newton"
+   }
+  ],
+  "source": "Original writing in the spirit of Newton. Basis: the cannon on a mountain in Newton's Treatise of the System of the World (1728); Principia Book III on pendulums of different materials; General Scholium, translated by Motte (1729).",
+  "body": "Here is a picture I once drew to explain the Moon. Imagine a very high mountain, higher than the air, with a cannon on its top, firing level. A shot with little powder drops to the ground not far away. With more powder, it flies further before it lands. With still more powder, further again.\n\nNow keep adding. The Earth is round, and as the shell goes further the ground curves away beneath it. Past a certain speed, about eight kilometres every second as we should now say, the shell falls, but the Earth curves away as fast as it falls. It never lands. It goes round, and comes back round to the cannon from behind.\n\nThat is an orbit. The Moon is a cannonball that nobody has ever stopped, and the satellites that men will one day send up are only cannonballs fired a little harder. To fall and to orbit are the same thing, differing only in how fast you are going sideways.\n\nThere is one more thing I want to tell you, which I think is the oddest fact in all of this. A heavy thing is pulled harder by the Earth than a light one. And yet they fall at the same pace, as Galileo showed. Why? Because the heavy thing is also harder to move. The extra pull is exactly used up in the extra effort to shift it. I tested this carefully, by hanging pendulums made of gold, silver, lead, glass, sand, salt, wood, water and wheat, all of equal weight, and finding that they swung in step, to within about one part in a thousand.\n\nI found no reason for this. It is as if the weight of a thing and its sluggishness had agreed to be the same, as a matter of course. I recorded it and I went on. A later scholar of great imagination would not go on, but would stop and build a whole theory on it.\n\nOn the vacuum, I will only add what I wrote in my book. Withdraw the air, as is done in Mr Boyle's pump, and, in Motte's English, \"in this void a bit of fine down and a piece of solid gold descend with equal velocity.\" Galileo would have been proud to see it."
+ },
+ {
+  "id": "t014",
+  "teacher": "halley",
+  "title": "Halley and the comet that came back",
+  "mood": "quietly thrilled",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Edmond Halley is remembered for a comet, but his greatest gift to science was a favour to a friend.",
+  "bridgeOut": "A prediction that waits for decades and then comes true is the loveliest kind of evidence there is.",
+  "source": "Original writing in the spirit of Edmond Halley. Basis: Halley's Synopsis of the Astronomy of Comets (1705); the comets of 1531, 1607 and 1682; Halley paid for the printing of the Principia in 1687 because the Royal Society had spent its funds on a book on fishes; the comet was recovered by Johann Palitzsch on Christmas night, 1758; Halley died in 1742. His own words are not quoted.",
+  "body": "In 1684 I rode to Cambridge to ask a question that nobody else could answer, and the man I asked said he had solved it years before. That was Isaac Newton, and the question was what shape a planet's path takes if the Sun's pull weakens with the square of the distance.\n\nWhen I saw how far his thinking had gone, I begged him to write it all out. He did, and it became the Principia. I will say honestly what came next. The Royal Society had promised to print it, but they had just used their funds on a handsome book about fishes, which did not sell. So I paid for the printing myself, in 1687, and I edited the proofs, and I handled the author, which was the hardest part of the job.\n\nNow the comet. In 1682 a great comet blazed over England, and I watched it carefully and noted its path. Newton had shown that comets, too, must follow orbits under the Sun's pull. So I went through the old records. I found comets in 1607, seen by Kepler, and in 1531, seen by Apian, and their paths were remarkably like the one I had seen. Three comets, I decided, were one comet, returning about every seventy-six years.\n\nI made a prediction. It would come back, I wrote, around the end of 1758, and if it did, then, in the words I used, a candid posterity would not refuse to say that it was first discovered by an Englishman. I knew very well that I would be dead by then. I was sixty-two when I wrote it, and I died in 1742.\n\nThe comet came back. A German farmer and amateur astronomer, Johann Palitzsch, saw it on Christmas night 1758, and Europe was astonished. It was the first time that anyone had predicted the return of a comet. It did not feel like a trick. It felt as though Newton's law had been given its first test far outside the Earth, and had passed.\n\nNature has seldom been so obliging again, and I am glad that it chose a comet to do it with."
+ },
+ {
+  "id": "t015",
+  "teacher": "cavendish",
+  "title": "Weighing the Earth with a twisted wire",
+  "mood": "precise",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Some inventions are only a very quiet room and a very patient man.",
+  "bridgeOut": "It took nearly a century of care to hear what two lead balls were saying.",
+  "source": "Original writing in the spirit of Henry Cavendish. Basis: Cavendish, 'Experiments to Determine the Density of the Earth' (Philosophical Transactions, 1798); the torsion balance was designed by John Michell, who died in 1793; Cavendish found the Earth to be about 5.45 times as dense as water, close to the modern 5.5. Paraphrase only.",
+  "body": "I am Henry Cavendish, and I am reputed to be shy. It is true that I preferred my laboratory to company, and I once had a back staircase built so that I would not meet my housekeeper. But I do think that my best experiment was shy as well. It was extremely sensitive, and it was ruined by any draught or any vibration.\n\nThe idea was not mine. My friend, the Reverend John Michell, who died in 1793, had designed the apparatus, and it came to me afterwards. It is a wooden rod about six feet long, hung from its middle by a fine wire. At each end of the rod is a small lead ball. Near each of the small balls, on the outside, I placed a very large lead ball, weighing about three hundred and fifty pounds.\n\nNewton had said that every piece of matter pulls on every other. Then the big balls ought to pull on the little ones, and so twist the wire. The pull is tiny, about a fifty-millionth of the weight of the little balls, and the twisting is a fraction of an inch. But a twisted wire is sensitive, and if the room is still, the rod will swing, slowly, from one side to the other, and the size of the swing tells you how strong the pull is.\n\nTo keep the room still, I shut the apparatus in a closed shed and observed it from outside through a telescope, so that the heat of my own body would not stir the air. Each reading took hours. I did it again and again, and I used the time that the rod took to swing to and fro to calibrate the twisting.\n\nFrom the strength of that tiny pull between lead balls, and the known pull of the whole Earth on a ball, I could work out how heavy the Earth must be. It came out to be about five and a half times as dense as water. A fine result, which later work has scarcely changed. That is what people meant when they said that I had weighed the world.\n\nI never published a figure for the gravitational constant. That was done by others, later, from my numbers. The measurement of how strongly gravity pulls remains, still, one of the hardest in all physics."
+ }
+]
