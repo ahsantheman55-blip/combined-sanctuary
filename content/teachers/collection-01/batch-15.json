@@ -1,0 +1,166 @@
+[
+ {
+  "id": "t141",
+  "teacher": "herodotus",
+  "title": "How many Persians came to Thermopylae?",
+  "mood": "rueful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History's most famous army may also be its most famous exaggeration.",
+  "bridgeOut": "And here the historian has to hand his figures to the arithmetic of supply, which is mathematics with a stomach.",
+  "source": "Original writing in the voice of Herodotus as a character; Histories, Book 7 (his total of over five million for Xerxes' host including followers, and the epitaph for the Spartans) summarised, not quoted; modern estimates and logistic arguments summarised from historians' discussions (for example around 100,000 to 300,000 combatants).",
+  "body": "I wrote that when Xerxes, King of Persia, crossed into Europe in four hundred and eighty before your era, his army was so vast that it drank rivers dry. I counted it, or rather I reported a count. The land army, I said, numbered one million seven hundred thousand fighting men, measured by a curious method: they packed ten thousand men into a space, drew a circle round them, built a low wall on the circle, and then marched the whole army through the enclosure, ten thousand at a time. Add the navy, the marines, the European allies picked up along the way, and the servants, cooks, women and camp followers, and my total came to more than five million.\n\nModern historians, very politely, think I was wrong. Badly wrong.\n\nTheir reasoning is arithmetic, and I find it rather beautiful, even though it is aimed at me. Consider water. A man needs a few litres a day, more when marching in summer heat. A horse or a pack animal needs much more. Five million people and their animals would need water on the scale of a large modern city, every day, while moving. I did say the rivers ran dry, and I meant it as wonder, but your scholars take it as a calculation. Most rivers in northern Greece are small. They would not merely be drunk dry; they could never have supplied such numbers at all.\n\nThen consider the road. An army marches in a column. If men walk perhaps four or five abreast with gaps between ranks, a column of even a few hundred thousand stretches for many miles. The rear would still be leaving camp in the evening when the front had arrived at the next one. A column of millions would be longer than the whole route of a day's march many times over.\n\nSo scholars today propose numbers anywhere from under a hundred thousand to a few hundred thousand fighting men. Still enormous by the standards of the ancient world. Still far more than the Greeks. But not five million.\n\nHow did I arrive at my number? I relied on what I was told, decades later, by people who heard it from veterans and their sons, people who had every reason to make the enemy as huge as possible. Victory over a vast army is glorious; victory over a merely large one is only admirable. And I confess I loved a great number. It made the story sing.\n\nNow, the tangent. At Thermopylae the Greeks held a narrow pass between mountains and sea. I recorded the famous three hundred Spartans with King Leonidas, but I also recorded the others there: several thousand Greeks from other cities, including Thespians, who stayed to the end beside the Spartans, and Thebans. Your popular stories remember three hundred; I wrote that there were thousands. Exaggeration, it seems, works in both directions. Legends inflate the enemy and shrink the friends, because a few against many is the better tale.\n\nHere is the idea I leave you with. A large number in a story is rarely a measurement. It is an emotion that has been given digits. The way to test it is not to argue with the storyteller, but to ask how much bread, water and road the number requires. That is the patient, unglamorous art of checking history with mathematics."
+ },
+ {
+  "id": "t142",
+  "teacher": "gates",
+  "title": "Moore's law was never a law",
+  "mood": "enthusiastic",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "economics",
+   "history",
+   "philosophy"
+  ],
+  "opens": "engineering",
+  "closes": "economics",
+  "bridgeIn": "Engineering made one prediction so reliable that people called it a law.",
+  "bridgeOut": "And that self-fulfilling forecast is perhaps the most important fact in modern economics.",
+  "source": "Original paraphrase in the spirit of Bill Gates, who has often described the falling cost of computing as the foundation of his industry; not his words. Facts: Gordon Moore's 1965 article in Electronics predicting the number of components on a chip would double every year, revised in 1975 to about every two years; the name 'Moore's law' popularised by Carver Mead.",
+  "body": "What follows is in the spirit of Bill Gates, not his words.\n\nIn nineteen sixty-five, a chemist named Gordon Moore, who would later co-found Intel, was asked by a magazine called Electronics to predict what would happen to integrated circuits over the next ten years. He looked at a handful of data points, chips with a few dozen components, and noticed that the number of components that could economically be crammed onto a chip had roughly doubled every year. He drew a straight line on a logarithmic graph and extended it. By nineteen seventy-five, he suggested, a single chip might hold sixty-five thousand components.\n\nHe was right, roughly. In nineteen seventy-five he revised the pace to a doubling about every two years, and the industry roughly kept to that rhythm for decades. A professor named Carver Mead started calling it Moore's law.\n\nBut notice: it was never a law of nature like gravity. Nothing in physics required it. It was an observation about engineering and economics, and then it became something stranger: a target. Chip makers planned their research around it. Equipment suppliers timed their machines to it. Software companies, including the one I helped start, designed products for the computers that Moore's law said would exist in a few years, not the ones that existed today. Everyone expected the doubling, so everyone invested to make it happen, and so it happened. A forecast turned into a schedule.\n\nWhen I started out in the nineteen seventies, the central bet was simple: computing power would become so cheap that it would be almost free, and then the scarce thing would be software. That bet was Moore's law applied to a business plan. A computer on every desk and in every home sounded absurd when computers filled rooms and cost as much as houses. Doubling every two years for decades made it ordinary.\n\nLet me put the arithmetic in your ear. Doubling every two years for forty years is twenty doublings. Two multiplied by itself twenty times is about a million. So a chip at the end of that span holds about a million times as many components as one at the start, for roughly the same price. No other industry in history has improved that fast for that long. If cars had done it, you would cross an ocean on a teaspoon of fuel.\n\nHere is the tangent. Every physical trend eventually meets a wall. Transistors are now so small that their parts are measured in a few dozen atoms, and engineers argue about whether the old pace has ended, slowed, or merely changed shape into new tricks like stacking chips in layers and designing special processors for particular tasks. Moore himself said, in interviews late in his life, that no exponential lasts for ever.\n\nThe idea I want to leave you with is about prophecy. Some predictions describe the future. Others create it, by giving thousands of people a shared plan. When everyone believes the price of computing will halve, everyone builds for the cheaper world, and capital, research and talent flow accordingly. That is a law of economics, not physics: expectations, coordinated, can move an entire industry."
+ },
+ {
+  "id": "t143",
+  "teacher": "faraday",
+  "title": "The ring of iron, the twenty-ninth of August",
+  "mood": "quietly thrilled",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History turned on a ring of iron one summer day in London.",
+  "bridgeOut": "And from that ring, wound with two coils, came the transformer, which is the backbone of electrical engineering.",
+  "source": "Original writing in the voice of Faraday as a character. Facts: on 29 August 1831 Faraday wound two coils on an iron ring and observed a momentary current in one when the other was connected or disconnected; in October 1831 he generated current by moving a magnet in a coil, and built a rotating copper-disc generator. The anecdote of Faraday telling a politician 'you may tax it' is of doubtful origin and is told as such.",
+  "body": "On the twenty-ninth of August, eighteen thirty-one, I took a ring of soft iron, about six inches across, and wound two separate coils of copper wire round opposite sides of it, insulated from each other with twine and calico. One coil I could connect to a battery. The other I connected to a galvanometer, a needle that swings when current flows.\n\nHere was the question. Eleven years before, Hans Christian Oersted had shown that an electric current produces magnetism: a compass needle swings near a wire carrying current. Many of us thought nature must be symmetrical. If electricity makes magnetism, surely magnetism can make electricity. People had tried, by putting magnets near wires, and seen nothing.\n\nI connected the battery to the first coil. The needle on the second coil jumped. Then it settled back to zero, though the battery was still connected and current was still flowing in the first coil. When I disconnected the battery, the needle jumped again, the other way.\n\nThat was the secret everyone had missed. A steady magnet makes no current. A changing one does. Only when the magnetism in the iron was rising or falling did current appear in the second coil. Electricity was born from change.\n\nOver the next weeks I worked it from every angle, recording each experiment in numbered paragraphs in my notebook. In October I plunged a bar magnet into a coil of wire: the needle swung. I pulled it out: it swung back. Then I built a copper disc that spun between the poles of a great magnet, and drew a steady current from it as long as it turned. Motion and magnetism together made a continuous current. That was the first generator.\n\nPeople often ask what it was good for. There is a story that a politician, perhaps William Gladstone, asked me exactly that, and I replied that one day, sir, you may tax it. It is a fine story, and I wish I could say it is true, but no one has ever found a record of it from my lifetime. I would advise you to enjoy it as a fable about the patience of discovery.\n\nWhat is true is this. My ring, with two coils on iron, is a transformer. Your electricity is generated in great stations at one voltage, raised by transformers to very high voltages for travel across the country, because high voltage loses less energy in the wires, then lowered by more transformers, step by step, to the voltage in your home. Every one of those transformers is my ring of iron, grown large. Every generator in every power station is my spinning disc, grown large. The whole of electrical engineering was waiting in those few weeks of eighteen thirty-one.\n\nAnd here is the idea I want to leave with you. I could not have predicted any of that. I was not trying to light a city. I was trying to discover whether nature was symmetrical. Curiosity about a pattern, a hunch that electricity and magnetism must mirror each other, was the seed. The engineering came later, through other hands, and it transformed the economy of the whole world."
+ },
+ {
+  "id": "t144",
+  "teacher": "vitruvius",
+  "title": "Concrete that grows stronger in the sea",
+  "mood": "proud",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History has left us Roman harbours that outlasted their empire.",
+  "bridgeOut": "And only in your century did geology explain the chemistry of why, which is a good lesson in how slowly science catches up with craft.",
+  "source": "Original writing in the spirit of Vitruvius, Ten Books on Architecture, Book 2, chapter 6 (pozzolana, the volcanic powder near Baiae and Vesuvius, which hardens in water), paraphrased; the Pantheon dome (about 43 metres, unreinforced, about AD 125); the 2017 study by Marie Jackson and colleagues on aluminous tobermorite crystals in Roman marine concrete.",
+  "body": "In my second book I described a kind of powder found in the neighbourhood of Baiae and the lands around Mount Vesuvius. Mixed with lime and rubble, I wrote in effect, it makes a mortar so strong that it holds walls together, and, more wonderful still, when moles and piers are built with it in the sea, it sets hard under water. You call it pozzolana, after the town of Puteoli, now Pozzuoli, near Naples.\n\nI explained it, as was the fashion of my time, by heat. The ground there is hot, I said; the powder has been burned by fires underground, and when it meets lime and water, it rejoins them eagerly and grows solid. My explanation was crude. The fact was right.\n\nLet me show you what Roman builders did with it. The Pantheon in Rome, rebuilt about a hundred and fifty years after my death under the emperor Hadrian, has a dome forty-three metres across, with an open eye at the top. It is made of concrete with no steel reinforcement whatsoever. Builders graded the stones in the mix, heavy basalt near the base, lighter pumice near the top, so that the dome grows lighter as it rises. It still stands, nearly nineteen centuries later, and is still the largest unreinforced concrete dome in the world.\n\nAnd the harbours. At Caesarea, in Judaea, Herod's engineers built great breakwaters by lowering wooden forms into the sea and filling them with concrete made with pozzolana shipped all the way from Italy. Parts of Roman harbour structures have sat in seawater for two thousand years. Modern concrete in seawater often begins to crack and crumble within a lifetime.\n\nWhy? Here is the part that pleases me most, because I could not have known it. In twenty seventeen, a geologist named Marie Jackson and her colleagues examined cores drilled from Roman marine structures. They found that seawater, seeping through the concrete over centuries, dissolved parts of the volcanic ash and grew new minerals in the cracks and pores, including a rare crystal called aluminous tobermorite. The sea, which destroys modern concrete, was slowly strengthening the Roman kind. The harbour was, in a sense, still curing.\n\nNow my tangent. If Roman concrete was so marvellous, why did your engineers not simply copy it? Because it set slowly and was relatively weak in the short term. Modern Portland cement, developed in the nineteenth century, sets fast and strong, which suits builders who need a tower finished in months, not a breakwater that will stand for ages. Combine it with steel bars and you get reinforced concrete, which can span and soar in ways the Romans never could. But steel rusts, swells and cracks the concrete around it. The modern choice traded longevity for speed.\n\nThe idea I leave you with is about time and value. The Romans built for very long horizons, partly because it was cheaper to build once than to rebuild. Your economics often rewards building quickly and replacing often. Neither is foolish. But it is worth knowing that the old powder from Vesuvius kept its secret for two thousand years, until science learned to read it."
+ },
+ {
+  "id": "t145",
+  "teacher": "enheduanna",
+  "title": "The moon's priestess keeps the calendar",
+  "mood": "luminous",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History's earliest calendars were kept by those who served the moon.",
+  "bridgeOut": "And so the quarrel between moon and sun became the first great problem of applied mathematics.",
+  "source": "Original writing in the spirit of Enheduanna; modern translations of her hymns are not quoted. Facts: Nanna (Suen), the moon god of Ur; Mesopotamian lunar months of 29 or 30 days and the 12-month lunar year of about 354 days; intercalary months added by royal decree; the later Metonic cycle of 19 years with 7 intercalary months, used in the Babylonian calendar from about the 5th century BC.",
+  "body": "What you will hear is in the spirit of Enheduanna, not her own words.\n\nI served Nanna, the moon god of Ur, whose shining boat crossed the night sky. As his high priestess, my temple's rhythm followed his. When the thin crescent first appeared at dusk after the dark nights, a new month began, and with it festivals, offerings and accounts.\n\nWatch the moon yourself, and you will see the first problem. From one new crescent to the next takes about twenty-nine and a half days. So months must alternate, twenty-nine days, then thirty, as watchers declare when they have seen, or failed to see, the crescent. Twelve such months make about three hundred and fifty-four days.\n\nBut the sun, which rules the seasons and the harvest, takes about three hundred and sixty-five and a quarter days to return to the same place. The moon's year is eleven days short. In three years it falls a month behind; in a dozen years the festival of the barley harvest would be celebrated in the wrong season, when no barley grows.\n\nWhat did we do? Kings and temples added an extra month from time to time, an intercalary month, a thirteenth month, declared when the calendar had drifted too far from the fields. In my era these were added when needed, by decree. A king might write to a governor: this year has a supplementary month, so the taxes due in the next month will come one month later. Even the gods' feasts waited on royal arithmetic.\n\nNotice the tension here, for it is a philosophical one. The moon is sacred and visible: anyone can see the crescent. The sun's year is invisible as a whole: you know it only by long counting of days and shadows. To keep both, you need a rule that reconciles the beautiful thing you see with the useful thing you calculate.\n\nMany centuries after me, Babylonian astronomers found a rule. They noticed that nineteen solar years are almost exactly equal to two hundred and thirty-five lunar months: within a few hours. Nineteen years of twelve months would be two hundred and twenty-eight months, so you need seven extra months in every nineteen years. By the fifth century before your era, the Babylonian calendar added them on a fixed schedule. The Greeks called it the Metonic cycle, after an Athenian astronomer named Meton, though the Babylonians were using it too.\n\nHere is my tangent. That old compromise is still alive. The Hebrew calendar uses a nineteen-year cycle with seven leap months. The Christian date of Easter is fixed by the first full moon after the spring equinox, calculated with tables descended from such cycles. The Islamic calendar went the other way and keeps a pure lunar year, so Ramadan travels through all the seasons over about thirty-three years. Billions of people still live inside choices first wrestled with by moon-watchers in Sumer.\n\nThe idea I leave you with: a calendar is a peace treaty between two heavenly bodies that refuse to agree. Every leap month, every leap day, is a clause. Writing that treaty took thousands of years of watching, counting, and the patient mathematics of remainders."
+ },
+ {
+  "id": "t146",
+  "teacher": "alkhwarizmi",
+  "title": "The merchants who were forbidden zero",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "economics",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "History once made my numerals illegal in a ledger.",
+  "bridgeOut": "And so a better way of writing numbers became, at last, the basic tool of economics.",
+  "source": "Original writing in the spirit of al-Khwarizmi. Facts: his treatise on Indian arithmetic (Arabic original lost; Latin versions beginning 'Dixit Algorizmi'); Leonardo of Pisa (Fibonacci), Liber Abaci, 1202; the 1299 statute of the Arte del Cambio, the money-changers' guild of Florence, requiring accounts to be written out in words or Roman numerals rather than the new figures, a rule historians usually explain by fear of fraud.",
+  "body": "Besides my book on algebra, I wrote a book explaining the Indian way of writing numbers: nine figures and a small circle for nothing, where the value of each figure depends on its place. Ten is one and zero. A hundred is one and two zeros. The Arabic original is lost, but Latin versions survive, and one of them begins with the words dixit Algorizmi: thus spoke Algorizmi. From that opening, scholars made my name into the word for any step-by-step method of calculation.\n\nConsider how revolutionary this was for ordinary people. Romans wrote numbers with letters: M for a thousand, D for five hundred, C for a hundred, and so on. Try multiplying four hundred and eighty-seven by fifty-six in Roman numerals: CDLXXXVII times LVI. You cannot do it on the page in any sensible way. That is why Romans and medieval Europeans calculated on an abacus or counting board, moving pebbles or counters, and then wrote down only the answer. With the Indian figures, you can calculate directly with pen and ink, and keep the working, so anyone can check it later.\n\nIn twelve hundred and two, a young man of Pisa named Leonardo, whom you call Fibonacci, published a book called Liber Abaci, the book of calculation. He had learned the Indian figures as a boy in North Africa, where his father worked for Pisan merchants. His book showed Italian traders how to use the new numerals for profit, currency exchange, interest and the division of partnerships. It was a business manual, and it worked.\n\nAnd then, in twelve ninety-nine, the guild of money-changers in Florence, the Arte del Cambio, passed a rule forbidding its members to write their account books in the new figures. Amounts had to be written in words, or in Roman numerals.\n\nWhy forbid a better tool? Historians usually suggest fraud. The new figures were easy to alter. A zero could be turned into a six or a nine with a stroke of the pen. A one could become a seven. A clever cheat could add a figure to the end of a number and multiply it by ten. Roman numerals and words, being longer and less familiar to the forger's hand, were harder to fake. Others add that many clients, and the courts, could not yet read the new figures, and a ledger the judge cannot read is a poor ledger in a lawsuit.\n\nSo merchants used the new figures for calculation on scrap paper and the old ones for the official record, for generations. Even after Indian numerals won, traces of that old fear remain. When you write a cheque, you still write the amount twice: once in figures, once in words. That is a twelve ninety-nine anti-fraud rule, alive in your pocket.\n\nThe idea I leave you with is about trust. A tool that makes calculation easier also makes forgery easier. Every advance in recording, from figures to double-entry bookkeeping to digital ledgers, has had to be paired with new safeguards. The history of numbers is half arithmetic and half suspicion, and that pairing is still at the heart of economics."
+ },
+ {
+  "id": "t147",
+  "teacher": "gilgamesh",
+  "title": "The cedar forest, and the monkeys in the trees",
+  "mood": "regretful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "literature",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History's oldest epic contains its oldest environmental crime.",
+  "bridgeOut": "And the forest I destroyed has become a question for science: what did those mountains truly hold?",
+  "source": "Original writing in the voice of Gilgamesh as a character, summarising the Cedar Forest episode (Tablets 4 and 5 of the Standard Babylonian epic) and the tablet fragment acquired by the Sulaymaniyah Museum in 2011, published by Farouk Al-Rawi and Andrew George in 2014, which describes the forest's birds and monkeys. Not quoted.",
+  "body": "In my youth, I wanted fame that would outlast death. So I said to my friend Enkidu: let us go to the Cedar Forest, far to the west, and kill its guardian, Humbaba, whom the god Enlil appointed to protect it. Enkidu, who had grown up wild among animals, warned me. He knew the forest. He knew Humbaba's roar was the flood, his mouth was fire, his breath was death. I insisted. We went.\n\nWe fought Humbaba and defeated him. He begged for his life, offering to serve me and to give me the trees. Enkidu urged me to kill him before the gods found out. I did. Then we cut down the cedars, the tallest one of all to make a great door for the temple of Enlil, and floated the timber down the Euphrates to my city.\n\nFor a long time, readers saw this as a hero's triumph. Then, in two thousand and eleven, a museum in Sulaymaniyah, in the Kurdish region of Iraq, acquired a group of tablets, and one of them held a missing piece of my story. Two scholars, Farouk Al-Rawi and Andrew George, published it in twenty fourteen. It added lines describing the forest itself when Enkidu and I arrived: the noise of birds, the chatter of cicadas, monkeys calling and shrieking in the trees, a place full of song like a royal orchestra performing for Humbaba. The guardian was not simply a monster; he lived in a rich and lovely world, and he enjoyed its music. Then, in the new fragment, Enkidu seems to regret what we have done, saying that we have reduced the forest to a wasteland.\n\nThat changes the story, doesn't it? The ancient poet seems to have known that the conquest had a cost.\n\nNow let me go beyond my poem, into the history behind it. The cities of southern Mesopotamia were built of mud brick, on flat land with few large trees. Timber for great buildings, roof beams, temple doors, had to come from far away: from the mountains of Lebanon and the Amanus range in what is now southern Turkey. Kings boasted in inscriptions of expeditions to bring back cedar. It was a precious import, like stone and metal, and it was paid for in war and trade.\n\nHere is the scientific tangent. Ecologists and historians have argued about how much the ancient world deforested the eastern Mediterranean. Pollen preserved in lake sediments can show which plants grew in a region at different times, and in parts of the Near East such records show shifting proportions of tree pollen over thousands of years, with human clearing playing a role alongside climate. The cedars of Lebanon that remain today are a small fraction of the forests once found there, and some groves are protected.\n\nAnd the monkeys? There are no wild monkeys in Lebanon now. Scholars think the poet may have been imagining exotic creatures for an exotic forest, or drawing on animals kept in royal menageries, or on travellers' reports from further afield. It is a puzzle a single line has set.\n\nSo the idea I leave you with is this. My poem was once read as glory. A broken tablet found in a museum has made it read, a little, like grief. And it has sent scientists to ask what those mountains actually held, before the heroes came."
+ },
+ {
+  "id": "t148",
+  "teacher": "johnson",
+  "title": "The day Boswell came from Scotland",
+  "mood": "genial",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "philosophy",
+   "law"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "Literature's greatest biography began with an insult in a bookshop.",
+  "bridgeOut": "And from that small meeting came a book that changed how history remembers ordinary greatness.",
+  "source": "James Boswell, The Life of Samuel Johnson (1791), entry for 16 May 1763, quoted (public domain; Boswell died 1795). Further facts: Thomas Davies's bookshop in Russell Street, Covent Garden; Boswell's journals rediscovered at Malahide Castle and Fettercairn House in the 20th century.",
+  "quotes": [
+   {
+    "text": "Mr. Johnson, I do indeed come from Scotland, but I cannot help it.",
+    "source": "James Boswell, The Life of Samuel Johnson, 1791, 16 May 1763 (public domain; Boswell died 1795)",
+    "of": "boswell"
+   },
+   {
+    "text": "That, Sir, I find, is what a very great many of your countrymen cannot help.",
+    "source": "James Boswell, The Life of Samuel Johnson, 1791, 16 May 1763 (public domain; Boswell died 1795)",
+    "of": "johnson"
+   }
+  ],
+  "body": "On the sixteenth of May, seventeen sixty-three, I was taking tea in the back parlour of Tom Davies's bookshop in Russell Street, Covent Garden. Davies was an actor turned bookseller, and he had promised a young Scotsman that he would introduce him to me, if I happened to call. The young man was James Boswell, twenty-two years old, the son of a Scottish judge, vain, eager, and determined to know famous men.\n\nDavies, a mischievous fellow, announced him rather theatrically. Boswell, knowing that I was said to dislike the Scots, begged Davies not to say where he came from. Davies at once cried out that he came from Scotland. Boswell, flustered, said, as he later recorded: \"Mr. Johnson, I do indeed come from Scotland, but I cannot help it.\"\n\nAnd I answered, so he says: \"That, Sir, I find, is what a very great many of your countrymen cannot help.\"\n\nIt was meant to sting, and it did. I was in a teasing mood, and Scotland, which was then sending a great many ambitious young men to London, was a favourite target of English jokes. Boswell was crushed. But he came back. He called on me at my rooms a few days later, and I liked him. We were friends for the remaining twenty-one years of my life.\n\nHere is the literary history. Boswell wrote down what I said, often the same evening, in a journal. He followed me about, asked me deliberately provoking questions to see what I would answer, and in seventeen seventy-three persuaded me, at the age of sixty-four, to tour the Highlands and the Hebrides with him. After my death he spent years turning his notes into The Life of Samuel Johnson, published in seventeen ninety-one. It is often called the greatest biography in the English language.\n\nWhat was new? Earlier biographies were mostly dignified summaries of a public life. Boswell put the reader in the room: my table manners, my odd twitches and mutterings, my arguments, my tenderness, my gloom, my jokes. He showed a man, not a monument. Some critics thought it indecent.\n\nAnd here is the tangent that makes my lexicographer's heart beat faster. For more than a century after his death, Boswell's private journals were thought lost. Then, in the twentieth century, great masses of his papers were found in two Scottish houses, Malahide Castle near Dublin and Fettercairn House, some literally in a croquet box and a cabinet. Scholars bought them, and Yale University has spent decades publishing them. They revealed Boswell in full: his drinking, his debts, his anxieties, his endless resolutions to be better. The biographer, it turned out, had written a second, secret biography of himself.\n\nSo the idea I leave you with is about how history is made. My reputation today rests less on my Dictionary or my essays than on a book by a young man I once insulted. History remembers people through those who bothered to write them down, and the most ordinary moments, a joke in a bookshop, can become the most enduring."
+ }
+]

@@ -1,0 +1,164 @@
+[
+ {
+  "id": "t149",
+  "teacher": "rogerbacon",
+  "title": "Glass for old eyes",
+  "mood": "warm",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History doubled the working life of scholars with two discs of glass.",
+  "bridgeOut": "And the simple lens, once a reading aid for monks, became the first instrument of modern science.",
+  "source": "Original writing in the spirit of Roger Bacon, whose Opus Majus (1267) describes how a segment of a glass sphere laid on letters makes them appear larger and could help old people and those with weak sight (paraphrased). Facts: spectacles appear in northern Italy around 1286; a 1306 sermon by the Dominican Giordano da Pisa (Giordano da Rivalto) in Florence said it was not yet twenty years since the art of making spectacles was found; the telescope (1608) and microscope followed.",
+  "body": "In twelve sixty-seven I sent the Pope a great book, my Opus Majus, setting out everything I believed a reformed learning should include. In the part on optics, I described something I had tried myself: if you take a piece of glass shaped like a segment of a sphere, flat on one side, curved on the other, and lay it with the flat side on a page, the letters appear larger and clearer. I wrote that such an instrument would be useful to old people and to those with weak eyes, for they could see the smallest letters well enough.\n\nI did not invent spectacles. I want to be honest about that, because people have sometimes given me the credit. What I described was a reading stone, a lens you lay on the page. The leap to lenses held before the eyes in a frame came about twenty years later, in northern Italy, and we do not know who made it.\n\nWe do have a lovely piece of evidence. In thirteen hundred and six, a Dominican friar named Giordano da Pisa preached a sermon in Florence, and someone wrote it down. He said, in effect: it is not yet twenty years since the art of making spectacles, which make for good vision, was found, and it is one of the best and most necessary arts in the world. He added that he had seen and spoken with the man who first made them. Sadly, he did not record the name.\n\nThink about what that meant. The eye's lens stiffens with age, and somewhere past forty most people find close work harder and harder. For a scribe, a scholar, a jeweller, a weaver, a notary, this was the end of their best work, just when their skill and experience were greatest. Spectacles gave them perhaps twenty more years of reading and fine labour. Imagine every craftsman and scholar in Europe suddenly granted two extra decades of their prime. No one counted the economic effect, but it must have been enormous, and quietly so.\n\nHere is the wise thing, and I hold to it as a man who loved experiments more than arguments. The humblest instruments often matter more than the grandest theories. A pair of glass discs in a frame of bone or wood did more for learning in its first century than many books of philosophy.\n\nAnd here is the tangent. Once lens-grinders were common in Europe, and especially in the Netherlands, it was only a matter of time before someone put two lenses in a line. In sixteen hundred and eight, spectacle-makers in the Netherlands applied for patents on a device for seeing distant things as if near. Within two years, Galileo had built his own and turned it to the sky, seeing the moons of Jupiter and the mountains of the Moon. Around the same time, lenses combined the other way became the first microscopes, and later in that century Antonie van Leeuwenhoek, with his tiny single lenses, saw living creatures in a drop of water.\n\nSo the reading glass for an old monk's eyes was the parent of the telescope and the microscope. The instrument made for seeing letters became the instrument for seeing the universe. That is how science often begins: not with a theory, but with a tool made for something humbler."
+ },
+ {
+  "id": "t150",
+  "teacher": "faraday",
+  "title": "The lamp with a gauze coat",
+  "mood": "grateful",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History has a coal mine, a flame, and a sheet of iron gauze.",
+  "bridgeOut": "And so a scientist's theory of flame became a working tool, which is how good engineering earns its name.",
+  "source": "Original writing in the voice of Faraday as a character. Facts: Humphry Davy's safety lamp (1815), developed after the Felling Colliery disaster of 1812, which killed 92; the wire gauze conducts away heat so that flame inside does not ignite firedamp (methane) outside; George Stephenson's independent 'Geordie' lamp; Faraday was Davy's assistant at the time; later critics noted that the lamp let mines be worked in more dangerous conditions.",
+  "body": "In eighteen twelve, at the Felling colliery near Gateshead, the air in the mine exploded. Ninety-two men and boys were killed, the youngest a child. The cause was firedamp, a gas that seeps from coal seams and is mostly what chemists call methane. Mixed with air in the right proportion, it explodes at the touch of a flame. And the miners had to see. They carried candles.\n\nA society of clergy and gentlemen in the north asked my master, Sir Humphry Davy, to find a safe light. I was his assistant then, young and eager, and I watched him work at it in the autumn of eighteen fifteen.\n\nDavy's question was beautifully simple. What makes a flame spread? He found that an explosion of firedamp could not pass through a narrow tube of metal, because the metal walls took the heat away from the burning gas faster than the flame could keep itself alight. Then he tried narrower and narrower openings, and finally a sheet of fine iron wire gauze, like a sieve, with hundreds of tiny holes to the inch. A flame inside a cylinder of such gauze could burn, and firedamp could even enter and burn inside it, flaring blue, but the flame could not pass outward through the gauze to the explosive air beyond. The metal mesh cooled it below the temperature needed to ignite.\n\nSo the safety lamp was a flame in a coat of gauze. It gave light, and it gave warning, too: when firedamp was present, the flame inside grew taller and capped with blue, telling the miners to get out.\n\nI must be fair, as Davy was not always. An engine-wright named George Stephenson, later famous for railways, produced a safety lamp of his own at almost the same time, with a different design, using small tubes. The north-east miners called his the Geordie lamp, and there was a long bitter quarrel over who had been first. Both men had found the same principle by different routes, one by laboratory reasoning, one by practical trial.\n\nHere is the wise thing, though, and it is uncomfortable. The safety lamp did save lives in many individual explosions. But historians have found that the number of deaths in mines did not fall as much as people hoped, at least at first. Why? Because with a safer lamp, owners sent men into deeper and gassier seams that would once have been too dangerous to work. The lamp made the work possible, and so more of the dangerous work was done. Safety had been spent on production.\n\nYour engineers have a name for something like this: risk compensation. When people feel safer, they sometimes take more risks, and some of the benefit is lost. It does not mean safety devices are useless. It means that a device is only half of safety. The other half is how people, and especially the people with power over others, decide to use it.\n\nSo my lesson from that gauze is not only about heat and flame. It is that an invention enters a world of incentives. Good engineering asks not only, will it work? but also, what will people do with it once it does?"
+ },
+ {
+  "id": "t151",
+  "teacher": "vitruvius",
+  "title": "The cart that counted miles",
+  "mood": "tinkering",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History's first mileometer dropped pebbles into a box.",
+  "bridgeOut": "And so a cart full of gears turned distance into counting, which is the oldest trick in mathematics.",
+  "source": "Original writing in the spirit of Vitruvius, Ten Books on Architecture, Book 10, chapter 9 (the hodometer: a carriage wheel of known circumference driving a gear train that drops a pebble into a bronze box each Roman mile), paraphrased; Hero of Alexandria also described a hodometer. Roman mile of 1,000 paces (about 1,480 metres).",
+  "body": "In my tenth book, among the machines, I described one that gives me particular pleasure, because it is useful and slightly ridiculous at once. It measures how far you have travelled in a carriage, and it does it by dropping pebbles.\n\nHere is how it works. A Roman road is measured in miles, and a Roman mile is a thousand paces, a pace being two steps, about five feet. Make the carriage wheels four feet across. Their circumference is a little over twelve and a half feet. So in a mile of five thousand feet, the wheel turns four hundred times.\n\nNow fix to the hub of the wheel a small disc with a single tooth. Each time the wheel turns once, that tooth pushes forward one tooth of a second wheel, set above it, which has four hundred teeth. So the second wheel turns once completely for every four hundred turns of the carriage wheel: once per mile.\n\nOn that second wheel, fix another small tooth, which pushes a third wheel, lying flat, with many holes round its edge, and in each hole a round pebble. Beneath the third wheel is a box, and above the box a single hole in a plate. Every time the third wheel is pushed forward by one step, which happens once per mile, a pebble arrives over the hole and drops, with a clink, into the bronze box below.\n\nAt the end of your journey, you count the pebbles. That is the number of miles.\n\nI described a version for ships, too, with paddles turning in the water. A Greek engineer, Hero of Alexandria, described a similar machine. Whether anyone used them widely, I cannot honestly say; the great Roman roads were mostly measured by men pacing them, and milestones were set up along them.\n\nHere is the wise thing. Look at what the machine does. It converts a continuous quantity, distance along a road, into a discrete one, a count of pebbles. Distance flows; pebbles do not. The gears divide the flow into equal portions and mark each one with a stone. That is the essence of measurement.\n\nAnd here is my tangent, for which I must step a little beyond my own age. The very word calculate comes from the Latin calculus, which means a little pebble. Romans reckoned with pebbles on counting boards, and my hodometer reckoned with pebbles too. Your mathematicians later used the word calculus for the great method of Newton and Leibniz, which deals with continuous change by dividing it into infinitely small steps. In a sense, that is my cart's trick refined beyond imagining: chop the continuous into countable pieces, then let the pieces become so small that the counting becomes exact.\n\nEvery mileometer in your cars, every step counter on your wrists, every turning meter that measures your water, is a descendant of my clinking box. The device seems humble, but the idea inside it is profound. To measure is to choose a unit and to count. Everything else follows, as surely as the gears, and that is the beginning of mathematics."
+ },
+ {
+  "id": "t152",
+  "teacher": "alkhwarizmi",
+  "title": "The astrolabe, and a poet's lesson for his son",
+  "mood": "tender",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "literature",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History's handheld computer was made of brass.",
+  "bridgeOut": "And a brass instrument found its way into English through a father teaching his son, which is a lovely place for science to enter literature.",
+  "source": "Original writing in the spirit of al-Khwarizmi, who wrote works on the astrolabe and on astronomical tables (paraphrased). Facts: the planispheric astrolabe projects the sky onto a flat plate (stereographic projection); used to tell time, find the altitude of stars and determine prayer times and the qibla; Geoffrey Chaucer's Treatise on the Astrolabe (about 1391), addressed to his son Lewis, aged ten, is among the earliest technical writings in English.",
+  "body": "Among my works were writings on the astrolabe, the instrument that the astronomers of Baghdad loved above all others. Let me tell you what it is, as if you could hold one in your hand.\n\nPicture a flat brass disc, about the size of a plate, with a ring at the top so you can hang it from your thumb. On its face is engraved a map of the sky as seen from your city: lines for the horizon, for the altitudes above it, for the points of the compass. Over that lies a second piece, a lacy brass cutwork called the rete, the net, with little pointers marking the brightest stars and a circle for the path of the sun through the year. The rete turns, as the sky turns. On the back there is a sighting arm with two tiny holes.\n\nTo use it, you hang it from your thumb, sight a star through the holes, and read its height above the horizon off the scale. Then you turn the rete on the front until that star's pointer sits on the matching altitude line. Now the brass sky matches the real sky, and from it you can read the time of night, which stars will rise and when, and where the sun is hidden below the horizon. By day you do the same with the sun.\n\nFor a Muslim astronomer, it had sacred uses as well. It helped find the times of prayer through the day and night, and with other calculations, the direction of Mecca.\n\nThe secret of the astrolabe is a piece of mathematics the Greeks knew: a way of projecting the dome of the sky onto a flat plate so that circles on the sphere remain circles on the plate. It is called stereographic projection. With it, a curved heaven can be drawn on flat brass and still be calculated correctly. I find that one of the most beautiful facts in geometry: you can flatten the sky without breaking it.\n\nNow my tangent, which I love. Around the year thirteen ninety-one, an English poet named Geoffrey Chaucer, the author of the Canterbury Tales, wrote a little book called A Treatise on the Astrolabe. He addressed it to his son, Lewis, who was ten years old, and he wrote it in English rather than Latin, because, he said in effect, the boy's Latin was not yet good enough, and plain English would serve. He apologised for repeating himself, and explained that it was for a child.\n\nThat small book, a father explaining a brass instrument to his son, is among the earliest pieces of technical writing in the English language. The astrolabe had travelled from Greek mathematics to Baghdad, from Baghdad to Spain, from Spain into Latin, and from Latin into the English of a poet who wanted his boy to understand the stars.\n\nThe idea I leave you with: knowledge moves best not through grand declarations but through teachers who care about the learner. Chaucer could have sent Lewis to a scholar. Instead he sat down and wrote simply, so that a ten year old could follow. When a science learns to speak in the language of a child, it enters literature."
+ },
+ {
+  "id": "t153",
+  "teacher": "blackstone",
+  "with": [
+   "hammurabi"
+  ],
+  "title": "Blackstone answers Hammurabi on an eye for an eye",
+  "mood": "courteous",
+  "thread": "cross-commentary",
+  "subjects": [
+   "law",
+   "history",
+   "philosophy",
+   "economics"
+  ],
+  "opens": "law",
+  "closes": "philosophy",
+  "bridgeIn": "Law has argued for four thousand years about what a wound is worth.",
+  "bridgeOut": "And the question of whether punishment repays or prevents is, at bottom, a philosopher's question.",
+  "source": "Original writing in the voice of Blackstone as a character, quoting the Code of Hammurabi, law 196 and law 198, translated by L. W. King, 1910 (King died 1919; public domain; Avalon Project). Blackstone's Commentaries, Book 4, discuss retaliation (lex talionis) and the ends of punishment as amendment, deterrence and prevention (summarised).",
+  "quotes": [
+   {
+    "text": "If a man put out the eye of another man, his eye shall be put out.",
+    "source": "Code of Hammurabi, law 196, translated by L. W. King, 1910 (King died 1919; public domain); Avalon Project",
+    "of": "hammurabi"
+   }
+  ],
+  "body": "My friend Hammurabi has been explaining his laws in this series with great dignity, and I wish to respond, as one lawgiver of sorts to another, about the most famous of them. In King's translation, law one hundred and ninety-six reads: \"If a man put out the eye of another man, his eye shall be put out.\"\n\nTo my readers in eighteenth century England, that sounded like the very definition of barbarism. And I must confess that, in my Commentaries, I discussed the principle of retaliation, which the lawyers call the lex talionis, and found it wanting. I pointed out its practical absurdities. What do you do if a man with one eye blinds another man's single eye? You would take everything from him for what was, in a sense, half his crime. And how do you retaliate exactly for a forgery, or a libel, or a theft? There is no eye to take.\n\nBut here, in fairness, is what Hammurabi's law looks like when you read the whole code, not just the famous line. The very next laws say something different. When a free man destroys the eye of a lower-ranked commoner, he pays a sum of silver. When he destroys the eye of a slave, he pays half the slave's value. So the eye for an eye was reserved for injuries between equals. Between unequals, it became money.\n\nThat is less inspiring as a slogan, and more revealing as history. Many scholars think retaliation in early codes was a limit, not an encouragement. In a world of feuds, where one injury could provoke a family vendetta lasting generations, a rule saying one eye, and no more than one eye, was a restraint on revenge. It set a ceiling.\n\nAnd the payments for lower ranks show that, even then, compensation was the practical alternative. Many legal traditions, from the Anglo-Saxon wergild to Islamic diya, developed tariffs of compensation for injuries and deaths. My own common law of torts, in which a wrongdoer pays damages to the injured party, is a cousin of those payments.\n\nSo where do I stand? I argued that punishment by the state has three proper ends: to reform the offender, to deter others by example, and to prevent the offender from doing harm again. Notice what is missing from my list: repayment, the idea that the offender owes suffering equal to the suffering he caused. I thought that idea belonged to private vengeance, which the law should replace.\n\nBut I must honestly report that many philosophers disagree with me. Immanuel Kant, writing a few decades after me, defended a form of retribution: that punishment must be deserved, and proportionate, and that punishing a man merely to deter others treats him as a tool rather than as a person. In that, he found something worth keeping in the old principle of equal measure. Not literal eyes, but proportion.\n\nSo I leave you with two questions that Hammurabi and I cannot settle between us. Does punishment exist to repay the past, or to protect the future? And if only to protect the future, what stops the state from punishing the innocent, if it happened to deter? That is where law hands its hardest question to philosophy."
+ },
+ {
+  "id": "t154",
+  "teacher": "socrates",
+  "title": "Why I did not escape",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "law",
+   "history",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Philosophy faced its hardest test in a prison cell in Athens.",
+  "bridgeOut": "And that argument, made by a man who could have run, has echoed through the history of every protest against unjust laws.",
+  "source": "Plato, Crito, summarised in modern words; Jowett's translation (Jowett died 1893; public domain) paraphrased, not quoted. The connection to later civil disobedience (for example Martin Luther King's 1963 Letter from Birmingham Jail, which mentions Socrates) summarised.",
+  "body": "After my trial I waited a month in prison, because the sacred ship had gone to Delos and no executions could take place in Athens until it returned. My old friend Crito came before dawn one morning and sat by my bed while I slept. When I woke, he told me the ship was expected that day or the next. Then he begged me to escape.\n\nEverything was arranged, he said. The guards could be bribed cheaply. Friends abroad, in Thessaly, would welcome me. His money, and that of others, was at my disposal. And then he pressed the arguments of a loving friend. People would think his friends had been too mean to save me. My sons would be left fatherless. It was cowardly, he said, to let my enemies have their way.\n\nI said, as I always did, that we should examine the question by reason, and not by what most people would think. Then I imagined the Laws of Athens themselves coming to stand before us, and questioning me.\n\nSocrates, they said, what are you about to do? Do you not intend to destroy us, the laws, and the whole city, as far as you can? Can a city survive in which the verdicts of its courts have no force, but can be set aside by any private person?\n\nAnd they went on. We brought you into the world, through the marriage of your parents, which we regulate. We saw to your education. You have lived here seventy years. If you disliked us, you were free to leave at any time and go to Sparta or Crete, whose laws you praise. You did not. At your trial, you could have proposed exile as your penalty, and you refused, saying you preferred death. You have agreed to live under us, not in words, but in deeds. Will you now break that agreement, and run away dressed in a shepherd's cloak, to live as a guest in Thessaly, a man who preached justice and broke the laws to save his skin?\n\nI told Crito that this argument was humming in my ears like the music of flutes in the ears of a mystic, and that I could hear nothing else. I would not escape.\n\nNow let me be honest about what I did and did not argue. I never said that one must obey every law and do whatever the city commands. At my trial I told the jury that if they released me on condition that I stop philosophising, I would disobey them and go on, because I must obey the god rather than them. So I would refuse to do wrong at the city's command. But I would also not run from the city's punishment. I would disobey openly, and accept the penalty.\n\nThat distinction has had a long history. Many people who have broken unjust laws in protest have done exactly that: refused to obey, openly, and then accepted arrest and prison rather than fleeing, to show that they respected the idea of law even while resisting a particular law. In nineteen sixty-three, Martin Luther King, writing from a jail in Birmingham, Alabama, mentioned me among those who practised a kind of civil disobedience. I would have liked to question him. I suspect I would have learned a great deal. That conversation runs right through history."
+ },
+ {
+  "id": "t155",
+  "teacher": "socrates",
+  "title": "The ship, the stargazer and the crew",
+  "mood": "pointed",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Philosophy once compared a whole city to a ship at sea.",
+  "bridgeOut": "And here the parable opens a door into science: who should steer, and how do the rest of us know the navigator can read the stars?",
+  "source": "Plato, Republic, Book 6, 488a to 489a (the ship of state), summarised in modern words; Jowett's translation (Jowett died 1893; public domain) paraphrased, not quoted.",
+  "body": "In the sixth book of the Republic, Plato has me tell a parable that has troubled lovers of democracy ever since, and I intend to trouble you with it now, then turn it in a direction you may not expect.\n\nImagine a ship. Its owner is larger and stronger than anyone on board, but a little deaf, a little short-sighted, and he knows no more about sailing than he sees or hears. The sailors are quarrelling over who should steer. None of them has ever learned navigation, and they claim it cannot be taught; indeed, they are ready to cut to pieces anyone who says it can. They crowd round the owner, flattering him, begging him to hand over the helm. Sometimes one faction wins him over, and they throw the others overboard. Then they drug the owner with wine, take command, and sail on, feasting on the ship's stores, praising as a great sailor anyone who helped them seize control.\n\nAnd the true navigator? He must study the seasons, the sky, the stars, the winds, everything that belongs to his art, if he is to be fit to command a ship. But the crew call him a stargazer, a babbler, a useless fellow, and never think of giving him the helm.\n\nThat, I said, is how cities treat philosophers.\n\nPeople hear this as an argument against democracy, and partly it is. Plato was not fond of the democracy that killed me. But let me draw out a problem that I think matters more, and that leads somewhere unexpected.\n\nThe problem is this: how do people who are not navigators recognise a navigator? The crew cannot judge the stargazer's knowledge, because they do not have it. The owner cannot judge it either. Expertise, by its nature, is hard to evaluate from outside.\n\nYour world faces this problem constantly, and it is a problem of science. When a scientist says a vaccine is safe, or the climate is warming, or a bridge will bear a certain load, most people cannot check the work. They must decide whom to trust. And the quarrelsome crew, flattering and shouting, often seems more persuasive than the quiet person staring at the stars.\n\nHow should one choose? Here is my small offering. You do not need to understand navigation to notice certain things. Does the navigator make predictions that can be checked, when the coast is sighted or the storm arrives? Does he admit when he was wrong? Do many navigators, trained separately and competing with one another, arrive at similar conclusions? Is the knowledge public, so that others can learn it and test it? A crew that cannot steer can still keep a record of who brought the ship safely home.\n\nThose questions are, in fact, much of what makes science trustworthy: testable predictions, admission of error, independent confirmation, open methods. They do not require everyone to be an expert. They require everyone to know what good expertise looks like.\n\nSo perhaps the parable's lesson is not that the crew should simply obey the stargazer. It is that the crew should learn enough to tell a navigator from a flatterer. That modest kind of knowledge, knowing how knowledge is tested, is the doorway every citizen can walk through into science."
+ },
+ {
+  "id": "t156",
+  "teacher": "feynman",
+  "title": "Ice water and a rubber ring",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "engineering",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "engineering",
+  "bridgeIn": "Philosophy asks what honesty owes to nature, and once the answer came in a glass of ice water.",
+  "bridgeOut": "Nature cannot be talked round, and that is the first rule of engineering.",
+  "source": "Original paraphrase in the spirit of Richard Feynman, recalling his role on the Rogers Commission investigating the Challenger disaster of 28 January 1986: the televised demonstration on 11 February 1986 with an O-ring sample clamped and dipped in iced water, and his appendix to the report concluding that reality must take precedence over public relations because nature cannot be fooled (paraphrased, not quoted).",
+  "body": "What follows is in the spirit of Richard Feynman, not his words.\n\nOn the twenty-eighth of January, nineteen eighty-six, the space shuttle Challenger broke apart seventy-three seconds after launch from Florida. All seven crew members were killed, including Christa McAuliffe, a schoolteacher who was to have taught lessons from orbit. Millions of schoolchildren were watching.\n\nA commission was formed to find out why. One of its members was a physicist who was by then seriously ill with cancer, and who distrusted committees. Instead of sitting in meetings, he went to talk to the engineers.\n\nThe shuttle's two solid rocket boosters were built in sections, joined by seals: rubber rings called O-rings, a fraction of an inch thick, that had to spring back to close any gap as the joint flexed during launch. The morning of the launch was unusually cold, below freezing. Some engineers at the company that made the boosters had argued the night before against launching in such cold, worried that the rubber would not spring back. They were overruled.\n\nAt a public hearing, broadcast on television, the physicist took a small piece of O-ring rubber, squeezed it in a little clamp, and dropped it into a glass of iced water. After a while he took it out and loosened the clamp. The rubber did not spring back quickly. It stayed squashed for some seconds. He said, in effect, that this was significant for our problem. It was a simple demonstration, done with a glass of water from the table, and everyone in the country could understand it.\n\nThen he looked at something deeper. He asked managers and engineers to estimate the chance that a shuttle would fail. Engineers tended to say something like one in a hundred. Senior managers had spoken of figures like one in a hundred thousand. The physicist pointed out that a one-in-a-hundred-thousand risk would mean launching a shuttle every day for three hundred years and losing only one. The gap between those numbers, he argued, came from wishful thinking under pressure: pressure to keep to schedule, to show that the shuttle was reliable and routine.\n\nHe wrote a personal appendix to the commission's report. It ended with a thought that I will give in paraphrase: for a technology to succeed, honesty about reality has to come before public relations, because nature cannot be fooled.\n\nHere is the philosophical tangent. We usually think of honesty as something we owe to other people. But in engineering, honesty is owed to nature too, in a strange sense. You can persuade a committee. You can persuade a television audience. You can even persuade yourself. But the rubber either springs back in the cold or it does not, and no argument changes it. Nature is the one audience that does not care how confident you sound.\n\nThat gives the idea I want to leave with you. In most of human life, a persuasive argument can win. In engineering, the final judge is not persuaded by anything. The materials will behave as they behave. And that indifference of nature to our hopes is what makes engineering both humbling and trustworthy."
+ }
+]
