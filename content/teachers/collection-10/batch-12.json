@@ -1,0 +1,297 @@
+[
+ {
+  "id": "p172",
+  "teacher": "pascal",
+  "title": "The barrel that burst from a few cups of water",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "There is a story, which I give you with caution, that I once burst a strong barrel with a few cups of water.",
+  "bridgeOut": "A very large effect can come from a very small cause, if one understands how to arrange the matter, and it is a lesson that applies, I think, to a great deal besides barrels.",
+  "body": "The story goes like this. You take a barrel, filled to the brim with water, and tightly sealed. In its lid, you fix a long, thin pipe, going up several metres. Then you pour water into the pipe. It takes only a very little water to fill it. But as the water climbs the tube, the barrel groans, and at last its staves burst apart, and the water gushes out. A little water has broken a big barrel.\n\nWhether I really did it, in the way told, is not certain, and nothing in my own writings quite describes it. But the principle behind it is quite real, and I did set it down.\n\nPressure in a liquid depends on how deep you are, and not on how much liquid there is. A diver feels the same pressure at ten metres in a pond as in the ocean. A tall thin column of water produces as much pressure at its foot as a wide lake of the same depth. The weight of the water in the thin pipe, pressing on the water in the barrel, is passed on to every part of it, equally, in every direction: to the lid, to the sides, to the floor. And the lid and sides of a barrel have a great area, so a modest pressure on a great area adds up to a mighty force.\n\nThat last remark is the secret of the hydraulic press. Imagine two pistons connected by a tube of liquid, one narrow and one wide. Push the narrow one with a small force, and the pressure in the liquid is passed on undiminished to the wide one. The pressure acts on a larger area, so the force is larger, in the proportion of the areas. If the wide piston is ten times the area, it pushes with ten times the force. Of course, it also moves ten times less far. Nothing is free.\n\nAn English locksmith named Bramah built the first working hydraulic press in seventeen ninety-five. The same principle lifts cars in garages and moves the arms of diggers, and operates the brakes of your car, where a small push of your foot travels through a tube of fluid to grip the wheels.\n\nI always found something humbling in this.",
+  "source": "Original writing in the spirit of Blaise Pascal, a paraphrase. Basis: Pascal's treatise on the equilibrium of liquids (written about 1654, published 1663): pressure applied to a confined liquid is passed on equally in every direction (Pascal's law), and the pressure at a depth depends on the depth, not the width of the vessel; the hydraulic press, built by Joseph Bramah in 1795, multiplies force by this principle; Stevin had described the hydrostatic paradox earlier. Doubtful: the famous demonstration in which Pascal burst a barrel by pouring water into a long thin tube fixed to it is told in later accounts and is not securely documented in his own writings."
+ },
+ {
+  "id": "p173",
+  "teacher": "galileo",
+  "title": "Why a giant would break his own bones",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "literature",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "literature",
+  "bridgeIn": "In my book on two new sciences, I put down something that surprised even me when I first worked it out: you cannot simply make a thing bigger and expect it to work.",
+  "bridgeOut": "Nature, in her thrift, has a right size for everything, and when it grows, it must change its shape.",
+  "body": "Suppose you build a model of a ship, and it floats well, and is strong, and you decide to build a ship ten times as long, in the same proportions. You will find that your big ship is not as strong as the model, in proportion. It may even break under its own weight. And the same is true of a bridge, a cathedral, or an animal.\n\nThe reason is a piece of simple geometry. If you make something ten times longer, ten times wider and ten times taller, its volume grows a thousand times, and so does its weight. But the strength of a beam or a bone depends on how thick it is, on the area of its cut end, and that grows only a hundred times. The weight has outpaced the strength. The giant is ten times too heavy for his legs.\n\nTo keep a giant standing, I said, you must give him thicker bones than his shape would demand, much thicker, or else make him of some stronger and lighter stuff. A little dog, I wrote, could carry two or three of its own kind on its back, but a horse could hardly carry one. Look at the bones of the very large animals, an elephant or a whale ashore: the legs are like pillars, short and thick. Look at the bones of a mouse, or a grasshopper: thin and delicate, since for them gravity is hardly a trouble.\n\nA wise biologist of your age, J. B. S. Haldane, added a charming point. A mouse, he said, dropped down a deep mine shaft, will land, shake itself, and run off. A rat will be killed, a man broken, and a horse will splash. The small are protected from falling by the air, which resists their light bodies more, in proportion, than it does a heavy one.\n\nSwift, in his tale of Gulliver, put giants and tiny folk in the same book, and did not stop to worry about their bones, which was the right thing for a story and the wrong thing for the mathematics.\n\nSo when you picture a creature taller than a house, remember the lesson.",
+  "source": "Original writing in the spirit of Galileo Galilei, a paraphrase. Basis: Galileo's Discourses and Mathematical Demonstrations Concerning Two New Sciences (1638), in which he argued that making an object larger without changing its shape makes its weight grow faster than its strength: weight grows with volume (as the cube of the length) and the strength of a bone or beam grows with its cross-section (as the square); J. B. S. Haldane's essay On Being the Right Size (1926) extended this to animals, including the remark that a mouse can fall down a mine shaft and walk away; Jonathan Swift's Gulliver's Travels (1726) has giants and little people, whose proportions Swift did not worry over."
+ },
+ {
+  "id": "p174",
+  "teacher": "einstein",
+  "title": "The tea leaves, the river and a puzzle in a cup",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "geography",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Here is a little puzzle that you can try with a cup of tea.",
+  "bridgeOut": "There is nothing wasted in a cup of tea for a person who looks.",
+  "body": "Stir it round, and watch the tea leaves. Where do they go?\n\nYou might expect them to be flung to the sides, as a stone on a string is flung outwards when it is whirled. But they gather instead in a little heap in the middle of the bottom of the cup. This used to puzzle people, and in nineteen twenty-six I wrote a short paper on it, partly because I could not leave it alone, and partly as a favour for the study of rivers.\n\nHere is what happens. When you stir the tea, all the water goes round and round. A spinning liquid has to be pushed inwards to keep going in a circle, and the push comes from pressure: the pressure at the outside is higher than that in the middle, which is why the surface of the tea is a little hollow in the middle and a little higher at the edge. All the water, top to bottom, has this same pressure difference.\n\nBut the water near the bottom of the cup is slowed down by rubbing against the cup, so it does not need as large a push to go round. The pressure difference, which is the same all the way down, is too big for this slowed layer, and it wins. It pushes the slow water at the bottom inwards, along the floor of the cup, towards the centre. The water then rises in the middle, goes outwards at the top, and flows down at the sides. There is a circulation in the cup, as well as the spinning, and the leaves, which are heavy and lie at the bottom, are swept along with the inward current. They end in the middle.\n\nNow think of a river with a bend. The water going round the curve behaves like the tea in the cup, with a similar inward flow along the bed. It carries gravel and sand from the outer bank, across the bed, and drops it on the inner side. The outer bank is cut away, the inner bank builds up, and the bend sharpens. Over many years, a river wanders in loops. That is why rivers meander, and perhaps why the Earth's spin gives a small preference to one bank over another.\n\nIt is a pleasing thing that the same simple reasoning, in a teacup and in a great plain, explains why things gather where they do.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his words. Basis: Einstein's 1926 paper explaining the tea-leaf effect and its link to the meanders of rivers and to Baer's law (the idea that rivers in the northern hemisphere tend to erode their right banks); when tea is stirred, it spins, and the water at the edge is thrown outwards so the surface rises at the rim and the pressure rises with it, but near the bottom friction slows the water, so the pressure gradient wins, and a secondary circulation sweeps down the outside wall, inwards along the bottom, and up the centre, carrying the leaves to the middle; in a river bend the same secondary flow carries sediment across the bed."
+ },
+ {
+  "id": "p175",
+  "teacher": "smith",
+  "title": "The price of an evening's light",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "history",
+   "science",
+   "literature"
+  ],
+  "opens": "economics",
+  "closes": "history",
+  "bridgeIn": "In my own book, I tried to measure the wealth of a nation by what its people can buy with an hour of their work.",
+  "bridgeOut": "I should be glad if that were the end of every such story.",
+  "body": "I now think that I missed something, and I have a candle to show it.\n\nAn economist of your age, William Nordhaus, asked a simple question: how much work does it take to buy an evening's light? He counted in thousand-lumen-hours, which is roughly the light of a modern low-energy bulb, burning for an hour. For a person in Babylon, nearly four thousand years ago, using a little lamp of sesame oil, he calculated that it would take about forty-two hours of labour to buy that much light. A working week, for one hour's reading.\n\nIn my own year of seventeen hundred and eighty-six, with tallow candles, it was about five hours. A day's work for a good hour's light, and so ordinary people lived by daylight, and went to bed with the sun, and much of the world's reading and writing was done only by the wealthy.\n\nBy the year nineteen ninety-two, with an electric low-energy bulb, the answer is under half a second of work. From five hours to half a second. The labour price of light has fallen by a factor of tens of thousands, and no one noticed it in the figures, since the price of a candle, measured in coins, seems so ordinary, and the government's price indexes did not follow the change from candles to gas to bulbs.\n\nThis is a delicate thing for an economist to confess: the figures of wealth, taken over a long time, leave out the improvement of goods. We count the same hour's wage, but what it buys is a different thing. A person of today is richer than the figures show, in light, as in a hundred other things.\n\nIn eighteen forty-five, a French wit named Bastiat wrote a petition, supposedly from the candle makers, to the French parliament, begging for protection against a foreign rival who was ruining their trade by supplying light for nothing: the Sun. They proposed a law closing all windows, shutters and curtains, to keep out unfair competition.\n\nIt was a joke against those who ask for protection. But it contains a deeper truth. The cheaper the light, the wealthier the people, and the candle makers, though they lost their trade, lit a great many more rooms for those who came after.",
+  "source": "Original writing in the spirit of Adam Smith, a paraphrase. Basis: William Nordhaus, Do Real-Output and Real-Wage Measures Capture Reality? The History of Lighting Suggests Not (1996), which estimated the hours of work needed to buy a thousand lumen-hours of light (about the hourly light of an 18-watt low-energy bulb): about 42 hours in Babylon around 1750 BC with sesame-oil lamps, about 5.4 hours with a tallow candle in 1800, and about 0.000119 hours (under half a second) with a compact fluorescent bulb in 1992; Frederic Bastiat's satire, The Candlemakers' Petition (1845), asking the French parliament to shut out the sun; Smith died in 1790."
+ },
+ {
+  "id": "p176",
+  "teacher": "pliny",
+  "title": "The column of cloud above Vesuvius",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "literature",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "My nephew, who was with me at Misenum, wrote to the historian Tacitus about that day, and told how my sister called my attention to a cloud of unusual size and appearance.",
+  "bridgeOut": "It is often so with the history of a great day: the cloud we remember best is the one we know least.",
+  "body": "It rose from a mountain across the bay, which we later found to be Vesuvius, and its shape could best be compared to an umbrella pine: a tall trunk, which rose to a great height, and then spread out into branches. At times it looked white, at times dark and spotted, as it carried earth and ash. I was a student of nature, and I ordered a fast ship to be prepared to go closer. I did not return. I died on the shore at Stabiae, overcome by fumes, while trying to help and to observe.\n\nNow, I should like to explain, as well as the science of your day allows, how such a column forms. A volcano blasts out a mixture of very hot gas, ash and rock fragments. This is very hot, much hotter than the air around it, and as it shoots upwards, the churning at its edges pulls in cool air, which is warmed by the cloud and swells. The whole column behaves like a mighty chimney of warm air, which is lighter than its surroundings and so goes on rising by its own buoyancy, carrying ash with it to heights of thirty kilometres or more, high into the stratosphere.\n\nAt last, the cloud reaches a height where the air around it is as light as the cloud, and it can rise no more. Then it spreads out sideways, like the top of the umbrella pine. The ash falls from it like snow, and in Pompeii, it fell for hours, until roofs gave way beneath it. Then, as the column weakened, parts of it collapsed and rushed down the slopes of the mountain as burning clouds, which killed those who remained.\n\nVolcanologists now call such an eruption Plinian, after my nephew's description and, I am glad to say, in some honour of my end.\n\nA word of caution: we have always said that the eruption took place on the twenty-fourth of August, but a charcoal inscription found in Pompeii bears a date in October, and fruits of autumn were found in the ruins. It may well have been later in the year.",
+  "source": "Original writing in the spirit of Pliny the Elder, a paraphrase based on the letters of his nephew, Pliny the Younger, to Tacitus (about 106 AD), who saw the eruption of Vesuvius from Misenum and described a cloud like an umbrella pine; the Elder died at Stabiae. The eruption column rose perhaps thirty kilometres or more; volcanologists call such a style of eruption Plinian. The traditional date is 24 August in 79 AD, but a charcoal inscription found at Pompeii, dated to 17 October, and autumn fruits found at the site, suggest a later date. This date is doubtful and flagged in the text."
+ },
+ {
+  "id": "p177",
+  "teacher": "huygens",
+  "title": "The two clocks that fell into step",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "biology",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "In the winter of sixteen sixty-five, I was ill, and kept to my room, and had nothing to do but watch my clocks.",
+  "bridgeOut": "And I should like to think that many of the world's smaller harmonies come about in this way, with no conductor, simply by listening a little to a neighbour.",
+  "body": "I had two of them, pendulum clocks of my own design, hanging side by side on the same wooden beam, supported by two chairs. I noticed that the pendulums swung in perfect opposition: when one was at the left, the other was at the right, at every moment, like two dancers. I disturbed them, and in half an hour they were again swinging in the same way. I moved them to different places, and the effect stopped. Eventually, I realised that the beam itself was carrying a faint shaking from one clock to the other, so that each tugged very slightly on the other, until they fell into step. I wrote to my friends that it was an odd kind of sympathy.\n\nSince then, the same thing has been found in many places. In some forests of Southeast Asia, whole trees full of fireflies flash in perfect unison, each one adjusting to its neighbour's flashes. In your own heart, thousands of tiny cells keep time with each other and beat together. When many singing crickets are placed together, they will often chirp in time. And people can do it too, without knowing.\n\nIn the year two thousand, in London, a new bridge for walkers, the Millennium Bridge, was opened over the Thames. On the first day, thousands crossed, and the bridge began to sway a little from side to side. The walkers, without any notice, began to step in time with the sway, to keep their balance, and so their steps added to the sway, which grew larger. It was closed after two days and fitted with dampers to absorb the movement.\n\nIn the nineteen seventies, a Japanese physicist, Kuramoto, found a clear mathematical way of describing such families of oscillators, each a little different, each pulling a little on the others, and showed that when the pull is strong enough, they suddenly lock together. It is like a crowd beginning to clap in rhythm.\n\nI find it a delightful fact, and I made it on a sick-bed. Where there is the slightest coupling, nature seems to want her clocks to agree.",
+  "source": "Original writing in the spirit of Christiaan Huygens, a paraphrase. Basis: Huygens's observation in February 1665, while ill in bed, that two pendulum clocks hung from the same beam came to swing exactly in opposite directions, which he called an odd kind of sympathy; synchronisation of oscillators is a general phenomenon: fireflies flashing together in parts of southeast Asia, pacemaker cells in the heart, and pedestrians on London's Millennium Bridge, which opened on 10 June 2000 and was closed two days later because walkers, without meaning to, fell into step with a sideways sway and made it worse; the maths of such coupling was developed by Yoshiki Kuramoto and others from the 1970s."
+ },
+ {
+  "id": "p178",
+  "teacher": "franklin",
+  "title": "The river in the ocean: Franklin's chart of the Gulf Stream",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "geography",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "When I was in charge of the colonial mails, I was troubled by a small mystery.",
+  "bridgeOut": "A good question, put by a postmaster to a sailor, can be worth more than a good deal of learned theory, and a small improvement in the carrying of letters may lead to a new understanding of the globe.",
+  "body": "Letter packets from England to New York took about two weeks longer than the ordinary American merchant ships which sailed to Rhode Island. How could that be?\n\nI asked my cousin, Captain Timothy Folger, who was a Nantucket whaleman and knew the sea as I know my own house. He told me that there was a strong current in the Atlantic, running to the east, a sort of river in the ocean, which the whalers knew well, because whales kept to its edges. American captains, going west, kept out of it, to avoid its resistance. But British captains, who did not know of it, sailed bravely into it, and lost many days.\n\nI asked my cousin to mark the course of the current on a chart, and he did, and I had it engraved and printed in London, so that the packet captains could use it. The tale is told that the English captains paid no attention, being unwilling to take advice from provincial fishermen. I cannot swear to this, but it would not surprise me.\n\nI became curious, and later, on voyages to and from Europe, I took a thermometer with me, and lowered it into the water every day, and took the temperature. I found that when we entered the Stream, the water was several degrees warmer than the sea around it, and when we left it, it was colder. A ship might learn from a thermometer whether it was in the current or out of it, whatever the weather.\n\nI was right about the warmth, for the stream carries warm water from the tropics northward, and east across the Atlantic. This warmth is why the coasts of the western isles of Europe are milder than lands to the west in the same latitude. A river of warm water, many kilometres wide, runs through the cold sea and gently warms the winter of a people who never see it.\n\nI think there is a useful lesson in that.",
+  "source": "Original writing in the spirit of Benjamin Franklin, a paraphrase. Basis: Franklin, as deputy postmaster general for the American colonies, learned that mail packets from Falmouth to New York took about two weeks longer than American merchant ships took to cross the Atlantic from Rhode Island; he consulted his cousin Timothy Folger, a Nantucket whaling captain, who knew the great current from whales' habits and from his own voyages; a chart was engraved in London in 1768 and republished in 1770 in France; Franklin took water temperatures on his later Atlantic crossings, in 1775, 1776 and 1785, and found the Gulf Stream warmer than the sea around it. Doubtful: the claim that British captains ignored the chart, which is told in several accounts but not securely documented."
+ },
+ {
+  "id": "p179",
+  "teacher": "hypatia",
+  "title": "A letter asking for a tube to weigh the water",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "There is a short letter that is among the few things from my pupil Synesius which survive.",
+  "bridgeOut": "But I should like to be remembered for little tubes and graceful circles, and the patience of a teacher answering a letter from a former pupil.",
+  "body": "He had moved to a far city, and had become a bishop, but he had not forgotten his old teacher, and he wrote to ask me for a favour.\n\nHe said that he was ill and in need of a hydroscope. He described it as a tube, shaped like a flute, with a row of notches running along it, which you could put into water, and judge by how deep it sank how heavy the water was. He asked me to have one made for him, so that he might test the water that he drank.\n\nIt is a good instrument, and it rests on a principle that we owe to Archimedes. A floating object sinks until the weight of the liquid it pushes aside equals its own weight. In heavy liquid, a tube floats high, and in light liquid, it floats low. If you mark the notches on its side, and put it into a liquid, the level at the surface tells you the density of the liquid. We would call it a hydrometer. You can use it to test wine, or milk, or the saltness of the sea, or whether a well is fresh.\n\nI am not certain from the letter that I made it. He asked, and I like to think that I answered, but the letters that survive are all his, and I cannot say what happened afterwards.\n\nI taught in the city of Alexandria, mathematics and philosophy, and astronomy, and often the lessons took place around such instruments: the astrolabe for measuring the heights of the stars, the plane, the sphere, the hydroscope. I believed that knowledge of the world should not be a thing for books alone. It should be a thing for hands.\n\nMy own life came to a sorrowful end, as many have heard, in a time of troubles and of anger, and I shall say no more of that.",
+  "source": "Original writing in the spirit of Hypatia of Alexandria, a paraphrase. Basis: letters from her former pupil Synesius of Cyrene, later bishop of Ptolemais, written about 400 to 413 AD, including a request that she have made a hydroscope (a form of hydrometer, a tube with marks along its side for finding the density of a liquid by how deep it floats) and a letter describing an astrolabe he had made; Hypatia taught philosophy and mathematics at Alexandria and was killed in 415 by a mob. Doubtful: whether she herself built the instrument; the letters show that he asked for one, not that she made it."
+ },
+ {
+  "id": "p180",
+  "teacher": "alhazen",
+  "title": "A mountain, an astrolabe and the size of the Earth",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "In my own lifetime, there was a great scholar in the east of the Muslim world, named al-Biruni.",
+  "bridgeOut": "With a mountain, a little geometry, and the patience to measure a small angle carefully, a man standing on a hill could put a number on the size of the whole world beneath his feet.",
+  "body": "I never met him, and I do not know that he ever read my work, but I admired a method of his greatly, for it is exactly the kind of thing I love: simple, clever, and tested.\n\nHe wanted to measure the Earth. Eratosthenes had done so before, with shadows and a distance of travel between two cities, which meant a long journey. Biruni wanted to do it on one spot, by himself.\n\nHe found a tall mountain standing alone near a flat plain, in the country that is now Pakistan. First, with a tool called an astrolabe, he measured how high the mountain was, by sighting its summit from two places on the plain and using geometry. Then he climbed to the top. Standing there, he looked out over the plain, towards the horizon, and measured the angle by which the horizon dips below the level. If the Earth were flat, the horizon would be exactly level with his eye. Because the Earth is round, he must look a little downwards to see the farthest point, where the ground curves away. The higher the mountain, the greater the dip.\n\nNow there is a triangle, drawn from the centre of the Earth to the top of the mountain, and from there to the horizon point, and back to the centre. The sides and angles are linked by trigonometry. Biruni knew the dip angle, which was small, a little over half a degree, and knew the mountain's height. From these he calculated the size of the Earth.\n\nHe found a radius of about six thousand, three hundred and forty kilometres. The true figure is about six thousand, three hundred and seventy-one. His error was about one part in a hundred, which is remarkable for a measurement made with a hand instrument, and an angle that tiny.\n\nThis is what pleases me in such a story. It is the power of a good argument over a poor instrument.",
+  "source": "Original writing in the spirit of Ibn al-Haytham (Alhazen), a paraphrase. Basis: al-Biruni (973 to about 1050), a contemporary, who measured the radius of the Earth by finding the height of a mountain near Nandana in what is now Pakistan and measuring the angle at which the horizon dips below the horizontal when seen from its top; his result, about 6,339.6 kilometres, is within about one percent of the modern mean radius of 6,371 kilometres; al-Biruni described the method in his Canon Masudicus and other works. No evidence is known that Ibn al-Haytham and al-Biruni met, and the text says so."
+ },
+ {
+  "id": "p181",
+  "teacher": "vitruvius",
+  "title": "Bronze jars in the theatre, and the stone steps that sing",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "history",
+   "science",
+   "literature"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "I wrote a book on architecture for the emperor, and in it I included a chapter on the sound of theatres, which I thought a most important thing.",
+  "bridgeOut": "There is something grand about that, I think, that a hillside of ordinary steps, shaped with a little care, sings to the people on it.",
+  "body": "A theatre that cannot be heard is a stage for pantomime and a wasted expense.\n\nI said that the voice, when it is spoken on the stage, spreads outward like ripples when a stone falls in a pond, in circles, and that the rows of seats must be so arranged that the sound is not blocked. The seats should rise gradually, so that every listener has a straight line to the speaker. The theatre should have no corners where the sound goes to sleep. And then I recommended a clever device.\n\nI told builders to place bronze vessels, shaped like bowls, in little niches under the seats, spaced in a pattern, each tuned to a musical note, so that when an actor's voice reached them, they would ring in sympathy, and make the voice clearer and richer. I took this from the Greek writers, and said that in Rome the theatres had no such vessels, but that the Greek ones had done so.\n\nWhether they did any good, I cannot tell. Archaeologists have found some theatres with niches that could have held such vessels, and some jars set into walls, but nobody has shown that they would have made any real difference. It may be that I described a fine idea which the old builders had talked about more than they had put into practice. A writer of books must be forgiven a little of that.\n\nBut the theatres themselves were often wonderful. The Greek theatre at Epidaurus is said to carry a whisper to the highest row. In our own day, two scientists, Declercq and Dekeyser, studied it, in the year two thousand and seven, and found a very surprising result. The regular rows of stone steps, like a series of little reflecting walls, act on the sound like a filter. They send back the higher notes of the actor's voice to the audience, but they absorb the deep rumbling sounds of the crowd and the wind. The theatre is a machine for hearing speech, made not of bronze jars but of stone steps.",
+  "source": "Original writing in the spirit of Vitruvius, a paraphrase. Basis: Book 5, chapter 5, of De Architectura (about 15 BC), where he recommends placing tuned bronze vessels (echea) in niches under the seats of a theatre to reinforce the voice; no such vessels have been shown to work and the evidence for their use is thin; the ancient theatre at Epidaurus in Greece (fourth century BC) has famously clear acoustics, which a 2007 study by Nico Declercq and Cindy Dekeyser at Georgia Tech found to be partly due to the regular rows of stone seats acting as a filter that reflects higher frequencies back to the audience and suppresses low background noise."
+ },
+ {
+  "id": "p182",
+  "teacher": "johnson",
+  "title": "The petition of Indigo to the Honourable Society of Colours",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "science",
+   "law",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "The humble Petition of the colour called Indigo sheweth as follows.",
+  "bridgeOut": "The Society, having considered the Petition, resolved that it would reply in due course, but that, for the present, the rainbow was in no hurry.",
+  "body": "That your Petitioner has, for upwards of three centuries, held a place between Blue and Violet in the Spectrum of Light, by virtue of a certain Philosopher's patent, and has discharged the duties of that situation with a constant, though unregarded, fidelity.\n\nThat your Petitioner was not original to the Spectrum. In the year sixteen hundred and seventy-two, Sir Isaac Newton, having passed a beam of sun through a prism, reckoned five principal colours, to wit, Red, Yellow, Green, Blue and Violet, and spoke of Orange and your Petitioner as mere intermediates. But in the year seventeen hundred and four, being of a musical turn, and observing that the musical scale hath seven notes, he was pleased to promote both to full colours, so that the rainbow might keep time with the notes of the harpsichord. Your Petitioner does not complain of the motive, but is sensible that it was not wholly scientific.\n\nThat the Spectrum, as your Petitioner humbly observes, is not a ladder of seven rungs, but a smooth ribbon, in which each colour passes into the next without any boundary or wall, and in which there are, in truth, as many colours as the eye can distinguish, being some millions. To divide this ribbon into seven is as a man should divide a river into seven parts and give each a name.\n\nThat your Petitioner is further aggrieved that, of the multitude who are asked to point to Indigo in a rainbow, hardly one in a hundred can do it, and the greater part, being pressed, point at either Blue or Violet, with an air of guessing. That some modern Philosophers have gone so far as to say that the Indigo of Sir Isaac was what is now called Blue, and his Blue what is now called Cyan, so that your Petitioner is, in effect, a kind of dark Blue living under an assumed name.\n\nYour Petitioner therefore prays that the Honourable Society will either confirm his seat, or abolish it with decency; or, failing both, that the word Indigo may be retained in the language, for the sake of the dye, which still gives a good colour to cloth, and for the sake of the poets, who have not yet found another word so soft to say.\n\nAnd your Petitioner will ever pray.",
+  "source": "Original satire in the manner of Samuel Johnson, a mock petition; not a historical document. Facts under the jest: Newton, in 1672, reckoned five principal colours in the spectrum, with orange and indigo as intermediates; in the Opticks (1704) he counted seven, partly, it is said, by analogy with the seven notes of the musical scale; the spectrum is continuous, with no sharp boundaries; many modern people cannot readily pick out indigo as a separate colour, and some scientists suggest that Newton's indigo was closer to what we now call blue, and his blue to what we call cyan."
+ },
+ {
+  "id": "p183",
+  "teacher": "chladni",
+  "title": "The trumpeter's fork: why a tuning fork sings so purely",
+  "mood": "gentle",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "history",
+   "engineering",
+   "music"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Most musical sounds are mixtures: a note on a violin or a trumpet has a fundamental tone and a family of overtones, higher partners which give each instrument its colour.",
+  "bridgeOut": "So when an orchestra tunes up at the start of a concert, with the oboe giving a long A and everyone adjusting, they are following a little steel fork, made by a trumpeter, which has kept the same note ever since.",
+  "body": "A tuning fork is the exception. Strike it, and it sings a note that is very nearly one pure tone, round and calm, with hardly any overtones at all. That is why it is such a good reference.\n\nIt was invented, they say, in seventeen eleven, by a trumpeter, John Shore, who played at the court of England and was a lutenist as well. He wanted a way of tuning his lute without a pipe. A fork of steel, with two prongs, will give a steady note when struck, and keep it, and does not go out of tune with the weather as a string does.\n\nThe reason for its purity is its shape. The two tines swing towards each other and then away, in step, like two arms clapping. Because they move in opposite directions, their pushes on the stem cancel out, and the stem scarcely moves. That means the fork loses very little energy, so it rings for a long time. The shape of the tines also favours the lowest vibration, and the higher overtones of the fork are very quickly damped.\n\nBut a fork on its own is rather quiet, for the thin prongs push very little air. If you touch the stem to a table, the whole tabletop begins to vibrate with it and the sound swells at once, as if a little organ had been switched on. In the same way, the strings of a violin are made loud by the wooden body.\n\nAnd it has been a faithful servant of music. A fork said to be Handel's, from seventeen fifty-one, gives a note of about four hundred and twenty-two and a half vibrations a second for the A. Over the following century, pitch drifted upwards, because orchestras wanted a more brilliant sound, and there was confusion among players and singers who found that the same A was not the same A in different cities. In nineteen thirty-nine, delegates met in London and agreed on four hundred and forty vibrations a second for the A above middle C, and it became the standard.",
+  "source": "Original writing in the spirit of Ernst Chladni, a paraphrase. Basis: the tuning fork was invented in 1711 by John Shore, a trumpeter and lutenist at the English court; a fork's two tines swing towards and away from each other, so that the stem moves little, and the tone is close to a pure single frequency; touching the stem to a table makes the table's surface a sounding board; a fork associated with Handel, from 1751, is said to sound at about 422.5 hertz, and concert pitch drifted upward over the following century; an international conference in London in 1939 recommended 440 hertz for the note A, later adopted by the International Organization for Standardization in 1955."
+ },
+ {
+  "id": "p184",
+  "teacher": "maxwell",
+  "title": "Two letters about lines of force",
+  "mood": "tender",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "with": [
+   "faraday"
+  ],
+  "bridgeIn": "I was a young man of twenty-four when I first read Faraday's papers on electricity, and I knew at once that they contained a treasure, hidden in a most unusual language.",
+  "bridgeOut": "It was an unusual friendship across the gap of learning, and a good one, for it shows that pictures and equations are not rivals, but a pair.",
+  "body": "He had never been to a university. He was a bookbinder's apprentice who became a great experimenter. He had no mathematics beyond arithmetic, so he thought in pictures. He imagined the space around a magnet as filled with lines of force, curved like the lines of a ploughed field, stretching out from each pole and drawing the iron filings into patterns. To other men of science, who liked their equations, this seemed a kind of fancy. But I saw that his picture was exact, in its way, and that his lines behaved as the lines of flow in a fluid do, and that mathematics already existed for such things.\n\nSo I wrote a paper, in eighteen fifty-five, and another the next year, putting Faraday's pictures into the language of mathematics, and sent it to him with some anxiety. Would he think I had spoiled his idea with algebra?\n\nHe wrote back, in the March of eighteen fifty-seven, a letter I have kept. He wrote: I was at first almost frightened when I saw such mathematical force made to bear upon the subject and then wondered to see that the subject stood it so well. He also said that he was most grateful, and sent me another paper of his own to read.\n\nI think I have not often received a kinder reply, or a more honest one. The word frightened is not from a man afraid of being replaced. It is from a man who has spent his whole life inspired by a picture, seeing it carried into a new country, and finding that it could live there.\n\nLater, I wrote that Faraday had a mind that was mathematical, in the deepest sense, though not in the usual signs. And that is true. His gift was to see the shape of a relation with no need of symbols, and mine was to write it down. Between us, the two halves of the work made a whole, which turned out to be the equations of light.",
+  "source": "Original writing in the spirit of James Clerk Maxwell, with Michael Faraday as the other voice. The quotation is checked word for word against Faraday's letter of 25 March 1857 to Maxwell (Faraday died 1867, so the text is in the public domain), as printed in the Epsilon edition of Faraday's correspondence. Basis: Maxwell's paper On Faraday's Lines of Force (1855 and 1856), which turned Faraday's pictures of lines of force into mathematics; Faraday had little formal mathematics; Maxwell wrote in 1873 that Faraday's method was mathematical in nature although not in the usual symbols.",
+  "quotes": [
+   {
+    "text": "I was at first almost frightened when I saw such mathematical force made to bear upon the subject and then wondered to see that the subject stood it so well",
+    "source": "Michael Faraday to James Clerk Maxwell, 25 March 1857 (Faraday died 1867, public domain), from the Epsilon edition of Faraday's letters",
+    "of": "faraday"
+   }
+  ]
+ },
+ {
+  "id": "p185",
+  "teacher": "scottrussell",
+  "title": "The wave that came out of a clear sky",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering",
+   "geography"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "For centuries, sailors told stories of a wave that came out of a clear sky, much taller than the rest: a wall of water, with a deep hole before it, that rose from nowhere in an ordinary sea and sank ships in a minute.",
+  "bridgeOut": "When the people who live closest to nature speak of something extraordinary, it is wise to listen, and look for the means of measuring it, before declaring that it cannot be.",
+  "body": "Scientists did not much believe them. According to the mathematics of the day, such waves should be very rare indeed, once in ten thousand years.\n\nOn the first of January, nineteen ninety-five, an oil platform in the North Sea, named Draupner, was struck by a wave. Most of the waves that day were up to twelve metres high, which is bad enough. But a laser sensor on the platform recorded, in the middle of the sea, a single wave twenty-five and a half metres from trough to crest, twice as high as the others. The platform, built for such weather, was only a little damaged. And for the first time, an instrument had measured one of those waves that the sailors had always spoken of.\n\nThe scientists began to look more carefully. In two thousand and one, a project using radar satellites to scan the sea found more than ten giant waves, of twenty-five metres or more, in three weeks of observations around the world. They were not so rare as the old mathematics had thought. Several theories compete to explain them. In some cases, two or more waves meet, and add together. In others, a stream of water running against the waves squeezes them up. And sometimes the waves influence each other so that the energy gathers into one, in a way described by the equations of nonlinear waves. That is the same family of equations as that which describes the solitary wave I followed along the canal, on horseback, nearly two centuries ago.\n\nIn nineteen seventy-eight, a German cargo ship, the München, vanished in the Atlantic with only a few traces left, and a giant wave has often been named as the cause. But the evidence is poor, and I would not claim it as proof.\n\nWhat I do claim is something more modest.",
+  "source": "Original writing in the spirit of John Scott Russell, a paraphrase. Basis: the Draupner platform wave of 1 January 1995 in the North Sea, where a laser sensor recorded a single wave 25.6 metres high in seas of which the typical big waves were about 12 metres, the first rogue wave measured by an instrument; for years sailors' accounts of such waves were doubted; the European Space Agency's MaxWave project in 2001 found more than ten giant waves of 25 metres or more in three weeks of radar satellite data; mathematicians link such waves to the nonlinear Schrodinger equation, in whose family Russell's solitary wave also belongs. Doubtful: the details of the loss of the München in 1978, which is often linked to a giant wave, as the evidence is incomplete."
+ },
+ {
+  "id": "p186",
+  "teacher": "euclid",
+  "title": "Why the tower looks small: the geometry of seeing",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "I am best known for a book on geometry, but I also wrote a small treatise on seeing, called Optics.",
+  "bridgeOut": "A good piece of reasoning can survive a mistake about its origin, and still be useful, so long as the proof is sound.",
+  "body": "It begins with a very simple list of assumptions, as my geometry does.\n\nI assumed that light, or sight, travels in straight lines, from the eye to the thing seen. I imagined a cone of such lines, with its tip in the eye, and spreading out to the edges of what is seen. Things that are within the cone are seen, and things outside are not. And things seen under a larger angle appear larger, and those under a smaller angle appear smaller.\n\nEverything else follows from these. Look at a tall tower far away. The lines from your eye to its top and bottom form a narrow angle. Come closer, and the angle widens. That is why the tower seems to grow as you approach, though it is the same tower. There is no need to say that the tower has changed, or that the eye is deceived. It is merely that the angle changed, and the angle is what we see.\n\nLook down a long road, with its edges as two parallel lines. As they go off into the distance, the angle between them grows smaller and smaller, until they seem to meet in a point. We know they never do, but to the eye, they close. The painters, long after me, used this to make flat pictures that seem to have depth, and they called it perspective.\n\nI showed, too, that a wheel viewed from the side seems to be an oval. These are matters of geometry, with no mystery.\n\nI will say that I thought the lines went out from the eye, as if the eye were a kind of lantern, reaching out to touch objects. Later philosophers, such as Alhazen, argued that the lines of light travel the other way, from the object into the eye, and I think they are right. But the strange thing is that it makes no difference to the geometry. A straight line is a straight line, whichever way you travel down it. The angles at the eye are the same.\n\nI find that comforting.",
+  "source": "Original writing in the spirit of Euclid, a paraphrase. Basis: Euclid's Optics (about 300 BC), which treats vision geometrically, as straight lines from the eye forming a cone, and proves that things seen under a larger angle appear larger, that parallel lines seem to meet in the distance, and that a nearer object appears larger than a distant one of the same size; he took the rays to come out of the eye (a view later replaced by the idea of light entering the eye), but the geometry works equally for either direction. Euclid's Optics is the earliest surviving Greek text on perspective."
+ }
+]
