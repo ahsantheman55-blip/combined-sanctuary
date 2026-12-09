@@ -1,0 +1,226 @@
+[
+ {
+  "id": "t001",
+  "teacher": "herodotus",
+  "title": "Who divided the day? Herodotus on Egypt and Babylon",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Every clock begins as somebody's story about the sky.",
+  "bridgeOut": "And behind those twelves hides an older, stranger way of counting.",
+  "quotes": [
+   {
+    "text": "the first of all men on earth to find out the course of the year, having divided the seasons into twelve parts to make up the whole",
+    "source": "Herodotus, History, Book 2, translated by G. C. Macaulay (Macaulay died 1915, so the translation is in the public domain); Project Gutenberg ebook 2707",
+    "of": "herodotus"
+   },
+   {
+    "text": "reckoning the twelve months at thirty days each, bring in also every year five days beyond the number",
+    "source": "Herodotus, History, Book 2, translated by G. C. Macaulay (Macaulay died 1915, so the translation is in the public domain); Project Gutenberg ebook 2707",
+    "of": "herodotus"
+   },
+   {
+    "text": "they were learnt by the Hellenes from the Babylonians",
+    "source": "Herodotus, History, Book 2, translated by G. C. Macaulay (Macaulay died 1915, so the translation is in the public domain); Project Gutenberg ebook 2707",
+    "of": "herodotus"
+   }
+  ],
+  "body": "I am Herodotus, and I have a confession to make to anyone who wants to understand time. When I travelled up the Nile, I went to look at temples, and I came home talking about calendars.\n\nThe Egyptian priests told me that their people were, in Macaulay's English, \"the first of all men on earth to find out the course of the year, having divided the seasons into twelve parts to make up the whole.\" They had watched the stars, and above all they had watched the river. The Nile flooded every year, the whole country lived by it, and a people who live by a flood learn to count the days between floods.\n\nThen I looked at what we Greeks did, and I must be honest: the Egyptians seemed wiser. Every Greek city kept its own calendar, built on the moon, and every few years someone had to decide to add a month to drag the seasons back into line. The Egyptians simply made every month thirty days long and, as the translation has it, they were \"reckoning the twelve months at thirty days each, bring in also every year five days beyond the number.\" Three hundred and sixty, plus five. Three hundred and sixty-five days, the same every year, with no committee.\n\nNow I have one complaint, which I could not have made at the time, because I did not understand it. The true year is a little longer than three hundred and sixty-five days. It is about a quarter of a day longer. So the Egyptian calendar slipped. Their New Year wandered slowly backwards through the seasons, one day every four years, and took about fourteen hundred years to come all the way round. A tidy calendar, you see, is not the same thing as a correct one. Hold on to that thought. It will come back several times in this story.\n\nHere is the second thing I noticed. In Egypt I was told that the Greeks had not invented the sundial, or the upright rod that casts its shadow, or the habit of cutting the day into twelve parts. Of those things I wrote that \"they were learnt by the Hellenes from the Babylonians.\" Twelve parts of the day, from Babylon. Twelve months of the year, from Egypt.\n\nTwo peoples far apart, and both of them in love with the number twelve. Why? I will leave that to the mathematicians. I only report what I am told, and it is a rule of my trade that you should say clearly when you are only reporting."
+ },
+ {
+  "id": "t002",
+  "teacher": "hammurabi",
+  "title": "The king who ordered an extra month",
+  "mood": "brisk",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "law",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "Before there were clocks, there were officials whose job was to say what day it was.",
+  "bridgeOut": "A calendar, in the end, is a promise about when the debts fall due.",
+  "source": "Original writing. Basis: a surviving letter of Hammurabi ordering an extra month to be added to the year (see L. W. King, Letters and Inscriptions of Hammurabi, 1898 to 1900; King died 1919); Babylonian months began with the first sighting of the new crescent moon.",
+  "body": "I was a king of Babylon, and one of my duties was to tell my officials what month it was. You may find that odd. You look at a phone. I looked at the moon.\n\nIn my country a month began when the thin new crescent was first seen in the evening sky after sunset. Sometimes that took twenty-nine days and sometimes thirty, and nobody could say in advance, because clouds do not take orders even from kings. Twelve such months make about three hundred and fifty-four days. That is eleven days short of the seasons. Every year the calendar slid a little further away from the harvest.\n\nSo every few years somebody had to say: this year has a thirteenth month. And that somebody was me. A letter of mine survives, written to one of my governors. In it I tell him that the year is short, and that the month about to begin is to be recorded as a second month of Ululu, the month of late summer. I also take the trouble to say what this does to the date on which a payment is due.\n\nThat last part is the heart of it, and it is why a king, not an astronomer, gave the order. An extra month meant that rents, taxes, wages and debts all moved. A farmer who owed barley on a certain day needed to know which day that was. If I had left the calendar alone, the harvest festival would have drifted into winter and the barley would have been due before there was any barley.\n\nNotice what is happening here. Fixing the calendar was not science first and law second. It was both at once. Someone had to watch the sky. And someone had to decide what the watching meant for the man with the debt."
+ },
+ {
+  "id": "t003",
+  "teacher": "alkhwarizmi",
+  "title": "Why an hour has sixty minutes",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "astronomy"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "Numbers have habits, and some habits outlive empires.",
+  "bridgeOut": "So when a clock chimes, remember that it is speaking Babylonian.",
+  "source": "Original writing. Basis: sexagesimal (base sixty) counting in Sumer and Babylon; Greek and Islamic astronomers kept sixty for fractions of degrees and hours; Latin pars minuta prima and pars minuta secunda gave minute and second; decimal time was decreed in France in 1793 and dropped in 1795. The finger-counting explanation is one suggestion, unproven.",
+  "body": "Let me ask you a question that children ask and grown-ups forget to answer. Why is an hour sixty minutes, and a minute sixty seconds? Why not a hundred? A hundred would be so much tidier.\n\nThe answer is older than my own time in Baghdad by about three thousand years. The Sumerians, and after them the Babylonians, counted in sixties. Not entirely: they also used tens, as we do. But their large unit was sixty. Why sixty? One reason is that sixty is wonderfully easy to share. It divides evenly by two, three, four, five, six, ten, twelve, fifteen, twenty and thirty. A hundred divides only by two, four, five, ten, twenty and fifty. For anyone who cuts things into parts, sixty never leaves crumbs.\n\nThere is a charming second suggestion, which I tell you as a suggestion and not as a fact. Hold up one hand. Your thumb can touch each of the three joints of each of your other four fingers. That makes twelve. Count twelve on one hand, and keep score of how many twelves you have counted on the fingers of the other hand: five of them. Five twelves are sixty. Nobody can prove that this is how it began. But try it, and you will see that your hand really does count in twelves and sixties.\n\nNow the heart of the story. The astronomers of Babylon needed to cut degrees and hours into smaller parts, and they used sixty for the cutting. Greek astronomers admired them and copied them. We, in Baghdad, copied the Greeks. And when the work came into Latin, the first small cut of a unit was called the first small part, and the second small cut the second small part. From those two Latin phrases come our words minute and second.\n\nHere is my favourite fact. Once, people tried to throw all this away. In seventeen ninety-three the French revolutionaries decreed that a day should have ten hours, each hour a hundred minutes. It lasted barely two years. Nobody could face buying a new watch, and the old habit, which was by then four thousand years deep, simply went on."
+ },
+ {
+  "id": "t004",
+  "teacher": "vitruvius",
+  "title": "Shadows, and the hour that stretched",
+  "mood": "grounded",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "architecture",
+   "astronomy",
+   "history"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "A builder learns the hour by watching what the light does to a wall.",
+  "bridgeOut": "The hour, it turns out, was a living thing before it was a machine's.",
+  "source": "Original writing. Basis: Vitruvius, Ten Books on Architecture, Book 9, chapters 7 and 8 (Morgan translation, 1914, public domain), on the analemma, sundials and their inventors; Roman day and night each divided into twelve hours. At Rome's latitude the winter daylight hour is about 45 modern minutes and the summer one about 75.",
+  "body": "I was an architect, and in my profession the sun is a colleague. It tells you which way to set the doors, where the shadows will fall in the forum, and what time it is.\n\nHow does a shadow tell the time? Stand an upright rod in level ground. In the morning its shadow is long and points west. As the sun climbs the shadow shortens. At noon it is at its shortest, and points exactly north. Then it lengthens again towards the east. Mark where the tip falls, hour by hour, and you have a clock made of one stick and one patient person. The Greeks called the rod a gnomon, which means the one who knows.\n\nNow here is something that will surprise you. In my Rome, the day was always cut into twelve hours, and so was the night. Always twelve, in every season. But think what that means. In midsummer the sun is up for about fifteen of your hours. Cut that into twelve and each Roman hour is about seventy-five of your minutes. In midwinter the sun is up for about nine hours. Cut that into twelve and each Roman hour is only about forty-five minutes. The hour stretched and shrank with the seasons, and the night hours did the opposite, so that an hour at midnight in January was long and an hour at noon in January was short.\n\nOnly at the two equinoxes, in spring and autumn, were the hours all the same length, and the same as yours. We did not mind. If you work outdoors, the useful question is how much light is left, not how many equal slices of the clock have passed.\n\nI wrote down all the kinds of sundial in my ninth book, and the names alone are a pleasure. There was the half-bowl, the spider, the little boat, the cone, the disc on a pillar. Each was a different way of carving the sky's pattern into stone. And all of them had to be adjusted for where you stood, because the sun climbs to a different height in Rome than in Alexandria.\n\nAnd because a sundial belongs to one place, carrying it to another place is a recipe for trouble, as one Roman city discovered to its cost."
+ },
+ {
+  "id": "t005",
+  "teacher": "vitruvius",
+  "title": "The sundial that was wrong for ninety-nine years",
+  "mood": "gleeful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "astronomy",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "Here is a small scandal from the early days of Rome.",
+  "bridgeOut": "A wrong clock that everyone trusts, it seems, is still a clock.",
+  "source": "Original writing. Basis: Pliny the Elder, Natural History, Book 7, chapter 60, who reports the sundial brought from Catania in Sicily to Rome in 263 BC and the more accurate one set beside it by Quintus Marcius Philippus 99 years later. Pliny wrote after Vitruvius; the dates are as Pliny gives them. Catania lies about four and a half degrees of latitude south of Rome.",
+  "body": "This story comes from a Roman writer after my time, Pliny the Elder, so I am only passing it on. But it is too good to leave out.\n\nRome won a city in Sicily, called Catania, in the year two hundred and sixty-three before Christ. And among the spoils, the Romans took a sundial. A fine one. They set it up in the Forum for everyone to see, and for the first time the city had a public clock.\n\nNow, a sundial is built for one place. The sun stands at a different height in the sky as you move north or south. Catania is about four and a half degrees of latitude south of Rome, and that is enough to make a sundial's lines quietly wrong. Every hour it showed was a little off from the true Roman hour.\n\nAnd did the Romans notice? Pliny says they did not, or perhaps they noticed and did not care. For ninety-nine years the city ran its law courts, its markets and its meetings by a Sicilian sundial that was telling the wrong time. Then at last a magistrate named Marcius Philippus set up a correct one beside it, and Pliny calls it one of the most welcome gifts in the city's life.\n\nI find this a comforting story. Not because it shows the Romans were fools. It shows that a clock is not only an instrument. It is an agreement. For ninety-nine years the whole city agreed, and the agreement worked, even though the dial was wrong. Remember that. Keep that thought in your pocket. Agreement about the time is older, and stronger, than any particular clock."
+ },
+ {
+  "id": "t006",
+  "teacher": "vitruvius",
+  "title": "The water clock that learned to correct itself",
+  "mood": "workmanlike",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "law",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "law",
+  "bridgeIn": "Some inventions matter because they are clever, and some because they teach us a method.",
+  "bridgeOut": "And so one of the first things the law ever rationed was time.",
+  "source": "Original writing. Basis: Vitruvius, Ten Books on Architecture, Book 9, chapter 8 (Morgan translation, 1914, public domain), on the water clock of Ctesibius of Alexandria in the third century BC; Egyptian water clocks (a stone example from Karnak, about 1400 BC, survives); Athenian courts timed speeches with a water clock.",
+  "body": "Night is the hard part. A shadow clock needs the sun, and for the night hours, and for cloudy days, people needed something else. The answer was older than Rome: a water clock, which the Greeks called a clepsydra, a water thief.\n\nThe idea is simple. A bowl with a small hole near the bottom lets water drip out. Mark the inside of the bowl at levels, and as the level falls, you see the hours pass. The Egyptians had stone ones, with sloping sides, more than three thousand years ago.\n\nBut there is a flaw, and the flaw is very instructive. Water drips fast from a full bowl and slowly from a nearly empty one, because the deep water pushes harder. So the hours at the start run quick and the hours at the end run slow. The Egyptians tried to fix this by sloping the inside of the bowl, so that the marks were cleverly spaced. A good idea, but it only worked for one size of bowl and one temperature of water.\n\nThen came a man of Alexandria named Ctesibius, a barber's son, they say, with a gift for machines. I describe his clock in my ninth book. His trick was to put a second tank above the first, with an overflow pipe. The upper tank was kept always full, so the pressure on the little hole never changed. And so the water dripped at one steady rate, whether the day was young or old. A float rose in the lower tank, carrying a pointer, and the pointer turned a dial.\n\nDo you see what he did? He did not make the hole more accurate. He kept the pressure from changing. He made the machine correct itself. Engineers give that idea a modern name, feedback, and it is one of the most useful ideas ever invented.\n\nAnd where did people first need a steady measure of time? Not in the temple, but in the courtroom. In Athens a speaker in the law courts was allotted so many measures of water. When his water ran out, he stopped, however good his argument had been."
+ },
+ {
+  "id": "t007",
+  "teacher": "hipparchus",
+  "title": "The day gets equal hours",
+  "mood": "precise",
+  "thread": "core",
+  "subjects": [
+   "astronomy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "The sky is a clock, if you are patient enough to read it.",
+  "bridgeOut": "The sky, it turned out, could be turned into numbers.",
+  "source": "Original writing. Basis: Hipparchus of Nicaea (about 190 to 120 BC), who used equal hours for astronomy, used Babylonian eclipse records, is credited with a star catalogue and the discovery of precession, and gave a length of the month accurate to about a second. The fixed daily hour (the equinoctial hour) was in use among astronomers long before it governed daily life.",
+  "body": "I am Hipparchus, and my trade is staring at the sky for a very long time. Let me tell you what that taught me about hours.\n\nOrdinary people in my day lived by hours that stretched and shrank: twelve parts of daylight, however long daylight happened to be. For an astronomer that is a disaster. If you record that an eclipse began at the third hour, and the third hour in June is longer than the third hour in December, your record is useless to anyone who wants to compare it with another.\n\nSo we astronomers made a private arrangement. We cut the whole day and night together into twenty-four equal hours, and made each one the same length in every season. These are the hours you use. But please notice that I did not invent them for clocks. I invented them for sky records. It was more than a thousand years before most people lived by equal hours.\n\nWhere did my numbers come from? Partly from Babylon. The Babylonian priests had kept records of eclipses and of the moon for centuries. I read them, and I took their sixty-fold way of cutting things, and I used their long run of observations to work out how long it takes the moon to go once round its phases. My answer was within a second or so of the modern value, which is about twenty-nine and a half days.\n\nAnd I noticed something stranger. When I compared my star positions with older ones, the whole sky seemed to have shifted a tiny amount, a little further east each century. We now know that the Earth's axis slowly wobbles, like a spinning top, taking about twenty-six thousand years to come round. The sky itself is a very slow clock, and I was the first, as far as I know, to see its hand move.\n\nGood records, patient counting and a number that divides cleanly. That is how a shadow became a science."
+ },
+ {
+  "id": "t008",
+  "teacher": "blackstone",
+  "title": "The priests who owned the calendar",
+  "mood": "judicious",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "politics",
+   "economics"
+  ],
+  "opens": "law",
+  "closes": "history",
+  "bridgeIn": "Whoever controls the calendar controls the contracts.",
+  "bridgeOut": "Caesar's fix was simple, and it lasted for sixteen hundred years.",
+  "source": "Original writing. Basis: the Roman pre-Julian calendar run by the college of pontiffs, who decided when to add an intercalary month and sometimes did so for political advantage (Suetonius, Life of Caesar; Plutarch); calendar from Latin kalendae, the day interest fell due and accounts were kept (kalendarium); the year 46 BC of 445 days; Sosigenes of Alexandria advised Caesar (Pliny the Elder); the later error of adding leap days every third year, corrected under Augustus. The tale that Augustus took a day from February is a later invention.",
+  "body": "I am a lawyer, and I will tell you where my profession first met the calendar. It met it in the counting-house.\n\nIn ancient Rome the first day of each month was called the Kalends. A priest stood up on that day and called out, in Latin, that the new month had begun. The word for calling out gives us our word calendar. And the Kalends was also the day on which interest on loans fell due. A Roman moneylender kept his accounts in a little book called a kalendarium. So the calendar was born as a diary of debts.\n\nNow consider who ran it. A college of priests, called pontiffs, decided when to add an extra month to keep the year in step with the seasons. Whether to add it, and when, was entirely up to them. And here is the old, old problem with power. An extra month meant that a magistrate stayed in office longer. It meant that a debt came due later. It meant that an election was delayed. The pontiffs, who were politicians as well as priests, sometimes added a month to help a friend and withheld it to harm an enemy. Roman writers complain of it bitterly.\n\nBy the middle of the first century before Christ, the calendar had drifted so far that the festivals of the harvest were being held out of season, by about three months. Then Julius Caesar, who happened to be the chief pontiff himself, decided to fix it. He took the advice of an Alexandrian astronomer, Sosigenes, and made the year three hundred and sixty-five days, with one extra day every fourth year. And to bring things back into line, he made the year forty-six before Christ four hundred and forty-five days long. The Romans called it the year of confusion. I should think so.\n\nOne more thing. You will sometimes hear that the emperor Augustus stole a day from February to make his month, August, as long as Caesar's July. It is a pleasant story, and it is false. It was invented long after. But it tells you how Romans felt about it: that whoever names the days has taken something from the rest of us."
+ },
+ {
+  "id": "t009",
+  "teacher": "rogerbacon",
+  "title": "The friar who told the Pope the calendar was wrong",
+  "mood": "stern but kind",
+  "thread": "core",
+  "subjects": [
+   "astronomy",
+   "religion",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "A good calendar is a promise to the sun, and promises can be broken by arithmetic.",
+  "bridgeOut": "The sun, in the end, does not read papal bulls, but it was nice of the Pope to try.",
+  "source": "Original writing. Basis: the Julian year of 365.25 days exceeds the true year of about 365.2422 days by about 11 minutes, or one day in about 128 years; Roger Bacon criticised the Julian calendar and urged reform in his Opus Majus (about 1267) to Pope Clement IV, who died in 1268; Gregory XIII's bull Inter gravissimas (1582) dropped ten days (Thursday 4 October was followed by Friday 15 October) and set the rule of skipping leap days in centuries not divisible by four hundred; Britain changed in 1752, Russia in 1918, Greece in 1923.",
+  "body": "I am a friar, and every year I must find the day of Easter. That is not as easy as it sounds, and it is the reason I wrote to a Pope.\n\nEaster depends on the spring equinox, the day when daylight and night are equal, and then on the moon. So the Church needs the calendar to match the sun exactly. And it does not. Julius Caesar's calendar, which we still used, gave the year three hundred and sixty-five days and a quarter. But the true year is a few minutes shorter: about eleven minutes. Eleven minutes does not sound like much. But every year the calendar gets eleven minutes ahead of the sun, and after about a hundred and twenty-eight years, a whole day. Over the thousand years since the great Church council of Nicaea, the calendar had slipped by about a week.\n\nI worked this out with a pen. I wrote it up in a great book that I sent to Pope Clement the Fourth, around the year twelve sixty-seven. I told him, politely, that the calendar was out of step with the sky, and that the Church ought to correct it, and I even proposed how. He died the next year. Nothing happened.\n\nIt took three hundred more years. In fifteen eighty-two, Pope Gregory the Thirteenth, working with a German Jesuit mathematician called Clavius, cut ten days out of the calendar. The people of Rome went to bed on Thursday the fourth of October and woke on Friday the fifteenth. And to stop the drift coming back, they changed the rule for leap years. A century year, like eighteen hundred, is not a leap year unless it divides by four hundred. So nineteen hundred was not, but two thousand was. That makes the average year very close to the true one. It will be a day out in about three thousand years.\n\nAnd the world's reaction? The Catholic countries changed at once. The Protestant ones refused to take a calendar from the Pope. Britain waited until seventeen fifty-two. Russia waited until nineteen eighteen. Which meant that for centuries, two neighbours could look at the same sunrise and give it different dates."
+ },
+ {
+  "id": "t010",
+  "teacher": "johnson",
+  "title": "The year Britain lost eleven days",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "economics",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "There is a year in our history when the days simply went missing.",
+  "bridgeOut": "The days were gone, but the taxman had not lost count.",
+  "source": "Original writing. Basis: the Calendar (New Style) Act of 1750, promoted by Lord Chesterfield, in force in 1752: Wednesday 2 September 1752 was followed by Thursday 14 September; New Year's Day moved from 25 March to 1 January, so the year 1751 ran only from 25 March to 31 December; the British tax year still begins on 6 April. Hogarth's An Election Entertainment (1755) shows the slogan Give us our Eleven Days; historians such as Robert Poole find little evidence of actual riots, so the riot story is apocryphal. George Washington was born on 11 February 1731 Old Style, now 22 February 1732. Sweden had a 30 February in 1712.",
+  "body": "I lived through it, sir, and so I can tell you with some authority that Britain did not go to pieces.\n\nIn seventeen fifty-two, Parliament, under the persuasion of Lord Chesterfield, agreed at last that England would follow the rest of Europe and drop the old calendar. The error had grown to eleven days. So it was ordered that Wednesday the second of September would be followed by Thursday the fourteenth. Eleven days, taken out of the middle of the month, and no one was asked.\n\nThere was a second change in the same Act, which people forget. Until then, the new year in England began on the twenty-fifth of March, not the first of January. So the year seventeen fifty-one was a short year indeed, running only from March to the end of December, and the new year was moved to the first of January for ever after. Historians now have a headache whenever they read dates from January to March, because a letter dated February seventeen fifty might mean what we call seventeen fifty-one.\n\nNow, the story you may have heard. Angry crowds, so it goes, ran through the streets crying: give us our eleven days. It is a fine tale, and I am afraid it is mostly an invention. The words do appear, on a banner, in a satirical painting by Mr Hogarth some years later. But the historians who have gone looking for the riots, in newspapers and court records, have found very little. I flag it for you plainly: a picture, not a proof.\n\nThe practical effects were quieter. A man born on the eleventh of February seventeen thirty-one found that his birthday was moved, by the new reckoning, to the twenty-second of February, and the year to seventeen thirty-two. That, I am told, was the case with a certain American gentleman called Washington.\n\nAnd the tax year? The Treasury was not going to give up eleven days of tax. The old tax year had begun on the twenty-fifth of March. Shift it by eleven days and it begins on the fifth of April, and add another day because the year eighteen hundred was not a leap year, and you reach the sixth of April, which is where the British tax year begins to this day.\n\nOne last curiosity, for the sake of the foreigners. Sweden, in seventeen twelve, tried to change slowly by skipping leap days, then lost its nerve and put them back, and had to add a thirtieth of February to catch up. So there was a year in which Sweden had a thirtieth of February. I have no explanation to offer."
+ },
+ {
+  "id": "t011",
+  "teacher": "blackstone",
+  "title": "Blackstone and the tenant who wants his eleven days back",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "law",
+   "history",
+   "economics",
+   "English literature"
+  ],
+  "opens": "law",
+  "closes": "economics",
+  "bridgeIn": "Let me tell you about a client who came to my chambers with a grievance.",
+  "bridgeOut": "The days may vanish, but the rent, as ever, does not.",
+  "source": "Original satire. The tenant, Mr Pennyfeather, is invented. Basis: the Calendar (New Style) Act of 1750 and the lost days of September 1752; the British tax year begins on 6 April because of the 1752 shift of eleven days plus the 1800 non-leap year.",
+  "body": "He was a man called Pennyfeather, and he was a tenant. He had paid his rent for September seventeen fifty-two in full, and he had read in the newspapers that the days of September had been shortened by eleven.\n\n\"Mr Blackstone,\" he said, \"I wish to claim a refund of eleven days' rent. I paid for thirty days. I received only nineteen. I am prepared to accept my money back in guineas.\"\n\nI asked him to describe the days he felt he had been denied. He said that he had gone to bed on the second and woken on the fourteenth. I asked whether he had been cold, hungry, or deprived of sleep during the interval. He said no, in fact he had slept very well. I asked whether his rent had bought him anything but the right to live in the room. He admitted it had not.\n\n\"Then, Mr Pennyfeather,\" I said, \"you have had every sunrise that you paid for. The sun has risen exactly as often as it ever did. It is only the names that have been moved. A day is a name; a sunrise is a fact. The law takes the sunrise. Your landlord rents you the room by the passing of time, not by the number written on a page.\"\n\n\"Then why,\" he said, \"is my landlord charging me for September at all?\"\n\nI told him that Parliament, in its wisdom, had left every lease and every debt alone, and changed only the label. He looked at me for some time. Then he said it sounded very convenient for landlords. I said that, in my experience, most laws are.\n\nHe left unsatisfied, as the best clients do. But I will add a note for historians. The Treasury, I should observe, was not nearly so generous as I was. It would not give up a single day of tax. Which is why, to this day, the British tax year begins in April and not in the new year, as a sensible person would expect. Eleven days, you see, are hard to lose, but even harder to refund."
+ }
+]

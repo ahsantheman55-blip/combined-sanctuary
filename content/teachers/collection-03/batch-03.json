@@ -1,0 +1,213 @@
+[
+ {
+  "id": "t023",
+  "teacher": "einstein",
+  "with": [
+   "newton"
+  ],
+  "title": "Einstein calls on Newton: the clock behind the universe",
+  "mood": "respectful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Every great idea is a loan from the idea before it.",
+  "bridgeOut": "Space and time, once strangers, had been introduced by the mathematicians.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: in his Autobiographical Notes (1949) Einstein wrote with great respect of Newton as having found the one path open to a person of the highest thought in his age; Newton's laws still guide spacecraft; Hermann Minkowski, in 1908, proposed that space and time should be joined in one four-dimensional whole, and said that each alone would fade into shadow.",
+  "body": "Sir Isaac, I have come to apologise, and also to thank you. I will begin with the thanks.\n\nYou gave the world a clock. Not a real clock, an imagined one: a single, universal time that flows evenly for everyone, everywhere, with no regard for anything else. Without it, you could write your laws of motion. With it, you explained the tides and the planets, the fall of an apple and the path of a comet. When I was a young man, I was told that this was the only conceivable foundation for physics, and I believed it. I should say, in your honour, that I think you chose the only road that a person of the highest genius could have taken in your century.\n\nNow the apology. I took the clock away.\n\nI want to explain how it happened. In your picture, if I say that two things happen at the same moment, I am saying something true about the universe. There is a master clock, and both events sit at the same tick of it. In my picture, there is no master clock. Each person has their own time, measured by their own watch, and two events that are simultaneous for one person may not be for another who is moving relative to them. It follows from taking seriously one fact that you could not have known: that light travels at the same speed for everyone, whoever is chasing it.\n\nYou may be afraid that I have made a mess of your world. I have not. At the speeds of ordinary life, the differences are so small that your laws are accurate to many decimal places. They still send our spacecraft to the outer planets. I have not overthrown your picture. I have shown where it stops.\n\nAnd what replaced it? My old teacher, the mathematician Hermann Minkowski, put it in a sentence in nineteen hundred and eight. Space by itself, and time by itself, he said, were doomed to fade into mere shadows, and only a union of the two would preserve an independent reality. We now speak of spacetime. You gave us the stage and the clock. We found that the stage and the clock were a single object."
+ },
+ {
+  "id": "t024",
+  "teacher": "einstein",
+  "title": "Lightning, a train and the words \"at the same time\"",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Let me ask you a question so simple that you may think it has no answer worth hearing.",
+  "bridgeOut": "The words at the same time, it turns out, mean different things to different travellers.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: the relativity of simultaneity, with the train and lightning thought experiment as popularised by Einstein (1916); the constant speed of light for all observers (Maxwell's theory; Michelson and Morley, 1887); Einstein worked at the Swiss patent office in Bern, where many patents concerned synchronising clocks.",
+  "body": "What does it mean to say that two things happen at the same time? Take your time with this. It is the whole of my first discovery.\n\nSuppose I say: the train arrived at seven o'clock. That is easy. I look at the station clock and I look at the train, and they meet at one point in space. No problem. Now suppose I say: lightning struck a tree at the far end of the valley at seven o'clock. How do I know the time there? I cannot look at a clock that far away. I would see the lightning, and then I would have to take account of how long the light took to reach me. To say that two distant things happen at the same moment, you have to use a signal, and a signal takes time. The fastest signal is light.\n\nNow come with me on a thought experiment. A long train runs past a station at a steady speed. Two bolts of lightning strike, one at the front of the train and one at the back. They leave scorch marks on the track at each end.\n\nAnna stands on the platform. The train goes by, and just as the middle of the train passes her, she sees both flashes at the same instant. She knows that she is exactly halfway between the two scorch marks. Light travels at the same speed in both directions. So she reasons, quite correctly: the two bolts struck at the same time.\n\nNow Ben sits in the very middle of the train. As the lightning strikes, he is moving towards the front of the train and away from the back. So the flash from the front reaches him a little earlier, and the flash from the back a little later. He sees the front flash first. And Ben is also entitled to reason carefully. He knows he is exactly in the middle of the train. He knows that the speed of light is the same for him as for anyone else, which the experiments say it is. So he concludes, quite correctly, that the front bolt struck first.\n\nWho is right? Both of them. There is no master clock to appeal to. Whether two distant events are simultaneous depends on how you are moving.\n\nYou may say: this is nonsense, I have never noticed it. Of course not. At the speed of a train, the difference between Anna's account and Ben's is far less than a billionth of a second. It becomes large only at speeds close to that of light.\n\nOne important thing remains the same for everyone. If one event can cause another, then every observer agrees on which came first. No one can see the effect before the cause. The relativity of simultaneity only ever applies to events too far apart for either one to influence the other.\n\nI should say where I learned to think about this. I worked in the patent office in Bern, and a large part of my desk was taken by inventions for sending a signal along a wire to set the clocks in different stations to the same time. I spent my days asking how you can know that two distant clocks agree. And I thought: perhaps they do not have to."
+ },
+ {
+  "id": "t025",
+  "teacher": "einstein",
+  "title": "The light clock",
+  "mood": "lucid",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "A theorem from the age of Pythagoras is about to change what a second means.",
+  "bridgeOut": "A moving clock ticks slowly, and so does the person carrying it.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: time dilation derived from a light clock using Pythagoras's theorem; at eighty-seven per cent of the speed of light moving clocks run at half rate (the Lorentz factor is two), at ninety-nine per cent about seven times slower, at ninety-nine point nine per cent about twenty-two times slower.",
+  "body": "Let me build you the simplest clock in the world. It is not a clock you could buy, but it will do for thinking.\n\nTake two mirrors, one above the other, facing each other. Let a pulse of light bounce between them, up and down. Each time the light goes up and comes back, count one tick. That is all. The ticks are as regular as light is, and light is as regular as anything in the universe.\n\nNow imagine that clock sitting on a shelf in your room. The light goes straight up and straight down. A tick takes a certain time, determined by how far apart the mirrors are.\n\nNow put the same clock on a train, moving past you very fast. A friend of yours sits beside it. For your friend, nothing has changed: the light goes straight up and straight down. But you are watching from the platform. While the light is travelling upward, the upper mirror is being carried forward by the train. So for you the light does not go straight up. It goes along a slanting path, up and forward, and then along another slant, down and forward. It travels a zigzag.\n\nNow remember a very old piece of geometry, from the school of Pythagoras. The long side of a slanting triangle is always longer than the upright one. The zigzag path you see is longer than the straight up-and-down path your friend sees.\n\nAnd now my one great assumption. The speed of light is the same for you and for your friend. Light does not go faster because the train is moving. So if light goes along a longer path at the same speed, it must take longer. For you, each tick of the moving clock takes more time. The moving clock ticks slowly.\n\nHow much? At ordinary speeds, a trifle you cannot notice. But at eighty-seven per cent of the speed of light, the moving clock runs at half your rate. At ninety-nine per cent, about seven times slower. At ninety-nine point nine per cent, about twenty-two times slower.\n\nHere is the thought that frightened me when I first understood it. This does not only apply to light clocks. It must apply to every kind of clock, and to every process. If a pendulum or a heartbeat or a chemical reaction kept different time from a light clock, a traveller could tell that he was moving, and I believed that nobody can. So the heart of the traveller beats slowly too, and he grows old slowly, compared with you.\n\nIt is not a trick, and it is not an illusion of the instruments. It is what time does."
+ },
+ {
+  "id": "t026",
+  "teacher": "einstein",
+  "title": "The twin who went travelling",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "Here is the most famous family quarrel in physics.",
+  "bridgeOut": "And the clocks, when they met again, did not agree.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: the twin paradox. At eighty-seven per cent of light speed a round trip to a star 4.3 light years away takes about ten years on Earth and about five on the ship. The Hafele and Keating experiment of 1971 flew caesium clocks round the world on airliners; against clocks on the ground, the eastward clocks lost about 59 nanoseconds and the westward ones gained about 273 nanoseconds, in line with theory.",
+  "body": "Two twins. Let us call them Alice and Bob. They are exactly the same age on the day Bob sets off in a spaceship, at eighty-seven per cent of the speed of light, to a star about four and a third light years away. That is about the distance of our nearest neighbour among the stars. He arrives, turns round, and comes straight back.\n\nHow long does the trip take? For Alice, who stays on Earth, the distance there and back is about eight and a half light years, travelled at a little under nine-tenths of light speed. So about ten years pass on Earth. But Bob's clocks run at half the rate. So for Bob, the whole journey takes about five years. When he steps out of the ship, Alice is ten years older, and he is five. She has become the elder twin.\n\nNow comes the famous puzzle, and it is a good one. From Alice's point of view, Bob's clock runs slow. But from Bob's point of view, is it not Alice who is moving away, and then coming back, so that her clock should run slow? By symmetry, shouldn't each of them find the other younger? That would be a contradiction, and a contradiction means I have made a mistake.\n\nI have not. Here is the answer. The two twins are not in the same situation. Alice stays in one place, feeling no push at all. Bob has to turn round at the far star. To turn, he must fire his engines, and feel the push, and change direction. His journey is bent in the middle, and hers is straight. And in the strange geometry of space and time, that makes all the difference.\n\nAn image from everyday life helps. Take two roads between two cities, one straight and one with a detour. The odometers in two cars will not read the same when they arrive. Nobody finds that mysterious. In spacetime, the strange thing is that the straight route is the one that takes the longest time, and any detour takes less. The twin who goes round the bend has less time to live through.\n\nI am happy to say that you do not have to trust me. In nineteen seventy-one, two scientists, Joseph Hafele and Richard Keating, took four atomic clocks on ordinary airliners, once round the world eastward and once westward, and compared them afterwards with identical clocks that had stayed on the ground. The clocks that flew had gained and lost a few tens or hundreds of billionths of a second, exactly as the theory predicted.\n\nThe twin who went travelling is not a paradox. It is a lesson in what a journey is."
+ },
+ {
+  "id": "t027",
+  "teacher": "feynman",
+  "title": "The muons that should not arrive",
+  "mood": "quietly thrilled",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "Here is a puzzle that nature sets us every second of every day.",
+  "bridgeOut": "The theory, it turns out, is something you can pick up and measure.",
+  "source": "Original paraphrase in the spirit of Feynman, not his words. Basis: cosmic-ray muons are made about 15 kilometres up; mean life at rest about 2.2 microseconds; without time dilation they would travel about 660 metres on average; about one per square centimetre per minute reaches sea level; Rossi and Hall (1941) measured muon survival on a Colorado mountain and in Denver; in the CERN muon storage ring in the 1970s, muons at 99.94 per cent of light speed lived about 29 times longer.",
+  "body": "Here is a puzzle, and I would like you to be puzzled before I explain it.\n\nOut in space, particles called cosmic rays are always smashing into the top of the atmosphere, about fifteen kilometres up. When they hit the air, they make a shower of other particles, and one kind of those is called a muon. A muon is a sort of heavy cousin of the electron.\n\nNow, a muon is unstable. It falls apart, on average, in about two millionths of a second. That is its lifetime. If you could watch one at rest, you would find that in two microseconds it is probably gone. Now think about what that means. Light travels about three hundred metres in a microsecond. A muon moving almost at the speed of light, with a lifetime of two microseconds, ought to travel about six hundred and sixty metres on average before it decays. Six hundred metres. Not fifteen kilometres.\n\nSo the muons that are made at the top of the sky should all die long before they get anywhere near you. And yet, at ground level, if you hold up a detector about the size of your hand, you will catch more than one every second. Hundreds of thousands of them go through your body every hour. They should not be there. What is going on?\n\nThe answer is what I have been telling you all along. Time runs slowly for things that move very fast. The muon moves so fast that, by our clocks, its two-microsecond lifetime is stretched by a factor of ten or more, and so it can travel ten kilometres or more before it falls apart. So, in our frame, we say: the muon's clock is running slow.\n\nNow here is the beautiful part. Ask the muon. From the muon's point of view, its clock is perfectly ordinary. It lives two microseconds, same as always. But for the muon, the atmosphere is rushing towards it at nearly the speed of light, and the atmosphere is squashed. Fifteen kilometres, from the muon's point of view, is a journey of only a kilometre or so. A short distance for a short life. We say time is stretched, the muon says space is squashed, and we agree on the result, which is that it gets to the ground.\n\nThis has been measured. Two physicists, Bruno Rossi and David Hall, counted muons on a mountain in Colorado and in a city below it in nineteen forty-one, and found that more survived the trip down than the old theory allowed. And in the nineteen seventies, at the laboratory called CERN, people kept muons going round and round in a ring at very nearly the speed of light, and the muons lived about twenty-nine times longer than they would at rest.\n\nYou do not have to believe in time dilation. You can count it."
+ },
+ {
+  "id": "t028",
+  "teacher": "gates",
+  "title": "The satellite that must lie about the time",
+  "mood": "enthusiastic",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "science",
+   "computing",
+   "economics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Some of the most important engineering in the world is invisible, and runs on a tiny difference in time.",
+  "bridgeOut": "Every phone in the world, it seems, is quietly doing relativity.",
+  "source": "Original paraphrase in the spirit of Bill Gates, not his words. Basis: GPS satellites orbit at about 20,200 kilometres and each carries atomic clocks; a receiver needs signals from at least four satellites to fix three coordinates and its own clock error; one microsecond of timing error is about 300 metres; special relativity makes the satellite clocks run slow by about 7 microseconds a day and general relativity makes them run fast by about 45 microseconds a day, net about 38 microseconds a day fast, which would build into an error of roughly 11 kilometres a day; the clocks are set to tick very slightly slow before launch.",
+  "body": "I want to describe what I think is one of the most beautiful pieces of engineering that has ever reached ordinary people, and you carry it in your pocket. It is the satellite navigation system, GPS.\n\nHow does a phone know where it is? There are about thirty satellites circling the Earth, about twenty thousand kilometres up. Each one carries an atomic clock and continually broadcasts two things: where it is, and exactly what time it is. Your phone listens to several of them. Because radio waves travel at a known speed, the delay between the time the satellite says it sent the signal and the time your phone receives it tells you how far you are from that satellite. Three distances fix your position. A fourth satellite corrects the phone's own cheap clock.\n\nNotice what this requires. Light travels about three hundred metres in a millionth of a second. For a phone to say where you are within a few metres, the satellite clocks must be right to within a few billionths of a second. There is no margin.\n\nAnd here is the astonishing part. The satellites are moving quickly, about four kilometres a second. By the theory of special relativity, a moving clock runs slow, so the satellite's clock loses about seven millionths of a second every day. But the satellites are also high above the Earth, where gravity is weaker. By the theory of general relativity, a clock in weaker gravity runs faster, and this effect makes the satellite clock gain about forty-five millionths of a second a day. Add the two, and the satellite clock runs fast by about thirty-eight millionths of a second a day.\n\nThirty-eight millionths of a second sounds like nothing. In terms of distance, it is more than eleven kilometres. If the engineers ignored relativity, the error would grow by about eleven kilometres every day, and within an hour the system would be useless.\n\nSo the engineers did something that I find wonderfully practical. Before launch, they set each satellite's clock to tick very slightly slow, by about four parts in ten billion, so that once it is up in orbit the clock runs at exactly the right rate when seen from the ground.\n\nThe theory of time that had seemed to be a philosopher's question became a number to type into a spreadsheet. You are using Einstein every time you ask your phone for directions to the nearest café."
+ },
+ {
+  "id": "t029",
+  "teacher": "einstein",
+  "title": "Einstein files a late expense claim",
+  "mood": "droll",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "science",
+   "economics",
+   "law",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "economics",
+  "bridgeIn": "Let me tell you about the time I tried to claim for a late train.",
+  "bridgeOut": "You will notice that the finance department was never wrong, only unavailable.",
+  "source": "Original satire in the spirit of Einstein, not his words. The finance department scene is invented. The line that time is what keeps everything from happening at once is often credited to Einstein or to John Wheeler, and is probably apocryphal: quotation researchers trace it to the American writer Ray Cummings in the early 1920s. Einstein did work at the Bern patent office, where clock synchronisation by electric signals was a common subject of patents.",
+  "body": "Dear Finance Department. I write to claim eleven francs for a taxi.\n\nMy train, as I was careful to explain on the form, was delayed by twenty minutes. I was therefore late for a meeting and had to take a taxi to save the situation. The train company disputes the twenty minutes. I dispute their dispute.\n\nHere is my argument. The train company says the train was on time, according to the station clock. I say that I was travelling at high speed, and that a moving clock runs slowly. It is a well-known effect, which I discovered myself, and which I hope your department will respect.\n\nThe clerk replied that, even if the effect is real, at the speed of a train it comes to a tiny fraction of a billionth of a second, which would not justify eleven francs.\n\nI wrote back that this was an excellent point, and I withdrew my claim for the lost twenty minutes. I now claim instead that the twenty minutes were not lost at all, but merely redistributed. Whether two events happened at the same time depends on who is watching. So the train arrived late for me, but at exactly the right moment for the station. I therefore consider the matter to be one of perspective, and I look forward to your reimbursement from the station's perspective.\n\nI received a reply, which said that the Finance Department was, at this time, unavailable, and that the matter would be considered in due course. I was struck by how well this answer fitted my own theory. Time, for the Finance Department, passes much more slowly than for the rest of us.\n\nOne last thing, before I close. You may have seen it said that I once declared that time is what stops everything from happening at once. I did not. People attribute it to me, and to others, and the best researchers can find is an American storyteller of the nineteen twenties. I would be very glad to have said it. But I would not like to claim it, even on an expense form."
+ },
+ {
+  "id": "t030",
+  "teacher": "boltzmann",
+  "title": "Why the egg never unbreaks",
+  "mood": "intense",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "There is one direction in the world that none of the equations seem to care about.",
+  "bridgeOut": "The past is not different from the future in the laws, but only in how the universe began.",
+  "source": "Original paraphrase in the spirit of Boltzmann, not his words. Basis: Boltzmann's statistical explanation of the second law (1870s to 1890s); Josef Loschmidt's reversibility objection of 1876; the entropy formula on his tomb in Vienna was put in that form by Planck; the quoted reply to Loschmidt, that he should go and reverse the velocities himself, is a traditional anecdote and not firmly documented; Boltzmann died in 1906 and Jean Perrin's work on Brownian motion (1908) soon settled the reality of atoms.",
+  "body": "I am Ludwig Boltzmann, and I spent my life explaining one thing: why a broken egg never mends itself.\n\nConsider a film of an egg falling off a table and smashing on the floor. Now run the film backward. Shell, yolk and white leap together off the floor into a perfect egg, and fly up on to the table. You laugh at once. You know that is the wrong way round. Nobody has to tell you.\n\nAnd here is the puzzle that kept me awake. The laws that govern each little particle in that egg, the laws of Newton, do not care about direction. If you film two billiard balls colliding and run the film backward, it looks exactly as natural as the forward version. At the level of single atoms, the laws run equally well in both directions. So where does the arrow come from?\n\nI will give you the answer in a way that needs no mathematics. Imagine a hundred coins in a box, and you shake the box. How many ways can all hundred coins land heads up? One. How many ways can they land with about fifty heads and fifty tails? An astronomical number, about a hundred billion billion billion. So if you shake the box and look inside, you will almost certainly find about half heads and half tails. It is not impossible to get a hundred heads. It is merely absurdly unlikely.\n\nNow do the same for the molecules in a room, or the shell and yolk of an egg. There are very few ways for the pieces to be arranged as an egg, and an almost unimaginable number of ways to be arranged as a mess. A mess is not special. A mess is just what you get when you pick an arrangement at random. When anything is shaken or jostled by chance, it drifts from a rare arrangement to a common one, and almost never the other way. That is entropy: a count of how many arrangements look the same to your eye. The second law of heat, that entropy always grows, is not a law of force. It is a law of probability, and it is the only law that has a direction.\n\nMy friend Josef Loschmidt put an objection to me in eighteen seventy-six. If all the paths are reversible, he said, then for every path that goes from order to disorder there must be one going backwards. The tradition says that I replied: very well, go and reverse them yourself. I cannot swear that I said it. But the real answer is this: yes, such backward paths exist, but they are fantastically rare, rarer than anything you will ever see in the lifetime of the universe.\n\nThat leaves the real question, which I could not answer. Why did the universe begin in such an orderly, special state, with so much room for disorder to grow? I leave that to you.\n\nI did not live to see the argument won. I died in nineteen hundred and six. Within two years, experiments on tiny specks jiggling in water showed that atoms were real. And on my tomb in Vienna, they carved the formula that connects entropy to the count of arrangements."
+ },
+ {
+  "id": "t031",
+  "teacher": "boltzmann",
+  "title": "Boltzmann tidies a teenager's bedroom",
+  "mood": "exasperated",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "science",
+   "economics",
+   "philosophy",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Let me demonstrate the second law of thermodynamics, with the help of a bedroom.",
+  "bridgeOut": "The universe, in short, is a teenager's bedroom, and nobody is winning.",
+  "source": "Original satire in the spirit of Boltzmann, not his words. Basis: entropy as the number of arrangements; tidying creates local order by dissipating energy as heat, so total entropy still rises.",
+  "body": "I have been asked to look at a bedroom. I want everyone to understand that I am a scientist, and what I am about to describe is not an opinion. It is a count.\n\nItem one. Socks. The room has about twelve socks. Consider the arrangement in which all twelve socks are in the drawer, in pairs. That is one arrangement. Now consider every other arrangement: one on the lamp, three under the bed, five in a heap near the door, and so on. There are, by my careful estimate, more of those arrangements than there are grains of sand on a beach. When a teenager moves about in the room, the socks do not choose where to go. They drift. And a drift among enormously many messy states and one tidy state will end in one place only.\n\nItem two. The parent says to the teenager, in a firm voice: tidy your room. I wish to be fair to the parent. Tidying is possible. You can put all twelve socks in the drawer. You have reduced the entropy of the room. But look at what you have done. You have used energy. You have breathed heavily. You have warmed the room by a fraction of a degree. You have eaten a biscuit to recover. The heat and the breath and the crumbs are a thousand times more disorder than the socks ever had. So the total disorder in the universe has gone up, and not down. The parent has not defeated the second law. The parent has merely moved the mess elsewhere.\n\nItem three. The teenager, who has not been listening, announces that the room is not messy, it is organised in a way that only he understands. This is precisely what a physicist says about the universe. It is perfectly true, it cannot be disproved, and it does not make the socks any easier to find.\n\nI conclude. The room is not messy because the teenager is lazy. The room is messy because it is a very probable room. I recommend patience, and a larger drawer."
+ },
+ {
+  "id": "t032",
+  "teacher": "feynman",
+  "title": "Why we remember yesterday and not tomorrow",
+  "mood": "musing",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Of all the strange facts about time, the strangest is that you remember the past and not the future.",
+  "bridgeOut": "So the arrow of time, and the arrow of memory, point the same way because they are the same arrow.",
+  "source": "Original paraphrase in the spirit of Feynman, not his words. Basis: the past hypothesis, that the early universe had very low entropy; smooth matter under gravity has low entropy and clumping raises it; Roger Penrose has estimated the odds of such a smooth start as astonishingly small, a number whose written form has far more zeros than there are atoms in the observable universe.",
+  "body": "Here is something so obvious that you probably never wondered about it. You can remember what happened yesterday. You cannot remember what will happen tomorrow. Why not? The laws of physics do not seem to care which way time runs. So why is the past so different from the future?\n\nThink about what a memory is. A footprint in the sand is a kind of memory of a walker who has passed. A photograph is a memory of a scene. A scratch on a table is a memory of something that dragged across it. In every case, a record is a rare, orderly arrangement of matter that tells you about something that happened earlier. But to make a record, something must happen that cannot easily be undone. The foot has to press the sand. The light has to burn the film. That is the same one-way street as the broken egg, the spreading smoke, the cooling cup of tea. Making a record needs the disorder of the world to go up.\n\nSo records of the past exist, and records of the future do not, because the disorder of the world has been rising. The direction in which disorder grows is the direction in which we make memories, and the direction in which we can say anything about what was. The arrow of time, the arrow of the cooling tea and the arrow of memory, are one and the same.\n\nNow comes the real puzzle. The disorder has been rising for as long as we can look back. Which means it must have started very low. Billions of years ago, the universe was in a state of unbelievable order. The matter was spread out extremely smoothly. Strangely, in a universe with gravity, smooth is the orderly state: gravity pulls matter into clumps, stars and galaxies, and that clumping raises the disorder. So the early universe was like a clock wound very tight, and everything since has been the unwinding.\n\nHow special was that smooth beginning? The mathematician Roger Penrose worked out a rough estimate, and the number is so small that to write it down as one chance in some number would need more zeros than there are atoms in the whole of the visible universe.\n\nWhy was the universe wound so tight? I do not know. Nobody does. It is one of the biggest open questions in all of science. But it is a good thing to be puzzled by, on a quiet night, when you remember that the day before has gone, and cannot be had again."
+ },
+ {
+  "id": "t033",
+  "teacher": "feynman",
+  "title": "Counting the swings of an atom",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Every good clock is a counter, and the very best counters are made of atoms.",
+  "bridgeOut": "The best clock in the universe turns out to be a single kind of atom, doing the same thing forever.",
+  "source": "Original paraphrase in the spirit of Feynman, not his words. Basis: the second was defined as 1/86,400 of the mean solar day until the mid twentieth century; Earth's rotation is slowing and irregular; Louis Essen and Jack Parry built the first accurate caesium atomic clock at the National Physical Laboratory, Teddington, in 1955; since 1967 the second has been defined as 9,192,631,770 periods of a particular microwave frequency of the caesium 133 atom; optical clocks using strontium or ytterbium are far more precise, and a redefinition of the second is being considered.",
+  "body": "How long is a second? You might say: it is a sixtieth of a minute, and a minute is a sixtieth of an hour. But what, in the end, is an hour? For thousands of years, an hour was a certain fraction of the turning of the Earth. A second was one eighty-six-thousand-four-hundredth part of the day. That sounds exact. But the Earth is a poor clock.\n\nIt slows down. The tides, the pull of the moon on the oceans, act like a brake, and the day is getting longer by a couple of thousandths of a second every century. And it wobbles. Earthquakes, ice, even the weather change how fast the planet spins. When the clocks got good, in the middle of the twentieth century, we found that the thing we had been using to define time was less steady than the clocks used to check it.\n\nSo what do you use instead? You want a pendulum that is always the same, anywhere, anytime. The answer is an atom. Every atom of caesium, for example, is exactly the same as every other atom of caesium. When it changes from one particular energy state to another, it gives out radiation at a precise, unvarying frequency, as if it were a tiny tuning fork. You cannot alter that frequency by building it better or worse. Nature built the fork.\n\nThe first working caesium clock was built in England in nineteen fifty-five, at the National Physical Laboratory in Teddington, by two men called Louis Essen and Jack Parry. You can still hear people at that laboratory speak of it with great affection. Within a dozen years it was accurate enough that the world's measurers agreed to redefine the second. Since nineteen sixty-seven, a second has been the time it takes for a very particular microwave signal from the caesium atom to complete a certain number of cycles, which is nine billion, one hundred and ninety-two million, six hundred and thirty-one thousand, seven hundred and seventy. The number was picked so that the new second matched the old one.\n\nAnd the story is not over. Newer clocks use light instead of microwaves, from atoms of strontium or ytterbium held in a net of laser beams. Their cycles are tens of thousands of times faster, and a clock that counts faster can be cut into finer slices. The best of them would not lose a second in many billions of years, roughly the age of the universe. They are so sensitive that they can notice the difference in time between a clock on the floor and a clock a few centimetres higher, because gravity is slightly weaker up there.\n\nWhat began as a stick in the sand has become a clock that can feel the curvature of time on a laboratory bench."
+ }
+]

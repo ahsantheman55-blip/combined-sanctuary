@@ -1,0 +1,230 @@
+[
+ {
+  "id": "t012",
+  "teacher": "rogerbacon",
+  "title": "Why noon is not at noon",
+  "mood": "twinkling",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "linguistics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "Words keep the fossils of old timetables.",
+  "bridgeOut": "And to ring those bells on time, somebody had to build a machine.",
+  "source": "Original writing. Basis: the Rule of Saint Benedict (about 540) and the canonical hours; the Latin nona hora, the ninth hour, about three in the afternoon, gave English noon, which had come to mean midday by about 1300; sexta gave Spanish siesta. The exact reason for the shift is debated.",
+  "body": "I am a friar, and my day is cut by bells into hours of prayer. The Rule of Saint Benedict, written around the year five hundred and forty, set the pattern: prayers at dawn, then at the first hour, the third, the sixth and the ninth, and again in the evening.\n\nThe sixth hour, counted from sunrise, falls at midday. The ninth falls at about three in the afternoon, and its Latin name was nona. The ninth hour. Do you hear it? Nona. Noon.\n\nSo how did a three o'clock prayer end up at twelve? Nobody is certain. The usual explanation is that monks began saying that prayer earlier, the midday meal moved with it, and the word slid along behind. By about thirteen hundred, noon meant midday.\n\nThe sixth hour, sext, had a quieter career. It gave the Spanish their siesta."
+ },
+ {
+  "id": "t013",
+  "teacher": "rogerbacon",
+  "title": "The escapement: a clock is a controlled fall",
+  "mood": "tinkering",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "science",
+   "religion"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "The great machines of my age were quiet, and the quietest was the clock.",
+  "bridgeOut": "A clock, in the end, is just a very patient way of falling.",
+  "source": "Original writing. Basis: the first mechanical clocks in Europe in the late thirteenth century, driven by falling weights with a verge and foliot escapement, striking bells and without dials; English clock from Latin clocca, bell; Richard of Wallingford (about 1292 to 1336), abbot of St Albans, built an astronomical clock; the Salisbury Cathedral clock (about 1386) is among the oldest surviving; Dante mentions a striking clock in the Paradiso (about 1320). Such clocks might gain or lose a quarter of an hour in a day.",
+  "body": "I died in the year twelve ninety-two, just about the time the first mechanical clocks were being built. So let me tell you what I think I would have understood at once, if only they had let me stay.\n\nThink first about what a clock must do. You hang a heavy weight on a rope. It wants to fall. If you let it fall, it drops to the floor in seconds. A clock has to make it fall slowly, evenly, over a whole day. How? You need a part that lets the fall happen a tiny bit at a time. That part is called the escapement, because it lets the energy escape in little doses, tick, tick, tick.\n\nThe earliest version was a toothed wheel pushed round by the falling weight, and a bar held across it, with a small weight at each end. As the wheel pushed, the bar swung round, and the wheel was blocked at once by a second catch, and the bar swung back, and so on. The wheel could move on only one tooth at a time, and each swing of the bar took about the same time. The tick is the sound of the wheel being stopped.\n\nSo here is the secret. A clock is not a machine that makes time. It is a machine that counts something that repeats. First that something was a swinging bar. Later it was a pendulum. Later still, a vibrating crystal, and an atom. The rule never changed. Find a repeating motion, count it, and call the count time.\n\nThose first clocks were not accurate. They might gain or lose a quarter of an hour in a day, and they had no face at all. The word clock comes from the old word for a bell, because their whole job was to strike the hours for the town. People did not look at them. They listened.\n\nA few of them were marvels. Richard of Wallingford, abbot of Saint Albans, designed an astronomical clock that showed the sun, the moon and the tides. And the great clock of Salisbury Cathedral, from about thirteen eighty-six, is still among the oldest working clocks in the world. Even the poet Dante, writing around thirteen twenty, uses a striking clock as a picture of something calling the faithful to prayer.\n\nNotice one thing. Not a single one of these clocks needed to know what time it was. It only needed to keep still, evenly, between one tick and the next."
+ },
+ {
+  "id": "t014",
+  "teacher": "galileo",
+  "title": "The swinging lamp, the pulse and a bucket of water",
+  "mood": "enthusiastic",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "history",
+   "medicine"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Some of the best experiments are done with whatever happens to be swinging nearby.",
+  "bridgeOut": "A swing, it turns out, is a piece of arithmetic that can be heard.",
+  "source": "Original writing. Basis: the story of Galileo watching a lamp swing in Pisa Cathedral in 1583 comes from his early biographer Vincenzo Viviani, written decades later; scholars doubt the details, since the lamp now shown was hung later, so the tale is probably apocryphal in its detail. The facts: Galileo studied the pendulum, found that the period depends on its length and hardly on the weight or small changes of arc, used a water flow to time falling balls (Two New Sciences, 1638), and left a design for a pendulum clock that his son began to build.",
+  "body": "Let me tell you a story about myself that is told everywhere. I have to warn you at the start that I am not sure it is true.\n\nThe story goes that when I was a medical student of nineteen in Pisa, I sat in the cathedral and grew bored. I watched a lamp swinging from the roof on its long chain, and I timed its swings against my own pulse, because I had no watch. And I noticed something odd: whether the lamp swung in a wide arc or a narrow one, it took the same number of heartbeats to swing across. That story comes from my pupil Viviani, who wrote it down long after I was dead. The lamp that visitors are shown today was probably hung later than that day. So take it as a good story, which may be a little improved.\n\nBut the discovery behind it is real, and I did make it, in one way or another. A swinging weight on a string keeps nearly the same time for each swing, whether the swing is large or small. And the time depends on only one thing: the length of the string. Make the string four times as long, and each swing takes twice as long. Hang a heavy ball or a light ball, the swing is the same.\n\nThink what that gave the world. A steady beat, always the same, which anyone can make with a string and a stone. Doctors used it to count a patient's pulse, which is exactly what I had done in reverse.\n\nAnd the other thing I did for time is less famous. I wanted to know how fast a ball rolls down a slope. There was no stopwatch in my day. So I let water run out of a big bucket through a thin pipe, and while the ball rolled, I collected the water in a cup. Then I weighed the cup. A heavier cup meant a longer time. I had made a clock out of a bucket and a pair of scales, and it was good enough to discover how things fall.\n\nLate in my life, when I was blind and old, I drew a design for a clock run by a pendulum. My son began building it after I died. We were close. But we were not the ones who finished it. The man who finished it was a Dutchman, Christiaan Huygens, a generation after me."
+ },
+ {
+  "id": "t015",
+  "teacher": "huygens",
+  "title": "How Huygens made time run straight",
+  "mood": "precise",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "mathematics",
+   "science",
+   "history"
+  ],
+  "opens": "engineering",
+  "closes": "mathematics",
+  "bridgeIn": "A good machine is one that keeps its promises, second after second.",
+  "bridgeOut": "A metre of string, it turns out, once nearly became the world's yardstick.",
+  "source": "Original writing. Basis: Christiaan Huygens built the first pendulum clock in 1656 and patented it in 1657; accuracy improved from about fifteen minutes a day to under a minute a day; Horologium Oscillatorium (1673) set out the cycloidal pendulum and proposed a universal length based on the seconds pendulum, about 99 centimetres; the metre was later defined from the Earth's meridian in 1791 because gravity varies with latitude, so the seconds pendulum differs from place to place; the anchor escapement, credited to Robert Hooke and William Clement about 1670, allowed small swings and long cases.",
+  "body": "I am Christiaan Huygens, and I made the first clock that you would trust.\n\nBefore the year sixteen fifty-six, the best clocks of Europe wandered by a quarter of an hour in a day. That is no good for an astronomer who wants to time an eclipse to the minute. I had read what Galileo said about the swinging weight, and I thought: why not let the swinging weight, and not a clumsy bar, set the beat? A pendulum swings with a steady rhythm of its own. The clock only had to give it a gentle push every swing, to replace what friction took away, and to count the swings.\n\nThat is what I built, in sixteen fifty-six. My clock lost or gained less than a minute a day, and later versions, a few seconds. In a single step the error shrank by a factor of fifteen or more. Suddenly the minute hand was worth having, and the second hand, once a curiosity, was worth reading. People who had lived by the hour began, for the first time, to live by the minute.\n\nThere was one flaw, and it bothered me. Galileo had said that the swing time stays the same whether the swing is wide or narrow. That is almost true, not quite true. A wide swing takes a little longer. And a clock whose pendulum is nudged a little harder one day than another will run a little slow. I asked: is there a curve along which a weight would take exactly the same time to slide to the bottom, wherever it starts? There is one. It is the path traced by a point on the rim of a rolling wheel, called the cycloid. I added curved metal cheeks on either side of the pendulum string so that the bob followed that curve. It was beautiful mathematics, and a fine solution on paper. Real clockmakers later found it simpler to keep the swings small, and used a gentle push called the anchor escapement instead.\n\nAnd now a delightful side road. A pendulum that beats once every second turns out to be almost exactly one metre long. I proposed that this length might serve as a universal measure, for every country to share. It was a good idea that failed for a good reason: gravity is slightly different at the equator and at the poles, so a seconds pendulum would be a slightly different length in each country. A century later, the French chose the Earth itself, and defined the metre from the distance between the equator and the pole. And the pendulum sat out the contest, a little disappointed."
+ },
+ {
+  "id": "t016",
+  "teacher": "huygens",
+  "title": "Two clocks on a wall",
+  "mood": "intrigued",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "mathematics",
+   "biology"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "Sometimes the most interesting thing a clock does is notice another clock.",
+  "bridgeOut": "Even machines, it seems, like to keep in step.",
+  "source": "Original writing. Basis: Huygens, in February 1665, noticed two pendulum clocks hung on the same beam swing in exact opposition and described an odd kind of sympathy, which he traced to small movements of the beam; the London Millennium Bridge was closed two days after opening in June 2000 because walkers fell into step with its sideways sway; synchronisation of fireflies and heart pacemaker cells is well documented.",
+  "body": "In February sixteen sixty-five I was ill, and I had to stay in my room for several days. To pass the time I watched two of my pendulum clocks, which hung side by side on the same wooden beam.\n\nAnd I noticed something strange. The two pendulums were swinging together in perfect step, but in opposite directions, one left while the other went right, like two people dancing. I disturbed them, and in about half an hour they were back at it, exactly opposite, as if they had agreed.\n\nI was curious, so I moved them apart, and the effect faded. So the clocks must have been speaking to each other through the beam. Each swing gave the beam a tiny shake, and the beam gave a tiny shake to the other clock, and the two slowly pulled one another into step. I wrote to my friends in London and called it an odd kind of sympathy.\n\nNow here is the part that I could not have known. This happens all over the world. Fireflies in a tree in Southeast Asia gather by the thousand and flash in unison. The cells in your heart that set its beat all fall into step. And in the year two thousand, a new footbridge across the Thames in London, the Millennium Bridge, opened to crowds and began to sway slightly from side to side. The walkers, without meaning to, began to step in time with the sway, which made the sway worse, and the bridge was closed two days later until it was fixed.\n\nAll because one wooden beam is a message carrier, and everything that beats likes to be in company."
+ },
+ {
+  "id": "t017",
+  "teacher": "harrison",
+  "title": "The sailors who did not know where they were",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "There was a time when the greatest danger at sea was not knowing where you were.",
+  "bridgeOut": "The sea, it seemed, would be solved by a clock, and nothing else would do.",
+  "source": "Original writing. Basis: the loss of four Royal Navy ships on the Isles of Scilly on 22 October 1707 under Sir Cloudesley Shovell, with the deaths of well over a thousand men (estimates of fourteen hundred or more); the Longitude Act of 1714 offered up to twenty thousand pounds for a method within half a degree; the earth turns fifteen degrees in an hour, so one degree of longitude is four minutes of time; latitude could be found from the sun or the Pole Star; rival methods included lunar distances and Jupiter's moons.",
+  "body": "I am John Harrison, a carpenter from Lincolnshire. I was no sailor. But I spent most of my life on a problem that killed thousands of sailors, and I will tell you the problem first.\n\nWhere are you on the ocean? That is two questions. How far north or south? And how far east or west? The first is easy. The sun at noon, or the Pole Star at night, tells you your latitude with a simple instrument. But east and west is another matter. There is nothing in the sky to say how far east or west you are. The sea looks the same everywhere.\n\nAnd yet there is a trick, and it is a clock. The Earth turns once in twenty-four hours. That is fifteen degrees of longitude in every hour. So if you know the exact time at home, and you can tell the exact time where you are, by looking at when the sun is highest, the difference tells you how far you have come. Four minutes of difference is one degree of longitude. So a sailor who carries a clock set to the time at his home port can work out how far east or west he has gone.\n\nThere is just one condition. The clock must keep good time for weeks on a tossing ship, through heat and cold and damp. In my day, no clock could. A pendulum clock stops dead in a rolling ship.\n\nThe price of that failure was terrible. In October seventeen hundred and seven, a fleet under Admiral Sir Cloudesley Shovell was returning to England in fog. The navigators thought they were west of Brittany. They were actually off the Isles of Scilly, and four ships struck the rocks at night. More than a thousand men were drowned. It was one of the worst disasters in the history of the Royal Navy.\n\nSo Parliament, in seventeen fourteen, offered a prize of twenty thousand pounds to anyone who could find longitude at sea to within half a degree. That was an enormous sum, a fortune. The greatest minds in Europe tried astronomy, the moons of Jupiter and the position of our own moon among the stars. I thought it was a problem for a clockmaker. And I spent most of my life proving it."
+ },
+ {
+  "id": "t018",
+  "teacher": "harrison",
+  "title": "The watch that crossed the Atlantic",
+  "mood": "proud",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "law",
+   "economics"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "The best machines are the ones that decide a question for good.",
+  "bridgeOut": "So the sea was measured at last, and the world grew a good deal smaller.",
+  "source": "Original writing. Basis: Harrison's sea clocks H1 (1735) to H3, and the watch H4 (1759); H4 about thirteen centimetres across, beating five times a second, with a bimetallic temperature compensation; on a trial voyage to Jamaica in 1761 to 1762 with his son William it was about five seconds slow after 81 days, equal to roughly a mile and a quarter at the equator; the Board of Longitude delayed payment; Parliament made a final payment in 1773 after the King took an interest; a copy by Larcum Kendall was carried on Cook's second voyage. The exact total Harrison received is disputed.",
+  "body": "My first sea clock took five years to build, and it had no oil, because oil would gum up in a ship. The wheels were made of oak, and the pivots of a very hard wood called lignum vitae, which makes its own grease. I showed it in London in seventeen thirty-five, and the Royal Navy sent it to Lisbon and back to test it. It did well. But I was never satisfied, so I spent the next twenty-four years on three more machines.\n\nEach one taught me something. A ship rolls, so I used springs, and wheels joined by little bars, to make the clock indifferent to motion. Heat makes metal expand, and so a clock runs slower in summer than in winter. I invented a strip made of two metals pressed together, so that when it was warm the strip curled one way and corrected the clock's rate. Then I came to my fourth, which people call my watch.\n\nIt was no bigger than a large pocket watch, about thirteen centimetres across. A watch, not a clock. Its balance wheel beat five times a second, which is very fast, and so much steadier on a rolling deck than a slow swing. Its tiny bearings were made of ruby and diamond.\n\nIn seventeen sixty-one my son William took it aboard a ship for Jamaica, and the watch was carried across the ocean in a box, through storms and tropical heat. After eighty-one days at sea, it had lost just five seconds. Five seconds, in terms of position, is about a mile and a quarter. The prize required half a degree, which is thirty miles. I had beaten the requirement more than twenty times over.\n\nNow the honest end to the story, for a watch is a good deal easier to build than a committee is to persuade. The Board of Longitude kept finding reasons to ask for more trials. They preferred the astronomers' method. It took years of argument, a petition, and the personal interest of King George the Third, before Parliament paid me, in seventeen seventy-three, the last of what I was owed. I was eighty years old.\n\nMy watch was copied by a clockmaker called Larcum Kendall, and the copy went with Captain Cook round the world. And that is when the maps of the oceans began to be drawn in earnest, island by island, to within a mile."
+ },
+ {
+  "id": "t019",
+  "teacher": "fleming",
+  "title": "When every town had its own noon",
+  "mood": "practical",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "geography",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "For most of history, every town told its own time, and nobody minded.",
+  "bridgeOut": "Time, once the sun's property, became the railway's, and then the law's.",
+  "source": "Original writing. Basis: before railways each town kept local solar time (Bristol about ten minutes behind London, Exeter about fourteen); the Great Western Railway adopted London time in 1840; the Bristol Corn Exchange clock has two minute hands; the Royal Observatory sent Greenwich time by telegraph from 1852; the Statutes (Definition of Time) Act 1880 made Greenwich Mean Time the legal time in Great Britain; North American railways moved to four time zones on 18 November 1883, the day sometimes called the day of two noons. Fleming's missed train at Bundoran in Ireland in 1876 is the story as he and later writers told it, and is usually repeated without independent proof.",
+  "body": "I am Sandford Fleming, a Scotsman who became an engineer in Canada, and I begin my story with a train I missed.\n\nFirst, the background. Until about the middle of the nineteenth century every town set its clocks by the sun. Noon was when the sun was highest, and that happens a little later the further west you stand. London's noon and Bristol's noon were about ten minutes apart. At Exeter, about fourteen. For a farmer or a shopkeeper that did not matter in the least.\n\nThen came the railway. Trains ran fast, hundreds of miles in a day, and they ran on a timetable. If the timetable said that a train left Bristol at noon and reached London at three, whose noon did it mean? The railway companies solved it in the only practical way. The Great Western Railway chose London time for all its stations in eighteen forty. In Bristol, to this day, the old Corn Exchange clock has two minute hands: one for Bristol's own time, and a second for London time. The railway wanted one time. The town did not wish to give up its own.\n\nThen a new machine made it possible. The electric telegraph could carry a signal from the Royal Observatory at Greenwich along a wire to every town in Britain, all at the same moment. From eighteen fifty-two the time of Greenwich travelled down the wires. And in eighteen eighty an Act of Parliament made Greenwich time the legal time throughout the country.\n\nNow my own part. In North America it was far worse. There were hundreds of local times, and the railways used dozens. I am told, and I tell it as I told it myself, that in eighteen seventy-six I arrived at a little Irish station to catch an evening train, and found it had left in the morning. The timetable had said five-ten, and I had read it as p.m., and it had meant a.m. Whether it happened exactly so, historians cannot prove. But I was angry enough about it to spend the next decade campaigning.\n\nOn the eighteenth of November eighteen eighty-three the American and Canadian railways did something very close to what I had proposed. They divided the continent into four time zones, and in each zone every clock showed the same time. At noon, in many cities, the town clocks were stopped and reset. In some places people saw noon arrive twice.\n\nMy dream was larger: the whole world, in twenty-four zones, one for each hour. That requires a meeting of nations, and nations, I found, do not agree about anything quickly."
+ },
+ {
+  "id": "t020",
+  "teacher": "fleming",
+  "title": "The committee that decided what time it is",
+  "mood": "sardonic",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "politics",
+   "history",
+   "geography",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "If you want to know how the world agreed on the time, imagine a very long meeting.",
+  "bridgeOut": "And that, with some grumbling, is how the world settled on a clock.",
+  "source": "Original satire with a factual core. Basis: the International Meridian Conference at Washington in October 1884, with delegates from 25 nations, which chose the Greenwich meridian as the prime meridian by 22 votes to one (San Domingo against), with France and Brazil abstaining; France kept Paris time and in 1911 defined its legal time as Paris Mean Time retarded by nine minutes twenty-one seconds, which equals Greenwich time.",
+  "body": "October eighteen eighty-four. Washington. Twenty-five nations send delegates to a conference to decide where the world's zero line of longitude should run, and therefore where each day should begin.\n\nI am invited. I sit at the back. I have no vote, but a very strong opinion, which I am assured is the normal condition of delegates.\n\nItem one. Where shall the line be? The British delegates say Greenwich, which is reasonable, since most of the world's ships already use Greenwich charts. The French delegates say, with great politeness, that the line should run through no nation's capital but through somewhere neutral, a mountain or an island. The Americans suggest several places, mostly near themselves. The delegate from San Domingo makes a speech that lasts a considerable time.\n\nItem two. Let us vote. The motion is that Greenwich be the prime meridian. Twenty-two delegations vote yes. San Domingo votes no. France abstains. Brazil abstains. A vote of twenty-two to one, with two abstentions, and I find myself sitting in the back row being very pleased about it.\n\nAnd now the sequel, which is my favourite part. France, having abstained, did not change anything. For years the French railway clocks kept Paris time. Then, in nineteen eleven, France discovered the problem: they could not decently abolish their own time, but they could not keep it either. So a French law declared that the legal time in France would be Paris Mean Time, retarded by nine minutes and twenty-one seconds. Which is exactly Greenwich time. It is the politest surrender in the history of diplomacy.\n\nI came to Washington for twenty-four zones and left with one zero line. I considered it a victory. Everything else, as the delegates told me kindly, would follow in time."
+ },
+ {
+  "id": "t021",
+  "teacher": "newton",
+  "title": "Absolute time, and the clock that cannot be seen",
+  "mood": "austere",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "To measure a thing, you must first suppose that it exists.",
+  "bridgeOut": "My time was a river that no one has ever seen, and I was quite sure it was there.",
+  "quotes": [
+   {
+    "text": "Absolute, true, and mathematical time, of itself, and from its own nature flows equably without regard to anything external",
+    "source": "Isaac Newton, Principia, Scholium to the Definitions, translated by Andrew Motte, 1729 (Motte died 1730, so the translation is in the public domain)",
+    "of": "newton"
+   },
+   {
+    "text": "It may be, that there is no such thing as an equable motion, whereby time may be accurately measured.",
+    "source": "Isaac Newton, Principia, Scholium to the Definitions, translated by Andrew Motte, 1729 (Motte died 1730, so the translation is in the public domain)",
+    "of": "newton"
+   },
+   {
+    "text": "All motions may be accelerated and retarded, but the true, or equable, progress of absolute time is liable to no change.",
+    "source": "Isaac Newton, Principia, Scholium to the Definitions, translated by Andrew Motte, 1729 (Motte died 1730, so the translation is in the public domain)",
+    "of": "newton"
+   }
+  ],
+  "body": "In my great book on the motion of bodies, I had to decide what I meant by time. I did not define it. I said, plainly, that everyone knows what it is. But I added a warning. People think of time only by the way they measure it, by the hours on a clock, by the sun, by the seasons. And that, I said, leads to mistakes.\n\nSo I made a distinction. Here are my words in Andrew Motte's English translation: \"Absolute, true, and mathematical time, of itself, and from its own nature flows equably without regard to anything external.\" Equably means evenly. I meant a time that flows at the same rate everywhere, for everyone, whether or not there is a clock, or a human being, to notice it. The time on a real clock, the hour or the day, I called relative time. It was only a rough measure of the true thing.\n\nWhy did I need this? Because without it, my laws of motion did not make sense. To say that a body moves, and with what speed, you need a steady thing against which to count. Time had to be a kind of universal clock ticking behind the universe, one clock for all.\n\nAnd I was honest about the difficulty. Listen to this. \"It may be, that there is no such thing as an equable motion, whereby time may be accurately measured.\" Perhaps, I admitted, every real clock, every pendulum, even the turning of the heavens, speeds up and slows down by a little. But I went on at once: \"All motions may be accelerated and retarded, but the true, or equable, progress of absolute time is liable to no change.\"\n\nYou see what I was doing. I could not see the true time, and I could not measure it perfectly. But I was sure it was there, like a river under the ice. And for two hundred years, almost every scientist agreed with me. They went on thinking that somewhere, behind all the clocks, there was one master time.\n\nI will tell you who finally disagreed. Not a philosopher, but a clerk in a patent office in Switzerland, a young man called Albert Einstein."
+ },
+ {
+  "id": "t022",
+  "teacher": "leibniz",
+  "with": [
+   "newton"
+  ],
+  "title": "Leibniz answers Newton: time is only an order",
+  "mood": "sparring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "religion",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "There is an old quarrel about whether time is a thing or only a way of speaking.",
+  "bridgeOut": "The quarrel was settled, much later, by a clock and a train.",
+  "source": "Original writing. Basis: the Leibniz and Clarke correspondence of 1715 and 1716, in which Samuel Clarke defended Newton's absolute space and time; Leibniz argued that time is the order of successive events, that there is no time without events, and that by the principle of sufficient reason God would have no reason to create the world at one moment rather than another; Leibniz also remarked that Newton's God seemed to need to mend his clock now and then.",
+  "body": "Sir Isaac Newton, with great respect, I think you have invented a ghost.\n\nYou say that time flows evenly on its own, whether or not anything happens in it. An empty river of time, which events float on. I say time is not a thing at all. It is only the order of things that happen one after another. If nothing ever happened, there would be no time. Time is the relation between events, as the family tree is the relation between people. No one imagines that there is a family tree floating in empty space with no people on it.\n\nLet me give you my argument, and then I will give you a bit of mischief. The argument first. Suppose you are right, and time is an empty container. Then God could have made the universe a million years earlier, or a million years later, with everything the same, and the same events in the same order. But what difference would that make? None whatever. Nobody, in the whole creation, could tell. A difference that makes no difference is no difference at all. And I hold, as a great principle, that God does nothing without a sufficient reason. So there was no reason to create the world at one moment rather than another. The only way out is to say that there is no empty time in which the choice could be made. Time began with the world, and is made of it.\n\nNow the mischief. In my letters to your champion, Doctor Clarke, I observed that on your view God sounds like an unskilful watchmaker, who must wind up his clock from time to time, and mend it when it goes wrong. I thought this a little unkind to God. You thought it a little unkind to you. We did not enjoy the correspondence.\n\nAnd who was right? For two hundred years your side won, because your mathematics worked so well. Then a young man in Switzerland showed that the clocks of two travellers do not agree, and the idea of a single empty time fell apart. In that sense, I was a little nearer. But I should add, in fairness, that he did not agree with me altogether either."
+ }
+]

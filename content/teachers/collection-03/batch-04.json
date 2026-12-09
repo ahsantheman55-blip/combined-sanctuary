@@ -1,0 +1,264 @@
+[
+ {
+  "id": "t034",
+  "teacher": "gates",
+  "title": "The leap second and the computer that did not like it",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "computing",
+   "science",
+   "law"
+  ],
+  "opens": "engineering",
+  "closes": "law",
+  "bridgeIn": "Engineers have a saying that time is the hardest thing to get right in software.",
+  "bridgeOut": "In the end, the world's clocks may simply stop leaping, by agreement.",
+  "source": "Original paraphrase in the spirit of Bill Gates, not his words. Basis: Coordinated Universal Time is kept within 0.9 seconds of Earth's rotation by leap seconds; the first was added in 1972, 27 have been added, the last on 31 December 2016; the leap second of 30 June 2012 caused outages at several websites and a Linux kernel bug; some companies smear the extra second over a day; in 2022 the General Conference on Weights and Measures voted to stop leap seconds by 2035; Unix time counts seconds from 1 January 1970 and a 32-bit signed count runs out on 19 January 2038.",
+  "body": "I am going to tell you about a second that is sometimes added to the end of a year, and the trouble it causes. I spend my life around computers, and I can tell you that people who write clocks into software are afraid of exactly three things, and this is the first.\n\nHere is how it arises. Atomic clocks are steadier than the Earth. The Earth spins a little unevenly, and on the whole it is slowing. So the world's official time, which is called Coordinated Universal Time, comes from atomic clocks, but is kept within a second of the true turning of the Earth. When the two drift apart, the keepers of time add a leap second, to the end of June or December. The clocks go from twenty-three fifty-nine and fifty-nine seconds, to twenty-three fifty-nine and sixty seconds, and only then to midnight. A minute with sixty-one seconds in it.\n\nThe first was added in nineteen seventy-two, and twenty-seven have been added since, the last at the end of two thousand and sixteen.\n\nNow put yourself in the position of a programmer. For decades, the rule was that every minute has sixty seconds. All the software in the world was built on that. And then someone asks the computer to say what a sixty-first second is. Many programs just did not know what to do. On the thirtieth of June two thousand and twelve, an extra second was added, and some well-known websites went down for a while, because a flaw in one popular operating system got confused. Some of the big companies have since taken to smearing the extra second across a whole day, making every second a hair's breadth longer, so that no computer ever meets a minute with sixty-one seconds.\n\nThere are two other fears, for completeness. The second is that many systems count time as a number of seconds since the first of January nineteen seventy. If that number is stored in a certain small size, it runs out on the nineteenth of January two thousand and thirty-eight. The third is the sort of mistake that comes from forgetting that when it is midnight in London, it is already the middle of the morning in Sydney.\n\nAnd what is to be done about leap seconds? In two thousand and twenty-two, the international body that looks after the units of measurement voted to stop adding them by the year two thousand and thirty-five. After that, the difference between the world's time and the sun's time will be allowed to grow, to a minute or more over the coming century, and nobody will mind.\n\nTime, which began as a thing you read from the sky, has become something that nations decide by committee."
+ },
+ {
+  "id": "t035",
+  "teacher": "faraday",
+  "title": "The plant that knew the time",
+  "mood": "rapt",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "biology",
+   "medicine",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "A good experiment is often just a patient person and a cupboard.",
+  "bridgeOut": "The body keeps a clock, and the clock has never once asked our permission.",
+  "source": "Original writing in the spirit of Faraday. Basis: in 1729 Jean-Jacques d'Ortous de Mairan kept a mimosa plant in darkness and found its leaves still opened and closed daily; in 1832 Augustin de Candolle found the cycle in constant light was shorter than 24 hours; in 1962 Michel Siffre spent two months in a cave in the Alps without clocks, and his sleep and waking cycle ran a little longer than 24 hours, so his count of days fell behind; the period gene was found in fruit flies in the 1970s and 1980s and the 2017 Nobel Prize in Physiology or Medicine went to Jeffrey Hall, Michael Rosbash and Michael Young; the master clock in humans is a small region of the brain, the suprachiasmatic nucleus; the average human cycle is a little over 24 hours.",
+  "body": "I am Michael Faraday, and I believe that a great truth often hides in a very small experiment. Here is one from before my time, and I am fond of it.\n\nIn seventeen twenty-nine, a French astronomer called Jean-Jacques de Mairan was watching a mimosa plant, the kind that folds its leaves at night and opens them in the morning. He wondered: does the plant respond to the sun, or does it keep time by itself? So he put it in a cupboard, in the dark, all day, and looked. And the leaves still opened in the day and closed at night. The plant did not need the sun to tell it what time it was. It knew.\n\nA century later, a Swiss botanist named de Candolle tried a variation. He kept the plant in constant light, with no night at all. And the leaves still folded and unfolded, but now the cycle was a little shorter than a day, about twenty-two or twenty-three hours. This showed that the clock was in the plant, and that it was not quite a twenty-four-hour clock. The sun was resetting it every morning, like a person nudging a watch that runs a bit fast.\n\nNow this is not a plant's peculiarity. In nineteen sixty-two, a young French explorer, Michel Siffre, lived in a cave in the Alps for two months with no clock, no sunlight, no calendar. He slept and woke as he felt like it, and rang a field telephone to the surface to say when he did so. Without the sun, his body settled into a day that was slightly longer than twenty-four hours. When the team called down to tell him that his two months were up, he thought that only about one month had passed. He had lost nearly a month of days in his own count.\n\nWhat is this clock? In the nineteen seventies and eighties, scientists found a gene in fruit flies that makes a protein rise and fall in a cycle of about a day. Three of them were given the Nobel Prize in two thousand and seventeen. In humans, there is a tiny cluster of nerve cells in the brain, behind the eyes, that acts as the master clock. It is no bigger than a grain of rice. And it is reset by light, especially by the blue light of morning.\n\nI find this a lovely thing. You are, in a sense, a clockwork animal. A plant in a cupboard, a fly, a man in a cave, they all carry a little watch, and they carry it in their cells."
+ },
+ {
+  "id": "t036",
+  "teacher": "johnson",
+  "title": "Why the hours seem to speed up as you grow old",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "biology",
+   "philosophy",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Every writer complains that the years are shorter than they used to be.",
+  "bridgeOut": "The clock is steady, and it is the mind that flexes.",
+  "source": "Original writing in the spirit of Johnson. Basis: the proportional idea that a year is a smaller fraction of a longer life (Paul Janet, 1877, popularised by William James); the holiday paradox, that a novel holiday seems fast while living it and long in memory; chronostasis, the stopped-clock illusion when we shift our gaze to a clock; the oddball effect, in which a new or surprising stimulus seems to last longer; David Eagleman's 2007 study found that people who fell from a tower in a safety net recalled the fall as longer than it was but could not read digits flashed faster than normal. Researchers do not agree on one explanation.",
+  "body": "I am an old man, and I will tell you what every old man says: when I was young the summers were longer. I will also tell you that I have thought about it, and that something is true in the complaint, though not what you might expect.\n\nFirst, the clock does not change. An hour is an hour at sixty and at six. What changes is what the mind does with it. I will give you the best explanations I know, and I warn you that the scholars do not agree among themselves.\n\nThe first is a matter of proportion. A year to a child of five is a fifth of its entire life. A year to a man of fifty is a fiftieth. A French thinker named Janet said, long after my day, that we feel a stretch of time in proportion to the part of our life that it takes up. It is a neat idea, and it has some truth in it, but it explains less than you would like.\n\nThe second is about novelty. When you do something for the first time, the mind pays attention and lays down a thick layer of memory. A week in a foreign city is full of such new things, and when you look back on it, it seems long. A week of the usual road to the usual desk gives the memory nothing new to hold on to, and in memory it shrinks to nothing. So a child, for whom nearly everything is new, builds a long past in a short time, and the grown man, whose days repeat, has a past that is short for its length. People call this the holiday paradox: a holiday goes by in a flash while you are in it, and yet seems long when you look back.\n\nHere are two smaller curiosities that I think you will enjoy. When you glance at a clock, the first second you see sometimes seems to last longer than the others, as if the hand had hesitated. That is the mind filling in the moment of your looking. And a person who sees something strange, in the middle of a run of ordinary things, will feel that the strange thing lasted longer.\n\nAnd do not believe the tale that, in a fall or a crash, time slows to a crawl. A scientist asked people to drop backwards from a tall tower into a net, and they swore afterwards that the fall had lasted longer. But when they were given a device to flash numbers faster than normal, they could not read any more of them during the fall. Their memory was thick with fear. Their sight was no sharper.\n\nSo here is my advice, and it is not original. If you would have a long life, fill it with things you have not done before."
+ },
+ {
+  "id": "t037",
+  "teacher": "johnson",
+  "title": "Dr Franklin's candles",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "history",
+   "politics",
+   "literature"
+  ],
+  "opens": "economics",
+  "closes": "law",
+  "bridgeIn": "There is no better way to attack a bad habit than to make it ridiculous.",
+  "bridgeOut": "And the clocks, once Parliament agreed, were told to jump.",
+  "source": "Original writing in the spirit of Johnson. Basis: Benjamin Franklin's playful letter to the Journal de Paris in 1784, proposing taxes on shutters and the firing of cannon at sunrise to make Parisians rise earlier and save candles; William Willett's 1907 pamphlet The Waste of Daylight; Willett died in 1915 and the Summer Time Act became law in Britain in 1916, after Germany adopted summer time in April 1916.",
+  "body": "Doctor Franklin, the American philosopher, was once in Paris, and was awoken one morning, at six o'clock, by a bright light in his room. He was surprised to find that it was the sun. He had always assumed that the sun rose rather later in the day, since the Parisians he knew never saw it before noon.\n\nThis is the beginning of a letter that he published in a Paris newspaper in the spring of seventeen eighty-four, and it is one of the cleverest jokes in print. Franklin calculated, with perfect solemnity, how many candles the people of Paris burned each night, and how many they would save if they went to bed earlier and got up with the sun. Tens of millions of livres, the French money of the day, he said. And then he proposed a plan. A tax on every window that had shutters to keep out the morning light. A ration of one pound of candles per family per week. Guards in the streets to stop coaches after dark. And at sunrise, the ringing of every church bell, and, if that did not suffice, the firing of cannon in every street. I am told the Parisians were rather amused.\n\nIt was a joke. But it plants an idea, and ideas take root. A century later, an English builder named William Willett, riding his horse one early summer morning, noticed that the blinds in all the houses on his route were still drawn, while the sun was blazing. In nineteen hundred and seven he published a pamphlet called The Waste of Daylight. His plan was not to wake people with cannon, but to put the clocks forward in the spring, a few minutes at a time, so that they might enjoy their evenings in daylight.\n\nThe idea was mocked in Parliament for years. Willett died in nineteen fifteen. The following year, in the middle of a great war, Germany put its clocks forward to save coal, and Britain, not to be outdone, followed within weeks, passing the Summer Time Act that same year.\n\nI will say only this for the whole business. A joke aimed at laziness became a law about clocks. We are the only creatures who, when we find that the day is not as long as we should like, change the name of the hour."
+ },
+ {
+  "id": "t038",
+  "teacher": "augustine",
+  "title": "What then is time?",
+  "mood": "searching",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "religion",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "philosophy",
+  "bridgeIn": "There is a question that everyone can answer until they are asked it.",
+  "bridgeOut": "The past, the present and the future may all be in the same place: in us.",
+  "quotes": [
+   {
+    "text": "What then is time? If no one asks me, I know: if I wish to explain it to one that asketh, I know not",
+    "source": "Augustine, Confessions, Book 11, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   },
+   {
+    "text": "if nothing passed away, time past were not; and if nothing were coming, a time to come were not; and if nothing were, time present were not",
+    "source": "Augustine, Confessions, Book 11, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   },
+   {
+    "text": "But the present, should it always be present, and never pass into time past, verily it should not be time, but eternity.",
+    "source": "Augustine, Confessions, Book 11, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   }
+  ],
+  "body": "I was a bishop in North Africa, and in my Confessions, in the eleventh book, I stopped in the middle of a prayer to ask a question that I could not answer. In E. B. Pusey's English: \"What then is time? If no one asks me, I know: if I wish to explain it to one that asketh, I know not.\" I think that is the most honest sentence ever written on the subject.\n\nLet me show you why I could not answer. Time has three parts, we say: past, present, and future. But the past is gone. It is not here. And the future has not happened. It is not here either. That leaves the present. But what is the present? As I wrote, I could say that I knew \"that if nothing passed away, time past were not; and if nothing were coming, a time to come were not; and if nothing were, time present were not.\" Time needs things to come and go. But then look at the present. A year is not present all at once: part of it is gone, and part has not come. A month, a day, an hour, the same. Even an hour is made of fleeting moments, some past, some future. Cut it as fine as you like, and in the end the present is a point with no length. The present has no time to stretch.\n\nThen I wrote the sentence that made me dizzy. \"But the present, should it always be present, and never pass into time past, verily it should not be time, but eternity.\" The present only counts as time because it is always about to be past. Time exists, I said, only because it is on its way to not existing.\n\nAnd yet we measure time. We say a long time and a short time. How do we measure what does not exist?\n\nMy answer, and I give it as an answer and not a proof, was that it happens in the mind. Imagine that I am about to recite a psalm I know by heart. Before I begin, my expectation holds all of it. As I recite, the verses pass from what I expect to what I remember. And when it is over, my memory holds all of it. The recital is long because my mind, in expecting, attending and remembering, stretches itself over it. The time I measure is not out there in a gone past or a coming future. It is the stretch of my own attention.\n\nI do not claim that this solves the problem. It moves the problem inside you, and your clock is the memory in your head."
+ },
+ {
+  "id": "t039",
+  "teacher": "mctaggart",
+  "title": "The two ways of ordering time",
+  "mood": "precise",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "There are two quite different ways to put events in order, and most arguments about time confuse them.",
+  "bridgeOut": "If the first way is true and the second is not, then time, as we feel it, is not there.",
+  "source": "Original writing in the spirit of McTaggart. Basis: J. M. E. McTaggart, The Unreality of Time, in the journal Mind, 1908, which distinguished the A series (past, present, future) from the B series (earlier than, later than) and argued that the A series is contradictory, so time is unreal; most later philosophers accept the distinction but reject his conclusion. McTaggart (1866 to 1925) was a fellow of Trinity College, Cambridge.",
+  "body": "I was a philosopher at Trinity College, Cambridge, and I am about to tell you something that I believed, and almost no one else has believed since. But the way I got there is worth following, because it divides time into two parts.\n\nTake the Battle of Hastings, in ten sixty-six, and the Battle of Trafalgar, in eighteen hundred and five. There is a first way to place them in order: Hastings was earlier than Trafalgar. That is a fact about the two battles, and it never changes. It was true in the year ten sixty-six, it is true now, and it will be true in a million years. I called this the earlier-and-later series. Think of it as a list, like the order of names in a telephone book.\n\nBut there is a second way to place events. Trafalgar is past. This lecture is happening now. The next century is in the future. These are not fixed facts. They change. Trafalgar was once in the future, then it was happening, then it became past. And Trafalgar will go on being past, and ever more past. I called this the series of past, present and future. It is the one that feels like the flow of time.\n\nNow consider what time needs. Time needs change. If nothing could change, there would be no time. Where does change come from? Not from the first series: the list never changes. The earlier-and-later of any two events is fixed for ever. So if there is change, it must come from the second series, the one in which an event moves from future to present to past.\n\nAnd here, I argued, the second series falls into contradiction. Every event has to be past, present and future. They are incompatible, but each event must have all three. You will say: no, not at once. The battle was future, it is present, it will be past. But look at what you have just done. You have said was, is and will be, which is to say you have used time to explain time. To explain how an event can be future, present and past, you need another series, and another time in which it happens, and so on, for ever. The explanation never stops.\n\nSo I concluded that time, as we ordinarily think of it, is not real. There is order, there is earlier and later, but the flow of time is an appearance.\n\nI should tell you honestly that most philosophers since have kept my two ways of ordering events and dropped my conclusion. Some say the first way is all there is. Some say the second is the real one and the first is only a shadow of it. They are still arguing. I think it is the best argument I ever lost."
+ },
+ {
+  "id": "t040",
+  "teacher": "einstein",
+  "title": "A letter of condolence and the block universe",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "The strangest thing I ever wrote about time was in a letter to a grieving family.",
+  "bridgeOut": "Whether the now is real, or only felt, is still one of the great open questions.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: Einstein's letter of March 1955 to the family of his lifelong friend Michele Besso, who died on 15 March 1955; Einstein died on 18 April 1955; the idea of the block universe follows from Minkowski's spacetime and the relativity of simultaneity, though physicists and philosophers dispute what it implies; the philosopher Rudolf Carnap recorded that Einstein said the problem of the Now worried him seriously.",
+  "body": "Michele Besso was my closest friend for more than fifty years. We met as students in Zurich. He worked in the patent office with me in Bern, and it was Besso I talked to, on a long walk one evening in nineteen hundred and five, when I was stuck on the problem of time. The next day I understood. In the paper that followed, I thanked no one but him.\n\nHe died in March nineteen fifty-five. I wrote to his sister and his son. I said that Michele had left this strange world a little ahead of me, and that it meant nothing. For us who believe in physics, I wrote, the division between past, present and future is only an illusion, though a stubborn one. I died about a month later.\n\nI want to tell you what I meant, and then what I did not mean.\n\nYou will remember that whether two distant events are simultaneous depends on how you are moving. There is no single right slicing of the universe into nows. Think of the whole history of the universe as a loaf of bread, with space for the width and time for the length. A traveller and a person on the platform slice the loaf at different angles, and neither angle is the right one. So there is no unique now that sweeps across the loaf. The whole loaf is simply there, every moment of it, including the moments of Besso's life, in their places.\n\nThat is the picture called the block universe. In it, the past is not gone, and the future is not waiting. All of it is equally there, and the feeling that the present is special is a feature of consciousness, not of the world.\n\nNow, what I did not mean. I did not mean that nothing matters, or that his death was not real, or that the grief was a mistake. It meant that nothing in his life had ceased to be a part of the whole. That was the comfort I was offering, and I hope it was a comfort.\n\nI was honest about one thing, and a philosopher friend of mine, Rudolf Carnap, wrote it down. I told him that the experience of the Now troubled me. It means something special to us, I said, something quite different from the past and the future, and yet it cannot be found in physics. I do not know whether that means that physics is incomplete, or that the Now is only in us. I leave it to you."
+ },
+ {
+  "id": "t041",
+  "teacher": "feynman",
+  "title": "Before the Big Bang, and after the last star",
+  "mood": "awed",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "We can now ask how time began, and, more daringly, how it might end.",
+  "bridgeOut": "Whether time has an end, or only a quiet, is something the universe has not yet told us.",
+  "source": "Original paraphrase in the spirit of Feynman, not his words. Basis: the expansion of the universe (Lemaitre 1927, Hubble 1929); the present age of the universe is about 13.8 billion years; the equations of general relativity break down at the earliest instant, and physicists disagree about whether anything came before; the comparison to asking what lies north of the North Pole is a standard one, often credited to Stephen Hawking; star formation is expected to fade over about a hundred trillion years; black holes are expected to evaporate over times of order a googol of years.",
+  "body": "Let me tell you what we know, and what we do not, about the beginning and the end of time.\n\nWhat we know is that the universe is expanding. Galaxies are moving apart. In the nineteen twenties, a Belgian priest and physicist called Georges Lemaître, and then the American astronomer Edwin Hubble, showed it. Now run the film backward. The galaxies come closer together. Everything gets denser and hotter. Follow the film back far enough, about thirteen billion eight hundred million years, and the whole universe is squeezed into something so hot and dense that our equations stop working. That moment we call the Big Bang.\n\nSo what happened before it? Here I have to be honest. Nobody knows. It may be that the question has no meaning. A famous comparison says that asking what came before the Big Bang is like asking what lies north of the North Pole. You can walk north as far as you like, and you will arrive at the pole. After that, every direction is south. No place called north of the pole exists. If time itself began with the Big Bang, then there was no before, because before is a part of time. That is one view. Others think our universe grew out of an earlier one, or that time, in some form, goes back for ever. We simply have not got the evidence.\n\nAnd the end? There the story is clearer, though far further away. The stars will go on shining for a very long time. Small red stars burn for trillions of years. But star formation is dwindling, and in about a hundred trillion years it will be over. The last stars will go out. What is left? Cold dead stars, black holes, and a thin scattering of particles. The black holes, if the theory is right, will slowly leak away their energy, and the biggest will take about a googol of years to vanish, which is a one followed by a hundred zeros.\n\nAt the end of it the universe will be about as disordered as it can possibly be. Nothing will happen, in the sense that no heat will flow, nothing will be made, nothing will be remembered. Time will not have stopped. But there will be nothing to mark it, no clocks, no events, no one to ask the time. We call it heat death, and I find it neither gloomy nor frightening. It is the same law that makes your tea go cold, carried to its end.\n\nFor now, we live in the interesting middle, which is the only period in which anything, including this talk, can happen."
+ },
+ {
+  "id": "t042",
+  "teacher": "socrates",
+  "title": "A moving image of eternity",
+  "mood": "serene",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "astronomy",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "I did not speak the best-known words about time in Plato's dialogues, but I did sit and listen to them.",
+  "bridgeOut": "The sky, for the Greeks, was the first and greatest clock.",
+  "quotes": [
+   {
+    "text": "he resolved to have a moving image of eternity, and when he set in order the heaven, he made this image eternal but moving according to number, while eternity itself rests in unity; and this image we call time",
+    "source": "Plato, Timaeus, translated by Benjamin Jowett (Jowett died 1893, so the translation is in the public domain); Project Gutenberg ebook 1572",
+    "of": "socrates"
+   }
+  ],
+  "body": "In Plato's dialogue called the Timaeus, I am a listener. The speaker is another man, Timaeus, an astronomer from Italy, and he gives a long speech about how the world was made. I say very little. But one passage of it has shaped the way people have thought about time for two thousand years, so let me read it to you in Benjamin Jowett's English.\n\nThe maker of the world, Timaeus says, looked at the pattern of the eternal things, things that never change. And he wanted to make the world as like the pattern as he could. But a thing that is made, and lives, and moves, cannot be everlasting in the way the pattern is. So, in Jowett's words, \"he resolved to have a moving image of eternity, and when he set in order the heaven, he made this image eternal but moving according to number, while eternity itself rests in unity; and this image we call time.\"\n\nDo you see the shape of it? Eternity stands still, in one piece. Time is its moving image. Like a reflection in water, it follows the pattern but cannot be still. And it moves, as the passage says, \"according to number.\" Time is something that can be counted.\n\nWhat does he count it with? The heavens. The sun, the moon and the five wandering stars that we call planets. Timaeus says they were made in order to mark time, so that there would be days, and months, and years. Before the heavens, he says, there were no days and nights. Time and the heavens came together.\n\nWhat I find striking is how much of this is still alive. Augustine, centuries later, asked whether time was something out there or something in the mind. Newton gave it a flowing river of its own. Einstein tied it to space. And all of them were answering, in a way, the old question that Timaeus raised: why does a world that was made to be perfect have to change?\n\nI do not say that Timaeus is right. In the dialogue, he says himself that he can offer only a likely story. But it was a likely story that gave the sky, for the Greeks, the job of being the first and greatest of clocks."
+ },
+ {
+  "id": "t043",
+  "teacher": "mctaggart",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: is time real? The philosopher's case",
+  "mood": "combative",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a contest, and philosophy speaks first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of McTaggart. Basis: McTaggart, The Unreality of Time (Mind, 1908); Einstein's relativity of simultaneity; the entropy arrow of time.",
+  "body": "The question for this round is whether time is real. And I will argue, as I always did, the uncomfortable side.\n\nI begin with an observation that anyone can make, and that very few take seriously. Every time we try to say what time is, we use time to say it. We say the present is the moment that is happening now. We say the past is what has happened. We say that things change, which means they are one way and then another. Every one of those explanations has a hidden word in it, and the hidden word is time. We cannot define time without time. That should make us suspicious.\n\nMy second point is that physics has been quietly taking time apart for a century. Newton gave us a single clock for the whole universe, and Einstein showed that there is none. Two events that are simultaneous for you are not simultaneous for a passing traveller. There is no universal now. And the equations that describe the motion of every particle do not care which way time runs. The only thing in physics that points in a direction is the growth of disorder, and that is a matter of statistics, not of the nature of time itself.\n\nMy third point is the one I made in nineteen hundred and eight. If time is to involve change, an event must be future, then present, then past. Those three are incompatible. Explain how one event can have all three, and you find yourself using time to explain time, and then needing another time to explain that, for ever.\n\nSo my case is not that nothing exists. Things exist, and they are ordered, earlier and later. My case is that the flowing, the passing, the moving now, which is what we mean when we say time, is a feature of how we see the world, and not a feature of the world.\n\nI rest the case. The historians may now answer, though I notice that their whole profession depends upon a thing that, I say, does not flow."
+ },
+ {
+  "id": "t044",
+  "teacher": "herodotus",
+  "with": [
+   "mctaggart"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: is time real? The historian's case",
+  "mood": "amused",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "law",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The historian replies, and the first thing he does is to look at the evidence.",
+  "bridgeOut": "Real enough to be argued over for two thousand years, which is more than most illusions manage.",
+  "source": "Original writing in the spirit of Herodotus. Basis: Herodotus, History, Book 2, on the Egyptian calendar and the Babylonian twelve divisions of the day; the Egyptian civil calendar of 365 days with no leap day drifted against the seasons over about 1,460 years.",
+  "body": "I have listened to my colleague carefully, and I will answer in the manner of my trade, which is to point at things.\n\nFirst, let us look at what people have done with time. When I was in Egypt, the priests showed me a year of three hundred and sixty-five days, with the months arranged so that the farmers knew when the river would rise. I found that the Babylonians had cut the day into twelve parts. Every people I visited had a way to count time and divide it, and every one of them had to agree with their neighbours about where one day ended and another began. You say that time does not really flow. Very well. But the debts of Babylon were due on a particular day. A soldier in the army of the Persians knew when he was supposed to have arrived. And a farmer who planted in the wrong month had no harvest. If time is an illusion, it is a very expensive one.\n\nSecond, my profession depends on it. A historian does not study a heap of stories. He studies an order. Which came first, which caused which, who knew what, and when. Take away before and after and history is not a difficult subject. It is an impossible one. My colleague says that the order of earlier and later is fixed for ever. I thank him for it, because that is the entire material of my trade. The battle came before the treaty, and nobody, not a philosopher nor a god, can move it afterwards.\n\nThird, a gentle observation. The Egyptian year slowly drifted from the seasons, by a day every four years. It took fourteen hundred years to come round again. Now, did the Egyptians feel nothing of that? No. They felt the old festivals sliding into the wrong weather. A thing that can wear a calendar out of true across fourteen centuries is not an appearance.\n\nSo here is my case. Time may be hard to define. Many things worth having are. But it has weight, and it has consequences, and a great many people have paid their taxes by it. The philosophers may keep their puzzle. The historians will keep the calendar."
+ },
+ {
+  "id": "t045",
+  "teacher": "augustine",
+  "with": [
+   "einstein"
+  ],
+  "title": "Augustine reads the block universe",
+  "mood": "thoughtful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "religion",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Master Einstein, I have read your letter to the family of your friend, and it surprised me more than I can say.",
+  "bridgeOut": "We differ, but only in what we are certain of, and in who is looking.",
+  "source": "Original writing in the spirit of Augustine. Basis: Augustine, Confessions, Book 11 and City of God, Book 11, where he teaches that God is outside time and that the world was made with time, not in time; in the Confessions he reports a joke answer to what God was doing before creation, and rejects it; Einstein's 1955 letter to the Besso family; Georges Lemaitre, a Catholic priest, proposed the primeval atom in 1931 and warned Pope Pius XII in 1951 against treating the Big Bang as a proof of the Bible.",
+  "body": "Master Einstein, I have read what you wrote to the family of Michele Besso, that the difference between past, present and future is only a stubborn illusion. I do not agree with you. But I will tell you where I agree with you, because there is more than you might think.\n\nYou say that the whole history of the universe is simply there, as one whole, every moment in its place. That is very like what I said about God. I taught that God is not in time at all. He does not wait for tomorrow, and he does not lose yesterday. All times are present to him in a single act of knowing. A day to him is not a long wait but an eternal now. If you have a block universe, then something looking at it from outside would see all of it at once. That is what I believed God does.\n\nBut here is where we part. You say that for those inside the block, the feeling of passing is an illusion. I say it is the one thing we cannot doubt. I know that time passes because I am waiting for my next sentence while I speak this one. My soul stretches from what I remember to what I expect. And that stretching is not an illusion, because it is what I am. A creature in time cannot see time as God sees it, and therefore, for us, time is real in the only way it can be.\n\nNow, on another matter, where I think I was a little ahead of my time. In my book about the city of God I wrote that the world was made not in time, but with time. There was no moment before creation in which something was waiting to begin. Time itself began with the world. When people ask what God was doing before he made the world, there is a joke in circulation, which I report in my Confessions, that he was preparing hell for people who ask such questions. I did not give that answer. I said that the question is badly formed, because before the world there was no before.\n\nI notice that a Belgian priest and physicist named Lemaître came to a very similar place from the other side, with equations. In nineteen thirty-one he proposed that the universe began as a single, tiny, dense thing. And when a pope declared, twenty years later, that this proved the book of Genesis, the priest politely asked the Vatican to stop. A theory of the beginning, he said, is not a proof of scripture. I was glad to hear it. It is dangerous to hang a creed on a theory that may change."
+ }
+]

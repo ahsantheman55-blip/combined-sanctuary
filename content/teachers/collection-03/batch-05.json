@@ -1,0 +1,97 @@
+[
+ {
+  "id": "t046",
+  "teacher": "hipparchus",
+  "title": "Why a week has seven days",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "religion",
+   "linguistics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Of all the units of time, the week is the one that the sky never asked for.",
+  "bridgeOut": "The week is the one unit of time that we made up, and it has never once missed a beat.",
+  "source": "Original writing. Basis: the seven-day week has no astronomical period (the lunar month is about 29.5 days, the year about 365.24 days); it has roots in Babylonian and Jewish practice; Hellenistic astrologers assigned the seven wandering bodies (Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn) to the days, and Romans adopted the planetary week; English Tuesday, Wednesday, Thursday and Friday come from the Norse counterparts of Mars, Mercury, Jupiter and Venus; the 1582 and 1752 calendar reforms skipped dates but not weekdays; the French Revolution's ten-day week and the Soviet five-day week were both abandoned.",
+  "body": "The day comes from the turning of the Earth. The month comes from the moon. The year comes from the sun. But the week comes from nothing in the sky at all. Seven does not divide neatly into the month or the year. It is a human invention.\n\nIt seems to have grown out of the Babylonian and Jewish habit of a day of rest every seven days. Then the Greek astrologers of my own age added a twist. There were seven bodies that wandered against the stars: the sun, the moon, and five planets. They gave each day to one of them, and the Romans took it up. Our own English Tuesday, Wednesday, Thursday and Friday come from the northern gods who matched Mars, Mercury, Jupiter and Venus.\n\nHere is the astonishing thing. When Pope Gregory dropped ten days from the calendar, the weekdays were not touched. Thursday was followed by Friday. When Britain dropped eleven days, the same. Revolutions have tried to replace the week with a ten-day week, or a five-day one, and failed. A cycle that nobody needed, kept for thousands of years, without a single day lost."
+ },
+ {
+  "id": "t047",
+  "teacher": "gates",
+  "title": "The length of a nanosecond",
+  "mood": "fond",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "computing",
+   "history",
+   "science"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "A good teacher can put an invisible quantity into your hand.",
+  "bridgeOut": "A billionth of a second is very short, but it has a very real length.",
+  "source": "Original paraphrase in the spirit of Bill Gates, not his words. Basis: Rear Admiral Grace Hopper (1906 to 1992) used lengths of wire about 30 centimetres (11.8 inches) long to show the distance light travels in a nanosecond, and a coil of about 300 metres for a microsecond; a processor running at three gigahertz ticks once every third of a nanosecond, so light moves about ten centimetres per tick.",
+  "body": "Grace Hopper, a computer pioneer in the American Navy, explained one of the hardest ideas in computing with a piece of wire.\n\nPeople kept asking her why messages sent by satellite take so long. So she handed out lengths of wire, cut to about thirty centimetres, roughly a foot. This, she said, is a nanosecond: how far light travels in a billionth of a second. No signal can go further in that time. If you want a faster computer, she said, make it smaller.\n\nYour phone's chip ticks about three billion times a second. In one tick, a signal can cross only about ten centimetres. The chip is small, not out of neatness, but because light is not fast enough."
+ },
+ {
+  "id": "t048",
+  "teacher": "johnson",
+  "title": "Of the clock",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "linguistics",
+   "history",
+   "engineering"
+  ],
+  "opens": "literature",
+  "closes": "engineering",
+  "bridgeIn": "One small word in our language is a fossil of the first public clocks.",
+  "bridgeOut": "So an hour in English still carries the memory of the machine that struck it.",
+  "source": "Original writing in the spirit of Johnson. Basis: the usual account of o'clock as a contraction of of the clock, used when mechanical clocks began to compete with the sundial and the sun as authority on the hour. The exact date of the contraction is uncertain.",
+  "body": "When you say it is three o'clock, you are using a contraction. The full phrase was three of the clock.\n\nWhy? Before the striking clock, the hour was read from the sun or from the monastery bell. A person who meant the hour that the new machine in the tower had struck, and not the hour of the sun, said it was three of the clock. I will not swear to the date. Etymology is a study in which a man may spend a lifetime and come away with a probable guess.\n\nBut I like a phrase that is the ghost of an old quarrel between the sun and the machine, in which the machine, as it generally does, won."
+ },
+ {
+  "id": "t049",
+  "teacher": "einstein",
+  "title": "Gravity, the tower and the slow floor",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "The happiest thought of my life was about a man falling off a roof.",
+  "bridgeOut": "Gravity, it seems, is not a pull, but the shape of time and space.",
+  "source": "Original paraphrase in the spirit of Einstein, not his words. Basis: the equivalence principle (1907), which Einstein later called the happiest thought of his life; gravitational time dilation; the Pound and Rebka experiment at Harvard in 1959 measured the shift in gamma rays over a 22.5 metre tower; in 2010 NIST optical clocks detected the effect over about 33 centimetres and in 2022 JILA over about a millimetre; for each metre of height a clock runs fast by about a quarter of a microsecond over 80 years; for a distant observer a clock falling into a black hole appears to slow towards the horizon, while the faller notices nothing special there.",
+  "body": "In nineteen hundred and seven, I was sitting in the patent office in Bern when a thought came to me that I have always called the happiest of my life. If a man falls freely from a roof, he will not feel his own weight. If he lets go of something in his pocket, it will fall alongside him, and hover in front of him. For the falling man, gravity has disappeared.\n\nThat thought grew into a whole theory. It says that gravity and acceleration are two names for the same thing. If you are in a closed room, with no windows, you cannot tell whether you are standing on the Earth or in a rocket accelerating through empty space. Whatever happens in one happens in the other.\n\nNow let me use that to say something about time. Imagine a tall rocket accelerating upward through empty space. At the bottom, a lamp sends flashes of light up to the top, one every second. While a flash is on its way up, the rocket speeds up, so that the top is moving faster when the flash arrives than the bottom was when it left. The person at the top receives the flashes a little further apart than one second. So, to the person at the top, the clock at the bottom seems to tick slowly.\n\nNow remember that we cannot tell the rocket from a room on the Earth. If it is true in the rocket, it must be true in the room on the ground. So clocks on a lower floor, where gravity is a little stronger, run slower than clocks on a higher floor. The nearer to a heavy body, the slower the clock.\n\nYou will say that this is absurdly small, and you will be right. In nineteen fifty-nine, two physicists, Robert Pound and Glen Rebka, shot gamma rays up and down a tower at Harvard, twenty-two and a half metres tall, and measured the shift, about two and a half parts in a thousand million million. Today, with the best atomic clocks, which use light, people have measured the difference in time between two clocks at heights that differ by a few centimetres, and even by a thousandth of a metre.\n\nWhat does this mean for you? Your head is a little higher than your feet, and so it ages a little faster. Over an eighty-year life, for each metre of height, the difference is about a quarter of a millionth of a second. It is the smallest wage that anyone has ever earned for being tall.\n\nAnd now consider the extreme. A black hole is so heavy that, near it, time runs slower and slower. To an observer far away, a clock falling in seems to tick slower and slower, and to freeze at the edge. The falling clock itself notices nothing special as it crosses. It ticks along as usual, and the universe outside speeds up around it.\n\nNewton said that gravity was a force that pulls. I say that gravity is what you notice when time and space have been bent, and that the bending, near a heavy thing, shows up first as a slowing of the clocks."
+ },
+ {
+  "id": "t050",
+  "teacher": "blackstone",
+  "title": "Time out of mind: the law's strange clocks",
+  "mood": "judicial",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "medicine",
+   "philosophy"
+  ],
+  "opens": "law",
+  "closes": "philosophy",
+  "bridgeIn": "The law keeps its own clocks, and they do not agree with yours.",
+  "bridgeOut": "The law, in short, decides what time has done to us, and then it declares that the matter is closed.",
+  "source": "Original writing in the spirit of Blackstone. Basis: the Statute of Westminster 1275 fixed the limit of legal memory at the accession of Richard I in 1189, so a custom was ancient if it ran back to before that date (Blackstone, Commentaries); English limitation periods, for example six years for most claims in contract, are now in the Limitation Act 1980; the maxim nullum tempus occurrit regi, that time does not run against the Crown, was traditional; the year and a day rule in homicide law was abolished for England and Wales by the Law Reform (Year and a Day Rule) Act 1996.",
+  "body": "Time, in the law, is not the time on your watch. It is a set of conventions, with a long history, and some of them are very odd. Let me show you three.\n\nFirst: time out of mind. When a person claims a right that has been exercised from time immemorial, for example a path across a field, the law needs to know what immemorial means. You would think it means before anyone alive can remember. But in England, an Act of the year twelve seventy-five fixed the limit of legal memory at a particular day, the beginning of the reign of King Richard the First, in eleven eighty-nine. Anything that could be traced back before that was ancient, as far as the law was concerned. That date stayed fixed for centuries, even as it grew further away. By my day it was nearly six hundred years in the past. The law's memory, you see, stopped at a coronation and never moved on.\n\nSecond: the death of a claim. If you believe someone owes you money, you cannot wait for ever to say so. After a certain period, the claim is dead, however good it once was. In England today it is six years for most ordinary claims. The reason is practical. Witnesses die, papers are lost, and memories change. It is not fair to make a person defend himself against a story fifty years old. There was one great exception in the old days, and I enjoy it: time did not run against the King. A claim by the Crown never expired. The maxim was that no time runs against the king.\n\nThird: the year and a day. For hundreds of years, if you struck a man and he died, you could be tried for murder only if he died within a year and a day of the blow. After that, the law would not say that you had killed him. The reasoning was medical. In an age without proper physicians, if a man took a year to die, who could say that the blow was the cause? And why the extra day? Because in counting a year the law included both the first day and the last, and wished to be sure that a whole year had passed. The rule survived until nineteen ninety-six, when it was abolished. Modern medicine can keep a person alive for years in a hospital bed, and the rule was no longer protecting anyone.\n\nNotice what all three share. The law does not ask what time really is. It asks what to do about its passing. After this long, a custom is ancient. After this long, a claim is dead. After this long, a death cannot be charged to a blow. Time heals nothing, according to the law, but it does make some questions impossible to ask, and so the law declares them closed."
+ }
+]

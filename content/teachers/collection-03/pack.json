@@ -1,0 +1,37 @@
+{
+ "id": "time",
+ "name": "The Story of Time, collection 1: from the shadow clock to the end of time",
+ "date": "2026-12-09",
+ "description": "The first Story of Time collection: intuition over equations, from Egyptian and Babylonian hours, Caesar's calendar and the eleven lost days of 1752, through monastic bells, the pendulum, Harrison's watch and railway time, to Einstein's clocks, GPS, entropy, atomic clocks, Augustine, McTaggart, the Big Bang and the end of time, with a wise-things thread on timekeeping inventions, cross-commentary between teachers, a Philosophers versus Historians round, and four satires, plus a few very short pieces.",
+ "teachers": [
+  "herodotus",
+  "hammurabi",
+  "alkhwarizmi",
+  "vitruvius",
+  "hipparchus",
+  "blackstone",
+  "rogerbacon",
+  "johnson",
+  "galileo",
+  "huygens",
+  "harrison",
+  "fleming",
+  "newton",
+  "leibniz",
+  "einstein",
+  "feynman",
+  "gates",
+  "boltzmann",
+  "faraday",
+  "augustine",
+  "mctaggart",
+  "socrates"
+ ],
+ "threads": [
+  "core",
+  "wise-things",
+  "cross-commentary",
+  "contest"
+ ],
+ "targetMinutes": 120
+}
