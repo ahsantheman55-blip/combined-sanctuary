@@ -1,0 +1,167 @@
+[
+ {
+  "id": "t213",
+  "teacher": "faraday",
+  "title": "The murderer and the telegraph",
+  "mood": "brisk",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "law",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History once watched a message outrun a train.",
+  "bridgeOut": "And the moment news began to travel faster than people, engineering changed what every institution could do.",
+  "source": "Original writing in the voice of Faraday as a character. Facts: William Cooke and Charles Wheatstone's needle telegraph patent (1837) and its installation on the Great Western Railway between Paddington and West Drayton, extended to Slough; the arrest of John Tawell in January 1845 after a telegraph message from Slough to Paddington described him; Samuel Morse's 1844 Washington to Baltimore line with the message 'What hath God wrought' (from Numbers 23:23).",
+  "body": "My friend Charles Wheatstone was a shy man, a maker of musical instruments and a professor at King's College London, so nervous in front of an audience that once, when he was meant to lecture at the Royal Institution, he fled before the start, and I had to give the lecture for him. But in his laboratory he was a genius, and in eighteen thirty-seven, with a partner named William Cooke, he patented an electric telegraph.\n\nTheir system used needles. Electric currents sent along wires made magnetised needles swing on a dial at the far end, pointing to letters. It was a direct use of Oersted's discovery that current moves a compass needle, and of the work many of us had done on electromagnetism. The Great Western Railway installed a line beside its track from Paddington station in London westward, and later as far as Slough, partly to signal the movements of trains.\n\nFor a few years, the public thought it a curiosity. Then, on New Year's Day, eighteen forty-five, a woman was poisoned at her home near Slough. A neighbour saw a man in the distinctive dress of a Quaker leaving the house. He was seen boarding a train for London.\n\nSomeone at Slough had the idea of using the telegraph. A message was sent to Paddington, describing the suspect: dressed as a Quaker, in a long brown greatcoat, sitting in a certain carriage. The needle telegraph had no letter Q, so the operator spelled the word as K-W-A-K-E-R, which puzzled the receiving clerk until it was repeated. When the train arrived, a railway policeman was waiting, followed the man through London, and he was arrested the next day. His name was John Tawell. He was tried, convicted and hanged.\n\nThe newspapers made a sensation of it. A murderer had fled at the speed of steam, and been overtaken by a message travelling at the speed of electricity. People began calling the telegraph wires the cords that hanged John Tawell. Interest in the telegraph soared.\n\nMeanwhile, in America, a painter named Samuel Morse had developed his own system, with a code of dots and dashes that became famous worldwide. In eighteen forty-four, his first line from Washington to Baltimore carried the message: what hath God wrought, a phrase from the Book of Numbers chosen by a young woman, the daughter of a friend.\n\nHere is the wise thing. Before the telegraph, no message could travel faster than a horse, a ship, a runner or a pigeon, except for signals of fire, smoke and semaphore, which could carry only simple messages in clear weather. For all of human history, news and people moved at the same speed. The telegraph separated them. Information began to travel almost instantly, while bodies still travelled slowly.\n\nThat changed everything. Railways could schedule trains safely on single tracks. Police could warn the next town. Newspapers could print reports from distant wars the next morning. Merchants could know prices in other markets before their goods arrived. Within decades, cables crossed oceans, and governments could direct embassies and armies on other continents.\n\nSo the idea I leave you with: the most powerful effect of an invention may be to change the relationship between two speeds, of news and of travel. Once information outran people, every institution had to be redesigned. That is a deep lesson of engineering."
+ },
+ {
+  "id": "t214",
+  "teacher": "euclid",
+  "with": [
+   "feynman"
+  ],
+  "title": "Euclid answers Feynman on Babylonian and Greek mathematics",
+  "mood": "good-natured",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "Mathematics has two styles, and a physicist once said science needs the less tidy one.",
+  "bridgeOut": "And so the geometer concedes that, for exploring nature, a web of connections can be wiser than a single chain, which is how science works.",
+  "source": "Original writing in the voice of Euclid as a character, responding to a paraphrase in the spirit of Richard Feynman, who in his 1964 Messenger Lectures (published as The Character of Physical Law, 1965) contrasted a 'Babylonian' way of doing mathematics, knowing many interconnected facts and routes between them, with a 'Greek' axiomatic way, and argued that physics needs the Babylonian way (paraphrased, not quoted).",
+  "body": "A physicist of your century, Richard Feynman, gave a series of lectures at Cornell University in nineteen sixty-four, and in one of them he used my name, or at least my people's, in a way I found both flattering and provoking. I will give his idea in his spirit, not his words.\n\nHe said there are two ways of doing mathematics. The Greek way, my way, begins with a few axioms and derives everything from them in an orderly chain. Every theorem has a single place in the structure, resting on what came before. It is beautiful and secure.\n\nThe other way he called Babylonian. The Babylonians, he said in effect, knew a great many mathematical facts and methods, and how to get from one to another, by many different routes. They did not organise them into a single chain from axioms. They had a web: if you forget one fact, you can work it out from several others. No fact is the foundation; each supports, and is supported by, many.\n\nAnd then he said something that stung: that physics needs the Babylonian way. Physicists, he argued, should not try to organise their knowledge into a single axiomatic system, because they do not know which ideas are truly fundamental. Today's axiom may be tomorrow's approximation. Better to know many connections, many ways of seeing the same law, so that when one route turns out to be wrong, the others remain.\n\nLet me answer, as fairly as I can.\n\nFirst, he is right about the Babylonians. They were superb calculators. I have mentioned their tablet with the square root of two to six places. They solved problems we would call quadratic equations, made tables of reciprocals and squares, and predicted the motions of the moon with remarkable precision, all without a Euclid. They knew a great deal, and knew how to use it, without proving it in my manner.\n\nSecond, he is right about nature. My axioms were about lines and circles in an imagined plane. I chose them. A physicist does not choose nature's axioms; he must guess them, and nature corrects him. My fifth postulate, about parallel lines, turned out not to be necessary at all, as I told you in another lesson; there are geometries without it, and your physicists say that space itself may follow one of those. If they had built physics as a rigid chain from my axioms, it would have collapsed when that link failed.\n\nBut let me defend my way in one respect. The Greek way tells you exactly which assumptions you depend on. When something goes wrong, you can find the faulty link. The Babylonian web is resilient, but it can hide its weak points: a fact supported by five others may still be wrong if all five share a hidden error.\n\nAnd here is my tangent. Feynman was famous for finding new ways to derive old results, three or four routes to the same law. He said that understanding a thing meant knowing many paths to it. That is the Babylonian way at its best. But each path, inside, was a little chain of Greek reasoning.\n\nSo the idea I leave you with is a compromise. Chains for certainty; webs for discovery. In exploring nature, where you do not know the foundations, the web is wiser. That is how science works."
+ },
+ {
+  "id": "t215",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r13",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round thirteen: is it ever right to lie? The philosopher's case",
+  "mood": "uneasy",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "law",
+   "history",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "The contest returns, and the philosophers face their most awkward idea.",
+  "bridgeOut": "So, says the philosopher, if a city must lie to hold together, examine the city, and now let the historian tell us what real peoples did.",
+  "source": "Original writing in the spirit of Socrates as portrayed by Plato; Republic, Book 3, 414b to 415d (the 'noble lie' or myth of the metals) and Book 2, 382 (the true lie in the soul), summarised; Jowett translation public domain, paraphrased.",
+  "body": "The question for this round is whether it is ever right to lie. I must confess at once that Plato has me say something embarrassing on the subject, and I will not hide from it.\n\nIn the Republic, after describing the just city, I propose what has been called the noble lie. The citizens would be told a story: that they were all born from the earth, which is why they are brothers; but that the god, in forming them, mixed gold into those fit to rule, silver into the auxiliaries who defend the city, and iron and bronze into the farmers and craftsmen. Children would usually resemble their parents, but if a child of bronze parents had gold in his soul, he must be raised up, and if a child of rulers had iron, he must be moved down. The story was meant to make everyone accept their place, and to make the rulers care for the city as their mother.\n\nI hesitate when I propose it. I say that I hardly know how to look you in the face as I tell it. Even Glaucon, my companion, says I am rightly ashamed. Your readers have been troubled by it ever since, and they are right to be.\n\nBut let me examine it honestly, because that is my habit.\n\nElsewhere in the same work, I distinguish between two kinds of lie. The true lie, the lie in the soul, is to be deceived oneself about the most important things: to believe falsely about what is good and just. Everyone, gods and humans, hates that kind of lie. It is the worst condition a soul can be in. The second kind is a lie in words: a false statement made to someone else. And this, I say, is sometimes useful, as a medicine. If a friend, in a fit of madness, asks for his weapon back to harm himself, you may tell him you do not have it.\n\nSo my position, as Plato presents it, is subtle. Deceiving oneself is always bad. Deceiving others is usually bad, but may be permitted in rare cases, for their own good, by those who know what that good is.\n\nAnd here is where I must question myself, as I questioned others. Who knows what that good is? The rulers of my ideal city are supposed to be philosophers who know the good. But in any real city, the people who tell noble lies believe they know the good, and often they are wrong. Every tyrant thinks his lies are noble.\n\nMoreover, the noble lie undermines my own method. I spent my life asking people to examine their beliefs. A city built on a story that must not be examined is a city where my questions would be forbidden. Perhaps that is why the ideal city might not have tolerated me any better than Athens did.\n\nSo I offer you my uncomfortable conclusion. Lies in words can sometimes be justified, to save a life or spare a madman. But a lie at the foundation of a society, told to make people accept their places, is something I proposed and something I cannot defend, except as a sign of how far the search for justice can lead a mind astray. Let the historian tell us what real peoples did."
+ },
+ {
+  "id": "t216",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r13",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round thirteen: is it ever right to lie? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "law",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The historians answer with what real peoples taught their children, and what one king argued about lies.",
+  "bridgeOut": "So, says the historian, peoples have praised truth and practised deception in every age, and deciding between them was never history's job but philosophy's.",
+  "source": "Original writing in the voice of Herodotus as a character, summarising Histories 1.136 and 1.138 (Persian boys taught to ride, shoot the bow and speak the truth; lying considered most disgraceful) and 3.72 (Darius arguing that liars and truth-tellers aim at the same thing, their own advantage), paraphrased, not quoted.",
+  "body": "Socrates, I will not lecture you on the right and wrong of lying. I will tell you what I learned about it on my travels, which is more surprising than you might think.\n\nThe Persians, I wrote, educated their sons from the age of five to twenty in only three things: to ride a horse, to shoot with the bow, and to speak the truth. Three things. Not reading, not arithmetic, not music. Truth-telling was a subject, like archery. And among the Persians, I reported, the most disgraceful thing was to tell a lie, and the second most disgraceful to owe a debt, because, they said, a man who owes a debt is bound to tell lies.\n\nTheir kings carved this into stone. Inscriptions of the Persian kings, which your scholars have read, speak of the Lie as a great evil, an enemy of the order of the world, and praise truth as the foundation of good rule.\n\nSo here is a whole people, the greatest empire of my day, built on reverence for truth. And yet, I must tell you another story from my history, which complicates it beautifully.\n\nWhen the young nobleman Darius and six companions plotted to overthrow a usurper who had seized the Persian throne by pretending to be the dead king's brother, they had to get past the palace guards. Darius proposed that he should lie to the guards, saying he had just arrived from his province with an urgent message for the king. One of his companions objected: lying was forbidden to Persians.\n\nDarius replied, in my telling, with an argument worthy of your sophists. Where a lie is needed, let it be told. For liars and truth-tellers aim at the same thing. Men lie when they expect to gain by being believed, and tell the truth for the same reason, to gain advantage and be trusted. The means differ; the goal is the same. If no gain were to come of it, the truth-teller would lie and the liar would tell the truth.\n\nAnd so Darius, who later became king and whose inscriptions condemn the Lie, began his reign with a lie, to overthrow a liar. He got past the guards. The usurper was killed. And Darius ruled one of the greatest empires in history.\n\nWhat do I conclude? I collected the facts; I let them stand side by side. A people who taught truth as a discipline, and a king who argued that lies and truth are both tools. Both are Persian. Both are true accounts of what people believed.\n\nI have found that every people praises truth, and every people lies when the stakes are high enough: in war, in rescue, in politics, in love. The Greeks admired Odysseus, the cleverest liar in all poetry. The Spartans praised boys who could steal without getting caught. The Athenians, whose courts you know too well, Socrates, rewarded the speaker who persuaded, not always the one who was right.\n\nSo my case is not that lying is right. It is that history shows no people that has lived without it, and many that have struggled with the gap between what they teach and what they do. That gap is the human condition, faithfully recorded. Whether to close it, and how, I leave to you, Socrates. That has always been philosophy's job."
+ },
+ {
+  "id": "t217",
+  "teacher": "vitruvius",
+  "title": "Bronze jars that made the theatre sing",
+  "mood": "enthusiastic",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History's theatres had a secret hidden under the seats.",
+  "bridgeOut": "And the long argument over whether my jars worked has become a small classic in the science of acoustics.",
+  "source": "Original writing in the spirit of Vitruvius, Ten Books on Architecture, Book 5, chapters 3 to 5 (sound spreading in waves like ripples in water; bronze sounding vessels, echea, placed in niches under the seats of theatres and tuned to musical intervals; Lucius Mummius bringing such vessels from Corinth to Rome), paraphrased; modern acoustic studies (for example of the theatre at Epidaurus by researchers at Georgia Tech, 2007) and debate on the echea.",
+  "body": "In my fifth book, writing on theatres, I set out a theory of sound that I am still rather proud of. Voice, I said, is breath flowing and striking the air, and it moves outward in endless circles, as when a stone is thrown into still water, and ripples spread in rings growing wider and wider. But in water the circles spread only across a flat surface; voice spreads also upward, in rising rings, like a ladder. That is why theatres must be built rising in tiers, so that the voice can climb with them, uninterrupted, to every seat.\n\nRipples in water, rising in tiers. Your physicists would call it a wave spreading in three dimensions. I had no instruments to measure it, only my ears and the experience of builders. But the image was right.\n\nThen I described something odd. In some Greek theatres, I wrote, builders placed bronze vessels in small chambers beneath the seats, set on their sides with their mouths facing the stage, resting on wedges so they did not touch the walls. The Greeks called them echea, sounding vessels. They were made in different sizes, tuned to the intervals of music, a fourth, a fifth, an octave, and arranged in rows. The voice from the stage, striking them, would make them sound in sympathy, and so the voice would arrive clearer and more harmonious to the audience.\n\nI said that such vessels were used in Greek cities, but not yet in Rome, where theatres were mostly made of wood, which resonates naturally. I added that a Roman general, Lucius Mummius, after destroying Corinth, brought such bronze vessels from its theatre back to Rome and dedicated them in a temple.\n\nDid they work? Here I must be honest. No bronze echea have been found in any ancient theatre. Archaeologists have found niches in a few theatres that may have held them. Your acousticians, testing the idea with models and calculations, have mostly concluded that such jars would have had little audible effect, or might even absorb certain frequencies rather than strengthen them. It is possible that I described a theory more than a common practice, or that the effect was too subtle to measure.\n\nBut here is the curious tangent. In the Middle Ages, long after Rome had fallen, builders in parts of Europe placed clay pots in the walls and vaults of churches, with their mouths opening into the space. Hundreds of churches, from France to Sweden to Serbia, have such pots. Some medieval writers explicitly linked them to my book. Whether they improved the sound is again debated. So a passage in my book may have shaped church walls for centuries.\n\nAnd I leave you with something that pleases me. The great Greek theatre at Epidaurus is famous for its acoustics: a coin dropped on the stage can be heard, they say, in the top rows. In two thousand and seven, researchers studying it suggested that the rows of limestone seats themselves act as a filter, damping the low murmur of the crowd while letting the higher frequencies of the actors' voices pass. The secret was not in bronze jars, but in the stone steps.\n\nSo the idea I leave you with: an old theory can be wrong in its details and right in its instinct. I believed that the theatre's shape and materials could shape sound. They can. The exact mechanism took your science to discover."
+ },
+ {
+  "id": "t218",
+  "teacher": "gilgamesh",
+  "title": "Seven loaves that proved I slept",
+  "mood": "rueful",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Literature's oldest hero failed the simplest test of all: staying awake.",
+  "bridgeOut": "And the hero's defeat by sleep has become a question for science: why must every creature surrender to it?",
+  "source": "Original writing in the voice of Gilgamesh as a character, summarising Tablet 11 of the Standard Babylonian epic (Utnapishtim's challenge to stay awake six days and seven nights, his wife baking a loaf each day, the loaves in stages of decay), paraphrased; facts on sleep research: sleep in nearly all studied animals, fruit flies and jellyfish (Cassiopea, 2017); the glymphatic clearance hypothesis (2013).",
+  "body": "When I reached Utnapishtim, the man who survived the flood and was made immortal, I begged him for the secret of eternal life. He looked at me with something like pity, and set me a test.\n\nYou want to defeat death, he said. Then first defeat its younger brother. Do not sleep for six days and seven nights.\n\nI sat down on my haunches to begin. And at once, sleep came over me like a mist. Utnapishtim said to his wife: look at this hero who wants eternal life; sleep has blown over him like a fog. His wife, kindly, said: wake him, let him go home in peace. But Utnapishtim knew that men are liars, and that I would deny I had slept. So he told his wife to bake a loaf of bread each day and set it by my head, and to mark the wall with each day that passed.\n\nWhen at last he touched me and I woke, I said at once: I had hardly dozed off when you touched me. And he showed me the loaves. The first was dried hard. The second was like leather. The third was soggy. The fourth had turned white with mould. The fifth was grey. The sixth was still fresh. The seventh was on the coals when he touched me.\n\nI had slept for seven days. The loaves were my clock, and my accusers.\n\nI despaired. Death, I cried, sits in my bedchamber, and wherever I set my feet, there is death.\n\nThe poet chose sleep for a reason. Sleep is a daily rehearsal of death. Every night, every creature surrenders consciousness, lies helpless, and loses the world. If I could not conquer even that, how could I conquer the final sleep?\n\nNow here is the tangent, which would have astonished my poet. Your scientists have found that almost every animal they study sleeps, or does something very like it: mammals, birds, reptiles, fish, insects. Fruit flies sleep, and become sluggish and forgetful when kept awake. In twenty seventeen, researchers reported that a kind of jellyfish, Cassiopea, which has no brain at all, only a loose net of nerves, has a sleep-like state at night: it pulses more slowly, responds less, and if disturbed, pulses less the next day, as if catching up. So sleep is ancient, older perhaps than brains themselves.\n\nWhy? That is still one of the great open questions of biology. Sleep is dangerous: a sleeping animal cannot flee or feed. It must be doing something vital to have survived through hundreds of millions of years of evolution. Scientists have found many things sleep does: it helps fix memories, restores the body's energy, regulates hormones. In twenty thirteen, a team suggested that during sleep, the fluid around brain cells flows more freely, washing away waste products that build up during waking hours. The idea is still being studied and debated.\n\nAnd people kept awake for long periods suffer: their thoughts become confused, their mood darkens, they make dangerous mistakes. No one, in any reliable experiment, has stayed awake for anything like seven days without serious harm.\n\nSo the idea I leave you with: my failure was not a weakness of character. It was biology. Every living thing that has a nervous system pays a nightly tax to sleep, and no one knows exactly what it buys. That mystery belongs to science."
+ },
+ {
+  "id": "t219",
+  "teacher": "blackstone",
+  "title": "A book found at the bottom of a barrel",
+  "mood": "pleased",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "literature",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "History carried my book across the Atlantic, where it mattered more than at home.",
+  "bridgeOut": "And so a book written for English gentlemen became the schoolroom of American law.",
+  "source": "Original writing in the voice of Blackstone as a character. Facts: the Commentaries on the Laws of England (1765 to 1769); the first American edition printed in Philadelphia by Robert Bell (1771 to 1772) with a long subscriber list; Edmund Burke's 1775 remark in Parliament that nearly as many copies of the Commentaries had been sold in America as in England (summarised); Abraham Lincoln's recollection, reported by early biographers, of finding a copy of Blackstone in a barrel of odds and ends bought from a traveller; its role in American legal education.",
+  "body": "I wrote my Commentaries for young English gentlemen, to give them a general understanding of the laws of their country. I never imagined that my most devoted readers would be on the other side of the Atlantic, and that many of them would use my book against the very Crown it praised.\n\nMy four volumes appeared between seventeen sixty-five and seventeen sixty-nine. Within a few years, a printer in Philadelphia, Robert Bell, brought out an American edition, sold by subscription. The list of subscribers was long and distinguished: lawyers, merchants, and men who would soon sign a declaration of independence.\n\nIn seventeen seventy-five, the statesman Edmund Burke, warning Parliament not to provoke the American colonies, observed that the colonists studied law more than almost any other people. He remarked that he had heard from booksellers that nearly as many copies of my Commentaries had been sold in America as in England. A people who knew the law so well, he suggested, would be quick to detect any violation of their rights, and would not submit quietly.\n\nHe was right. American lawyers took my descriptions of the rights of Englishmen, personal security, personal liberty and private property, and applied them to themselves. If those were the rights of every Englishman, why did Parliament tax the colonies without their consent? My book, intended to celebrate the English constitution, became a manual of grievances.\n\nAfter independence, my Commentaries became the foundation of American legal education. There were few law schools; most lawyers learned by apprenticeship and reading, and the first thing they read was me. For much of the nineteenth century, to study law in America was, in large part, to study Blackstone, adapted and annotated by American editors.\n\nHere is my favourite story, which I report as it was told. A young man in the frontier village of New Salem, Illinois, running a small store, bought a barrel of odds and ends from a traveller who needed room in his wagon. Some time later, emptying the barrel, the young man found, at the bottom, among the junk, a complete set of my Commentaries. He began to read them, and, as he recalled, the more he read, the more intensely interested he became. The young man was Abraham Lincoln. Whether every detail of the barrel story is exact, I cannot swear, but he did study my book on his way to the bar, and he later advised a young man wishing to become a lawyer to begin with Blackstone's Commentaries.\n\nNow, the tangent, which is less flattering. Some American judges and lawyers relied on my book long after English law itself had changed, and so preserved in America some rules that England had abandoned. And some critics, notably the philosopher Jeremy Bentham, who attended my lectures at Oxford as a boy, attacked my work fiercely, as a complacent defence of every abuse. He thought I praised the law too much and questioned it too little. He was not entirely wrong.\n\nSo the idea I leave you with: a book's influence depends less on its author's intentions than on its readers' needs. My conservative commentary became, in other hands, a revolutionary textbook. That is how a description of law becomes the making of law."
+ },
+ {
+  "id": "t220",
+  "teacher": "alkhwarizmi",
+  "title": "Is nothing something? Zero, debts and fortunes",
+  "mood": "puzzling",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "economics",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "economics",
+  "bridgeIn": "Philosophy asked whether nothing can be something, and mathematics had to answer.",
+  "bridgeOut": "And so the strangest numbers, nothing and less than nothing, found their first home in the ledgers of economics.",
+  "source": "Original writing in the spirit of al-Khwarizmi. Facts: zero as a placeholder in Babylonian and later Indian numerals; the Indian mathematician Brahmagupta's Brahmasphutasiddhanta (628) giving rules for arithmetic with zero and with negative quantities, describing positive and negative numbers as fortunes and debts (summarised); Aristotle's arguments against the void; the reluctance of medieval European mathematicians to accept negative numbers.",
+  "body": "Philosophers in the Greek tradition, which we in Baghdad studied with great respect, were deeply uneasy about nothingness. Aristotle argued that a void, a truly empty space, could not exist in nature. And if nothing cannot exist, how can it be a number? How can you count nothing?\n\nThe Indian mathematicians, from whom I learned my numerals, were bolder. Their small circle for nothing, which you call zero, began as a placeholder: a mark in an empty place to show that, in a number like one hundred and five, there are no tens. The Babylonians had used a placeholder too, in some periods. But the Indians went further. They made nothing into a number in its own right, one you could add, subtract and multiply.\n\nIn the year six hundred and twenty-eight, an astronomer named Brahmagupta wrote a great book in which he gave rules for calculating with zero. A number plus zero is the number. A number minus zero is the number. A number times zero is zero. And he went on, into stranger territory: rules for numbers less than nothing, which you call negative.\n\nAnd here is what I love. To explain these numbers, Brahmagupta used the language of money. Positive numbers, he said, are fortunes. Negative numbers are debts. A fortune minus a greater fortune becomes a debt. A debt minus a debt, a smaller one from a larger, is still a debt. A debt multiplied by a debt becomes a fortune. Zero is neither fortune nor debt.\n\nThink about how natural that makes it. What is less than nothing? A philosopher may say there is no such thing. But a merchant knows exactly what it is: he has no money, and he owes ten dinars. His position is worse than nothing. Debts are real, and they behave just like those numbers. Add a debt to a fortune, and the fortune shrinks. Cancel a debt, which is subtracting it, and you are richer.\n\nIn my own algebra, I was more cautious. I worked with quantities that could be seen and measured: lengths, areas, sums of money, shares of inheritance. I did not accept negative answers to my equations as solutions. A field cannot have a negative area. I was, in that respect, more Greek than Indian.\n\nHere is the tangent. European mathematicians, long after me, were even more reluctant. Many in the sixteenth century called negative solutions false or absurd numbers. Some refused to use them well into the seventeenth and eighteenth centuries. Yet the merchants and bookkeepers of Italy had been dealing with debts, which behave like negative numbers, for centuries, in their account books. Double-entry bookkeeping, which balances every debit against a credit, practically lived on the idea. The accountants were ahead of the philosophers.\n\nSo here is the idea I leave you with. Abstract ideas that philosophers find impossible are often already familiar in ordinary life. Nothing, and less than nothing, troubled the learned. Every debtor understood them perfectly. Sometimes the best way to understand a strange idea in mathematics is to ask where it already lives in the economy, among the fortunes and debts of ordinary people."
+ }
+]
