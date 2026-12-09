@@ -67,7 +67,7 @@ check('menu: the main sanctuary entry links to the Ultimate Sanctuary app', (awa
 check('menu: all eight sanctuary apps are still listed, none removed', ['sound-sanctuary','sound-sanctuary-night-fire','ultimate-sanctuary','city-sanctuary','clock-sanctuary','water-cycle-sanctuary','cosmic-sanctuary-v2','night-fire-clock-ensemble'].every(id => apps.some(a => a.id === id && a.cat === 'nature')));
 check('menu: the main sanctuary explanation is on the Sanctuary screen', /Combined Sanctuary version 3 is the main sanctuary/.test(await page.locator('#view-sanctuary').innerText()) || /Combined Sanctuary version 3 is the main sanctuary/.test(fs.readFileSync(path.join(root, 'index.html'), 'utf8')));
 check('ultimate: version 3 files present with the cache name bumped', /us3-shell-v3/.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/sw.js'), 'utf8')) && /version 3/i.test(fs.readFileSync(path.join(root, 'apps/ultimate-sanctuary/index.html'), 'utf8')));
-check('apps: 12 lecture apps listed, including The Sealed Letter and both Famous Blind People entries', await page.locator('#list-lecture a').count() === 12);
+check('apps: 13 lecture apps listed, including The Sealed Letter, both Famous Blind People entries and Imaginative Teachers', await page.locator('#list-lecture a').count() === 13);
 check('apps: Crease by Ear listed', await page.locator('#list-game a').count() === 1);
 for (const a of apps) {
   if (a.kind === 'reader') { check(`apps: ${a.id} is in the lecture catalogue`, fs.existsSync(path.join(root, 'data/lectures', (a.series||a.id)+'.json'))); continue; }
@@ -143,8 +143,8 @@ check('together: close removes only the lecture frame', await page.evaluate(() =
 await page.goto(base + 'index.html');
 await page.evaluate(() => { localStorage.removeItem('combined.reader.v1'); });
 await page.goto(base + 'index.html#reader');
-await until(() => page.evaluate(() => document.getElementById('r-series').options.length === 10));
-check('reader: ten series in the list, including The Sealed Letter and both Famous Blind People series', await page.locator('#r-series option').count() === 10);
+await until(() => page.evaluate(() => document.getElementById('r-series').options.length === 11));
+check('reader: eleven series in the list, including The Sealed Letter, both Famous Blind People series and Imaginative Teachers', await page.locator('#r-series option').count() === 11);
 
 const fbp1 = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/famous-blind-part1.json'), 'utf8'));
 check('famous-blind-part1: 13 chapters in the catalogue', fbp1.lectures.length === 13);
