@@ -1,0 +1,286 @@
+[
+ {
+  "id": "p157",
+  "teacher": "foucault",
+  "title": "The top that refuses to fall: the gyroscope",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "Having shown the world turning with a pendulum, in eighteen fifty-one, I was not yet satisfied, and in the following year I made another toy to show it, and called it a gyroscope, which means a looker at the turning.",
+  "bridgeOut": "I find that as pleasing as the top itself.",
+  "body": "It is a heavy wheel, mounted in rings so that it can point in any direction, and spun very fast. Once it is spinning, a curious thing happens. It wants to keep its axle pointing in the same direction in space. Carry it across the room, tilt the stand, turn the frame, and the axle still points to the same corner of the ceiling, as if held by an invisible thread. And since the Earth turns beneath it, a gyroscope left to itself seems slowly to turn relative to the floor, which was the very point I wanted to show.\n\nIf you push the spinning wheel sideways, a second curious thing happens. It does not move the way you push it. It leans, instead, at right angles, like a well-mannered guest who answers a question you did not ask. A child's top, when it begins to tilt, does exactly this: its weight tries to topple it, but instead of falling, its axle sweeps slowly round in a circle. We call it precession.\n\nThe Earth is a top. It spins, and its axis is tilted, and the pull of the Sun and the Moon on its slightly bulging middle tries to straighten it up. Instead of straightening, the axis sweeps round, once in about twenty-six thousand years. That is the same slow turning that Hipparchus noticed from the stars.\n\nGyroscopes now steer ships and aircraft, and keep telescopes steady, because a wheel that holds its direction needs no stars and no horizon to tell it where it is pointing.\n\nA bicycle, people say, stays upright because its wheels are little gyroscopes. It is a charming thought, and it is not the chief reason. In nineteen seventy, a physicist named David Jones built a bicycle with a second pair of wheels spinning the other way, to cancel the gyroscopic effect, and found that it could still be ridden perfectly well. What keeps a bicycle up is mostly the way the front wheel steers itself into a falling lean.\n\nEven a truth about a top, then, needs checking against the facts.",
+  "source": "Original writing in the spirit of Leon Foucault, a paraphrase. Basis: Foucault's invention of the gyroscope in 1852 and its name, from Greek words for rotation and to view; a fast-spinning wheel resists changes in the direction of its axis and, when pushed sideways, turns at right angles to the push (precession); gyroscopes steer ships and aircraft and guide rockets; the claim that a bicycle stays up mainly because of its wheels' gyroscopic effect is wrong, as shown by David Jones in 1970 with a bicycle fitted with counter-rotating wheels that could still be ridden; the Earth is itself a giant top whose axis precesses in about 26,000 years."
+ },
+ {
+  "id": "p158",
+  "teacher": "feynman",
+  "title": "Why does a mirror swap left and right but not up and down?",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Here is a puzzle you can think about in the dark.",
+  "bridgeOut": "It is a good puzzle because the answer is in plain sight, as it so often is, and the work lies in asking the question properly.",
+  "body": "Why does a mirror swap left and right, but not up and down?\n\nStand in front of a mirror and raise your right hand. The figure in the glass seems to raise its left. But if you stand on your head, it does not seem to be the right way up. So why the difference between sideways and upwards?\n\nThe truth, which is a little surprising, is that a mirror does not swap left and right at all. A mirror swaps front and back. Suppose you are facing north, with the mirror on the north wall. Your nose points north. The nose of your image points south, towards you. Your head points up, and so does the head of your image. Your right hand is on the east side of you, and the hand of your image that is nearest the east is also on the east side. East and west have not been touched. The only direction that has been reversed is the one that runs through the mirror, from north to south.\n\nWhy, then, does it feel like a swap of left and right? Because of what we do in our heads. We imagine the person in the mirror to be another person, standing facing us. To compare ourselves with them, we picture turning round to face the same way as they do, and the natural way to turn is about a vertical axis, like a door on its hinges. That turning swaps left and right in our mental picture, and that is where the feeling comes from. Had we pictured a somersault instead, we should have said that the mirror swaps up and down.\n\nIf you are still not sure, imagine standing beside a wall mirror, so that you face along it, and then think about which direction the glass actually reverses. It reverses only the line that runs straight through it.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: a plane mirror reverses the direction perpendicular to its surface, front to back, and does not swap left and right; the feeling of a left-right swap arises from how we imagine turning ourselves around to face our reflection; writing on a transparent sheet shows the effect; the question was a favourite of Feynman's and discussed at length in the literature on the so-called mirror problem."
+ },
+ {
+  "id": "p159",
+  "teacher": "somerville",
+  "title": "How much does a cloud weigh?",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "geography",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "It is a pleasant thing, on a summer afternoon, to lie on the grass and watch the clouds pass overhead like slow white ships.",
+  "bridgeOut": "I have always liked the thought that on a still afternoon, the sky is quietly carrying five hundred tonnes of water over our heads, so gently that we never think about it, and that this is simply how the weather goes about its business.",
+  "body": "They look so light. And yet one of those little puffy clouds, the kind that sit in a blue sky in fine weather, may hold about as much water as eighty elephants would weigh: by one reckoning, something like five hundred tonnes.\n\nHow can that be? Why does it not fall?\n\nFirst, it is mostly not water at all, but air. A cloud a kilometre across is an enormous volume, and the water in it is spread out into countless tiny droplets, so small that thousands could sit on the head of a pin. Each droplet is perhaps a quarter of the width of a hair, or less. Weighed against the air around it, it is heavy, but a droplet that small meets so much resistance from the air, in proportion to its size, that it sinks only at the pace of a snail, a centimetre a second or less.\n\nAnd the air itself is not still. A cloud forms where warm air is rising, carrying damp upwards. As it climbs, it cools, and the vapour condenses into droplets. The rising air carries the droplets up faster than they sink. The cloud's base is a place where droplets are constantly forming, and its edges are places where they are constantly evaporating again, so the cloud is more a process than a thing. It is like a waterfall that seems to stay in place, though no drop of it does.\n\nWhen the droplets bump into one another and merge, they grow. When a drop has grown to about a million times the volume of a cloud droplet, it falls out of the cloud, and reaches the ground as rain.\n\nSo the picture of the clouds as heavy lakes hung in the sky is true in weight and false in feeling. The weight is there, and the sky holds it up, with air and warmth and patience, and nothing but a little draught underneath.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: a typical fair-weather cumulus cloud about a kilometre across holds on the order of five hundred tonnes of liquid water (an estimate widely quoted by atmospheric scientists, depending on size and density); cloud droplets are about ten to twenty micrometres across and fall at roughly a centimetre per second or less, so are held up by rising air and are constantly forming at the cloud's base and evaporating at its edges; a raindrop contains about a million cloud droplets; the cloud's apparent lightness is because the water is spread out as droplets in a vast volume of air."
+ },
+ {
+  "id": "p160",
+  "teacher": "faraday",
+  "title": "The two blocks of ice that stuck together",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Why is ice slippery?",
+  "bridgeOut": "But it is a rule of nature that the plainest things are often the deepest.",
+  "body": "It seems a simple question, and I was surprised to find that it is not.\n\nIn eighteen fifty, at the Royal Institution, I took two pieces of ice, both just on the point of melting, and wetted their faces a little, and pressed them together. They froze into one. I could even hang a small weight on them. Yet when I did the same thing with ice that was a good deal colder than melting, they would not stick, and when I did it in warm water, they would not either. There was something about a thin film of water on the surface that mattered.\n\nLet me tell you what my friend James Thomson, brother of William Thomson, suggested. He said that when you press on ice, you lower its melting point a little. So the ice under a skate's blade, which bears all the weight of the skater on a thin edge, melts, and the skater glides on a film of water. That is true, as far as it goes. But the effect is small: it takes a pressure of a hundred and forty atmospheres to lower the melting point by one degree. On a mild day, a skater might manage that. But people skate and slide on ice that is much colder, and there the pressure explanation falls short.\n\nI proposed something different. I thought that the surface of the ice has a thin skin of water-like stuff, even when the ice is well below freezing. This was not an easy idea to prove, but modern instruments seem to have borne it out. The molecules at the surface of ice are less tightly held than those within, since they have no neighbours above them, and they wobble and slip in a way that makes the surface slick. As you move down in temperature, the skin becomes thinner, and the ice becomes less slippery, as anyone who has been on a very cold rink knows.\n\nAnd then, of course, friction itself warms the surface as the skate moves, adding to the film.\n\nToday, scientists still argue a little about how much each part matters. I am happy to say that a question that I asked on a winter's day in London is still being enjoyed by people who study ice.\n\nI only wish the answer had been simple.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday's demonstration in 1850, at the Royal Institution, that two pieces of melting ice with wet faces freeze together when pressed (regelation); James Thomson (Kelvin's brother) proposed that pressure lowers the melting point of ice, which is true by about 0.007 degrees Celsius for each atmosphere of pressure; Faraday suggested that the surface of ice has a thin liquid-like film, which modern studies support, though the exact reasons for slipperiness (a surface layer, frictional heating, pressure) are still discussed; a skater's blade exerts a large pressure but this alone is not enough on very cold ice."
+ },
+ {
+  "id": "p161",
+  "teacher": "maxwell",
+  "title": "The invisible waves that warm the soup",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I wrote the equations for electricity and magnetism, in eighteen sixty-five, and found that they predicted waves, travelling at the speed of light.",
+  "bridgeOut": "Those are my waves, I am glad to say, put to a quite homely use.",
+  "body": "I never imagined that one day, one of those waves would be used for warming soup.\n\nA microwave is a kind of radio wave, with a short wavelength, about the width of your palm. It is in the family of light, but its waves are too long for our eyes. In your kitchen oven, those waves are made by a little device called a magnetron, which was invented in Birmingham in nineteen forty to power radar sets in the war. It sends out waves about twelve centimetres long, rattling to and fro two and a half billion times a second.\n\nWhy does that warm food? Water molecules are slightly lopsided, with a slightly positive end and a slightly negative end, like small magnets. The electric field in the microwave tries to twist them to line up with it. But the field reverses billions of times a second, and so the molecules swing round and round, trying to keep up. In the crowd of a liquid or a wet food, they jostle against their neighbours, and the energy of their jiggling becomes heat.\n\nIt is an American engineer, Percy Spencer, who is said to have noticed it. He was working with radar tubes at a company called Raytheon, in nineteen forty-five, and found that a chocolate bar in his pocket had melted. The story goes that he tried popcorn, which burst, and then an egg, which exploded in a colleague's face. It is a delightful tale, which may well have been improved in the telling.\n\nNow, a common belief is that a microwave oven cooks food from the inside out. That is not so. The waves penetrate a few centimetres only, so the outer layer takes up most of the energy, and the middle is warmed by conduction, as in any other cooking.\n\nThere is one more piece of good advice: if a bowl of soup is warm in some places and cold in others, it is because the waves form a standing pattern, with hot spots where the crests meet. That is why the plate turns round, to carry the food through the pattern.",
+  "source": "Original writing in the spirit of James Clerk Maxwell. Basis: microwaves are radio waves of short wavelength, about twelve centimetres at the 2.45 gigahertz used in ovens; a magnetron, developed for radar in Britain in 1940 by John Randall and Harry Boot, produces them; Percy Spencer of Raytheon noticed in 1945 that a chocolate bar in his pocket melted near a magnetron; the first commercial microwave oven, the Radarange, followed in 1947; the oscillating electric field makes polar water molecules rotate back and forth and heat the food by friction with neighbours; microwaves penetrate food only some centimetres, so food does not cook from the inside out. Doubtful: the story that Spencer tried popcorn and then an egg is widely told but likely embroidered."
+ },
+ {
+  "id": "p162",
+  "teacher": "rayleigh",
+  "title": "A small mistake about the colour of the sea",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "geography"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In my life I explained why the sky is blue, and I was rather pleased with myself.",
+  "bridgeOut": "A small mistake, honestly made, was corrected by someone who looked more patiently out of a ship's window than I did, and the mistake led to something rather more important than the right answer.",
+  "body": "And then, as a sort of afterthought, I said that the sea is blue because it reflects the sky.\n\nIt seemed obvious. Look at the sea on a bright day, and it is blue. Look on a grey day, and it is grey. It does reflect the sky, that is certain, and the glare off the surface is reflected sky-light. But that is not the whole of the matter, and I did not look carefully enough.\n\nI was dead by the time the correction came, but I am told the story. In nineteen twenty-one, a young Indian physicist named Chandrasekhara Raman was sailing from England to India, on a ship called the Narkunda. He was a man who could not leave a question alone, and as the vessel crossed the Mediterranean, he stood on deck with a pocket spectroscope, and a prism of Iceland spar that filters light by its direction of vibration, and looked at the water. If the sea were only a mirror, the light from it would be partly polarised, and he could cancel the reflected sky with his prism. He found that the blue of the sea, once he cut out the reflected sky, was still there. It was coming from the water itself.\n\nWhat was happening, he decided, was just what I had described for the sky. The water molecules scatter blue light more than red, only now, in the dense water, they do so far more strongly than in air. Deep in the sea, the light is scattered back to your eye, and the water is blue. In addition, water absorbs red light more than blue, so that red light is stripped out within a few metres, and what remains is blue. The two effects add together.\n\nRaman wrote to the journal Nature about it as soon as he reached land. He went on, in the years after, to study how light is scattered by molecules, and found in nineteen twenty-eight that a small part of the scattered light has had its colour changed, in a way which reveals the molecules' own movements. It is now called the Raman effect, and it earned him the Nobel Prize.\n\nI take comfort in this.",
+  "source": "Original writing in the spirit of Lord Rayleigh, a paraphrase. Basis: Rayleigh (died 1919) explained the blue sky by the scattering of sunlight by air molecules and proposed that the sea is blue chiefly because it reflects the blue sky; C. V. Raman, sailing from England to India aboard the SS Narkunda in 1921, examined the sea with a pocket spectroscope and a Nicol prism and concluded that the blue arises mainly from molecular scattering of light by the water itself (published in Nature, 1921); water also absorbs red light more strongly than blue, which adds to the effect in deep water; Raman's studies of light scattering led to the Raman effect in 1928 and his Nobel Prize in 1930."
+ },
+ {
+  "id": "p163",
+  "teacher": "laplace",
+  "title": "The bright spot in the middle of the shadow",
+  "mood": "wry",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "with": [
+   "young"
+  ],
+  "bridgeIn": "I must confess that I was on the wrong side of the argument, though I took it in good heart.",
+  "bridgeOut": "The bright spot is now sometimes called Poisson's spot, which is a little unkind to Poisson, and not entirely fair to Fresnel, but it shows how a shadow can hold a light, and how a test can turn an argument into a fact.",
+  "body": "In eighteen eighteen, the Academy of Sciences set a prize question on the way light bends around the edges of objects. Most of us on the committee, I among them, believed that light is made of tiny particles, as Newton had taught. A young engineer named Augustin Fresnel, supported from afar by Dr Young in England, entered a long paper treating light as a wave, with beautiful mathematics.\n\nMy colleague Poisson studied it carefully, and found a consequence that he thought would destroy it. If light were a wave, he said, then in the shadow of a small round disc, exactly at the centre, the waves bending round the rim would all arrive together, from every side, in step. They would add up to produce a bright spot in the middle of the shadow. Is that not absurd? Every person knows that the middle of a shadow is the darkest part.\n\nArago, who was also on the committee, thought the matter should be tested. He set up a small metal disc in a beam of light, and looked at the shadow behind it. And there, at the very centre, was a small bright point of light, just where Fresnel's calculation had said it must be.\n\nHere is Dr Young's comment on this, from what I understand to be his usual dry manner. He might say that nature is under no obligation to be sensible, and a theory does not stop being right because a clever critic finds its conclusions odd. A prediction that looks absurd and turns out to be true is the very best kind of evidence.\n\nI agree. The prize went to Fresnel, and the wave theory won the day. It is a hard thing to say that you were wrong, but the best way of doing it is to be honest, and to be glad that the lesson is learned.",
+  "source": "Original writing in the spirit of Pierre-Simon Laplace, with Thomas Young as the other voice. Basis: in 1818 the French Academy of Sciences set a prize on diffraction, and Augustin Fresnel submitted a wave-theory memoir; Simeon-Denis Poisson, a particle-theory supporter on the committee, pointed out that Fresnel's theory predicted a bright spot at the centre of the shadow of a round disc, which he thought absurd; Francois Arago tried the experiment and found the spot, and Fresnel won; the spot had been observed by Joseph-Nicolas Delisle and Giacomo Maraldi in the early eighteenth century, unnoticed by most; Young had earlier argued for the wave theory (1801 to 1803). Laplace was among the committee's senior members and a believer in the particle theory of light."
+ },
+ {
+  "id": "p164",
+  "teacher": "young",
+  "title": "Quiet by adding sound: how headphones cancel noise",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "I spent a good part of my life persuading people that light is a wave.",
+  "bridgeOut": "Quiet, in this case, is not the absence of sound, but a sound that has been given a partner.",
+  "body": "My best evidence was that two waves can meet and cancel.\n\nDrop two pebbles into a still pond and watch the ripples spread. Where a crest of one meets a crest of the other, the water is heaped higher. But where a crest of one meets a trough of the other, the water stays flat. If two waves are exactly opposite in step, they destroy each other. I called it interference. I showed that light does the same, making bright and dark bands when two beams are combined, and no particle could behave in this way, for two particles can never cancel each other out.\n\nSound is a wave too, and sound can interfere, as I knew. Walk across a room with two loudspeakers playing the same steady note, and you will find places where it is loud and places where it is nearly quiet.\n\nMany years after me, an inventor had the idea of using this on purpose. If a hum is coming at you, a wave with a certain pattern of crests and troughs, then you can listen to it with a small microphone, and calculate the opposite pattern, with every crest turned into a trough, and play that from a tiny speaker. The two waves meet in the ear, and cancel, and the hum is much weaker. A German engineer named Paul Lueg described it in a patent in nineteen thirty-four, long before there were electronics good enough to do it. In the nineteen eighties, aircraft headsets began to use it, to help pilots hear one another over the engines.\n\nIt works best for steady, low, droning sounds, like an engine or a fan, since the electronics need only follow a regular pattern. It does less for a sudden bang or a conversation, which come too quickly to be predicted.\n\nI find it a good example of how an idea from the pond can be taken to the aeroplane. The wave on the water and the wave in the air obey the same simple rule, and a good rule has no preference between them.",
+  "source": "Original writing in the spirit of Thomas Young. Basis: interference of waves, shown in Young's ripple-tank studies and his 1801 to 1803 double-slit experiments; when two waves meet crest to trough they cancel, called destructive interference; the idea of cancelling sound with an opposite sound was patented by Paul Lueg in Germany in 1934, and noise-cancelling headphones were developed in the 1980s, with a version for aircraft pilots by Amar Bose and others; they work best on steady low humming sounds, such as engines, because the electronics must predict the wave in time."
+ },
+ {
+  "id": "p165",
+  "teacher": "rumford",
+  "title": "The flask that keeps the cold in and the warmth in",
+  "mood": "wry",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "I spent much of my life studying how to keep heat where one wants it.",
+  "bridgeOut": "And I, who spent a lifetime on the subject, am pleased to find that a bottle can do more for the poor man's dinner than my stoves ever did.",
+  "body": "I designed fireplaces, and ranges, and soups for the poor, and clothing, and found that I was always fighting the same three enemies.\n\nHeat escapes in three ways. It creeps through solid things, by conduction, from one atom to the next, like a bucket passed along a line of workers. It is carried away by moving fluids, by convection, as warm air rises from a candle. And it flies across empty space, as radiation, like the warmth you feel from a fire from across the room, without anything between you and it.\n\nI founded the Royal Institution in London, in seventeen ninety-nine, as a place where science would be made useful, and I like to think that its finest practical result in this line came nearly a century after, from one of its professors, a Scotsman named James Dewar. He was trying to keep liquefied gases cold, and gases like oxygen and hydrogen will boil away in an instant if they are not kept very, very cold indeed.\n\nHis invention was beautifully simple. He made a bottle with two glass walls, one inside the other, like a glass inside a glass. Then he drew out the air from the space between the walls, making a vacuum. No air, no conduction and no convection. Then he silvered the inside surface of both walls, to reflect the radiation, as a mirror reflects light. The three enemies were beaten. The little that gets through is very slow indeed.\n\nDewar never patented it, because he thought it a gift for science. But a German glassblower, Reinhold Burger, saw that a flask of this sort could keep a drink hot as well as cold, and he started a firm in nineteen oh four. He called it a Thermos, from the Greek word for warmth.\n\nSo the tea that stays hot on a mountain, and the soup that is still warm in the school bag, and the cold drink on a summer hill, are all owed to a professor who wanted to keep liquid air from boiling away.",
+  "source": "Original writing in the spirit of Count Rumford. Basis: Rumford founded the Royal Institution in 1799, where in 1892 James Dewar invented the vacuum flask, a double-walled glass vessel with a vacuum between the walls and silvered surfaces, to store liquefied gases (he liquefied hydrogen in 1898); Dewar did not patent it; Reinhold Burger, a German glassblower, saw its use for hot and cold drinks and founded Thermos in 1904 (the name came from a competition); heat travels by conduction, convection and radiation; a vacuum stops the first two, and silvering reflects the third."
+ },
+ {
+  "id": "p166",
+  "teacher": "helmholtz",
+  "title": "Three kinds of cone, and Dalton's eyes",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "medicine"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Isaac Newton showed that white light is a mixture of all the colours of the rainbow.",
+  "bridgeOut": "I like to think he would have been very pleased, and also very precise about it.",
+  "body": "But the eye does not need a separate receiver for every colour. How can we see ten million colours?\n\nYoung suggested, in eighteen hundred and two, that it is because the eye has only three kinds of detector, each sensitive over a broad range of colours, one preferring red, one green and one blue. Any colour of light stimulates the three in a particular proportion, and the brain reads the proportions as a colour. Yellow, for instance, excites the red and green detectors about equally, and never the blue. A mixture of red and green light looks yellow, though no yellow light is present. I took up his idea and made experiments to test it, and developed it with mathematics, and it has been called the Young-Helmholtz theory.\n\nFor a long time it was only a theory. It could not be proved until the nineteen sixties, when scientists succeeded in shining tiny beams of light through single cone cells in the retina, the cells that see colour, and measuring how much each absorbed. They found three types, with peaks in the violet-blue, the green and the yellow-green. Just as Young said.\n\nColour blindness can now be understood. Most people who are called colour blind are missing one of the three, or have it shifted. The first careful description was by a chemist, John Dalton, in seventeen ninety-four. He noticed that he and his brother could not tell a scarlet from a green. The story is told that he once bought his mother a pair of stockings, thinking the colour a sober one, and that they were in fact a bright scarlet.\n\nDalton was a most modest man. He asked that after his death, his eyes should be examined for the cause. Dalton died in eighteen forty-four, and a doctor removed his eyes and kept them in a jar of preservative at the Manchester Literary and Philosophical Society. In nineteen ninety-five, a team of scientists took a little tissue from them and looked at the DNA, and found that he lacked the gene for the middle, green-sensitive pigment, exactly as might be expected.\n\nSo a gentle chemist's wish, made nearly two centuries before, was answered by a science he never lived to see.",
+  "source": "Original writing in the spirit of Hermann von Helmholtz, a paraphrase. Basis: Thomas Young's suggestion in 1802 that the eye has three kinds of receptor, and Helmholtz's development of it in the 1850s and 1860s (Young-Helmholtz trichromatic theory); the three types of cone cell have peak sensitivity at about 420, 534 and 564 nanometres, shown directly in 1964 by Paul Brown and George Wald and by Edward MacNichol; John Dalton described his own colour blindness in 1794, and his eyes were preserved after his death in 1844 and their DNA tested in 1995 by a team at Cambridge, which found that he lacked the middle-wavelength pigment, consistent with a form of red-green colour blindness (deuteranopia)."
+ },
+ {
+  "id": "p167",
+  "teacher": "kepler",
+  "title": "A sail for the heavenly breezes",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "Every comet I have watched has had a tail, and the tail has always pointed away from the Sun.",
+  "bridgeOut": "In the quiet of the night, when you look up at a comet with its long pale tail, remember that it is the Sun, very gently, blowing.",
+  "body": "It does not matter which way the comet is travelling. When it is approaching the Sun, the tail streams behind it, as one would expect. But when it is leaving, the tail goes in front, like a flag blown by a wind from the Sun. I took this in the year sixteen nineteen to mean that the sunlight itself pushes fine matter out of the comet's head. It seemed a bold idea at the time, for light was thought to be weightless.\n\nI was partly right. Today you know there are two tails. One is made of dust, and it is pushed by the pressure of sunlight, a very tiny push, but enough on grains so small and light. It is slightly curved. The other is made of gas, electrified, and swept straight back by the stream of particles from the Sun that you call the solar wind. Light does carry a small push. Maxwell predicted it, and in the early nineteen hundreds, careful experimenters measured it, with delicate vanes in a vacuum.\n\nI once let my imagination run further. I thought that if sunlight can push a comet's dust, then a great light sail might be pushed too. I think I wrote to Galileo that someone might one day build ships fit for the heavenly breezes, and that there would be men to venture into the void. I do not claim a great prophecy, only a dreamer's hope.\n\nNearly four hundred years later, in twenty ten, a Japanese spacecraft named Ikaros unfurled a square sail of plastic film, thinner than a hair, and about fourteen metres across, and let the sunlight carry it out through the solar system. It was the first of its kind.\n\nI wrote a story, too, about a man who travelled to the Moon in a dream, carried by spirits. It was a fantasy, and the sail is a fact. But I rather like the notion that the two belong in the same book.",
+  "source": "Original writing in the spirit of Johannes Kepler, a paraphrase. Basis: Kepler's observation in De Cometis (1619) that comet tails point away from the Sun, which he explained by sunlight pushing matter from the comet's head; the tails are in fact two, a curved dust tail pushed by light pressure and a straight gas tail carried by the solar wind (identified by Ludwig Biermann in 1951); light carries a tiny momentum, predicted by Maxwell and measured by Nichols and Hull and by Lebedev around 1901; the Japanese probe IKAROS, launched in May 2010, was the first spacecraft to use a solar sail in interplanetary space. Kepler is reported to have written to Galileo in 1610 about sails for the heavenly breezes, a quotation not given here because only translated secondary sources were checked."
+ },
+ {
+  "id": "p168",
+  "teacher": "hooke",
+  "title": "A flea drawn bigger than a page",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "literature",
+   "medicine"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "In January of sixteen sixty-five, a book was published in London that was full of things no one had ever seen.",
+  "bridgeOut": "But when I think of that flea spread out on its long page, I feel that I gave people something that they could not forget: a window into the small, and a feeling that every ordinary thing is, if you look closely enough, extraordinary.",
+  "body": "It was called Micrographia, which means little drawings, and I wrote it, and drew most of the pictures, from what I saw through a microscope. I had made my own, with a lamp and a globe of water to focus the light, and a tube of leather and brass, and I looked at everything I could find. A louse clinging to a hair, drawn many times bigger than life. The eye of a fly, a mirror of hundreds of tiny lenses, in each of which, if you look carefully, you can see a tiny reflection of a window. The point of a needle, which, under the glass, is a rough and ragged mountain. The edge of a razor, as ragged as a ploughed field. The mould on a leather book. The sting of a bee.\n\nAnd the flea. I drew it on a great fold-out page, much longer than the book was tall, about thirty centimetres from nose to tail: a creature armoured and polished like a knight, with strong jumping legs, and bristles like thorns. People unfolded it and gasped. Nobody had thought a flea could be so splendid.\n\nAmong the things I looked at was a thin slice of cork. I saw that it was made of tiny compartments, like honeycomb, or the little rooms in a monastery, which are called cells. I gave them that name, and biologists use it still, though what I saw were the walls of dead plant cells, not the living creatures within.\n\nThe book was a success. Samuel Pepys, the clerk of the navy, wrote in his diary that he stayed up till two in the morning reading it, and said that it was the most ingenious book that he ever read in his life. For Pepys, a man who loved music and gossip and good dinners, that was high praise.\n\nI have to confess that I have not always been well treated by history. I quarrelled with others, and lost some of the credit I deserved.",
+  "source": "Original writing in the spirit of Robert Hooke, a paraphrase. Basis: Hooke's Micrographia (published January 1665 by the Royal Society), a book of drawings made through a compound microscope, including a fold-out plate of a flea about 30 centimetres long, a louse, a fly's eye, and a slice of cork in which he saw tiny box-like compartments he called cells; Samuel Pepys wrote in his diary on 21 January 1665 that he sat up until two in the morning reading it, calling it the most ingenious book he ever read; Hooke also drew the grain of a sand, snowflakes and the point of a needle. Hooke's life included quarrels with Newton and Oldenburg."
+ },
+ {
+  "id": "p169",
+  "teacher": "johnson",
+  "title": "The Committee for the Abolition of Friction presents its report",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "science",
+   "literature",
+   "politics"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "The Committee, having sat for some months, and being much oppressed by the sight of its own shoes wearing out, begs leave to lay before the public its Report upon the Abolition of Friction, together with certain unforeseen observations.",
+  "bridgeOut": "Fourthly, and finally, the Committee, upon the stroke of one o'clock, when the afternoon's lease expired, found itself in a heap in the corner, and unanimously resolved, with no dissentient, that Friction is a most excellent institution, and that its abuses are best reformed by a little oil.",
+  "body": "First, the Committee held that Friction was the cause of a very great deal of waste. It heated the axles of carriages and the bearings of engines. It wore down shoes and wheels and stairs and the seats of breeches. It consumed good oil. The Committee resolved, with only one dissentient, that it ought to be done away with.\n\nSecondly, the Committee, in order that its decree should have effect, obtained leave of Nature to try the matter for a single afternoon.\n\nAt the first stroke of the clock, the Chairman rose, and the floor of the chamber was found to be unsupportive of his feet. He remained standing for the space of a quarter of a second, and then, being unable to push against anything, proceeded to move across the room backwards, at a pace of his own choosing, saying that he had not intended it.\n\nThe members found that they could not sit, for their chairs slid away beneath them. The papers slid off the table. The pens slid from the papers. The table slid across the room, and the Secretary slid after it, very much against his will. A certain gentleman who had been tying his cravat found that the knot declined to remain a knot, and that his cravat fell to the floor. The nails in the roof ceased to be nails, and became mere pieces of iron lying loose in their holes, and the roof, which the Committee had till then supposed to be solid, was presently seen to be a collection of timber, remaining in position out of habit.\n\nThirdly, the Committee was forced to observe that it could not leave the room, since the door handle could not be held, nor could anyone walk, and the only means of progress was to throw one's coat in the opposite direction, in the manner described by Sir Isaac Newton for those in want of a conveyance.",
+  "source": "Original satire in the manner of Samuel Johnson, in the form of a mock committee report; not a historical document. Facts under the jest: friction lets us walk, hold, tie knots, drive nails, drive screws, and stop vehicles; without friction a nail would not stay in a board, and knots would slip, and objects on a tilted surface would slide; friction is also the reason for wear and for waste of energy as heat, which is why engineers add lubricants and bearings."
+ },
+ {
+  "id": "p170",
+  "teacher": "socrates",
+  "title": "Philosophers versus Historians, round five: is a law of nature found or made? The philosopher's case",
+  "mood": "reflective",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "science",
+   "law",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "round": "r05",
+  "side": "philosophers",
+  "bridgeIn": "Let us examine a phrase we all use without thinking: a law of nature.",
+  "bridgeOut": "But I know the question is worth more than many answers, and I invite my friend the historian to tell us what he has seen of laws in his travels.",
+  "body": "And let us ask whether there really is such a thing, or whether we have only invented a comfortable way of speaking.\n\nWhen we call something a law, we think of a rule that tells people what they must do, and that can be obeyed or broken. But a stone does not decide to obey the law of falling. It simply falls. So when we say that the stone obeys the law, are we saying that the law reaches into the world and makes the stone fall? Or are we saying that all stones, so far as we have seen, behave in a certain pattern, and the law is our brief way of saying so?\n\nConsider what we actually see. We see the stone released, and then falling. We see it again and again. But do we ever see the making of the connection, the bond that ties the release to the fall? A thoughtful man named Hume asked this, and said no. We see one thing follow another, a thousand times, and we get used to expecting it. But the necessity, the must, we do not see. It may be only in our habit of mind.\n\nNow one might answer: the success of science shows that the laws are real. If they were only our habits, how could we predict an eclipse centuries ahead, or send a message across the sea? That is a strong reply. But notice that a pattern could be real and regular without there being any further thing, a law, standing behind it and compelling it. The pattern is real; the compulsion is what I question.\n\nAnother thinker, Kant, said something stranger still. He said that some of the order we find in nature is brought to nature by us, by the way our minds must arrange experience in space, time and cause. If so, the laws are partly the shape of our own spectacles.\n\nI do not say that the laws are only made up. Rather, I say that we must be careful what we mean by found. Have we found a thing, like a stone in a field, or have we found a very good description, as one finds the right word?\n\nIf you ask me which, I shall say that I do not know.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him, a paraphrase. Basis: the question whether laws of nature are real features of the world that govern what happens, or only summaries of regular patterns that we describe; David Hume's argument (1748) that we observe regular succession but never necessity; Kant's view that the mind imposes order on experience; the modern debate between those who see laws as governing and those who see them as the best description of the pattern of events (the best-system view associated with David Lewis, 1973)."
+ },
+ {
+  "id": "p171",
+  "teacher": "herodotus",
+  "title": "Philosophers versus Historians, round five: is a law of nature found or made? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "science",
+   "law",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "round": "r05",
+  "side": "historians",
+  "bridgeIn": "I have walked a good many roads and listened to many peoples, and I will tell you what I have noticed about laws, and where they came from.",
+  "bridgeOut": "That is not a bad place for any people to rest.",
+  "body": "In the cities I know, a law is a thing made by men, written on stone or bronze, set up in the market place so that all may read it. The word came to be used for nature only because people looked at the sky and the seasons, so regular, so dependable, and said: it is as if someone had given the stars their orders. The Stoics of Greece spoke of a law that runs through all things, and the Romans took up the phrase. It was a metaphor from the courts.\n\nBut the metaphor grew very strong. In the age of Descartes and Boyle and Newton, learned men said that God had laid down laws for matter, and that the task of the natural philosopher was to read them. An old scholar who studied China, Joseph Needham, argued that the Chinese, who were great observers and inventors, seldom spoke of laws of nature, because they did not picture a divine lawgiver. They saw the world as a harmony, a pattern of things responding to each other, not a kingdom under orders. If that is right, the idea of a law of nature is a particular inheritance, not a fact that every thoughtful people has found.\n\nNow, as a historian, I ought to tell you what happens to laws over time. Newton's law of gravitation held for more than two hundred years, and then was set aside by Einstein's, which says that gravity is the bending of space and time. Newton's law remained very good for the planets, and for building bridges. But it was not the last word.\n\nSo laws are made, in the sense that people build and rebuild them, and sharpen them as they go. And yet some have lasted, and been tested in a hundred ways, in a hundred places. The conservation of energy has never been seen to fail. Whoever made it, he or she did not make it up out of nothing. Reality pushed back.\n\nMy answer, then, is a historian's answer: both. The words are ours, the wording is ours, but the stubborn thing that makes one wording survive while another fails is not ours at all.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: the history of the phrase law of nature, from Stoic and Roman ideas of a natural law found in reason, through medieval thinkers, to the seventeenth century when Descartes, Boyle and Newton spoke of laws laid down by God for matter; the argument of the historian Joseph Needham that Chinese thinkers did not generally speak of laws of nature in this sense because they lacked the idea of a divine lawgiver; the replacement of Newton's gravitation by Einstein's general relativity as an example of laws being revised; the fact that a few seemingly fundamental laws, such as the conservation of energy, have lasted for a very long time and are repeatedly confirmed."
+ }
+]

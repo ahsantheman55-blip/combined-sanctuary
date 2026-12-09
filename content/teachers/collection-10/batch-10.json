@@ -1,0 +1,278 @@
+[
+ {
+  "id": "p142",
+  "teacher": "mariecurie",
+  "title": "The little Curies: X-ray cars on the roads of France",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "medicine",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the autumn of nineteen fourteen, when the German armies were marching towards Paris, I stopped my laboratory work and asked myself what a physicist could do for the wounded.",
+  "bridgeOut": "Physics is the study of nature, but it is also a way of being useful, and a small car with a lamp that sees through skin can be as fine a result as any equation.",
+  "body": "I knew what X-rays could do. Only nineteen years earlier, a German physicist named Rontgen had found a mysterious new radiation that passed through flesh but was stopped by bone and metal. Within weeks, he had photographed the bones of his wife's hand, with her wedding ring floating on the finger like a dark halo. Doctors everywhere saw at once what this might mean. But in the hospitals near the front, there were hardly any X-ray machines, and the surgeons were digging for bullets and shrapnel by guesswork.\n\nSo I begged, borrowed and gathered equipment. I asked wealthy friends for cars, and had them fitted with an X-ray set and a dynamo, driven by the car's own engine, so that a machine could be taken right up to a field hospital, where there was no electricity at all. The soldiers called them the little Curies. In the end there were about twenty of them, and I helped to set up some two hundred X-ray rooms in hospitals as well.\n\nI learned to drive, and to mend a puncture, and a little about engines. I learned to find a shell fragment in a man's chest by moving the screen and watching the shadow. And my daughter Irene, who was only seventeen, came with me, and learned too. We trained about a hundred and fifty women to run the machines, so that there would be hands to do the work when we were gone.\n\nIt was not glamorous work. The roads were mud, the rooms were cold, the cars broke down. Some days we examined many dozens of men, one after another, in a darkened tent, with a faint blue glow on the screen, and not a single complaint among them.\n\nAfterwards, people asked me about the great discoveries, the new elements and the glowing shed. But if you asked what I was proudest of, I would say these months on the roads.",
+  "source": "Original writing in the spirit of Marie Curie. Basis: Wilhelm Rontgen's discovery of X-rays (announced late December 1895) and his photograph of his wife Bertha's hand; Marie Curie's work in the First World War, from 1914, equipping about twenty mobile radiological cars, nicknamed the little Curies, and helping to set up some two hundred fixed X-ray rooms in hospitals, training women to operate them; her daughter Irene, then 17, worked beside her; the cars ran their X-ray sets from the engine's generator. Numbers are approximate and given as such."
+ },
+ {
+  "id": "p143",
+  "teacher": "einstein",
+  "title": "The patient photon: how a laser keeps its light in step",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "There was a sunny afternoon in nineteen seventeen when I wrote a paper about how atoms and light talk to each other, and in it I found a door that I did not know I had opened.",
+  "bridgeOut": "I find it comforting that a thought about atoms, written on an afternoon, can keep on working for more than a century, patiently making light that keeps in step.",
+  "body": "Think of an atom with a little extra energy stored in it, like a ball resting at the top of a step. Left alone, the atom will sooner or later let go of that energy, by sending out a particle of light, a photon, in a random direction at a random moment. That is ordinary glowing, and it is how a candle or a lamp shines. Each atom does it in its own time, and the light that comes out is a jumble.\n\nBut I realised that there must be a second way. If a photon of just the right colour passes close to an excited atom, it can nudge the atom into letting go early. The atom then sends out a second photon, and this new photon is a perfect copy of the first: the same colour, the same direction, and exactly in step. Where one photon went in, two come out. I called it stimulated emission, which is an ugly name for a rather lovely thing.\n\nNow imagine a long tube full of excited atoms, with a mirror at each end. One photon starts to travel down the tube, and makes another, and those two make four, and four make eight, a chain of perfect copies, all travelling together, bouncing between the mirrors, growing stronger with each pass. A little of that light is allowed to escape through one mirror, and out comes a beam, narrow and pure, with all its waves marching together like soldiers on parade.\n\nI did not foresee that. Nobody did, for a long time. First came a cousin working with microwaves, built by Charles Townes and his students at Columbia, in the early nineteen fifties. Then in nineteen sixty, a young physicist called Theodore Maiman put a rod of ruby inside a coiled flash lamp, and the first laser blinked a red pulse across his laboratory.\n\nToday the same idea reads the music from your discs, carries telephone calls through glass threads under the ocean, and mends eyes.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his words. Basis: Einstein's 1917 paper on the quantum theory of radiation, which showed that light passing an excited atom can make it emit a second, identical photon (stimulated emission); the maser, built by Charles Townes and colleagues at Columbia in 1953 and 1954; the first working laser, a ruby laser built by Theodore Maiman at Hughes Research Laboratories in May 1960; laser stands for light amplification by stimulated emission of radiation. Einstein did not foresee lasers, as far as we know."
+ },
+ {
+  "id": "p144",
+  "teacher": "feynman",
+  "title": "The crystal that became a switch: how the transistor works",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "science",
+   "history"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "Inside nearly every machine you own, there are small switches with no moving parts, and they began with a scrap of dirty crystal at Bell Laboratories in December nineteen forty-seven.",
+  "bridgeOut": "Just the quantum behaviour of electrons in a crystal, understood well enough to turn it, in the end, into a pocket full of thought.",
+  "body": "Let us start with the idea of a switch. A switch lets current flow, or stops it. An old radio used glass valves for this, warm and fragile, like little light bulbs, which burned out and used a lot of power. People wanted something small and solid and cool that could do the same job.\n\nThe answer was a family of materials called semiconductors, such as germanium and silicon. In a metal, the electrons move freely, and current flows easily. In a good insulator, like glass, the electrons are locked in place. A semiconductor lies in between: pure, it conducts only a little. But here is the magic. If you add a tiny pinch of another element, perhaps one atom in a million, you can make it carry current with extra electrons, or with gaps where electrons are missing, which behave like positive charges. And by arranging layers of the two kinds next to each other, you can make the current obey a signal.\n\nIn nineteen forty-seven, John Bardeen and Walter Brattain, in a team led by William Shockley, pressed two thin gold contacts very close together on a block of germanium. A small current in one contact controlled a much larger current in the other. A weak signal went in, and a stronger copy came out. The first transistor amplified a voice, and the men at the laboratory heard the result in their earphones. The three of them shared the Nobel Prize nine years later.\n\nSince then, we have learned to make transistors by printing them on slices of silicon with light, smaller and smaller, until you can fit billions on a chip the size of a fingernail, each switching on and off billions of times a second, each smaller than most viruses.\n\nWhat I like best is the plainness of the idea. No magic, no new law of nature.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the point-contact transistor demonstrated at Bell Telephone Laboratories in December 1947 by John Bardeen and Walter Brattain, working in a group led by William Shockley, using germanium; the three shared the 1956 Nobel Prize in Physics; a semiconductor conducts only a little, but its conductivity can be controlled by adding tiny amounts of impurity (doping) or by an electric field; a modern processor holds many billions of transistors."
+ },
+ {
+  "id": "p145",
+  "teacher": "einstein",
+  "title": "Pollen in a pond: the dance that proved the atoms",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In eighteen twenty-seven, a Scottish botanist named Robert Brown was looking at pollen grains in a drop of water through his microscope, and found that they would not keep still.",
+  "bridgeOut": "Whenever you see dust dancing in a sunbeam, or smell a rose across a room, you are watching the unseen crowd of molecules, still jostling, making the invisible plain.",
+  "body": "Each little grain trembled and jerked about, erratically, forever, as if alive. Brown first wondered if it was the living spark of the pollen. But then he tried dust, and ground-up glass, and powdered rock, and they jittered too. The motion was not life. It was something in the water.\n\nFor nearly eighty years no one could say what. Then, in nineteen oh five, when I was a young patent clerk in Bern, I tried an idea. Suppose water is really made of molecules, countless tiny pieces, rushing about and colliding. A pollen grain, thousands of times bigger than a molecule, is being hit from every side, all the time. If the hits were exactly balanced, the grain would stay still. But by chance, at any moment, a few more molecules hit from the left than from the right, and the grain gets a small push. A moment later, the push is from another side. The grain wanders about in a drunken walk, and the distance it strays grows with the square root of the time, not directly with it.\n\nI could write down a formula. It said how far a grain of a given size should drift in a given time at a given temperature, and the formula involved the size of the molecules themselves. If the experiments agreed, the atoms would no longer be a convenient fiction. They would be measurable.\n\nIn France, a physicist named Jean Perrin took up the challenge, and spent years watching tiny balls of gum resin through a microscope, tracing their paths on paper, measuring the zigzag. His numbers agreed with my formula, and he could work out how many molecules there are in a given amount of matter. For many sceptical scientists, that was the end of the argument.\n\nA story is often told that Brown had even tried a fragment of the Sphinx. I cannot tell you whether that is true, and I would not swear to it.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his words. Basis: the botanist Robert Brown's observation in 1827 of pollen grains (from Clarkia pulchella) jiggling in water under a microscope, and his tests with dust and powdered rock to show the motion was not life; Einstein's 1905 paper explaining it as the effect of unseen molecules colliding with the grain, with a formula that let the size of molecules be found; Jean Perrin's careful experiments confirming it (1908), for which he won the 1926 Nobel Prize in Physics. Doubtful: the often-repeated claim that Brown tested a fragment of the Sphinx, which is reported in some accounts and not reliably sourced."
+ },
+ {
+  "id": "p146",
+  "teacher": "rutherford",
+  "title": "The missing partner: how the neutron was found",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "For years I had a hunch that the nucleus of the atom was keeping a secret.",
+  "bridgeOut": "The neutron went on to change the world, for good and ill, since with no charge, it can creep right into the heart of a nucleus, undisturbed.",
+  "body": "The nucleus has positive charge, and positive charges repel each other. A helium nucleus, for instance, has twice the charge of a hydrogen nucleus, but nearly four times the weight. What was making up the rest of the weight? In nineteen twenty, in a lecture, I suggested there might be a particle with the weight of a proton but no electric charge, a sort of close partnership of a proton and an electron, which would be very hard to catch. A particle with no charge leaves no trail, because it does not tug on the atoms it passes.\n\nI told my colleague James Chadwick about it, and he did not forget. For twelve years, in the Cavendish Laboratory, he tried, now and then, to find it, and failed.\n\nThen in the early nineteen thirties, a strange radiation appeared. When a certain kind of particle was fired at the metal beryllium, something very penetrating came out. In Paris, Irene Curie, Marie Curie's daughter, and her husband Frederic Joliot, found that this radiation could knock protons out of paraffin wax with great force. They took it to be gamma rays, a very energetic form of light.\n\nChadwick read their report, and I remember he came to me with a look I knew. He did not believe the explanation. A ray of light, however energetic, could not easily knock a heavy proton out of wax with that much force, any more than a ping-pong ball could knock a cannonball out of the way. Whatever it was had to be heavy. In a fortnight of intense work, in February nineteen thirty-two, he showed that it was a particle of nearly the same mass as the proton, and with no charge. It was the neutron.\n\nI am not sentimental, and I do not claim that I was right in every guess. But I have always thought it was a pleasing episode: the French had the discovery within their hands, and misread it by a whisker, and the Englishman who had been waiting a dozen years knew it at once.\n\nChadwick won the Nobel Prize in nineteen thirty-five.",
+  "source": "Original writing in the spirit of Ernest Rutherford. Basis: Rutherford's 1920 suggestion of a neutral particle in the nucleus; Irene and Frederic Joliot-Curie's 1932 observation that a penetrating radiation from beryllium knocked protons out of paraffin wax, which they took to be gamma rays; James Chadwick's experiments in February 1932 at the Cavendish Laboratory showing it was instead a neutral particle with a mass close to the proton's; Chadwick won the Nobel Prize in Physics in 1935; Chadwick later said the work took about a fortnight of intense effort. Rutherford died in 1937."
+ },
+ {
+  "id": "p147",
+  "teacher": "ctrwilson",
+  "title": "Rain from the sky that is not water: cosmic rays",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I once wondered whether the sky itself was sprinkling radiation upon us, and the best evidence came from a man in a balloon.",
+  "bridgeOut": "It is a quiet shower, and we live in it all our lives, the rain of the sky that is not water.",
+  "body": "Physicists had been puzzled by a little puzzle. A charged electroscope, a sort of tiny gold leaf in a jar, always slowly lost its charge, even when it was shielded and sealed. Something was making the air in the jar conduct a little. The obvious thought was that it was radiation from the rocks and soil of the Earth. If so, going up in a balloon should make the effect weaker.\n\nIn nineteen twelve, an Austrian physicist named Victor Hess took electroscopes up in a balloon, again and again, even above five thousand metres, without much oxygen, and in the cold. And he found, to his surprise, that the higher he went, the faster the electroscopes discharged. It could not be coming from the ground. It was coming from above. Later, Robert Millikan gave it the name cosmic rays.\n\nWe now know what they are. Fast-moving atomic nuclei, mostly protons, flung out by exploding stars and perhaps by other violent places, wander through the galaxy for millions of years and finally strike the top of our atmosphere. There they smash into the air, and break into showers of lesser particles, which break into more, so that a single high-energy ray can spread into millions of pieces by the time it reaches the ground.\n\nOne kind of piece is called a muon. It is a heavy relative of the electron, and it lives for only about two millionths of a second before decaying. At that speed, even moving almost at the speed of light, it should die long before reaching the ground. But it does arrive, in great numbers. The reason is that, for a fast-moving traveller, time runs slowly, as Einstein told us. The muon's clock ticks so slowly that it lives long enough for the journey.\n\nSo right now, something like one or two of these muons passes through your open hand every second, and a great many through your body every minute, having come from the high air, from the stars, and from ages ago. You cannot feel them. They are as gentle as a thought.",
+  "source": "Original writing in the spirit of C. T. R. Wilson. Basis: Victor Hess's balloon flights in 1912, rising to about 5,300 metres with electroscopes, which discharged faster with altitude, showing a radiation coming from space; he shared the 1936 Nobel Prize in Physics; the name cosmic rays was coined by Robert Millikan in the 1920s; Pierre Auger's 1938 observation of air showers; muons made high in the atmosphere reach the ground because time dilation extends their short lives (muon lifetime about two millionths of a second at rest); roughly one muon passes through each square centimetre of the ground every minute, so a hand receives one or two a second."
+ },
+ {
+  "id": "p148",
+  "teacher": "fermi",
+  "title": "The pile under the stands: the first chain reaction",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "On a cold afternoon in December, nineteen forty-two, a group of us gathered in a former squash court under the grandstand of a sports field in Chicago, to see whether a chain reaction could be made to run.",
+  "bridgeOut": "But I remember the quiet of that court, and the rods slowly sliding, and the thought that the pen on the chart was tracing a new thing in the world.",
+  "body": "Let me tell you what that means. The nucleus of a uranium atom can split if a neutron strikes it. When it splits, it gives out a lot of energy, and also a few more neutrons. If those neutrons strike other uranium nuclei, and those split and give out more neutrons, the chain can grow. Like one match lighting two, and two lighting four. The trouble is that the neutrons come out too fast to be caught easily. So we surrounded the uranium with blocks of very pure graphite, a form of carbon, which slows the neutrons down by letting them bounce off its atoms, until they are slow enough to be caught.\n\nWe built it as a pile, layer by layer, uranium and graphite stacked like a great black beehive, a little over six metres high. It was dusty work. The graphite blackened our faces and hands, and the physicists looked like coal miners. Running through the pile we put rods of a metal called cadmium, which swallows neutrons. As long as the rods were in, the chain could not grow. As we pulled them out, a few inches at a time, the clicking of the neutron counters grew faster, and the pen on a chart recorder crept up.\n\nWe had worked out the numbers carefully. We knew about when it should become self-sustaining. At each step, I made a calculation with my slide rule, checking where the next reading should be. Then we stopped for lunch, to be safe. After lunch, the rods were drawn out a little more, and at last the counters merged into a steady roar. The chain reaction was self-sustaining. It ran for about four and a half minutes, at about half a watt, which would not light a torch, and then we pushed the rods back in, and it stopped.\n\nI should say plainly that this was done in a war, and that what followed from it included terrible weapons, as well as power for homes, medicines made by neutrons, and much else. A physicist is not wise just because he can calculate.",
+  "source": "Original writing in the spirit of Enrico Fermi, a paraphrase. Basis: Chicago Pile-1, built by Fermi's team under the stands of the University of Chicago's Stagg Field, in a former squash court, from blocks of graphite and uranium; it first went critical on 2 December 1942; control was by cadmium rods that absorb neutrons; the first run at about half a watt, and a later run at about two hundred watts. Fermi stopped for lunch before the final approach (reported by participants). Written gently, as an account of a physics experiment, with the weapons context acknowledged briefly."
+ },
+ {
+  "id": "p149",
+  "teacher": "rayleigh",
+  "title": "The pitch that drips once in a decade",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Some experiments are short, and some are very, very slow.",
+  "bridgeOut": "The drop will fall at its own pace, which is generally a good principle in all of science.",
+  "body": "Let me tell you about one that is a delight to watch, although nobody has ever seen the thing happen.\n\nIn nineteen twenty-seven, a physics professor at the University of Queensland in Australia named Thomas Parnell wanted to show his students that some materials that look solid are really liquids. He took a lump of pitch, a black tarry stuff, used for sealing boats, which can be smashed with a hammer, and which shatters like glass. He warmed it until it softened, poured it into a glass funnel, and let it settle for three years. Then he cut the end of the funnel, and left it.\n\nThe pitch began to flow. But so slowly! It is about a hundred billion times thicker than water, in the language of the physicist, a hundred billion times more viscous. A drop gathered at the bottom of the funnel, swelling for years, and then at last, after eight years, it fell. Then another began to form.\n\nThe drops have fallen about once a decade since. The ninth fell in April of twenty fourteen. And here is the delightful part: through all those years, nobody has ever seen a drop fall. On one occasion, a camera was set up, and a technical fault meant that it missed the exact moment by minutes. Somebody was always at lunch, or out of the room, or looking the other way. A professor, John Mainstone, looked after the experiment for decades and never saw it, though he came very close.\n\nIn Dublin, a similar experiment begun in nineteen forty-four was filmed at last, in twenty thirteen, by a camera left running.\n\nWhat is the lesson? Viscosity, the stickiness of a fluid, is a matter of degree. Honey flows slowly, tar more slowly, glass in a very old window, by some accounts, hardly at all in many centuries. And the quiet moral for the patient is that the universe does not oblige us by performing when we are watching.",
+  "source": "Original writing in the spirit of Lord Rayleigh. Basis: the University of Queensland pitch drop experiment, begun in 1927 by Thomas Parnell, who poured heated pitch into a funnel and let it settle for three years before cutting the stem in 1930; the drops fall about once every eight to thirteen years; the ninth drop fell in April 2014, and no drop has ever been seen falling by a human witness or captured on camera at the moment (a 2000 webcam missed the eighth drop by a short interval because of a fault); pitch is roughly a hundred billion times more viscous than water. The Trinity College Dublin pitch experiment, begun in 1944, finally had a drop filmed in 2013."
+ },
+ {
+  "id": "p150",
+  "teacher": "kepler",
+  "title": "A New Year's gift of snow",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "In the winter of sixteen eleven, I was crossing the Charles Bridge in Prague with nothing in my pockets, on my way to find a gift for my patron, when a snowflake landed on my sleeve.",
+  "bridgeOut": "That is the nice thing about a small idle question on a snowy bridge: it may last longer than the ones you meant to ask.",
+  "body": "I stopped and looked at it. It was a tiny star, with six points, each one feathered like a fern. I had never really looked at snow before, and I thought: why six? Not five or seven, as one sees in flowers? Why always six, and never a square one or a round one? I took it home and wrote a little book about it, which I gave to my patron as a New Year's present, since I had nothing else to give. I called it On the Six-Cornered Snowflake.\n\nI thought as hard as I could. I thought of bees, who build their honeycombs in hexagons. I thought of the seeds in a pomegranate, squashed together into little six-sided shapes. I thought of piling up cannonballs, the way a sailor stacks them on a ship, and found that the neatest way, with the least wasted space, gives each ball six neighbours around it in a layer. Maybe, I said, the snowflake is made of tiny round particles of water, packing as neatly as they can. I could not prove it, and I ended my book by saying that I would leave the matter open for a chemist to decide.\n\nNowadays, you know that I had guessed right in a roundabout way. Ice is made of water molecules, and they arrange themselves in a regular lattice, with a six-fold symmetry. A snowflake begins as a speck, a bit of dust, in cold cloud. Water vapour settles on it, and freezes, and as it falls through the sky, it grows. The six arms are all in the same air at the same time, so they grow almost alike. But the air changes from moment to moment, in warmth and in damp, and each flake follows its own path through the clouds. That is why no two are quite the same.\n\nIn eighteen eighty-five, a farmer in Vermont named Wilson Bentley took the first photograph of a snowflake through a microscope, and spent his life collecting thousands.\n\nAnd the puzzle I raised about stacking balls, called the Kepler conjecture, took nearly four hundred years to prove by the mathematicians. They found I was right.",
+  "source": "Original writing in the spirit of Johannes Kepler, a paraphrase. Basis: Kepler's short book De nive sexangula (On the Six-Cornered Snowflake), written as a New Year's gift for his patron Johann Matthaus Wackher von Wackenfels in 1611, after a snowflake settled on his coat on the Charles Bridge in Prague; he wondered why snowflakes have six corners and compared it to the packing of spheres, and to honeycombs and pomegranate seeds, without a final answer; Wilson Bentley photographed the first snowflake through a microscope in 1885; snowflakes grow from water vapour freezing on a tiny speck, and the six-fold shape reflects the hexagonal arrangement of water molecules in ice. The proof of Kepler's sphere-packing conjecture came in 1998, with a formal verification completed in 2014."
+ },
+ {
+  "id": "p151",
+  "teacher": "newcomen",
+  "title": "The engine that drew its power from the weight of the air",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "I am not famous.",
+  "bridgeOut": "I do not complain: it is the habit of the age.",
+  "body": "There is no portrait of me that anyone can be certain about. I was an ironmonger in Dartmouth, in Devon, and a lay preacher, and I sold tools to miners.\n\nThat is how I learned the miners' great trouble. The tin and coal mines of England had a hundred ways of going wrong, but the worst was water. As you dug deeper, the water seeped in faster than men or horses could carry it out, and the mines flooded, and the richest seams were lost.\n\nA man named Thomas Savery had already made a steam pump, but it could only lift water a little way. I wanted something better. I spent years of my life, with a friend, a plumber named John Calley, tinkering and failing, until we found an arrangement that worked.\n\nThe idea is surprisingly simple. Have a tall brass cylinder, with a piston that fits snugly inside, and attach the piston by a chain to one end of a great wooden beam, like a seesaw. At the other end of the beam hangs the rod of the pump, down in the mine. First, fill the cylinder with steam from a boiler. The heavy pump rod, hanging at the far end of the beam, pulls its end down, and so draws the piston up, and the cylinder fills with steam. Then, a splash of cold water is sprayed into the cylinder. The steam turns back to water, and shrinks to almost nothing, leaving a space with almost no air in it. And then the weight of the air outside, pressing down on the top of the piston, which is like a mass of a great many pounds, forces the piston down. That pulls the beam, and the pump rod lifts the water.\n\nSo it is not truly the steam that does the pushing, but the atmosphere. We use the steam only to get the air out of the way. I thought it most fitting, for a preacher, to make something out of nothing, or nearly.\n\nOur first great engine began pumping a coal mine near Dudley Castle in seventeen twelve. It ate coal by the cartload, far too much for any other use. But at a coal mine, coal was cheap, so no one minded.\n\nFifty years later, a clever Scot named James Watt saw that we were wasting enormous heat by cooling the cylinder each time, and gave it a separate condenser. He gets the glory.",
+  "source": "Original writing in the spirit of Thomas Newcomen. Basis: the first Newcomen atmospheric engine, installed in 1712 near Dudley Castle in Staffordshire to pump water out of a coal mine; steam was admitted under a piston, then condensed by a spray of cold water, so that the air pressure outside pushed the piston down; it was extremely wasteful of coal but cheap where coal was plentiful; Thomas Savery's earlier steam pump patent (1698); James Watt's separate condenser (1765) made the engine far more efficient. Little is recorded about Newcomen himself, an ironmonger and Baptist lay preacher from Dartmouth in Devon, who died in 1729."
+ },
+ {
+  "id": "p152",
+  "teacher": "ampere",
+  "title": "Two wires that attract: the first law of the current",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "On a Monday in September, eighteen twenty, I was sitting in the audience at the French Academy of Sciences when my friend Arago described something that made my heart race.",
+  "bridgeOut": "Now it is defined from the charge of a single electron, but the old way was a fine one: two wires, hanging side by side in the dark, quietly pulling on one another, as they pulled on me.",
+  "body": "A Danish physicist named Oersted had discovered that an electric current in a wire would make a magnetic compass needle swing. Electricity and magnetism, which everybody had thought to be quite different things, were somehow related. I went home, and within a week I was in my study, with wires and batteries and magnets, trying to learn the rest.\n\nIf a current in a wire acts like a magnet on a compass, I reasoned, then perhaps two wires carrying currents should act upon each other, like two magnets. I hung up two straight wires, side by side and parallel, and passed a current through both, in the same direction. At once, they moved towards each other. When I reversed the current in one of them, they sprang apart.\n\nThat was a very strange result. There were no magnets at all. And the forces were not along the line between the wires, as in gravity or in static electricity, but sideways, at right angles to the flow. I worked at it day and night for weeks, bending wires into coils, and discovering that a coil of wire behaves just like a magnet, with a north end and a south end. I proposed that a magnet is only a great collection of tiny circulating currents, which in a way it is.\n\nAnd then I did what I like best. I turned it into mathematics. I wrote down a precise law for the force between two small pieces of current-carrying wire, depending on their lengths, their distance and their angles, and I tested it with careful experiments. A Scottish physicist named Maxwell, a generation later, was kind enough to call me the Newton of electricity, which I think is rather too generous.\n\nThe unit of electric current, the ampere, is named after me. For decades, it was defined by exactly this effect: the current which, in two very long parallel wires one metre apart, makes each metre of wire feel a force of a certain size.",
+  "source": "Original writing in the spirit of Andre-Marie Ampere. Basis: Hans Christian Oersted's discovery of the magnetic effect of a current (announced July 1820); Francois Arago reported it to the French Academy on 11 September 1820; Ampere began his experiments within a week and showed on 25 September that two parallel wires carrying current in the same direction attract, and in opposite directions repel, and published a mathematical law of the force; Maxwell called Ampere the Newton of electricity; the unit of current, the ampere, was defined from the force between two wires from 1948 and is now fixed by the charge on the electron since 2019. Doubtful: Ampere's absent-mindedness stories are partly legend."
+ },
+ {
+  "id": "p153",
+  "teacher": "blackstone",
+  "title": "The Moon appears before the Tides Court",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "science",
+   "history",
+   "literature"
+  ],
+  "opens": "law",
+  "closes": "history",
+  "satire": true,
+  "bridgeIn": "In the matter of the Sea against the Moon, I beg leave to report what the court was told, for I attended in my wig.",
+  "bridgeOut": "The court, having heard all this, found for the Moon on the first, second and third counts, with costs, which the Moon declined, saying it preferred to be paid in reflected light.",
+  "body": "The complainant, the Ocean, appeared in a very large number of puddles, and said that it had risen and fallen twice a day since before the court could count, which was a great inconvenience to shipping, to bathers and to the owners of seaside cottages. The Ocean alleged that the Moon, a notorious night-loiterer, had been seen directly above at the time of each high water, and must be held to account.\n\nThe Moon, appearing by counsel, a very pale gentleman, entered a plea of partial innocence. First, it said, it did not pull the sea, but only pulled it a little differently from how it pulled the Earth, and it was this difference that caused the trouble. The side of the Earth nearest the Moon was pulled a little harder than the middle, and the middle was pulled a little harder than the far side. The sea on the near side was stretched towards the Moon; the solid Earth was tugged slightly away from the sea on the far side, which left that sea behind. Two swellings, not one. This explained, said counsel, why there were two high tides each day, and not one, to which the Ocean had no sensible answer.\n\nSecond, the Moon pleaded that it did not act alone. A certain Sun, a large and bright defendant, who had been strangely left out of the proceedings, was in fact responsible for about forty-six parts in a hundred of the Moon's effect, though he was a great deal further away. When the Sun and the Moon stood in a line, at new Moon and full, the two pulls combined, and the court saw the high spring tides. When they stood at right angles, at the quarters, the pulls partly cancelled, and one saw the neap tides, the mildest of the month.\n\nThird, the Moon argued that the shape of the shoreline was a matter for the coast. A narrow bay, like a bath tilted at the right pace, could slosh the water to a great height. In the Bay of Fundy, the tide could rise more than fifteen metres, which was nothing to do with the Moon, and everything to do with the bay.",
+  "source": "Original satire in the manner of Sir William Blackstone, in the form of a mock legal hearing; not a historical document. Facts under the jest: tides are raised by the difference in gravity's pull across the Earth, mainly by the Moon and, to about 46 percent of the Moon's effect, by the Sun; spring tides come near new and full Moon when the two pulls line up, neap tides near the quarters when they cross; there are two tidal bulges, one facing the Moon and one on the far side; the shape of coasts and sea basins greatly changes the range, as in the Bay of Fundy in Canada, where it can exceed fifteen metres."
+ },
+ {
+  "id": "p154",
+  "teacher": "gilbert",
+  "title": "When the compass swaps its ends: the reversals of the Earth's field",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "geography"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In my book on the magnet, I said that the Earth itself is a great magnet, and that is why a compass needle points north.",
+  "bridgeOut": "The compass needle, in the end, is only following a restless iron ocean, deep beneath our feet.",
+  "body": "What I did not know, and what could not be known for three hundred years, is that the Earth sometimes changes her mind.\n\nWhen lava cools and hardens, tiny grains of magnetic minerals in it freeze in place, pointing along the direction of the Earth's field at that moment, like compass needles set in stone. In the early twentieth century, scientists studying old volcanic rocks found, to their surprise, that some of them were magnetised the wrong way round, pointing south where they should point north. At first, they thought the rock itself might have some odd property. But as more rocks were collected, from lava flows all over the world, a pattern emerged. At certain times in the past, the entire field of the Earth had flipped, north and south swapping places.\n\nThe most recent time was about seven hundred and eighty thousand years ago. Before that, there were many others, spread unevenly: sometimes a few tens of thousands of years apart, sometimes millions of years apart. There is no regular clock.\n\nThe proof came from the sea. In the nineteen fifties and sixties, ships towing sensitive magnetic instruments across the ocean floors found stripes of rock, running parallel to great ridges in the sea bottom, magnetised alternately one way, then the other. Three young scientists, Vine, Matthews and Morley, realised in nineteen sixty-three why. New rock rises at the ridge and cools, taking the field of the day. As the floor spreads, the record is carried away on both sides, like a tape recording in the rock. It was a great confirmation that the continents drift.\n\nWhat happens during a reversal? Deep below us, in the outer core, a vast ocean of molten iron is stirred by the heat of the Earth. Its slow churning makes the magnetic field, as a dynamo does. Now and then, the pattern of flow changes. The field weakens over some thousands of years, becomes tangled, and then re-forms in the opposite direction.\n\nThere is no great catastrophe in the fossil record at those times, and nothing to lose sleep over.",
+  "source": "Original writing in the spirit of William Gilbert. Basis: rocks record the direction of the Earth's magnetic field when they cool, and show that it has reversed many times; the most recent full reversal, the Brunhes-Matuyama reversal, was about 780,000 years ago; the intervals vary from tens of thousands to many millions of years; stripes of alternating magnetisation on the ocean floor, recognised in the early 1960s by Vine, Matthews and Morley, helped to establish sea-floor spreading and continental drift; the field is made by moving molten iron in the outer core; a reversal takes thousands of years, and the field weakens but does not vanish. No reversal is overdue in any way that threatens sleep."
+ },
+ {
+  "id": "p155",
+  "teacher": "helmholtz",
+  "title": "The speed of a thought: measuring the nerve",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "medicine",
+   "history",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "When I was a young man, my teacher, the great physiologist Johannes Muller, declared that it would never be possible to measure the speed of thought, nor the speed of the signals in our nerves.",
+  "bridgeOut": "It only meant that even thinking takes a little while.",
+  "body": "He said they were too swift. They were as fast as light, perhaps, or perhaps even instantaneous, an act of the living spirit.\n\nI did not agree, and I thought there must be a way.\n\nThe trick was to use a muscle as a clock. I took the leg muscle of a frog, with its long nerve still attached, and arranged it so that the muscle's twitch would draw a line on a smoked glass plate, with a tiny stylus. Then I gave the nerve a small electric shock, first near the muscle, and then far from the muscle, farther up the nerve. In both cases, the twitch followed after a delay. But when I shocked the nerve at the far point, the delay was just a little longer. That little extra time was the time the signal took to travel the extra stretch of nerve. A few thousandths of a second, but measurable.\n\nFrom the distance and the extra time, I found the speed of the signal: about twenty-seven metres per second, the speed of a fast car on a country road. Not light, and not instantaneous. Slow enough to be timed with a pen on a glass.\n\nAfterwards, I tried it on human beings. Volunteers pressed a button when they felt a touch on the skin, first on the toe, and then on the thigh. The difference in time again came out, and showed a speed of between fifty and a hundred metres per second. The signal from your foot takes a perceptible fraction of a second to reach your brain. You are always living, a little, in the past.\n\nI found this a great consolation to the physicist in me. The mind, which seems so quick and spiritual, is made of matter, and the matter keeps time. And knowing that did not make a thought any less wonderful.",
+  "source": "Original writing in the spirit of Hermann von Helmholtz. Basis: Helmholtz's measurements in 1849 and 1850 of the speed of a signal along the nerve of a frog's leg muscle, which he found to be about 27 metres per second, and later measurements on human sensory nerves of roughly 50 to 100 metres per second; his teacher Johannes Muller had thought nerve signals too fast to measure; the speed in fast nerve fibres of mammals can reach about 100 metres per second, while slow ones travel at a walking pace; the signal is an electrical change that travels along the fibre, not a flow of current in the wire sense."
+ },
+ {
+  "id": "p156",
+  "teacher": "young",
+  "title": "The lighthouse lens made of rings",
+  "mood": "calm",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "Of all the uses to which the wave theory of light has been put, I know of none more pleasing than the one that guided ships safely past the rocks.",
+  "bridgeOut": "It is a pleasing thing to think that a theory about waves, argued over in letters, ended up as a warm light on a dark sea, saving lives without ever being seen to do so.",
+  "body": "I came to know a young French engineer named Augustin Fresnel, through letters, when we were both trying to persuade the learned world that light is a wave. He was more clever with mathematics than I, and a better experimenter, and in the end his work carried the day. I was glad to be beaten by him, and I told him so.\n\nHe was also a practical man. He worked for the French lighthouse service, and in the eighteen twenties, he took on its problem. Lighthouses at that time burned lamps in front of mirrors, which threw a feeble beam. A big glass lens, a thick one, would bend the light better, but it had to be very thick to be wide, and thick glass is heavy, costly to make, and swallows a good deal of the light.\n\nFresnel saw that most of the glass in a thick lens does nothing but carry the curve along. What matters is the angle of the surface at each point. So he cut away the unneeded glass and kept only the curved surfaces, as a series of rings, stepped one inside another, like a flattened set of nested bowls. At the centre, a round lens; around it, ring after ring of glass prisms, each ring angled to bend the light into the same horizontal beam. Above and below, more prisms, bending the lamp's light that would otherwise have gone to the sky or the sea back into the beam.\n\nThe result was a lens that was light, thin and could be made large, and which gathered much of the light of a single flame into one bright shaft. It was first set up in eighteen twenty-three at the lighthouse of Cordouan, at the mouth of the Gironde. Sailors saw its glow from far further than they ever had before, and the old lamps were replaced, all along the coasts of Europe and America.\n\nFresnel died four years later, still in his thirties, worn out by illness. The glass rings he designed still shine on distant headlands, and are used in the lenses of projectors, and in the thin plastic sheets that magnify a page.",
+  "source": "Original writing in the spirit of Thomas Young. Basis: Augustin Fresnel's lighthouse lens, made of concentric rings of glass prisms, which captured and bent far more light than a solid lens or mirror while using a fraction of the glass; first used in 1823 at the Cordouan lighthouse in the Gironde estuary in France; Fresnel, an engineer for the French lighthouse commission, did the work after his wave theory of light, which Young supported in letters; Fresnel died in 1827, aged 39, of tuberculosis; Fresnel lenses lit coasts until the late twentieth century, and lighthouse light could be seen for many miles, as much as thirty or more."
+ }
+]

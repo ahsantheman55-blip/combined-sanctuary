@@ -1,0 +1,284 @@
+[
+ {
+  "id": "p127",
+  "teacher": "archimedes",
+  "title": "Counting the sand that would fill the universe",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "There are people, King Gelon, who think that the grains of sand cannot be counted, that their number is infinite.",
+  "bridgeOut": "With patience and a good notation, the mind can reach further than the imagination, which is the quiet power of mathematics.",
+  "body": "Others say the number is finite, but that no number has ever been named large enough to express it.\n\nI wrote a little book to show that both are wrong. I set myself a cheerful challenge: not merely to count the sand on the beaches of Sicily, or of the whole Earth, but to count how many grains of sand it would take to fill the entire universe.\n\nThe Greek numbers of my day ran out quite early. Our largest named number was the myriad, ten thousand, and a myriad of myriads, a hundred million, was about as far as most people cared to go. So first I had to invent a way of naming larger numbers. I called a myriad of myriads the first order of numbers. Then I used that as a new unit, and counted up in it, to make a second order, and a third, and so on, until I had a ladder of numbers reaching up to sizes no one had ever needed before.\n\nThen I measured the universe, as best I could. I took the largest size the astronomers of my time allowed, and even assumed a larger one, to be safe. I estimated how many grains of sand would fit in a poppy seed, and how many poppy seeds would fit across a finger's breadth, and worked my way outwards, step by careful step, to the size of the heavens.\n\nMy answer, written in your numbers, was less than a one followed by sixty-three noughts. An enormous number, but a number. Finite. Nameable. The sand of the universe could be counted, in principle, and I had counted it.\n\nIn the same little book, I mentioned an idea of my friend Aristarchus of Samos, that the Earth goes round the Sun, and that the stars are so far away that the Earth's journey makes no difference to how they look. I used his larger universe for my sand, because it was the biggest on offer. That is the only place his idea survives from ancient times, tucked into my book about sand.\n\nI like to think the book teaches something gentle. Things that seem beyond counting often are not.",
+  "source": "Original writing in the spirit of Archimedes of Syracuse, a paraphrase. Basis: Archimedes' The Sand Reckoner, addressed to King Gelon of Syracuse (third century BC), which invented a system for naming very large numbers and estimated that the number of grains of sand needed to fill the universe, as he sized it, would be less than a number we would write as ten to the power sixty-three; it also preserves the only ancient report of Aristarchus of Samos's proposal that the Earth goes round the Sun."
+ },
+ {
+  "id": "p128",
+  "teacher": "eratosthenes",
+  "title": "A shadow, a well and the size of the Earth",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "geography",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "I was the librarian of the great library of Alexandria, and one day I read a report that in the town of Syene, far to the south, on the longest day of the year, at noon, the Sun shone straight down into a deep well, lighting the water at the bottom, and upright pillars cast no shadow at all.",
+  "bridgeOut": "It only needs two shadows and a willingness to believe in geometry.",
+  "body": "That meant the Sun was directly overhead at Syene, at that moment. But in Alexandria, on the same day, at the same hour, I knew that a pillar does cast a shadow, a short one. The Sun is not quite overhead.\n\nNow, the Sun is so far away that its rays arrive at the Earth as parallel lines, like rain falling straight down everywhere. If the Earth were flat, those parallel rays would make the same shadow in Syene and in Alexandria. The fact that they made different shadows meant that the ground itself was curved between the two places, tilted at a different angle to the Sun.\n\nSo I measured the angle of the shadow in Alexandria. It was about a fiftieth of a full circle. That meant that the distance from Alexandria to Syene must be about a fiftieth of the way round the whole Earth. And the distance between the two towns was known, roughly, from the surveyors and the camel caravans: about five thousand stadia. Multiply by fifty, and the whole circumference of the Earth comes to about two hundred and fifty thousand stadia.\n\nHow good was that? It depends on which stadion I used, for the length of a stadion varied from place to place. By some reckonings I was within a few parts in a hundred of the truth. By others, I was a little further off. Either way, with a stick, a shadow, a story about a well and a little geometry, I had measured the size of the whole world, without leaving Egypt.\n\nI must confess the well may be a pretty addition by later storytellers. The shadow and the arithmetic are the heart of it.\n\nWhat pleases me most is that anyone can do this. Two friends, far apart, each measuring the shadow of a stick at noon on the same day, can find the size of the Earth. The planet is not too big to be measured.",
+  "source": "Original writing in the spirit of Eratosthenes of Cyrene, a paraphrase. Basis: Eratosthenes' measurement of the Earth's circumference (third century BC), as reported by Cleomedes, using the angle of the Sun's shadow at Alexandria at noon on the summer solstice (about a fiftieth of a circle, or 7.2 degrees) when the Sun was overhead at Syene (Aswan), and a distance of about 5,000 stadia, giving 250,000 stadia; depending on the length of the stadion used, the result was within a few percent to perhaps fifteen percent of the true value of about 40,000 kilometres. Doubtful: the story of the well at Syene where the Sun shone straight down to the water at midsummer is told by later writers and may be embellished."
+ },
+ {
+  "id": "p129",
+  "teacher": "feynman",
+  "title": "Powers of ten: from a picnic blanket to the edge of everything",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Let us take a journey, slowly, by powers of ten.",
+  "bridgeOut": "We live, it turns out, roughly halfway between the very large and the very small, which is a comfortable place to sleep, and a good place from which to do mathematics.",
+  "body": "Imagine a couple asleep on a picnic blanket in a park, on a warm afternoon. We look down on them from one metre above. We can see the blanket, a book, a bowl of fruit. Now let us rise, ten times higher, every few breaths.\n\nTen metres: the blanket is a square on the grass. A hundred metres: the park, the paths, the trees. A thousand metres: the city streets, the lake shore. Ten kilometres: the whole city spread out like a map. A hundred, a thousand kilometres: the coast, the country, the curve of the land. Ten thousand kilometres: the whole Earth, a blue and white ball, hanging in black space.\n\nKeep rising. A million kilometres: the Earth and the Moon, two small companions. A billion kilometres: the orbits of the inner planets, the Sun a bright star. Ten billion: the whole solar system, its outer planets on wide lonely paths. Then the Sun becomes just one star among others. Each step of ten takes us so much further that soon even light, which could circle the Earth seven times in a second, takes years to cross the view.\n\nRise further. The stars crowd into a great spiral, our galaxy, the Milky Way, a hundred thousand light-years across. Further, and it is one among a cluster of galaxies. Further still, and the galaxies form threads and sheets, a great cosmic web, with vast empty spaces between. And at about a one followed by twenty-six noughts, in metres, we reach the edge of what can be seen at all, the observable universe.\n\nNow let us come home, falling back down, step by step, to the picnic. And keep going, down, into the back of a sleeping hand. A tenth of a metre: the hand fills the view. A hundredth: the lines of the skin. Smaller: cells. Smaller: the coiled strands of DNA inside them. Smaller: single atoms, fuzzy clouds of electrons. Smaller still, at a ten-thousandth of the atom's size, the nucleus. And inside that, the protons, with their quarks, at about a millionth of a billionth of a metre.\n\nFrom the edge of the universe to the heart of a proton, there are about forty steps of ten. The picnic is somewhere in the middle.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the short film Powers of Ten by Charles and Ray Eames (1977), which zooms out from a picnic in Chicago by a factor of ten every ten seconds to the scale of the observable universe, and back in to the scale of a proton; approximate sizes: Earth about 13,000 kilometres across, the Solar System to Neptune about 9 billion kilometres, the Milky Way about 100,000 light-years, the observable universe about 93 billion light-years across; an atom about a tenth of a billionth of a metre, a proton about a million-billionth of a metre."
+ },
+ {
+  "id": "p130",
+  "teacher": "laplace",
+  "title": "The metre, cut from the meridian",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In seventeen ninety-one, in the middle of the Revolution, the French Academy of Sciences set out to make a measure of length that would belong to everyone, for all time.",
+  "bridgeOut": "But I like to remember its beginning, two men climbing towers across a nation in turmoil, measuring the Earth with triangles, so that a merchant in Lyon and a farmer in Brittany might trust the same length of cloth, which is a very good kind of science.",
+  "body": "Before then, France had hundreds of different measures. A foot in one town was not a foot in the next. Merchants cheated with them, and lords used them to squeeze their tenants. The Revolution wanted a measure taken from nature itself, which no king could change, and which any nation could check. I sat on the commission that chose it.\n\nWe decided that the new unit, the metre, would be one ten-millionth of the distance from the North Pole to the equator, measured along the line of longitude that runs through Paris. The Earth itself would be the ruler.\n\nOf course, no one could walk from the Pole to the equator. So two astronomers, Delambre and Mechain, were sent to measure a part of the line, from Dunkirk on the northern coast to Barcelona in Spain, and from that part, with mathematics, we would calculate the whole. They used a method of triangles, climbing church towers and hilltops, sighting from one to the next with fine instruments, building a chain of triangles across the whole country.\n\nIt took them seven years. They worked through war and revolution. They were arrested as spies, their signals mistaken for plots; their instruments seized; their assistants quarrelled; their towers were knocked down. Mechain was badly injured in an accident with a water pump in Spain.\n\nAnd Mechain carried a secret. At Barcelona, his measurements of the stars, made at two different places, did not quite agree, by a tiny amount. He could not find his error, and it tormented him. He hid it, and fretted over it for the rest of his life, and went back to Spain to try to correct it, and died there of fever. Only many years later were his private notebooks read, and the anguish of an honest man laid bare.\n\nIn the end, the metre was made in platinum, in seventeen ninety-nine, and the world slowly adopted it. Today it is no longer defined by the Earth, but by the speed of light, as the distance light travels in a small fraction of a second, so that anyone in any laboratory in the universe could reproduce it.",
+  "source": "Original writing in the spirit of Pierre-Simon Laplace. Basis: the French Academy of Sciences' decision in 1791 to define the metre as one ten-millionth of the distance from the North Pole to the equator along the meridian through Paris; the survey by Jean-Baptiste Delambre and Pierre Mechain from Dunkirk to Barcelona (1792 to 1798), during the Revolution; the platinum metre of 1799; Mechain's private anguish over a small discrepancy in his measurements at Barcelona, which he concealed (told by Ken Alder in The Measure of All Things, 2002); the metre was redefined by the speed of light in 1983. Laplace sat on the commission."
+ },
+ {
+  "id": "p131",
+  "teacher": "kelvin",
+  "title": "The kilogram that lived in a vault",
+  "mood": "wry",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "law"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "For more than a century, the kilogram was a thing, a single, particular thing, and it lived in a vault near Paris.",
+  "bridgeOut": "The kilogram has now become a thing you can know anywhere, and I think that is a fine piece of engineering, and a just settlement in law.",
+  "body": "It was a little cylinder of platinum and iridium, about the size of a plum, polished to a soft shine. It was made in the eighteen eighties and placed in eighteen eighty-nine in a locked vault at Sevres, outside Paris, under three nested glass bell jars, like a precious cheese. By international agreement, its mass was the kilogram, exactly, by definition. Every set of scales in the world, every bag of flour, every dose of medicine, was ultimately traced back to it.\n\nI always thought this an uncomfortable arrangement. I argued that our units should be based on things in nature that never change, the properties of atoms and light, which are the same in Paris and in Peking and on the farthest star. A lump of metal can be scratched, or dropped, or gather dust, or lose a few atoms each time it is cleaned.\n\nAnd so it proved. Every few decades, the official copies held by different nations were brought back to Sevres and weighed against the original. And they did not quite agree. Over a century, they had drifted apart, by amounts as small as the weight of a grain of sand, but real. Either the copies had grown heavier, or the original had grown lighter, and there was no way to tell which, because the original, by definition, could not change. If it lost a speck of dust, the whole world's kilogram changed with it.\n\nIn my time, there was no way to do better. But in your century, the problem was solved, with a wonderful machine invented by an Englishman named Bryan Kibble, at the National Physical Laboratory. It balances the weight of a mass against an electromagnetic force, measured with such precision that it links the kilogram to one of the fundamental constants of nature, Planck's constant, which governs the quantum world.\n\nIn twenty nineteen, by international agreement, the kilogram was redefined. It no longer depends on the little cylinder in the vault, but on a fixed value of Planck's constant. Now, in principle, anyone with the right apparatus, anywhere in the universe, could make a perfect kilogram.\n\nThe old cylinder is still there, under its three bell jars, retired with honour, like an old judge. It weighs, I am told, about one kilogram.\n\nI said once that when you can measure what you are speaking about, you know something about it.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: the International Prototype of the Kilogram, a cylinder of platinum and iridium made in the 1880s and kept since 1889 under three glass bell jars in a vault at the International Bureau of Weights and Measures at Sevres near Paris; comparisons showed the official copies drifting by tens of micrograms relative to it; the redefinition of the kilogram in terms of the Planck constant, agreed in November 2018 and in force from 20 May 2019, using the Kibble balance invented by Bryan Kibble at the National Physical Laboratory in 1975. Kelvin argued for units based on unchanging natural constants; his reported remark that when you can measure what you are speaking about you know something about it is a paraphrase of his 1883 lecture."
+ },
+ {
+  "id": "p132",
+  "teacher": "feynman",
+  "title": "The strange number one hundred and thirty-seven",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "There is a number in physics that has haunted many good physicists, and it is roughly one divided by one hundred and thirty-seven.",
+  "bridgeOut": "It is good to have a mystery to fall asleep on, sitting right there, plainly, in a philosophy of numbers.",
+  "body": "It is called the fine-structure constant. It tells you how strongly light and electrons pull on each other, how strong electromagnetism is, compared with some natural standard. It controls the colours atoms give out, how tightly electrons are held, how chemistry works, how light bounces off things. Change it a little, and the whole world would be different. Stars might not shine as they do. Atoms might not hold together in the same way.\n\nNow, here is what makes it strange. Most numbers in physics have units. The speed of light is so many metres per second; but if you measured in feet or miles, the number would change. The fine-structure constant has no units. It is a pure number, the same whether you measure in metres or inches, on Earth or on Mars, for any creature that ever did physics anywhere. Any civilisation in the universe that studied electricity would find the same number: about one over one hundred and thirty-seven point oh three six.\n\nAnd nobody knows why it has that value. We can measure it to about ten decimal places, with exquisite precision. We can use it to calculate things, and the calculations agree with experiment better than almost anything else in science. But nobody can derive it. Nobody can say why it is one hundred and thirty-seven and not one hundred, or two hundred. It is as if nature has a number written on its sleeve and will not tell us where it came from.\n\nI once called it one of the great mysteries of physics, a magic number that comes to us with no understanding. People have tried to explain it with numerology, playing with pi and twos and threes, and come up with formulas that nearly match, but they are just games.\n\nMy friend Wolfgang Pauli was fascinated by it all his life. There is a story, which I give you with caution, that when he died, it was in room one hundred and thirty-seven of a hospital in Zurich. It is the kind of story physicists like to tell each other late at night.\n\nPerhaps one day someone will find a deeper theory from which the number falls out naturally. Or perhaps it is just the way our universe happens to be, one roll of the dice among many. I do not know. I rather like not knowing.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the fine-structure constant, a pure number about 1 divided by 137.036, which sets the strength of the electromagnetic force and was introduced by Arnold Sommerfeld in 1916; Feynman wrote in QED (1985) that it is one of the greatest damn mysteries of physics, a magic number that comes to us with no understanding, paraphrased here. Doubtful: the story that Wolfgang Pauli, who was fascinated by the number, died in room 137 of a Zurich hospital in 1958 is often told and may be embroidered."
+ },
+ {
+  "id": "p133",
+  "teacher": "maxwell",
+  "title": "Why a soap bubble is round",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Blow a soap bubble and watch it float away, and you will notice that it is always round.",
+  "bridgeOut": "The bubble is round because it is lazy, in the best possible sense, and that is a lovely piece of mathematics floating past.",
+  "body": "Not a cube, not an egg, but a sphere. Why?\n\nThe skin of a soap bubble is pulled tight, like the skin of a drum, by a force called surface tension. The molecules at the surface of the liquid are tugged inwards by their neighbours, so the surface always tries to make itself as small as it can. A stretched film is like a crowd of people all holding hands and pulling gently inwards.\n\nNow the bubble has a certain amount of air inside it, which it must hold. And the question becomes: of all the shapes that hold a given amount of air, which has the smallest skin? The answer, which mathematicians proved long ago, is the sphere. No other shape encloses so much with so little. So the bubble, simply by pulling its skin as tight as it can, makes itself into a perfect sphere.\n\nThe same reason makes raindrops round when they are small, and makes the drops of dew on a spider's web into little glass beads. A Belgian scientist named Plateau spent years studying the shapes soap films make when they meet, and found that they always meet in threes, at equal angles, the most economical way possible.\n\nNature, left to herself, is wonderfully thrifty.",
+  "source": "Original writing in the spirit of James Clerk Maxwell. Basis: surface tension, which pulls a liquid surface to the smallest area it can have for the volume it holds; a sphere encloses a given volume with the least surface area (the isoperimetric property); Joseph Plateau's studies of soap films (1873); Maxwell wrote the article on capillary action for the ninth edition of the Encyclopaedia Britannica (1876)."
+ },
+ {
+  "id": "p134",
+  "teacher": "somerville",
+  "title": "Why the Moon shows us one face, and is slowly drifting away",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Have you ever noticed that the Moon always shows us the same face?",
+  "bridgeOut": "But it will still be showing the same quiet face, as it showed to the first people who ever looked up, which is one of the gentlest constants in all of history.",
+  "body": "The same dark patches, the same pattern that some see as a man and others as a rabbit, night after night, for all of human history.\n\nThe Moon does spin. But it turns exactly once each time it goes round the Earth, so that the same side always faces us, like a dancer circling a partner while keeping her eyes fixed upon his. The far side was unseen by any human eye until a spacecraft photographed it in nineteen fifty-nine.\n\nThis is no coincidence. Long ago, the young Moon spun faster. But the Earth's gravity pulled on it unevenly, stretching it slightly into an egg shape, raising tides in its solid rock. As the Moon turned, those bulges were dragged round, and the friction slowly braked its spin, until at last it turned just once per orbit, and settled, facing us for ever. Astronomers call it tidal locking.\n\nAnd the Moon is doing something similar to us. Its pull raises the tides in our oceans. As the Earth turns beneath those bulges of water, the friction is very slowly braking the Earth's spin. Our days are getting longer, by a tiny amount, a couple of thousandths of a second each century.\n\nThere is a beautiful record of this in the rocks. Corals grow a fine layer each day, and a thicker band each year, like the rings of a tree. In fossil corals about four hundred million years old, some scientists have counted about four hundred daily layers in a year. In those ancient seas, the days were shorter, perhaps twenty-two hours, and there were more of them in a year. The counts are not exact, but the story they tell is consistent.\n\nAnd as the Earth slows, the Moon is pushed gently away, by the same exchange of spin. In nineteen sixty-nine, the astronauts of Apollo eleven left a small panel of mirrors on the Moon's surface. Since then, scientists on Earth have fired lasers at those mirrors and timed the light's return, and found that the Moon is moving away from us by about three point eight centimetres every year, about as fast as your fingernails grow.\n\nSo the Moon that will rise over the sea long after us will be a little smaller in the sky, and the days a little longer.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: tidal locking, by which the Earth's tides on the Moon long ago slowed its spin until it turns once per orbit, always showing the same face; the Moon's tides on the Earth slowly lengthen the day and push the Moon outwards, at about 3.8 centimetres a year, measured by laser reflections from mirrors left by Apollo astronauts from 1969; studies of growth bands in fossil corals of the Devonian period, about 400 million years ago, suggest a year of roughly 400 days, so days were about 22 hours (an approximate estimate, flagged as such)."
+ },
+ {
+  "id": "p135",
+  "teacher": "hipparchus",
+  "title": "The seasons come from a tilt, not a distance",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "Many people believe that summer comes because the Earth is nearer the Sun, and winter because it is further away.",
+  "bridgeOut": "So the tilt that gives us our seasons is itself slowly turning, over ages far longer than all of written history.",
+  "body": "It is a natural thought, but it is not so.\n\nIn fact, the Earth is closest to the Sun in early January, in the depths of the northern winter, and furthest away in early July. The difference in distance is small, only a few parts in a hundred, and it makes little difference to the seasons.\n\nThe true cause is a tilt. The Earth spins like a top, and its axis, the line from North Pole to South Pole, is not upright compared with its path round the Sun. It leans over, by about twenty-three and a half degrees. And it keeps leaning the same way in space, all year round, pointing always towards the same place among the stars.\n\nSo for half the year, the northern half of the Earth leans towards the Sun. The Sun climbs high in the sky at noon, its rays strike the ground more directly, concentrated, warm, and the days are long, so the land has many hours to soak up warmth. That is summer in the north. Six months later, on the other side of its journey, the Earth is still leaning the same way in space, but now that means the north leans away from the Sun. The Sun stays low, its rays slant thinly across the land, the days are short, and it is winter. Meanwhile, in the southern half of the world, it is the other way round. When it is winter in Batley, it is summer in Sydney.\n\nI was an astronomer on the island of Rhodes, and I spent many years measuring the positions of the stars. And I found something strange. Comparing my measurements with those made by astronomers a century and a half before me, I found that the whole pattern of the stars had shifted slightly, relative to the points in the sky that mark the seasons. The equinoxes were creeping slowly backwards against the stars.\n\nWe now know why. The Earth's tilted axis is itself slowly wobbling, like the axis of a spinning top that sways round in a circle, taking about twenty-six thousand years to go round once. Today the North Pole points almost at the Pole Star. In about twelve thousand years, it will point near the bright star Vega.",
+  "source": "Original writing in the spirit of Hipparchus of Nicaea, a paraphrase. Basis: the Earth's axis is tilted by about 23.4 degrees to its orbit, so that each hemisphere leans towards the Sun for half the year, giving longer days and higher Sun; the Earth is actually closest to the Sun in early January (perihelion), during the northern winter; Hipparchus discovered the precession of the equinoxes (about 130 BC), now known to be a slow wobble of the Earth's axis with a period of about 26,000 years; the Pole Star changes over the millennia."
+ },
+ {
+  "id": "p136",
+  "teacher": "newton",
+  "title": "Why the stars twinkle and the planets do not",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "On a clear night, the stars twinkle, flickering and shimmering, sometimes flashing with little sparks of colour.",
+  "bridgeOut": "So the twinkle that children sing about is really the restless air of our own planet, breathing between us and the stars, which is a very pleasant piece of science.",
+  "body": "But the planets, Venus, Jupiter, Mars, shine with a steady light. Why the difference?\n\nThe twinkling is not in the stars at all. It is in our air. The air above us is never perfectly still. It is full of moving pockets, some a little warmer, some a little cooler, drifting and churning. Each pocket bends light very slightly differently, as glass of different thickness would. So a ray of starlight coming down through the air is nudged this way and that, hundreds of times a second, and its brightness and position quiver. That quivering is the twinkle.\n\nA star is so far away that it is a tiny point of light, even in the largest telescope. Every little nudge of the air moves the whole of it, so it flickers strongly. A planet is much nearer, and though it looks like a point to the naked eye, it is really a tiny disc. Each part of the disc is nudged differently, and the flickerings from different parts average out, so the planet shines steadily.\n\nI noticed in my book on light that this trembling of the air spoils the view through telescopes, and I suggested that the remedy might be to place them on the tops of the highest mountains, above the thickest air, where it is serene and quiet. In your age, they have done just that, and better still, they have sent telescopes up into space, above the air altogether, where the stars do not twinkle at all.",
+  "source": "Original writing in the spirit of Isaac Newton. Basis: twinkling, or scintillation, caused by turbulent cells of air of slightly different temperature and density bending starlight this way and that; planets show a small disc rather than a point, so the fluctuations average out and they shine more steadily; Newton noted in Query 28 of the Opticks that the trembling of the air limits telescopes and that the remedy is a most serene and quiet air, such as may perhaps be found on the tops of the highest mountains above the grosser clouds, an idea fulfilled by mountain observatories and space telescopes."
+ },
+ {
+  "id": "p137",
+  "teacher": "feynman",
+  "title": "The bath, the plughole and the myth of the swirling hemispheres",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "geography"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "People will tell you that water going down a plughole swirls one way in the northern hemisphere and the other way in the southern.",
+  "bridgeOut": "It just does not care about your bath.",
+  "body": "Some tourists near the equator are even shown a demonstration with a basin, moving a few steps north or south of a line. It is a nice story. It is not true, at least not for your bath.\n\nThere is a real effect behind it. The Earth spins, and that spin has a gentle influence on anything moving over large distances. In the northern hemisphere, it nudges moving air and water a little to the right; in the southern, to the left. This is the Coriolis effect. For great weather systems, hundreds of kilometres across, lasting for days, the nudges add up, and that is why hurricanes and depressions spin anticlockwise in the north and clockwise in the south.\n\nBut a bath is tiny, and drains in a minute or two. The Earth's nudge on the water in it is minute, much weaker than the little swirls left over from filling the bath, or the shape of the tub, or the way you pulled the plug, or someone stirring the water with an elbow. Those decide which way it goes. Try it at home a few times, and you will find it goes either way.\n\nSome patient scientists have managed to see the Earth's effect in a large, round tank, letting the water stand perfectly still for a day before opening a tiny drain. Then, yes, it swirls the expected way. But that takes great care.\n\nI like this one because the real truth is better than the myth. The world is spinning, and it does steer the weather.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: the Coriolis effect, caused by the Earth's rotation, which sets large weather systems turning anticlockwise in the northern hemisphere and clockwise in the southern; for a bath or sink, the effect is far too weak compared with the leftover swirls from filling, the shape of the basin and the way the plug is pulled, so water drains either way in both hemispheres; careful experiments in very still, large tanks (for example by Ascher Shapiro at MIT in 1962) have detected the Earth's effect, but only with great care."
+ },
+ {
+  "id": "p138",
+  "teacher": "aristotle",
+  "title": "Does hot water freeze faster than cold?",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In my book on the weather, I wrote down something that people in my time believed: that water which has been heated first will freeze more quickly than water that was cold to begin with.",
+  "bridgeOut": "That is the right spirit for science: notice something odd, and ask again, even when your teachers smile.",
+  "body": "I noted that some people, wanting to cool water quickly, would first set it in the sun.\n\nIt sounds absurd. Surely hot water must first cool down to the temperature of the cold water, and then follow the same path to freezing, so it can only take longer. And yet the idea has refused to die. Francis Bacon mentioned it, and Descartes.\n\nThen, in nineteen sixty-three, a schoolboy in Tanzania named Erasto Mpemba was making ice cream in a cookery class. The pupils were supposed to let their boiled milk mixture cool before putting it in the freezer. Mpemba, worried that he would lose his space in the freezer, put his in hot. And he noticed that it froze before his classmates' cold mixtures. When he asked his teachers why, they told him he was confused. But he persisted, and when a visiting physics professor, Denis Osborne, came to his school, he asked him. Osborne tried it in his laboratory, and found that, under some conditions, the hot water did seem to freeze first. They published a paper together, and it is now called the Mpemba effect.\n\nIs it real? Here I must be honest, as a philosopher should be. Many explanations have been offered: that hot water evaporates faster, so there is less of it to freeze; that it holds less dissolved gas; that it sets up stronger currents as it cools; that it melts a little of the frost beneath its container and makes better contact with the cold. But careful experiments give mixed results, depending on the containers, the freezer and exactly what one means by frozen. One thorough recent study found no clear effect at all, when everything was carefully controlled.\n\nSo the matter is not settled. Perhaps it happens sometimes, for ordinary reasons. Perhaps it is mostly a trick of conditions. I find it delightful that a question I wrote down more than two thousand years ago is still argued about, and that the most famous modern witness was a schoolboy who would not be told he was confused.",
+  "source": "Original writing in the spirit of Aristotle, a paraphrase. Basis: Aristotle's Meteorology mentions that water previously heated freezes more quickly, and that some people put water in the sun first for this reason; Francis Bacon and Descartes also mentioned the idea; Erasto Mpemba, a schoolboy in Tanzania, noticed in 1963 that hot ice-cream mix froze faster than cold, and published with the physicist Denis Osborne in 1969, so it is called the Mpemba effect; whether it really happens, and why, is still debated, and a careful study in 2016 found no clear evidence under controlled conditions. It is flagged here as uncertain."
+ },
+ {
+  "id": "p139",
+  "teacher": "faraday",
+  "title": "The chemical history of a candle",
+  "mood": "tender",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "science",
+   "chemistry",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "with": [
+   "tyndall"
+  ],
+  "bridgeIn": "Every Christmas, at the Royal Institution in London, I gave lectures for young people, and the ones they remember best were about a candle.",
+  "bridgeOut": "And the candle still burns the same way, carrying gravity and heat and chemistry and light in one small flame, which is the whole history of science, held in your hand.",
+  "body": "I chose the candle on purpose. I said to the children, and I say it to you now: There is not a law under which any part of this universe is governed which does not come into play, and is touched upon in these phenomena. A candle is a door into the whole of natural philosophy.\n\nLight a candle and look at it closely. The wick is surrounded by a little cup of melted wax, a perfectly formed bowl, kept cool at its edges by the current of air rising round the candle, which is why the candle does not simply melt down into a puddle. The liquid wax climbs up the wick, drawn up between its fibres, as water climbs into a lump of sugar or oil climbs a lamp wick. At the top, the heat turns it into vapour, and the vapour burns.\n\nThe flame itself is not a solid thing. It is a place where wax vapour meets the oxygen of the air. Hold a cold spoon in the flame and you will find soot on it, little particles of carbon which, glowing white hot in the flame, give the candle its light. A candle flame shines because it is full of tiny burning specks of charcoal. And if you blow out a candle and quickly bring a match to the smoke, the flame will leap back down the trail of vapour to the wick.\n\nAnd where does the candle go? It does not vanish. It becomes water and carbon dioxide, which rise invisibly into the room. Hold a cold glass over the flame, and you will see it mist with the water the candle has made. The same burning goes on, gently, in your own body, as you turn your food and the oxygen you breathe into warmth and breath.\n\nMy friend John Tyndall, who came after me at the Institution, used to say that I gave those lectures with the delight of a boy. I think that is true. I was a bookbinder's apprentice who had once sat in the gallery of that very theatre, listening to Humphry Davy, scribbling notes, longing to understand. I wanted every child in the audience to feel what I had felt.\n\nThe lectures still go on, every Christmas, nearly two hundred years later.",
+  "source": "Original writing in the spirit of Michael Faraday. The quotation is checked word for word against The Chemical History of a Candle (Project Gutenberg ebook 14474), the six Christmas lectures for young people that Faraday gave at the Royal Institution in 1848 and again in 1860, edited by William Crookes. The Christmas lectures, begun by Faraday in 1825, still continue. John Tyndall, who succeeded Faraday at the Royal Institution and wrote Faraday as a Discoverer (1868), appears as an imagined listener.",
+  "quotes": [
+   {
+    "text": "There is not a law under which any part of this universe is governed which does not come into play, and is touched upon in these phenomena.",
+    "source": "Michael Faraday, The Chemical History of a Candle (lectures of 1860, published 1861; Faraday died 1867, public domain), Project Gutenberg 14474",
+    "of": "faraday"
+   }
+  ]
+ },
+ {
+  "id": "p140",
+  "teacher": "galileo",
+  "title": "The glass that showed the warmth of the air",
+  "mood": "playful",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "medicine"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "Around fifteen ninety-three, in Padua, I showed my students a simple toy that could see warmth.",
+  "bridgeOut": "So the thermometer by your bed, or the one a nurse slips under your tongue, began with a glass egg warmed in my hands, and water climbing a neck as the evening cooled, which is a pleasing bit of engineering.",
+  "body": "It was a glass bulb, about the size of a hen's egg, with a long thin glass neck. I warmed the bulb in my hands, then turned it upside down and dipped the open end of the neck into a bowl of water. As the air in the bulb cooled, it shrank, and drew a column of water up into the neck. And then, whenever the air in the bulb grew warmer, it swelled and pushed the water down; when it grew cooler, the water rose. The little column of water moved up and down with the warmth of the room, the warmth of a hand, the coming of evening.\n\nIt was not yet a thermometer, for it had no numbers, and it was confused by changes in the weight of the air outside, which also pushed the water up and down. You call it a thermoscope, a warmth-seer. But it was the first instrument that let people watch temperature change, rather than simply feel it.\n\nMy friend, the physician Santorio, saw at once how useful it could be in medicine. He added a scale of marks, and had his patients hold the bulb in their mouths or hands, so that he could measure the heat of a fever and see whether a treatment was working. Feeling a forehead with the back of one's hand was no longer the only way.\n\nLater, instrument makers in Florence sealed the liquid inside the glass, so the outside air could not disturb it. Then, in the early seventeen hundreds, a German instrument maker living in Holland, Fahrenheit, made reliable thermometers with mercury, and gave them a scale that still bears his name. A few years later, a Swedish astronomer, Celsius, made a scale with a hundred steps between the freezing and boiling of water. He put the hundred at freezing and the nought at boiling, which seems backwards to you, and it was turned the right way round soon after he died.\n\nThere is also an ornament sold in shops, a tall glass tube of liquid with little coloured glass bubbles floating at different heights, called a Galileo thermometer. It was not my invention at all. It was made by others in Florence after my death and named after me, which I take as a kindness.",
+  "source": "Original writing in the spirit of Galileo Galilei. Basis: Galileo's thermoscope of about 1593, a glass bulb with a long neck dipped in water, in which the water level rose and fell as the air in the bulb cooled and warmed; Santorio Santorio added a scale for medical use (1612); sealed liquid thermometers developed in Florence in the 1650s; Daniel Gabriel Fahrenheit's mercury thermometer and scale (1714 and 1724); Anders Celsius's scale (1742), originally with 100 for freezing and 0 for boiling, reversed soon after his death. The so-called Galileo thermometer with floating glass bulbs was devised later by the Accademia del Cimento and named after him."
+ },
+ {
+  "id": "p141",
+  "teacher": "somerville",
+  "title": "Waking: the light that has come to your window",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "If you are waking now, and there is a little light at the edge of the curtains, let me tell you where it has come from.",
+  "bridgeOut": "I have spent my life among the laws of the heavens, and I never found a gentler fact than this: that each morning, the universe sends a little of its oldest fire, across all that dark, to say good morning, which is the kind of philosophy one can wake up to.",
+  "body": "Before the Sun rose, the sky began to pale. That was sunlight, already reaching the high air above you, while the ground was still in the Earth's shadow, scattered down to you from far overhead, soft and grey and then faintly blue. The birds noticed it before you did, and began to sing, because their bodies listen to the rising light.\n\nThe sunlight now at your window left the Sun about eight minutes ago. For eight minutes, it crossed the empty dark between the Sun and the Earth, a hundred and fifty million kilometres, without touching anything at all. Then it passed through the air, was softened and scattered and coloured, slipped through the gap in the curtains, and arrived here, in your room, on your pillow.\n\nBut the energy it carries is much older than eight minutes. It was released deep in the heart of the Sun, where hydrogen is pressed into helium, and it spent a very long time, thousands of years at least, working its slow way out through the dense layers of the Sun, before it ever reached the surface and set off towards you. The light on your pillow was begun before there were cities, and finished this morning.\n\nEverything you will do today is, in a sense, powered by that same light. The bread you will eat grew in last summer's sunshine. The breeze outside was stirred by the Sun warming the land. Even the rain, if it rains, is water that sunlight lifted into the clouds.\n\nSo there is no hurry. Lie still a moment longer, and let the light come in. It has come a very long way to wake you, and it does not mind waiting a little while longer.",
+  "source": "Original writing in the spirit of Mary Somerville. Basis: sunlight takes about 8 minutes 20 seconds to travel from the Sun to the Earth; the light itself was made from energy released in the Sun's core long before, by fusion of hydrogen into helium; the morning sky brightens before sunrise because sunlight is scattered by the upper atmosphere; birdsong at dawn is linked to rising light levels. Written as a gentle piece for waking."
+ }
+]

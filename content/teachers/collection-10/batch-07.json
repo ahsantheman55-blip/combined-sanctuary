@@ -1,0 +1,240 @@
+[
+ {
+  "id": "p097",
+  "teacher": "einstein",
+  "title": "Riding beside a beam of light",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "When I was about sixteen, at a school in the little Swiss town of Aarau, I used to daydream about light.",
+  "bridgeOut": "Whether that is a scientific method or a philosophy, I have never quite been able to decide.",
+  "body": "It was a good school for daydreaming. The teachers encouraged us to think for ourselves, to picture things, rather than to memorise. And one picture came back to me again and again. What would it be like, I wondered, to ride alongside a beam of light, at the same speed as the light itself?\n\nIf you run beside a train at the same speed as the train, the train seems to stand still beside you. You could reach out and touch the carriage window, and it would not move. So, I thought, if I rode beside a beam of light at the speed of light, the light would seem to stand still beside me. I would see a wave of light frozen in space, its crests and troughs hanging motionless, like ripples on a pond turned to ice.\n\nBut that seemed wrong, deeply wrong. Nobody has ever seen frozen light, and according to the laws of electricity and magnetism that Maxwell had written, there is no such thing. A light wave that stands still is not a light wave at all. Light, by its nature, must move.\n\nI carried this puzzle with me for ten years, through my university studies in Zurich, through the years when I could not find a teaching post, and into my work as a clerk examining inventions at the patent office in Bern. I would turn it over in my mind on the walk to work, and on Sunday afternoons with friends. Something about speed and time and light did not fit together, and I could not say what.\n\nThe answer, when it came in nineteen hundred and five, was so simple that it frightened me a little. Light always travels at the same speed, whoever is measuring it, however fast they are moving. You can never catch up with it. You can chase a beam of light as fast as you like, and it will still race away from you at the full speed of light. And to make that possible, something else has to give: time and space themselves must stretch and shrink, depending on how you move.\n\nI must tell you, honestly, that I wrote down this story of the boy chasing light many years later, as an old man, and memory has a way of tidying things up. Perhaps the boy did not see as clearly as the old man remembers. But I do believe the puzzle was there, quietly waiting, through all those years.\n\nI have always thought that the gift of imagination is worth more than knowledge. Knowledge is limited to what we already know. Imagination can ride beside a beam of light and ask what it sees.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his own words. Basis: Einstein's later recollection, in his Autobiographical Notes (written 1946, published 1949), that at about sixteen, around 1895 to 1896 while at school in Aarau, Switzerland, he wondered what he would see if he could pursue a beam of light at the speed of light, and that this paradox contained the germ of special relativity (1905). Doubtful: the recollection was written fifty years later, and historians note that the thought experiment's role is clearer in hindsight."
+ },
+ {
+  "id": "p098",
+  "teacher": "einstein",
+  "title": "The one speed that everyone agrees on",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Imagine you are standing on a railway platform, and a train passes at a hundred kilometres an hour.",
+  "bridgeOut": "In a universe where so much depends on your point of view, there is one thing everyone agrees on, and it is the speed of light, which is where all of my science began.",
+  "body": "A passenger on the train throws a ball forward, along the carriage, at twenty kilometres an hour. How fast is the ball going, as you see it from the platform?\n\nThe answer, as everyone knows, is a hundred and twenty. The speed of the train plus the speed of the throw. It is the simplest kind of arithmetic, and for balls and trains, it is very nearly right.\n\nNow suppose, instead of throwing a ball, the passenger switches on a torch, pointing forward. The light leaves the torch at the speed of light, relative to the passenger. How fast does the light travel, as you see it from the platform? Common sense says: the speed of light plus a hundred kilometres an hour.\n\nBut it does not. You will measure the light travelling at exactly the speed of light, no more. The passenger measures the same. Someone in a rocket, rushing past at half the speed of light, measures the same. Everyone, everywhere, however they are moving, measures exactly the same speed for light. It is the one speed in the universe that everyone agrees on.\n\nThis was the starting point of my theory, in nineteen hundred and five. I took it as a principle, a foundation, because the experiments pointed that way, and because Maxwell's equations seemed to demand it. And then I asked: if light really does travel at the same speed for everyone, what else must be true?\n\nWhat must be true is that time and distance are not the same for everyone. If you and the passenger agree on the speed of the light, but you see the train moving and the passenger does not, then you must disagree about something else. And what you disagree about is how long things take, and how long things are. Clocks on the moving train, as you see them, tick a little slower than yours. Rulers on the train, as you see them, are a little shorter, along the direction of motion. And the passenger, looking back at you, sees exactly the same about your clocks and rulers.\n\nFor trains and aeroplanes, these differences are so tiny that no one could notice them. They only become large as you approach the speed of light. But they are real, and they have been measured many times, with clocks on aeroplanes and with fast-moving particles.\n\nSo the old arithmetic of adding speeds is only an approximation, a very good one for slow things. The true rule is more subtle, and it always keeps the speed of light the same.\n\nI find something calming in this.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his own words. Basis: the second postulate of special relativity (1905), that the speed of light in empty space is the same for all observers moving steadily, whatever the motion of the source; the consequence that speeds do not simply add for fast motion; experimental support from the Michelson and Morley experiment (1887) and from many later tests, including light from fast-moving sources such as binary stars and particle beams."
+ },
+ {
+  "id": "p099",
+  "teacher": "einstein",
+  "title": "Why nothing can overtake light",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "science",
+  "bridgeIn": "People often ask me why nothing can go faster than light.",
+  "bridgeOut": "There is a kind of courtesy in that, a limit that keeps cause before effect, which I think is a beautiful piece of physics.",
+  "body": "Why should the universe have a speed limit at all?\n\nLet me try to answer with a picture. Suppose you are in a rocket in empty space, and you fire your engines, and push, and push. At first, your speed grows steadily. Each second of thrust adds the same amount of speed. But as you go faster and faster, something strange begins to happen. Each second of thrust adds a little less speed than the one before. The faster you go, the harder it becomes to go faster still.\n\nIt is as though you were growing heavier as you speed up. In a sense, you are. Your energy of motion has mass, as all energy does, and the more energy you have, the harder you are to push. As you approach the speed of light, the extra mass grows and grows, and the push needed to go a little faster grows without any limit. To reach the speed of light itself would need an infinite amount of energy, more than the whole universe contains. And so no rocket, no ship, no thing with any mass at all, can ever quite reach it.\n\nIn the great machines that physicists build to study particles, like the ring beneath the border of France and Switzerland, protons are pushed round and round, faster and faster, until they are travelling at more than ninety-nine point nine nine nine nine nine nine percent of the speed of light. Each extra push makes them more energetic, but hardly faster. They creep closer and closer to the limit, and never touch it.\n\nLight itself is different. Light has no mass at rest, and so it does not need to be pushed. It is born travelling at the speed of light, and it always travels at exactly that speed, never faster, never slower, in empty space.\n\nThere is a deeper reason for the speed limit, too. The speed of light is not really about light. It is the speed at which any cause can travel to make an effect somewhere else. If anything could go faster, then in some people's view the effect would happen before the cause, and the order of events would be scrambled. You could receive a reply before you sent your letter. The universe seems to protect the order of things, and the speed of light is how it does it.\n\nI sometimes think of the speed of light as the horizon of motion. You can walk towards a horizon all day, and it always stays ahead of you. You can chase light for ever, at greater and greater cost, and it will always, gently, stay ahead.",
+  "source": "Original writing in the spirit of Albert Einstein, a paraphrase and not his own words. Basis: in special relativity, the energy needed to accelerate a body with mass grows without limit as its speed approaches the speed of light, so no material body can reach or exceed it; particles in accelerators such as the Large Hadron Collider reach over 99.999999 percent of the speed of light; massless things such as light always travel at exactly that speed; the speed of light is also the greatest speed at which cause and effect, information, can travel."
+ },
+ {
+  "id": "p100",
+  "teacher": "aristotle",
+  "title": "The uncuttable: why I argued against the atom",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "Long before me, in the city of Abdera, a man named Democritus taught that everything in the world is made of tiny particles, too small to see, which cannot be cut or divided.",
+  "bridgeOut": "Perhaps the lesson is that philosophy, at its best, keeps a question alive until the experiments are ready to answer it.",
+  "body": "He called them atoma, the uncuttables. Between them, he said, there is nothing at all, empty void. And all the variety of the world, iron and water, flesh and fire, comes only from the different shapes and arrangements of these atoms, moving and colliding in the void.\n\nHe was a cheerful man, they said, who laughed at the folly of the world. And his idea was bold and elegant. But I did not accept it, and I want to tell you why, because my reasons were not foolish, even though, in the end, he was nearer the truth.\n\nFirst, the void. Democritus needed empty space for his atoms to move in. But I argued that a true void, a perfect nothing, could not exist. In a void, there would be nothing to slow a moving body, so once set moving it would move for ever, and nothing would make it stop here rather than there. That seemed to me absurd. I see now that this is very close to what Newton later took as his first law. My absurdity was his truth.\n\nSecond, the qualities of things. If atoms have only shape and size and motion, where do warmth and colour, sweetness and softness come from? Democritus said these are only appearances, existing by convention, in our senses, while in reality there are only atoms and void. I found this unsatisfying. I wanted an account of the world that took colour and warmth seriously, as real features of things.\n\nAnd third, I thought that matter could be divided without end. Take a piece of gold and cut it in half, and in half again, and again. Why should there be a point where you must stop? Surely each piece, however small, still has a left side and a right side, which could in principle be separated.\n\nMy view prevailed for nearly two thousand years. The schools taught my physics, and the atom was mostly forgotten, kept alive by a few, like the Roman poet Lucretius, who wrote a great poem about it.\n\nThen, in the seventeenth century, men began to experiment, and the atom returned. Boyle explained the springiness of air with particles. Dalton, in England, showed that chemical elements combine in simple, fixed proportions, as if made of atoms of fixed weights. And in the twentieth century, men finally saw the effects of single atoms, and even made pictures of them.\n\nSo Democritus was right that the world is made of tiny particles. But I was not entirely wrong either. The atom, it turned out, can be cut. It has parts: electrons and a nucleus, and the nucleus has parts, and those have parts. The uncuttable was cuttable after all.",
+  "source": "Original writing in the spirit of Aristotle, a paraphrase. Basis: the atomism of Leucippus and Democritus (fifth century BC), who held that the world consists of indivisible bodies moving in a void, atomos meaning uncuttable; Aristotle's arguments against atoms and the void in the Physics and On Generation and Corruption; Epicurus and Lucretius carried atomism on; Aristotle's view dominated in Europe until the seventeenth century, when atomism revived with Gassendi, Boyle and others, and chemistry with John Dalton (1808)."
+ },
+ {
+  "id": "p101",
+  "teacher": "franklin",
+  "title": "A teaspoon of oil on Clapham pond",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "On a windy day in seventeen seventy-three, I walked out onto Clapham Common, near London, with a little cruet of oil, to try an old sailors' trick on a pond.",
+  "bridgeOut": "If you ever pass a pond on a windy day, you might imagine a man in a brown coat, pouring a little oil on the water, and watching, delighted, as the waves fall still, a small and happy moment in the history of science.",
+  "body": "I had long been curious about it. Sailors told me that pouring oil on rough water calms the waves, and that whalers could tell where a whale had been feeding by the smooth patches it left behind. The ancient writer Pliny mentions it too. I had seen, on a voyage, that the wake of a ship where the cook had thrown out greasy water was strangely smooth. I wanted to see for myself.\n\nThe pond was ruffled by the wind into little waves. I went to the windward side and poured out a very small quantity of oil, not more than a teaspoonful. And I watched an astonishing thing. The oil spread out across the water with great speed, much faster than I expected, over a great area. And wherever it went, the little waves died away, and the surface became as smooth as a looking glass. The calm spread across perhaps half an acre of the pond.\n\nThink about that. A teaspoon of oil, spread over half an acre. The layer must have been unimaginably thin, much thinner than a sheet of paper, thinner than anything I knew how to measure. I wrote an account of it in a letter, which was published, and I repeated the trick many times, sometimes to amuse friends, carrying oil in the hollow of my bamboo cane, so that I could appear to calm waves with a wave of my stick.\n\nI did not, I confess, do the obvious calculation. A century later, an English scientist, Lord Rayleigh, did. He measured how far a known amount of oil would spread on water, and divided its volume by the area it covered, and found the thickness of the film: about one or two millionths of a millimetre. That, he suggested, must be the size of a single molecule of oil. The oil spreads out until it is just one molecule thick, and then it can spread no further.\n\nAt about the same time, a remarkable woman in Germany, Agnes Pockels, who had no university training, was measuring films on water in a tray in her own kitchen, with apparatus she made herself, and her results were so good that Rayleigh helped to get them published.\n\nSo my teaspoon on Clapham pond was, without my knowing it, one of the first measurements of the size of a molecule. I was only trying to calm the waves. I have often found that nature rewards simple curiosity in ways one does not expect.",
+  "source": "Original writing in the spirit of Benjamin Franklin. Basis: Franklin's letter to William Brownrigg of November 1773 (published in the Philosophical Transactions in 1774), describing how, on a windy day on a pond on Clapham Common, about a teaspoonful of oil spread over perhaps half an acre and made the water as smooth as glass; sailors' old knowledge of pouring oil on rough water; in 1890 Lord Rayleigh repeated such experiments and showed the oil film is about a molecule thick, and Agnes Pockels made careful measurements of surface films in her kitchen in Brunswick (published 1891). Franklin did not calculate molecular size himself."
+ },
+ {
+  "id": "p102",
+  "teacher": "feynman",
+  "title": "If one sentence had to survive",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Suppose some great disaster wiped out all of our scientific knowledge, and only one sentence could be passed on to the people who came after.",
+  "bridgeOut": "I think it is the most useful sentence I know, and also one of the most beautiful, because so much of the world unfolds from it, and that is a kind of philosophy too.",
+  "body": "Which sentence would hold the most, in the fewest words?\n\nI once said that I would choose the atomic idea: that everything is made of atoms, little particles that move about all the time, that pull towards each other when they are a little apart, and push away when they are squeezed too close together.\n\nThat one sentence, if you think about it with a little imagination, holds an enormous amount. Why does water flow, while ice is hard? Because in ice, the atoms are held in their places, jiggling but not wandering, while in water they slide past each other freely, and in steam they fly apart. Why does a pan get hot? Because its atoms jiggle faster. Why does air press on things? Because its molecules are bumping into everything. Why does a balloon shrink in the cold? Because its molecules slow down and push less. Why can you smell bread baking from the next room? Because molecules from the bread have wandered through the air and into your nose. All of that is in the one sentence.\n\nAtoms are small. How small? Here is a way to picture it. Imagine you take an apple and magnify it until it is the size of the whole Earth. Then the atoms in the apple would be about the size of apples. That is how small they are, compared with an apple.\n\nAnd they are always moving. There is nothing in the world that is perfectly still. The glass of water on your bedside table looks calm and quiet. But if you could magnify it enough, you would see a wild, jostling crowd of molecules, bumping and spinning, tumbling over each other, never at rest, a seething dance, going on all night while you sleep.\n\nThe pulling and pushing part of the sentence matters too. Atoms that are a little apart attract each other, and that is why things hold together: why a drop of water is round, why your table does not fall into dust. And atoms that are squeezed too close push apart, and that is why you do not fall through the floor, and why your hand stops when it touches the table.\n\nEverything you have ever touched, smelled, tasted or seen, every living thing, every star, is built from these little jiggling, clinging, pushing particles. Your own body is made of them, and so is the bed you are lying on.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: Feynman's well-known suggestion, in the opening lecture of The Feynman Lectures on Physics (1963), that if all scientific knowledge were to be destroyed and only one sentence passed on, it should be the atomic hypothesis, that all things are made of atoms, little particles in perpetual motion, attracting each other when a little distance apart and repelling when squeezed together; his image of magnifying an apple to the size of the Earth, so that its atoms become about the size of apples, is also paraphrased."
+ },
+ {
+  "id": "p103",
+  "teacher": "rutherford",
+  "title": "The cathedral and the fly: an atom is almost empty",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In nineteen hundred and nine, in my laboratory in Manchester, a young student named Ernest Marsden came to tell me something that I could hardly believe.",
+  "bridgeOut": "But I confess I lay awake some nights thinking about all that emptiness, and it made history feel very strange.",
+  "body": "We had been firing alpha particles, tiny fast-moving bits of matter thrown out by radioactive substances, at a very thin sheet of gold leaf, only a few hundred atoms thick. Almost all of them went straight through, as we expected, as though the gold were hardly there. A few were deflected a little. But Marsden and my colleague Hans Geiger found that a very small number, about one in many thousands, bounced right back, as if they had hit a wall.\n\nThat was astonishing. In later years, I said it was rather as if you had fired a heavy artillery shell at a sheet of tissue paper, and it had come back and hit you. Those are not my exact words from that day, but they are the feeling.\n\nAt that time, most of us pictured the atom as a soft ball of positive charge, with negative electrons dotted through it, like currants in a pudding. In a soft pudding, there is nothing hard enough to throw back a fast alpha particle. Something in the gold was concentrated, heavy and tiny.\n\nIt took me nearly two years to work out what it must be. The atom, I proposed, has nearly all of its mass gathered into a tiny centre, which I called the nucleus, carrying positive charge. Around it, at a great distance, the electrons move. And between the nucleus and the electrons, there is almost nothing. Most alpha particles pass straight through the empty space. Only the very few that happen to come very close to a nucleus are flung back.\n\nHow small is the nucleus? If an atom were the size of a great cathedral, the nucleus would be a fly, buzzing in the middle of the nave. All the rest, the vast space up to the vaulted roof, would be empty, with the electrons like faint specks of dust at the edges.\n\nThink what this means. The chair you are sitting on, the bed you are lying in, your own hand, are almost entirely empty space. If you could squeeze out all the emptiness from every atom in your body, what remained would be smaller than a grain of sand, though it would weigh just as much as you do.\n\nWhy, then, does the world feel solid? Because the electrons, though small and far apart, carry electric charge, and the electrons of your hand push hard against the electrons of the table. You never really touch anything. You only feel the push.\n\nI was a farmer's son from New Zealand, and I liked plain explanations.",
+  "source": "Original writing in the spirit of Ernest Rutherford, a paraphrase and not his own words. Basis: the gold foil experiments of Hans Geiger and Ernest Marsden in Rutherford's laboratory at Manchester (1909), in which a small fraction of alpha particles bounced back from thin gold foil; Rutherford's nuclear model of the atom (1911); his reported remark that it was as if one fired a fifteen-inch shell at a piece of tissue paper and it came back and hit you, given in a later lecture and paraphrased here; the nucleus is about a hundred thousand times smaller across than the atom, often pictured as a fly in a cathedral or a marble in a stadium."
+ },
+ {
+  "id": "p104",
+  "teacher": "mariecurie",
+  "title": "The glow in the shed",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "chemistry",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "For four years, Pierre and I worked in a shed.",
+  "bridgeOut": "I think of the soft glow in the dark, and Pierre beside me, and the feeling of having found something that no one had ever seen before, which I suppose is what history is made of.",
+  "body": "It had been a dissecting room for the medical school once, with a leaking glass roof and an old cast-iron stove that warmed only the person standing next to it. In winter it was bitterly cold, and in summer it was stifling. A visiting chemist said it looked like a cross between a stable and a potato cellar. But it was ours, and we were happy there.\n\nWe were searching for something invisible. I had found that a mineral called pitchblende gave off more of the strange rays of uranium than its uranium could explain. So something else must be in it, something new, far more active. That year, eighteen ninety-eight, we found two new elements. The first, I named polonium, after my homeland, Poland, which at that time did not exist on any map. The second, we named radium, from the Latin word for a ray.\n\nBut to prove radium was real, the chemists wanted to see it, to weigh it. So we had to separate it, and there was so very little of it in the ore. We obtained tonnes of the waste left from pitchblende mines in Bohemia. I would stand in the courtyard, stirring a great iron cauldron of boiling material with an iron rod nearly as tall as myself, for hours, until I ached. Then came the delicate work of separating, crystallising, again and again, thousands of times.\n\nAt the end of nearly four years, we had a tenth of a gram of pure radium salt. A tiny pinch, from all those tonnes.\n\nAnd here is what I remember most. Sometimes, in the evenings, Pierre and I would go back to the shed after dinner, and open the door, and stand in the dark. All around us, on the tables and shelves, the little glass tubes and dishes containing our radium were glowing, softly, with a faint bluish light, like fairy lights on a summer evening. We would stand together in silence and look at them. It was one of the happiest times of my life.\n\nWe did not know then that the rays were dangerous. We carried tubes in our pockets. Our hands were burned and scarred. Our notebooks from that time are still so radioactive that they are kept in lead boxes, and those who wish to read them must sign a form and wear protective clothing. Later, I fell ill, very probably because of all those years among the glowing tubes.\n\nBut radium and its rays opened a new world: the understanding that atoms are not eternal, that they can change and break apart, giving off energy. And radiation came to be used to treat illness, carefully, in the hospitals that I helped to found.\n\nWhen I think of that shed now, I do not think of the cold or the ache.",
+  "source": "Original writing in the spirit of Marie Sklodowska-Curie, a paraphrase and not her own words. Basis: Marie and Pierre Curie's discovery of polonium (July 1898) and radium (December 1898), working in a converted shed at the School of Physics and Chemistry in Paris, processing tonnes of pitchblende residue from Joachimsthal to isolate a tenth of a gram of radium chloride by 1902; her account, in her autobiographical notes, of visiting the shed at night and seeing the faintly glowing tubes, which she compared to fairy lights, is paraphrased here; the dangers of radiation were not understood then, and her notebooks are still radioactive."
+ },
+ {
+  "id": "p105",
+  "teacher": "curie",
+  "title": "Becquerel's cloudy Paris drawer",
+  "mood": "wry",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "science",
+   "chemistry"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "with": [
+   "mariecurie"
+  ],
+  "bridgeIn": "My wife Marie has told you about our shed.",
+  "bridgeOut": "Marie would say that it was not luck, but the habit of looking, even when you do not expect to see anything, and she is usually right about these things, as history has shown.",
+  "body": "Let me tell you how the whole adventure began, with a drawer, and a spell of bad weather in Paris.\n\nIn January of eighteen ninety-six, all of Europe was talking about Wilhelm Roentgen's new X-rays, which could pass through flesh and show the bones of a living hand. Roentgen's rays came from the glowing glass of a tube. And my friend Henri Becquerel, whose family had studied glowing substances for three generations, had an idea. Perhaps substances that glow after being put in sunlight also give off X-rays.\n\nHe had some crystals of a uranium salt, which glow in the dark after being exposed to the Sun. So he wrapped a photographic plate in thick black paper, so that no light could reach it, laid the uranium crystals on top, and set the whole thing in the sunshine. When he developed the plate, he found a faint image of the crystals. He thought the sunlight had made the uranium give off penetrating rays.\n\nHe prepared another experiment to show at the Academy of Sciences, and set it up, and waited for the Sun. But the sky over Paris stayed grey, day after day. So he put the wrapped plates and the uranium crystals away in a dark drawer to wait for better weather.\n\nAfter several days, for reasons he never quite explained, perhaps impatience, perhaps a hunch, he developed the plates anyway, though they had never seen the Sun. He expected a very faint image, at most. Instead, the images of the crystals were strong and clear. The uranium had been sending out its rays all the time, in the dark, without any sunlight at all, with no need of any energy from outside.\n\nThat was the beginning. The rays came from the uranium itself, continuously. But Becquerel soon turned to other things, and it was Marie who took up the study seriously, for her doctoral thesis. She measured the rays carefully with an instrument that my brother and I had invented, and she showed that the strength of the rays depended only on how much uranium was present, not on whether it was a crystal or a powder, wet or dry, hot or cold. The rays came from the atoms themselves. She gave the phenomenon its name: radioactivity.\n\nIn nineteen hundred and three, Becquerel and Marie and I shared the Nobel Prize for physics. I have always thought that a large share of the credit should go to the clouds over Paris that February. Science owes a good deal to bad weather.",
+  "source": "Original writing in the spirit of Pierre Curie. Basis: Henri Becquerel's discovery of radioactivity in February and March 1896 in Paris: expecting that uranium salts would emit penetrating rays only after exposure to sunlight, he prepared wrapped photographic plates with uranium crystals on them, put them in a drawer during cloudy weather, developed them anyway on 1 March 1896, and found strong images; Marie Curie named the phenomenon radioactivity and showed it was a property of the atoms themselves; Becquerel and both Curies shared the Nobel Prize in Physics in 1903."
+ },
+ {
+  "id": "p106",
+  "teacher": "rutherford",
+  "title": "Half-life: the clock that cannot be hurried",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "archaeology"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Take a lump of radioactive material, and here is something very strange about it.",
+  "bridgeOut": "The ancient campfire, the mummy's wrappings, the oldest rock, all carry their own quiet clocks inside them, ticking since the day they were made, and those clocks have rewritten history.",
+  "body": "You cannot tell which atom will break down next, or when. But you can tell, with great precision, how long it will take for half of them to go.\n\nMy colleague Frederick Soddy and I worked this out in Montreal, at the beginning of the twentieth century. Each radioactive atom is like a ticking clock with no hands. At any moment, it may suddenly break apart, throwing out a particle and turning into an atom of a different element. There is no warning, no ageing, no wearing out. An atom that has waited a thousand years is no more likely to break down tomorrow than one made yesterday. It is pure chance, moment by moment.\n\nAnd yet, take a great many of them together, and the chance becomes a law. In a certain time, always the same for a given substance, half of the atoms will have broken down. In the same time again, half of what is left. Then half again. I called this time the half-life.\n\nFor some substances, the half-life is a fraction of a second. For radium, it is about sixteen hundred years. For one kind of uranium, it is four and a half billion years, nearly the age of the Earth itself. Nothing you can do changes it. Heat the atoms, freeze them, crush them, dissolve them in acid: the half-life stays the same. It is the most patient and unhurried clock in nature.\n\nThis makes radioactivity a wonderful way to tell the age of things. A chemist in America, Willard Libby, found a way to use a radioactive kind of carbon, carbon-fourteen, which is made constantly in the upper air and taken in by every living thing. While a tree or an animal lives, it keeps topping up its carbon-fourteen. When it dies, the topping up stops, and the carbon-fourteen slowly ticks away, halving every five thousand seven hundred years or so. Measure how much is left in a piece of ancient wood or bone or cloth, and you can tell how long ago it died.\n\nWith this clock, archaeologists have dated the charcoal of ancient campfires, the linen wrappings of mummies, the timbers of old ships. And with the slower clocks of uranium, geologists have dated the oldest rocks on Earth, and the meteorites that fell from space, and found that the Earth and the planets are about four and a half billion years old.\n\nI find it rather beautiful that the most precise clocks we have for the deep past are built from pure chance. No single atom knows when it will go. But together, they keep perfect time.",
+  "source": "Original writing in the spirit of Ernest Rutherford, a paraphrase and not his own words. Basis: the law of radioactive decay worked out by Rutherford and Frederick Soddy at McGill University (1902 to 1903); the term half-life, introduced by Rutherford in 1907; the randomness of individual decays and the regularity of large numbers; radiocarbon dating, developed by Willard Libby from 1946 (Nobel Prize 1960), using carbon-14 with a half-life of about 5,730 years; uranium-lead dating of the oldest rocks and meteorites, giving the Earth an age of about 4.54 billion years."
+ },
+ {
+  "id": "p107",
+  "teacher": "kelvin",
+  "title": "How old is the Earth? My mistake, and the warmth beneath",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "geology",
+   "biology"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In eighteen sixty-two, I published an estimate of the age of the Earth, and it was one of the most confident mistakes I ever made.",
+  "bridgeOut": "I can only say that a calculation is only as good as its assumptions, and that the warm ground beneath us had a secret that I could not have known, which is the way of history.",
+  "body": "My method was elegant. The Earth is warm inside; miners know that the deeper they dig, the hotter it becomes. I assumed that the Earth had begun as a molten ball, and had been cooling ever since, losing its heat into space through its rocky crust. If I knew how fast heat now flows out through the rocks, and how hot the Earth was at the start, I could calculate how long it had taken to cool to its present state. It was the same mathematics as a cooling cannonball.\n\nMy answer was somewhere between twenty and four hundred million years, and later I narrowed it, more confidently, to perhaps twenty or forty million. The Sun, I argued, could not be much older either, since I could think of no source of energy that would keep it shining for longer.\n\nThis troubled the naturalists terribly. Mr Darwin, in particular, needed a great deal of time for the slow changes of evolution to do their work, hundreds of millions of years at the least. He wrote that my estimates were among his sorest troubles. The geologists, too, looking at the thickness of rock layers laid down grain by grain, felt they needed more time than I allowed. But my physics seemed unanswerable, and many of them bowed to it.\n\nThen, in eighteen ninety-six, radioactivity was discovered. And within a few years, it was found that the rocks of the Earth contain small amounts of radioactive elements, uranium and thorium and others, which, as they break down, give off heat, slowly and steadily, for billions of years. The Earth was not simply cooling like a cannonball. It had a hidden stove inside it, quietly keeping it warm. My calculation had left out a source of heat that no one knew existed.\n\nI am told that in nineteen hundred and four, the young Ernest Rutherford gave a lecture on radioactivity in London, and saw me in the audience, and grew nervous as he reached the part about the age of the Earth. He said, very tactfully, that I had limited the age of the Earth provided no new source of heat was discovered, and that radium was that source. He later recalled that the old boy beamed at him. I am glad to have been gracious about it, if I was.\n\nThere was another flaw as well, pointed out earlier by my former assistant John Perry: the Earth's interior can flow, slowly, carrying heat upwards much faster than solid rock could conduct it.\n\nThe true age, we now know, is about four and a half billion years, more than a hundred times my estimate. Darwin had all the time he needed.",
+  "source": "Original writing in the spirit of William Thomson, Lord Kelvin. Basis: Kelvin's estimates of the age of the Earth from its rate of cooling, first published in 1862 (between 20 and 400 million years, later narrowed to 20 to 40 million), which troubled Darwin, who needed much longer for evolution; John Perry's objection (1895) that heat could be carried up by flow in the interior; the discovery of radioactivity (1896) and of radioactive heating in the Earth; Rutherford's lecture at the Royal Institution in 1904, at which, by Rutherford's later account, Kelvin was present and beamed at him when he tactfully suggested Kelvin had allowed for the possibility of a new source of heat. The modern age of the Earth is about 4.54 billion years."
+ },
+ {
+  "id": "p108",
+  "teacher": "meitner",
+  "title": "A walk in the snow: the night the nucleus split",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "At Christmas in nineteen thirty-eight, I was in Sweden, in exile.",
+  "bridgeOut": "But I remember that walk with tenderness: the cold air, the snow, my nephew gliding beside me, and the moment the numbers came right, on a tree trunk in a Swedish wood, and a hidden truth about the heart of matter came out into the light, for history to decide what to do with.",
+  "body": "I had worked in Berlin for thirty years, but I had been forced to leave Germany that summer, slipping across the border with ten marks in my purse. I was sixty years old, and starting again.\n\nMy dear friend and colleague Otto Hahn was still in Berlin, and we wrote to each other often. Just before Christmas, a letter came from him, puzzled and urgent. He and his assistant Strassmann had been bombarding uranium with neutrons, expecting to make elements a little heavier than uranium. Instead, their chemistry told them that one of the products was barium, an element only about half as heavy. It made no sense. Hahn asked me, perhaps you can suggest some fantastic explanation.\n\nMy nephew, Otto Frisch, also a physicist, had come to spend the holiday with me in a little town on the west coast of Sweden. The morning after the letter arrived, we went out for a walk in the snow, he on skis, I on foot, insisting that I could keep up. And as we went, we talked about Hahn's barium.\n\nEveryone believed that a neutron could only chip small pieces off a nucleus. But we remembered an idea of Niels Bohr's, that a heavy nucleus is rather like a drop of liquid, held together by a kind of surface tension. A uranium nucleus is very large and carries a great positive charge, which pushes it apart from within, so that its surface tension is only barely holding it together. Perhaps, we thought, a neutron could set the drop wobbling, stretching it into a dumbbell shape, until it pinched in the middle and split into two smaller drops.\n\nWe sat down on a fallen tree trunk in the snow, and began to calculate on scraps of paper. The two pieces would fly apart with tremendous force, pushed by their charges. We worked out the energy: about two hundred million electron volts, an enormous amount for a single atom. And where would it come from? I remembered how to work out the masses of nuclei, and found that the two pieces together would weigh a little less than the original uranium nucleus, by about a fifth of the mass of a proton. And by Einstein's formula, that small missing mass was exactly the energy we needed. Everything fitted.\n\nFrisch went back to Copenhagen and told Bohr, who struck his forehead and said, oh, what idiots we have all been. We published our explanation together, and Frisch borrowed a word from biology, where cells divide: fission.\n\nI knew at once, I think, how much energy might come from this, and I was afraid. When I was later asked to work on the bomb, I refused. I would have nothing to do with it.",
+  "source": "Original writing in the spirit of Lise Meitner, a paraphrase and not her own words. Basis: Otto Hahn and Fritz Strassmann's chemical finding in Berlin in December 1938 that bombarding uranium with neutrons produced barium; Hahn's letter to Meitner, then in exile in Sweden; Meitner and her nephew Otto Robert Frisch's interpretation during a walk in the snow at Kungalv over Christmas 1938, using the liquid-drop picture of the nucleus and Einstein's mass-energy relation, published in Nature in February 1939, where Frisch named the process fission; Hahn alone received the 1944 Nobel Prize in Chemistry; Meitner declined to work on the atomic bomb. Frisch's account of sitting on a tree trunk with paper is from his memoir."
+ },
+ {
+  "id": "p109",
+  "teacher": "ctrwilson",
+  "title": "Clouds in a jar: seeing the tracks of the invisible",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In September of eighteen ninety-four, I spent a few weeks as a volunteer at the weather observatory on the summit of Ben Nevis, the highest mountain in Britain.",
+  "bridgeOut": "When you see a white trail high in the blue sky behind a passing aeroplane, think of my little jar of cloud, and the tracks of particles drawn in droplets, which is a pretty corner of history.",
+  "body": "It was a wild and beautiful place, often wrapped in cloud. And one morning, as the Sun rose behind me and shone on the clouds below, I saw my own shadow cast upon the mist, and around the head of the shadow, rings of coloured light, like a halo. They call it a glory. Sometimes I saw coloured rings around the Sun or the Moon too, through thin cloud. They were so lovely that I resolved to make clouds in the laboratory, so that I could study how such colours come about.\n\nSo back in Cambridge, I built a glass chamber filled with moist air, and a way of suddenly expanding the air inside it, which cools it. Cool moist air quickly enough, and it becomes supersaturated, holding more water vapour than it can really keep. Then droplets of water form, a little cloud, but only if there is something for the droplets to form on: a speck of dust, or something else.\n\nI cleaned the air of all dust, and expected no cloud at all. But a few drops still formed. I came to suspect that the drops were forming on ions, atoms that had lost or gained an electron and carried an electric charge. And that set me thinking. A fast charged particle, flying through the air of my chamber, would knock electrons off the atoms all along its path, leaving behind a trail of ions, like footprints. If I expanded the chamber at just the right moment, droplets would form on that trail, and I would see the path of the particle drawn in cloud, like the trail an aeroplane leaves high in the sky.\n\nIt took me many years to make it work well. But in nineteen eleven, I photographed the first clear tracks. Thin, straight lines of tiny droplets for the alpha particles from radium, thick and strong. Thin, wandering, twisting threads for the light, fast electrons, knocked about by the atoms they passed. For the first time, people could see the paths of single particles, far too small ever to be seen themselves.\n\nThe cloud chamber became one of the great tools of physics. Physicists put it between the poles of strong magnets, so that charged particles curved one way or the other, and from their curves could read their charge and speed. With it, in nineteen thirty-two, an American found a particle like the electron but with a positive charge, the first piece of antimatter ever seen.\n\nI have always found it pleasing that the trails of the smallest things in nature were revealed by a man who wanted to understand the colours of mountain mist. I went up Ben Nevis to look at the clouds, and came down with a way to see the invisible.",
+  "source": "Original writing in the spirit of C. T. R. Wilson, a paraphrase and not his own words. Basis: Wilson's stay at the observatory on the summit of Ben Nevis in September 1894, where glories and coronas round his shadow on the clouds inspired him to make clouds in the laboratory; his cloud chamber experiments at the Cavendish Laboratory, leading in 1911 to photographs of the tracks of charged particles as trails of droplets in supersaturated air; Nobel Prize in Physics 1927; the cloud chamber revealed the positron (Carl Anderson, 1932) and other particles."
+ }
+]

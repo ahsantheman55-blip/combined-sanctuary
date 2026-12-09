@@ -358,8 +358,8 @@
    "date": "2026-12-09",
    "description": "Best Bits of Physics for Sleep: the most important and most beautiful introductory ideas in physics, told slowly and gently for falling asleep, being asleep and waking. Motion, energy, heat, waves and sound, light and colour, electricity and magnetism, relativity, quantum ideas, atoms and nuclei, stars and the universe, the very small and the very large, the constants of nature, and famous experiments and thought experiments, with history, mathematics, literature, law and philosophy drifting in and out, a wise-things thread on inventions, cross-commentary, Philosophers versus Historians rounds and a little gentle satire.",
    "file": "physics.json",
-   "pieces": 96,
-   "minutes": 298,
+   "pieces": 171,
+   "minutes": 520,
    "teachers": [
     "newton",
     "feynman",
@@ -412,13 +412,32 @@
     "hertz",
     "jjthomson",
     "onnes",
-    "curie"
+    "curie",
+    "aristotle",
+    "rutherford",
+    "mariecurie",
+    "meitner",
+    "ctrwilson",
+    "fermi",
+    "payne",
+    "eddington",
+    "chandrasekhar",
+    "leavitt",
+    "hubble",
+    "lemaitre",
+    "kepler",
+    "rubin",
+    "eratosthenes",
+    "hipparchus",
+    "newcomen",
+    "ampere",
+    "hooke"
    ],
    "threads": {
-    "core": 81,
-    "wise-things": 7,
-    "contest": 6,
-    "cross-commentary": 2
+    "core": 143,
+    "wise-things": 12,
+    "contest": 10,
+    "cross-commentary": 6
    }
   }
  ]

@@ -1,0 +1,326 @@
+[
+ {
+  "id": "p110",
+  "teacher": "fermi",
+  "title": "A desperate remedy: the particle that passes through everything",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In December of nineteen thirty, my friend Wolfgang Pauli wrote a letter to a meeting of physicists in Germany, which he could not attend because he preferred to go to a ball in Zurich.",
+  "bridgeOut": "A particle invented out of desperation, which almost nobody believed in, turned out to be one of the most common things in the universe, and it is quietly passing through you as you read this sentence, which is history at its most gentle.",
+  "body": "He addressed it to the dear radioactive ladies and gentlemen.\n\nIn the letter, he proposed what he called a desperate remedy. There was a crisis in physics. When certain radioactive atoms break down, they throw out an electron. And the electrons came out with different amounts of energy, sometimes more, sometimes less, while the atom always lost the same amount. Energy seemed to be going missing. Some great physicists, even Niels Bohr, were ready to give up the conservation of energy itself.\n\nPauli could not bear that. So he suggested that a second particle was being thrown out at the same time as the electron, carrying away the missing energy. It would have to be very light, with no electric charge, and it would barely interact with anything at all, so that it escaped every detector. He was not proud of the idea. He said he had done a terrible thing, proposing a particle that could never be detected.\n\nI took Pauli's ghost seriously. I gave it a name, the neutrino, which in Italian means the little neutral one. And in nineteen thirty-three, I wrote a theory of how atoms throw out an electron and a neutrino together, which explained the energies beautifully. I sent it to the journal Nature, and they rejected it, saying it was too remote from physical reality. I published it elsewhere, and it became the foundation of what we now call the weak force.\n\nFor twenty-six years, the neutrino remained a ghost. It was so shy that it could pass through the whole Earth without touching a single atom. Then, in nineteen fifty-six, two Americans, Cowan and Reines, set up great tanks of liquid beside a nuclear reactor, which pours out neutrinos in vast numbers. And among the trillions upon trillions that streamed through their tanks, a handful were caught. They sent Pauli a telegram. He replied, I am told, with thanks for the message, saying that everything comes to him who knows how to wait.\n\nHere is the part I want you to take to sleep with you. Right now, as you lie there, neutrinos from the Sun are passing through your body, tens of billions through every patch the size of your thumbnail, every second. They pass through you, through your bed, through the floor, through the whole Earth beneath, and out the other side into space, and they barely notice you at all. At night, when the Sun is on the far side of the world, they come up through the ground, having passed straight through the planet, and they keep streaming through you just the same.",
+  "source": "Original writing in the spirit of Enrico Fermi, a paraphrase and not his own words. Basis: Wolfgang Pauli's letter of 4 December 1930 to a physics meeting in Tubingen, addressed to dear radioactive ladies and gentlemen, proposing a very light neutral particle to save the conservation of energy in beta decay, as a desperate remedy; Pauli did not attend because of a ball in Zurich; Fermi named the particle neutrino, little neutral one, and gave a theory of beta decay in 1933 to 1934, which the journal Nature declined as too remote from physical reality; Clyde Cowan and Frederick Reines detected neutrinos at a reactor in 1956 and telegraphed Pauli. Tens of billions of solar neutrinos pass through each square centimetre every second."
+ },
+ {
+  "id": "p111",
+  "teacher": "payne",
+  "title": "The stars are made of hydrogen",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "chemistry",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "When I was a student at Cambridge, I went to hear Arthur Eddington speak about his expedition to watch an eclipse, and the light of the stars bending round the Sun.",
+  "bridgeOut": "I think of the stars as great soft balls of hydrogen, burning quietly in the dark, and I am content to have been the first to read their recipe, and to have a small place in history.",
+  "body": "I came home and wrote down every word, and I knew that I would be an astronomer.\n\nBut Cambridge would not give a degree to a woman in those days, so I went to America, to Harvard, where there was a great collection of photographs of the light of stars, spread into their spectra, hundreds of thousands of glass plates, each showing the dark lines that reveal what a star contains.\n\nFor my doctoral thesis, I set out to read those lines properly. An Indian physicist, Meghnad Saha, had just shown how the temperature of a star changes which lines appear, because heat strips electrons from the atoms. A star might have plenty of an element and yet show only faint lines of it, simply because it was too hot or too cool. Using his ideas, I worked through the spectra and calculated, element by element, how much of each was really present.\n\nMost of the answers were what everyone expected. The stars seemed to contain silicon, carbon, iron, much as the Earth does, in similar proportions. But two elements were wildly different: hydrogen and helium. My numbers said that the stars were made almost entirely of them, with hydrogen a million times more abundant than it should be. Everything else was a mere sprinkling.\n\nThis contradicted everything. The leading astronomer of the day, Henry Norris Russell, told me that it was clearly impossible. I was young, and a woman in a field that did not welcome women, and I gave way. In my thesis, I wrote that the enormous abundance of hydrogen was almost certainly not real.\n\nFour years later, Russell himself, by a different method, came to the same conclusion, and published it. Hydrogen is the main ingredient of the stars, and of the whole universe. Three quarters of all the ordinary matter that exists is hydrogen, and nearly all the rest is helium. The iron and carbon and oxygen that make up the Earth, and our bodies, are only a trace.\n\nAn astronomer is reported to have called my thesis the most brilliant ever written in astronomy, though the words vary in the telling. I treasured that. But I treasured more the moment of seeing the numbers, before anyone told me they were impossible, and knowing, for a little while, something about the universe that no one else knew.\n\nI would say to any young person: when your results surprise you, do not be too quick to doubt them. The stars do not care what is expected.",
+  "source": "Original writing in the spirit of Cecilia Payne-Gaposchkin, a paraphrase and not her own words. Basis: Payne's doctoral thesis Stellar Atmospheres (Radcliffe and Harvard, 1925), which applied Meghnad Saha's ionisation theory to the spectra of stars and found that hydrogen and helium are far more abundant than all other elements; Henry Norris Russell persuaded her to describe the result as almost certainly not real, and confirmed it himself in 1929; the remark that it was the most brilliant doctoral thesis ever written in astronomy is attributed to Otto Struve, in various wordings, and is flagged as reported. Payne heard Eddington lecture at Cambridge in 1919, which turned her to astronomy."
+ },
+ {
+  "id": "p112",
+  "teacher": "eddington",
+  "title": "What makes the Sun shine?",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the summer of nineteen twenty, I stood before the British Association in Cardiff and offered a guess about the Sun.",
+  "bridgeOut": "I find something quietly reassuring in that: the light that warms the world comes from the patience of countless tiny improbable events, which is a philosophy of a kind.",
+  "body": "The question was very old and very hard. The Sun pours out an enormous amount of energy every second, and it has done so, the geologists assured us, for hundreds of millions of years at the least. What could possibly keep it burning so long? If it were a lump of coal, it would have burned out in a few thousand years. If it were slowly shrinking, squeezing out heat from its own weight, as Kelvin had suggested, it could last perhaps twenty or thirty million years, which was not nearly enough.\n\nMy guess came from a chemist's weighing. Francis Aston at Cambridge had just measured the masses of atoms with great precision, and found that a helium atom weighs a little less than four hydrogen atoms, by nearly one percent. Now, if inside the Sun four hydrogen atoms could somehow be fused together to make one helium atom, that missing mass would be released as energy, by Einstein's equation. And even one percent of the mass of the Sun, turned into energy, would keep it shining for many billions of years.\n\nI said that if this were true, then what is possible in the Sun might one day be possible on Earth, for good or ill. And I suggested that the stars might be crucibles in which the lighter atoms are built into heavier ones.\n\nNot everyone agreed. The physicists calculated that the centre of the Sun, though it is some fifteen million degrees, is not nearly hot enough to force two hydrogen nuclei together, against the strong push of their electric charges. They should simply bounce off each other. I am reported to have answered my critics that if the centre of the Sun was not hot enough, they should go and find a hotter place, which was not perhaps the most scientific of replies.\n\nThe answer came from the new quantum theory. A young Russian, George Gamow, showed that particles can sometimes tunnel through barriers that they should not be able to cross, as if a ball rolling towards a hill could occasionally pass straight through it. In the crowded heart of the Sun, with countless nuclei colliding every moment, a few tunnel through and fuse. And in nineteen thirty-nine, the German American physicist Hans Bethe worked out the exact steps by which hydrogen becomes helium inside the stars.\n\nSo the Sun is shining because of a quantum trick, a tiny chance of crossing a forbidden barrier, multiplied by an unimaginable number of tries. Every second, it turns about six hundred million tonnes of hydrogen into helium, and it has enough to go on doing so for another five billion years.",
+  "source": "Original writing in the spirit of Sir Arthur Eddington, a paraphrase and not his own words. Basis: Eddington's presidential address to the British Association in Cardiff, August 1920, suggesting that stars are powered by turning hydrogen into helium, using Francis Aston's measurement that a helium atom weighs slightly less than four hydrogen atoms; the objection that stellar cores were not hot enough for nuclei to fuse, answered later by quantum tunnelling (George Gamow, 1928); Hans Bethe's account of the proton-proton chain and the carbon cycle (1938 to 1939, Nobel Prize 1967). Doubtful: Eddington's reported retort to critics that they should go and find a hotter place is often quoted in different words."
+ },
+ {
+  "id": "p113",
+  "teacher": "chandrasekhar",
+  "title": "A limit worked out at sea",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the summer of nineteen thirty, I was nineteen years old, on a ship from India to England, going to study at Cambridge.",
+  "bridgeOut": "I think of that ship, and the young man with his papers, and the sea, and I am glad that mathematics is patient, for history can take a long time to catch up.",
+  "body": "It was a long voyage, and I had brought my papers, and to pass the time I worked on a problem about dying stars.\n\nWhen a star like the Sun uses up its fuel, it shrinks. Its outer layers drift away, and its core collapses down to a ball about the size of the Earth, but with the mass of a star. Such a thing is called a white dwarf. A teaspoon of its matter would weigh as much as a lorry. What holds it up, and stops it collapsing further?\n\nThe answer was known. When electrons are squeezed very tightly together, a rule of quantum physics, the exclusion principle, forbids them from crowding into the same state. So they resist being squeezed, pushing back with a pressure that has nothing to do with heat. That pressure holds up the white dwarf, even when it has cooled to darkness.\n\nBut as I worked through the calculation on the ship, with the sea rolling past, I added something others had left out: Einstein's relativity. In a very heavy white dwarf, the electrons are squeezed so hard that they move at nearly the speed of light, and then their pushing back grows weaker than you would expect. I found that there is a limit. A white dwarf heavier than about one and a half times the mass of the Sun cannot hold itself up. Its electrons cannot push back hard enough, and it must go on collapsing, to who knows what.\n\nI was very excited. In England, I continued the work, and in January of nineteen thirty-five, I presented it to the Royal Astronomical Society in London. And immediately after I spoke, the great Sir Arthur Eddington, whom I admired enormously, stood up and tore my result to pieces, before everyone. He said there must be a law of nature to stop a star behaving in so absurd a way. The audience laughed. Eddington was the most famous astronomer in the world, and I was a young Indian student. For years, most astronomers took his side.\n\nI was hurt, but I did not give up the result, and I remained on friendly terms with Eddington, who was always kind to me personally. I simply turned to other problems for a while. Decades later, it became clear that I had been right. Stars heavier than my limit do collapse, into neutron stars, or into black holes. In nineteen eighty-three, more than fifty years after my voyage, I was awarded the Nobel Prize.\n\nThe limit is now used to measure the universe itself, for when a white dwarf passes it, the star explodes with a brightness that is almost always the same, a standard candle in the sky.",
+  "source": "Original writing in the spirit of Subrahmanyan Chandrasekhar, a paraphrase and not his own words. Basis: Chandrasekhar's calculation, made during his voyage from India to England in the summer of 1930 at the age of nineteen, that a white dwarf star supported by the pressure of its electrons cannot be more than about 1.4 times the mass of the Sun (the Chandrasekhar limit); Arthur Eddington's public ridicule of the result at the Royal Astronomical Society in January 1935; the later understanding that heavier collapsing cores become neutron stars or black holes; Chandrasekhar's Nobel Prize in Physics, 1983."
+ },
+ {
+  "id": "p114",
+  "teacher": "payne",
+  "title": "The star that ticked like a clock",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the summer of nineteen sixty-seven, a young graduate student at Cambridge was looking through hundreds of feet of paper chart from a radio telescope, and noticed a little bit of what she called scruff.",
+  "bridgeOut": "So much of science depends on someone saying quietly, that is odd, and then looking again, and history is full of such quiet people.",
+  "body": "Her name was Jocelyn Bell. She had spent two years helping to build the telescope, hammering posts and stringing wires across a field outside Cambridge, more than a hundred kilometres of wire in all. Then her job was to run it and read the charts, which came out at the rate of about thirty metres of paper a day, covered in the wavering trace of a pen recording radio noise from the sky.\n\nAmong all the wiggles, she noticed a small, odd mark, which did not look like the usual interference, and which came back at the same position among the stars, night after night. She recorded it at high speed, and in November she saw what it was: a series of sharp pulses, evenly spaced, one every one and a third seconds, regular as a ticking clock.\n\nNothing in nature was known to tick like that. For a while, the team half wondered whether they might be picking up a signal from another civilisation, and they labelled it, with a nervous joke, LGM, for little green men. Then she found a second one, in a different part of the sky, ticking at a different rate. It seemed unlikely that two lots of little green men would be signalling at the same time, on the same frequency, from opposite sides of the sky. It was something natural.\n\nIt turned out to be a neutron star. When a massive star dies and its core collapses, it can crush down to a ball only about twenty kilometres across, made almost entirely of neutrons, so dense that a teaspoon of it would weigh as much as a mountain. Like a skater drawing in her arms, it spins faster and faster as it shrinks, sometimes many times a second. And it sends out a beam of radio waves from its magnetic poles, which sweeps round as the star turns, like the beam of a lighthouse. Each time the beam sweeps past the Earth, we see a pulse.\n\nThe discovery was honoured with a Nobel Prize in nineteen seventy-four, but the prize went to her supervisor and another senior colleague, and not to her. Many people felt that was unjust. She herself has always spoken about it with remarkable grace. Many years later, she won another great prize, and gave all of the money away, to help students who might otherwise never get the chance to study physics.\n\nI like to think of her in that hut in the fen, unrolling the charts, noticing a small mark that others might have dismissed.",
+  "source": "Original writing in the spirit of Cecilia Payne-Gaposchkin, a paraphrase and not her own words. Basis: Jocelyn Bell's discovery in 1967, as a graduate student at Cambridge working with Antony Hewish on a radio telescope she had helped build, of a signal pulsing every 1.337 seconds, half jokingly labelled LGM-1 for little green men; it was identified as a rapidly spinning neutron star, a pulsar; Hewish shared the Nobel Prize in Physics in 1974, a decision many felt overlooked Bell; Jocelyn Bell Burnell received a Breakthrough Prize in 2018 and gave the prize money to support students under-represented in physics. Payne's commentary as narrator is imagined; she was alive at the time."
+ },
+ {
+  "id": "p115",
+  "teacher": "eddington",
+  "title": "The furnaces where your atoms were made",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Every atom of carbon in your body, every atom of oxygen in your breath, every atom of iron in your blood, was made inside a star.",
+  "bridgeOut": "You are made of its oldest fires, cooled and gathered and arranged, for a little while, into a person who can wonder where the fires came from, and that is perhaps the most hopeful philosophy that astronomy has to offer.",
+  "body": "When the universe was very young, the only elements it made in any quantity were the very lightest: hydrogen, helium and a pinch of lithium. There was no carbon, no oxygen, no iron, no gold. The universe was a simple place, made almost entirely of the two lightest gases.\n\nThe rest had to be cooked. And the kitchens were the stars. In the heart of a star like the Sun, hydrogen is fused into helium, as I guessed long ago. When the hydrogen in the core runs low, the star contracts and grows hotter, and begins to fuse helium into carbon, three helium nuclei joined into one. Then, in larger stars, carbon into oxygen and neon, oxygen into silicon, and silicon into iron, layer within layer, like the skins of an onion, each burning hotter and faster than the last.\n\nIron is the end of the line. Fusing iron does not release energy; it costs energy. So when a massive star builds up a core of iron, its fire goes out, and in a fraction of a second, the core collapses, and the star explodes in a supernova, one of the brightest events in the universe. In that explosion, the elements built up over millions of years are flung out into space, and in the fury of the blast, some heavier elements are made too.\n\nThe heaviest of all, gold and platinum and much of the uranium, seem to come mostly from something rarer still: the collision of two neutron stars, the dense corpses of dead stars, spiralling into each other. In twenty seventeen, astronomers saw such a collision, felt as a ripple in space and seen as a flash of light, and in the light they found the signs of newly made gold.\n\nThe scattered elements drift through space, mingling with clouds of gas, and from those enriched clouds, new stars and planets form. Our Sun and Earth formed about four and a half billion years ago from such a cloud, already seeded with the ashes of earlier stars. The calcium in your bones, the oxygen in the water you drink, the gold in a wedding ring, all were forged in stars that lived and died before the Sun was born.\n\nFour astronomers worked out most of this story in a great paper in nineteen fifty-seven, two of them a married couple, the Burbidges, along with William Fowler and Fred Hoyle. They showed how each element could be made, step by step, in the furnaces of the stars.\n\nI find it a comforting thought for the night. You are not a stranger in this universe.",
+  "source": "Original writing in the spirit of Sir Arthur Eddington, a paraphrase and not his own words. Basis: the theory of stellar nucleosynthesis set out by Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle in 1957 (often called B2FH), showing how elements from carbon to iron are made in stars and heavier elements in explosive events; the Big Bang made almost only hydrogen, helium and a little lithium; the neutron star merger observed in August 2017 (GW170817) confirmed that such collisions make heavy elements such as gold and platinum."
+ },
+ {
+  "id": "p116",
+  "teacher": "herodotus",
+  "title": "The guest star of the year one thousand and fifty-four",
+  "mood": "dreamy",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "with": [
+   "herschel"
+  ],
+  "bridgeIn": "I collect stories from many peoples, and one of my favourites comes from the court astronomers of China, in the summer of the year that you number one thousand and fifty-four.",
+  "bridgeOut": "That is all any of us can do, the historian and the astronomer alike, and sometimes, a thousand years later, science reads it.",
+  "body": "The astronomers of the Song emperor kept careful watch on the heavens, for strange things in the sky were thought to carry messages about the fortunes of the empire. In July of that year, they recorded a guest star, as they called new stars, appearing near a star in the constellation you call Taurus, the Bull. It was so bright that it could be seen in full daylight, they wrote, like Venus, with rays of light around it. It stayed visible by day for twenty-three days. By night, it remained, slowly fading, for nearly two years, and then it was gone.\n\nOther peoples saw it too. There are mentions in Japanese records, and in an Arabic account. Some people have suggested that a painting on a rock overhang in the canyons of New Mexico, showing a crescent moon and a bright star, records the same event, seen by the ancestors of the Pueblo peoples. That is a lovely idea, but I must say honestly that it is not certain.\n\nMy friend William Herschel, who swept the skies with his great telescopes, might tell you what was there to be seen many centuries later. In the place the Chinese recorded, astronomers of the eighteenth century found a faint, misty patch, which, through a better telescope, looked like a tangled cloud with streaming filaments. Someone thought it resembled a crab, and so it is called the Crab Nebula.\n\nIt took until the twentieth century for astronomers to put the two stories together. By measuring how fast the Crab's cloud is expanding, they worked backwards, and found that it must have begun as a single point about nine hundred years earlier, at just the time of the Chinese guest star. The Crab is the wreck of a star that exploded, a supernova, and the Chinese astronomers watched it happen.\n\nAnd there is one more chapter. In nineteen sixty-eight, at the heart of the Crab, astronomers found a pulsar, a tiny, dense neutron star, the collapsed core of the dead star, spinning about thirty times every second, sending out flashes of light and radio waves like a lighthouse gone mad.\n\nSo a note written by a court astronomer nearly a thousand years ago, about a guest star by day, connects to a spinning ball of neutrons that we can still watch today. I love it when the old records turn out to be true in ways their writers could never have imagined. The astronomers of the Song simply wrote down what they saw, carefully and honestly.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: Chinese records of the Song dynasty describing a guest star that appeared in July 1054 near the star Zeta Tauri, visible in daylight for 23 days and at night for nearly two years; Japanese and Arabic records also mention it; the Crab Nebula, first catalogued in the eighteenth century and identified with the 1054 supernova in the twentieth; the pulsar at its centre, found in 1968, spinning about thirty times a second. Doubtful: a rock painting at Chaco Canyon in New Mexico, showing a crescent and a star, has been suggested as a record by Ancestral Puebloan people, but this is not proven. Herschel's place as co-commentator is imagined."
+ },
+ {
+  "id": "p117",
+  "teacher": "leavitt",
+  "title": "The stars that keep time: a ruler for the universe",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "I worked at the Harvard College Observatory, in a room full of women, each of us bent over glass photographic plates, measuring stars.",
+  "bridgeOut": "I had the stars, and their slow breathing, and the quiet room, and a small place in history.",
+  "body": "We were called computers, because that was our job: to compute. The men took the photographs at the telescopes. We did the patient work of examining them, star by star, through magnifying glasses, measuring how bright each one was, and recording it. I was paid, if I remember, a few cents an hour. I was also very deaf, from an illness when I was young, and perhaps that helped me to concentrate on the quiet work.\n\nMy particular task was variable stars, stars whose brightness changes, growing brighter and dimmer over days or weeks. I studied plates of the two Magellanic Clouds, which are hazy patches of light visible from the southern hemisphere, taken at our observatory in Peru. By comparing plates taken on different nights, I could see which stars had changed. I found many hundreds of them.\n\nAmong them was a special kind, called Cepheids, which brighten and fade with a steady rhythm, like slow breathing, some taking a few days, some a few weeks. And as I measured them, I noticed something. The brighter a Cepheid was, the slower it pulsed. The relation was so neat that if you knew how long a Cepheid took to pulse, you could tell how bright it really was.\n\nHere is why that mattered. All the stars in the Small Magellanic Cloud are at about the same distance from us, so if one looks brighter than another, it really is brighter. That let me find the relationship cleanly. And once you know how bright a star truly is, you can compare that with how bright it appears in the sky, and work out how far away it must be, just as you could judge the distance of a lamp at night if you knew its real strength.\n\nSo the Cepheids became a ruler for the universe. Find a Cepheid in some distant cloud of stars, time its pulsing, and you know its true brightness, and so its distance. I published this in nineteen twelve, in a short paper.\n\nA few years after I died, in nineteen twenty-one, the astronomer Edwin Hubble found Cepheids in the great spiral nebula of Andromeda, and used my ruler to show that it was far, far beyond our own galaxy, an entire galaxy of its own. The universe grew in an instant from one galaxy to countless millions.\n\nIn nineteen twenty-five, a Swedish mathematician wrote to Harvard, wishing to nominate me for the Nobel Prize. He had not heard that I had died four years before. I find I am not sad about that.",
+  "source": "Original writing in the spirit of Henrietta Swan Leavitt. Basis: Leavitt's work as one of the women computers at Harvard College Observatory, measuring the brightness of stars on photographic plates; her 1908 paper on 1,777 variable stars in the Magellanic Clouds; her 1912 result, from 25 Cepheid variables in the Small Magellanic Cloud, that brighter Cepheids pulse more slowly, the period-luminosity relation, which made Cepheids a standard for measuring distance; Hubble used it in 1923 to show Andromeda is a separate galaxy. Doubtful or approximate: her pay, often given as thirty cents an hour, is commonly reported. She was profoundly deaf; she died in 1921, and in 1925 Gosta Mittag-Leffler wrote proposing to nominate her for a Nobel Prize, not knowing she had died."
+ },
+ {
+  "id": "p118",
+  "teacher": "hubble",
+  "title": "The night the universe grew: a single star in Andromeda",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In April of nineteen twenty, two astronomers stood up in Washington to debate the size of the universe.",
+  "bridgeOut": "I find it a gentle thing to think about: that the furthest thing you can see is a whole other galaxy, and that it took a single breathing star to tell us so, which was a turning point in the history of philosophy as much as astronomy.",
+  "body": "One, Harlow Shapley, argued that our galaxy, the Milky Way, was enormous, and that it was essentially the whole universe. The faint spiral clouds seen through telescopes, the spiral nebulae, he believed were small nearby clouds of gas, inside our own galaxy. The other, Heber Curtis, argued that the spirals were galaxies in their own right, island universes, vast systems of stars like our own, very far away. Each had good arguments. Neither could prove his case. The trouble was that no one could measure how far away the spirals were.\n\nThree years later, I was working at the Mount Wilson Observatory in California, with the largest telescope in the world, a great mirror a hundred inches across. On a night in October of nineteen twenty-three, I took a long photograph of the Andromeda nebula, the largest and brightest of the spirals. On the plate, I found a few faint points of light that seemed new. I marked them with an N, for nova, an exploding star.\n\nBut when I compared the plate with older photographs, I found that one of the points was not a nova at all. It was a star that grew brighter and fainter, regularly, over about a month. It was a Cepheid, one of the stars whose pulsing reveals their true brightness, as Henrietta Leavitt had discovered. I crossed out the N and wrote, in large letters, VAR, for variable, with an exclamation mark. That plate still exists, with my excitement scrawled across it.\n\nFrom the rhythm of the Cepheid, I knew how bright it truly was. From how faint it looked, I could work out its distance. And the distance was enormous, far greater than the size of our own galaxy, even by Shapley's generous measure. Andromeda was not a cloud inside the Milky Way. It was a whole galaxy, with hundreds of billions of stars, sitting far off in space. My figure was too small, as it turned out, by a factor of about two, but the conclusion did not depend on that.\n\nWhen Shapley read my letter telling him of the result, he is said to have remarked that here was the letter that had destroyed his universe. Overnight, the universe grew. Our galaxy, which had seemed to be everything, became one among countless millions, scattered through space like islands in an endless sea.\n\nOn a clear autumn night, away from city lights, you can see Andromeda with your own eyes, a faint smudge of light, the most distant thing visible without a telescope. The light reaching you left it about two and a half million years ago, before there were any human beings.",
+  "source": "Original writing in the spirit of Edwin Hubble, a paraphrase and not his own words. Basis: the so-called Great Debate between Harlow Shapley and Heber Curtis at the National Academy of Sciences in Washington in April 1920 on the size of the Milky Way and the nature of the spiral nebulae; Hubble's photograph of the Andromeda nebula with the 100-inch Hooker telescope at Mount Wilson in October 1923, on which he crossed out an N for nova and wrote VAR! on finding a Cepheid variable; his distance, announced in a paper read for him at a meeting in January 1925, showed Andromeda is a separate galaxy (his figure was too small by a factor of about two because of a later-corrected calibration)."
+ },
+ {
+  "id": "p119",
+  "teacher": "lemaitre",
+  "title": "The primeval atom: a priest and the expanding universe",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "religion",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "I was a priest and a physicist, and people have always found that combination curious.",
+  "bridgeOut": "It is growing, unfolding, still being made, every moment, and that is a thought worth falling asleep with, and a gentle piece of philosophy.",
+  "body": "I never did. To me, there were two paths to truth, and I tried to walk both, without mixing them up.\n\nIn nineteen twenty-seven, I published a paper in a small Belgian journal. Using Einstein's equations of gravity, I showed that the universe should not be standing still. It should be expanding, the galaxies drifting apart from one another, with the space between them growing. And I took the measurements that astronomers had made of the light of distant galaxies, which was shifted towards the red, and their distances, and showed that they fitted: the further away a galaxy, the faster it was moving away.\n\nAlmost nobody read it, because it was in French and in an obscure journal. That autumn, I met Einstein at a conference in Brussels, and told him about my work. He was polite, but he did not like it. He said, as I remember it, that my calculations were correct, but my physics was abominable. Einstein preferred a universe that stood still for ever.\n\nTwo years later, the American astronomer Edwin Hubble published careful measurements showing the same relation between distance and speed, and the world took notice. My paper was found and translated into English, and people began to take the expanding universe seriously.\n\nThen I went further. If the universe is expanding, I reasoned, then yesterday it was smaller than today, and the day before smaller still. Run the film backwards, and all the galaxies come together. Far enough back, all the matter in the universe must have been gathered into a single, tiny, dense state. I called it the primeval atom, and I imagined that it broke apart, like a vast radioactive atom decaying, and from its fragments came everything that exists. I described it as a day without yesterday.\n\nOthers later gave it a mocking name, the Big Bang, which stuck. And in time, the evidence came, from the faint warmth of the early universe still glowing in the sky, and from the amounts of hydrogen and helium, that something like my primeval atom really happened.\n\nIn nineteen fifty-one, the Pope gave a speech in which he seemed to say that science had proved the moment of creation. I was uncomfortable, and I let it be known. I did not believe that my theory proved or disproved anything about God. A physicist's beginning is not a theologian's creation. The Bible does not teach physics, and physics does not teach salvation. I wanted each to keep to its own task.\n\nI have always found the expanding universe a hopeful idea. The universe is not a finished house, standing for ever as it was built.",
+  "source": "Original writing in the spirit of Georges Lemaitre, a paraphrase and not his own words. Basis: Lemaitre's paper of 1927, published in a Belgian journal, showing from general relativity that the universe should be expanding and estimating the rate from galaxy redshifts and distances, two years before Hubble's paper of 1929; his reported meeting with Einstein at the Solvay conference of 1927, where, by Lemaitre's own later recollection, Einstein said the calculations were correct but the physics abominable; his proposal in 1931 of a primeval atom from which the universe began; his discomfort when Pope Pius XII in 1951 seemed to link the Big Bang to creation. Lemaitre was a Catholic priest and a physicist."
+ },
+ {
+  "id": "p120",
+  "teacher": "kepler",
+  "title": "Why is the night sky dark?",
+  "mood": "dreamy",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "astronomy",
+   "literature",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Here is a question so simple that a child might ask it, and so deep that it took three centuries to answer: why is the night sky dark?",
+  "bridgeOut": "I find that very lovely: that the plainest thing in the world, the darkness between the stars, holds one of the great secrets of science.",
+  "body": "You will say: because the Sun has set. But think again. When Galileo turned his telescope on the sky and found countless more stars than anyone had dreamed of, I began to wonder. Some philosophers were saying that the universe goes on for ever, an infinite space filled with an infinite number of stars, scattered without end. If that were true, I asked, then why is the sky not ablaze?\n\nPicture it like this. You stand in the middle of a great forest. If the forest is small, you can see out between the trunks to the fields beyond. But if the forest goes on for ever, in every direction, then wherever you look, your line of sight will end, sooner or later, on a tree trunk. You will see nothing but bark, all around you.\n\nSo it should be with the stars. If they go on for ever, in every direction, then wherever you look in the sky, your line of sight should end, sooner or later, on the surface of a star. The whole sky, every point of it, should be as bright as the surface of the Sun. Night should be a blaze of light. Yet it is dark.\n\nI took this as evidence that the universe of stars is not infinite. There must be a dark wall, an edge beyond which there are no more stars. That was not quite right. But the question was a good one, and it lingered for centuries. A German doctor and astronomer, Olbers, posed it again in eighteen twenty-three, and it is often called by his name.\n\nThe first person to glimpse the true answer was, strangely, a poet. Edgar Allan Poe, the American writer of eerie tales, suggested in eighteen forty-eight that the light from the most distant stars has simply not had time to reach us yet. If the universe had a beginning, then we can only see as far as light has been able to travel since then. Beyond that, the sky is dark, not because there are no stars, but because their light is still on its way.\n\nThat is very nearly the modern answer. The universe has an age, about fourteen billion years, so we see only a limited region. And the universe is expanding, which stretches the light from distant galaxies, reddening it and weakening it. Both together keep the night sky dark.\n\nSo the darkness of the night is not nothing. It is a message, telling us that the universe had a beginning, and that it is growing. Every time you look up at a dark, starry sky, you are seeing evidence for the birth of the cosmos.",
+  "source": "Original writing in the spirit of Johannes Kepler, a paraphrase and not his own words. Basis: Kepler's argument in his Conversation with the Starry Messenger (1610) that the darkness of the night sky suggests the universe of stars is not infinite; the paradox later named after Heinrich Olbers (1823), with earlier versions by Edmond Halley and Jean-Philippe Loys de Cheseaux; Edgar Allan Poe's suggestion in his prose poem Eureka (1848) that light from distant stars has not yet had time to reach us; the modern resolution through the finite age of the universe and its expansion, which reddens and dims distant light."
+ },
+ {
+  "id": "p121",
+  "teacher": "lemaitre",
+  "title": "The hiss in the horn: the afterglow of the beginning",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "astronomy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In nineteen sixty-four, two young radio astronomers in New Jersey had a problem with their antenna.",
+  "bridgeOut": "So the oldest light there is, from the infancy of the universe, was first heard as an annoying hiss in a horn full of pigeons, and that is one of the nicest stories in the history of science.",
+  "body": "It hissed.\n\nTheir names were Arno Penzias and Robert Wilson, and they had a large horn-shaped antenna, built for experiments with communication satellites, which they wanted to use to study faint radio waves from the sky. But whichever way they pointed it, day or night, summer or winter, they heard a faint, steady hiss of noise, which would not go away. It came from every direction equally.\n\nThey tried everything to get rid of it. They checked every connection. They found that a pair of pigeons had been nesting inside the horn and had coated it with what they politely called a white dielectric material, and they cleaned it out, and removed the pigeons. Still the hiss remained.\n\nMeanwhile, not far away at Princeton, a group of physicists led by Robert Dicke had been thinking about the beginning of the universe. If the universe began hot and dense, as I had proposed with my primeval atom, then it would have been filled with light. As the universe expanded over billions of years, that light would have been stretched and cooled, until today it would be a faint glow of microwaves, coming from every direction, at just a few degrees above absolute zero. Dicke's group was building an antenna to look for it.\n\nWhen the two groups talked on the telephone, they realised what the hiss was. It was the afterglow of the beginning, the oldest light in the universe, released when the cosmos was only about three hundred and eighty thousand years old, and had cooled enough for light to travel freely. Dicke is said to have put down the telephone and told his colleagues that they had been beaten to it.\n\nI was old and ill by then. In June of nineteen sixty-six, a friend came to see me in hospital and told me about the discovery. I was very glad to hear it. The day without yesterday had left its light behind, still glowing, all around us. I died a few days later.\n\nThat faint glow is everywhere, in every direction, at about three degrees above absolute zero. In the days of old televisions, when the set was tuned between stations, a small part of the crackling snow on the screen was this ancient light, though only a tiny part.\n\nPenzias and Wilson received the Nobel Prize. Since then, satellites have mapped the afterglow in exquisite detail, finding tiny ripples in it, slightly warmer and cooler patches, which were the seeds from which the galaxies would grow.",
+  "source": "Original writing in the spirit of Georges Lemaitre, a paraphrase and not his own words. Basis: Arno Penzias and Robert Wilson's discovery in 1964 to 1965, with a horn-shaped radio antenna at Holmdel, New Jersey, of a faint microwave hiss from every direction, corresponding to about 3 degrees above absolute zero, after they had cleaned out pigeon droppings; Robert Dicke's group at nearby Princeton recognised it as the predicted afterglow of the Big Bang (Dicke's remark to his colleagues, often given as boys, we've been scooped, is reported); Nobel Prize 1978; Lemaitre was told of the discovery in June 1966, shortly before his death. Approximate: a small fraction of the snow on an old analogue television was this afterglow."
+ },
+ {
+  "id": "p122",
+  "teacher": "rubin",
+  "title": "The galaxies that spin too fast",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "When I was a little girl, I used to lie awake at night and watch the stars through my bedroom window, as they moved slowly across the sky.",
+  "bridgeOut": "There is so much left to find out, and history is not finished.",
+  "body": "I thought nothing could be more wonderful than to spend your life looking at them. And so I did.\n\nIn the late nineteen sixties, I began working with a colleague named Kent Ford, who had built a new and very sensitive instrument for spreading the light of faint objects into their colours. We decided to study how galaxies rotate. A spiral galaxy, like our own Milky Way or our neighbour Andromeda, is a great whirling disc of stars, all going round the centre. By measuring the light of stars and glowing gas at different distances from the centre, and how much it was shifted towards blue or red, we could tell how fast each part of the galaxy was turning.\n\nWe expected the stars far out at the edge to go round more slowly, just as the outer planets of our solar system go round the Sun more slowly than the inner ones. Mercury races, Neptune dawdles. That is what happens when most of the mass is concentrated at the centre, and in galaxies, most of the visible stars are near the centre.\n\nBut that is not what we found. The stars at the edges of the galaxies were moving just as fast as the stars closer in. The rotation did not slow down. Galaxy after galaxy, the same. It was as though Neptune went round the Sun as fast as Mercury.\n\nThere was only one sensible explanation. The galaxies must contain far more mass than we can see, spread out in a great invisible halo, extending far beyond the visible stars, holding the outer stars in their fast orbits by its gravity. Without it, the galaxies would fly apart.\n\nI was not the first to suspect such a thing. Back in nineteen thirty-three, a brilliant and prickly Swiss astronomer, Fritz Zwicky, had looked at a great cluster of galaxies and found that they were moving too fast to be held together by the matter he could see. He called the missing stuff dark matter. But few people took him seriously at the time.\n\nOur measurements, and those of others, made the case hard to ignore. Today, astronomers believe that dark matter outweighs all the ordinary matter in the universe, all the stars and planets and gas and people, by about five to one. And yet nobody knows what it is. It does not shine, or reflect, or absorb light. It seems to pass through ordinary matter as if it were not there. Great experiments deep underground are waiting for it to bump into something. So far, it has not.\n\nI find it a humbling thing, and a hopeful one. Most of the universe is made of something we have never seen.",
+  "source": "Original writing in the spirit of Vera Rubin, a paraphrase and not her own words. Basis: Fritz Zwicky's study of the Coma cluster of galaxies in 1933, suggesting much more mass than is seen, which he called dark matter; Vera Rubin and Kent Ford's measurements of the rotation of the Andromeda galaxy (1970) and of many spiral galaxies (late 1970s), using Ford's image-tube spectrograph, showing that stars far from the centre orbit as fast as those nearer in, implying large amounts of unseen mass; current estimates that dark matter outweighs ordinary matter by about five to one, with its nature still unknown in the mid twenty-twenties."
+ },
+ {
+  "id": "p123",
+  "teacher": "herschel",
+  "title": "The great telescope, and a song inside it",
+  "mood": "tender",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "astronomy",
+   "engineering",
+   "music"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "I built many telescopes in my life, but the greatest of all was a monster, and I want to tell you about it, and about how it ended, with a song.",
+  "bridgeOut": "Every great machine has a life, and an ending, and if it is lucky, someone sings to it at the end, which is a fine way for engineering to say goodbye.",
+  "body": "In seventeen eighty-five, King George the Third, who had made me his astronomer after I found the planet Uranus, gave me money to build the largest telescope in the world. It took four years. The tube was forty feet long, made of iron, wide enough for a man to walk inside, and it was mounted in a great wooden framework of poles and ladders and pulleys, which could be turned to follow the stars. At the bottom of the tube was a mirror nearly four feet across, cast from a heavy, shining metal, which I ground and polished myself, with great labour.\n\nI would sit at the top of the tube, on a little platform high in the air, looking down into the mirror, and shout what I saw to my sister Caroline, who sat at a desk below, writing it down by the light of a shaded lamp. On the very first night I used it properly, in August of seventeen eighty-nine, I discovered a new moon of Saturn, and a few weeks later, another. You now call them Enceladus and Mimas.\n\nThe great telescope became famous. Visitors came from all over Europe to see it. The King and the Archbishop of Canterbury walked through the tube together, and the King is said to have taken the Archbishop's arm and said, come, my Lord Bishop, I will show you the way to heaven. That is the kind of story people liked to tell, and I would not swear to it.\n\nBut I must be honest: the great telescope was difficult. The metal mirror tarnished quickly in the damp English air, and had to be repolished. It took a long time to set up and move. On many nights, I found my smaller telescopes more useful. Engineering on such a scale is always a struggle between ambition and practicality.\n\nAfter I died, my son John, who became a great astronomer himself, decided the old giant could no longer be kept. In eighteen thirty-nine, it was taken down and laid on the ground. And on New Year's Eve, John and his family, his wife and children, gathered inside the great iron tube, lying on the lawn, and sang a song he had written for the occasion, a farewell to the old telescope, their voices echoing in the iron. Then the tube was sealed.\n\nI love to think of that: the children singing inside the telescope where I had once peered at the moons of Saturn, the old year turning into the new, the stars overhead looking down at the iron tube on the grass.",
+  "source": "Original writing in the spirit of William Herschel. Basis: Herschel's forty-foot telescope at Slough, funded by King George III and completed in 1789, with a metal mirror about 48 inches across, then the largest telescope in the world; with it he found two new moons of Saturn, now called Enceladus and Mimas, in 1789; the speculum mirror tarnished and needed repolishing, and the telescope was hard to use; it was dismantled in 1839, and on New Year's Eve 1839 his son John Herschel and family gathered inside the tube, laid on the ground, to sing a song written for the occasion. Caroline Herschel, William's sister, discovered several comets."
+ },
+ {
+  "id": "p124",
+  "teacher": "blackstone",
+  "title": "The universe applies for permission to expand",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "science",
+   "astronomy"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "satire": true,
+  "bridgeIn": "It falls to me to report a planning application of unusual size, heard before the commissioners in Michaelmas term.",
+  "bridgeOut": "The householder of Batley went home satisfied, and in the eyes of the law the Universe has continued with its extension ever since.",
+  "body": "The applicant was the Universe, appearing in person, which caused some difficulty with the seating. The Universe sought retrospective permission for an extension, namely, the continuous enlargement of the space between all distant galaxies, which it admitted had been in progress for some fourteen billion years without the proper consents.\n\nThe objectors were numerous. A householder of Batley complained that, if all of space was expanding, then his house, his garden and his own person must be expanding too, and that he had seen no evidence of it in his trousers. The Universe, through counsel, explained that this was a misunderstanding. The expansion applies only to the great empty spaces between clusters of galaxies. Anything held together by its own forces, an atom, a person, a planet, a solar system, a galaxy, stays the same size. The householder's trousers were therefore not affected, and any change in their fit must be laid at another door.\n\nAn astronomer then objected that the galaxies were being moved without consent. Counsel replied that the galaxies were not being moved at all. They were sitting quite still in their own patch of space. It was the space between them that grew, as the distance between raisins grows in a loaf of bread as it rises, though no raisin moves through the dough.\n\nThe commissioners asked how fast the extension was proceeding. The Universe answered that for every great distance between galaxies, the gap grew by about seventy kilometres every second. Two different surveyors, however, had produced two slightly different figures, and could not agree why, a matter which the Universe described as a boundary dispute among its surveyors and declined to comment on further.\n\nThe commissioners then asked the most difficult question: whether the extension would ever stop. The Universe confessed that, far from slowing down, the work had in recent times been speeding up, owing to something in its own nature which it called dark energy, and which it could not explain. The commissioners noted this with concern, and asked whether the Universe had considered the effect on the neighbours. The Universe replied, reasonably enough, that it had no neighbours.\n\nHaving considered the matter, the commission found that the extension was of ancient standing, had been carried on openly for fourteen billion years without objection from any party then in existence, and must therefore be presumed lawful by long usage. Permission was granted, retrospectively, on condition that the Universe continue to leave atoms, people and trousers exactly as they are.",
+  "source": "Original writing in the spirit of Sir William Blackstone; gentle satire. Basis: the expansion of the universe, in which space itself stretches between distant galaxies rather than galaxies moving through space; bound systems such as atoms, people, the Solar System and the Milky Way do not expand; the expansion rate is about 70 kilometres a second for every megaparsec of distance (the exact value is disputed, the so-called Hubble tension, as of the mid twenty-twenties); the expansion appears to be accelerating. The planning hearing is invented."
+ },
+ {
+  "id": "p125",
+  "teacher": "socrates",
+  "title": "Philosophers versus Historians, round four: did the universe have a beginning? The philosopher's case",
+  "mood": "reflective",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "astronomy",
+   "religion",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "round": "r04",
+  "side": "philosophers",
+  "bridgeIn": "Let us ask a question that philosophers have asked for as long as there have been philosophers: did the universe have a beginning, or has it always been?",
+  "bridgeOut": "I am content to leave it open, as you drift towards sleep, at the very edge of what can be known, which is where philosophy meets science.",
+  "body": "Consider first the idea that it had a beginning. Then I must ask: what came before? If you say nothing, then something came from nothing, which seems impossible. If you say something came before, then that was part of the universe, and the universe did not begin when you said. Every beginning seems to need a before.\n\nConsider then the idea that it had no beginning, that it has always existed, stretching back for ever. Then, before today, an infinite amount of time has already passed. But how can an infinite amount of time be completed, used up, so that we arrive at today? It is like being told that someone has counted all the numbers, backwards, and has just now finished at zero. The very idea seems impossible.\n\nSo both answers seem to lead into difficulty. A great German philosopher, Kant, thought this very carefully, and concluded that reason, on its own, can argue equally well for both sides, and cannot decide between them. He thought the trouble lay not in the universe but in our minds, which are not made to answer such questions.\n\nNow the astronomers tell us that the universe is expanding, and that if we run the story backwards, everything was once crowded together, hot and dense, about fourteen billion years ago. They call this the Big Bang. Does this settle our question?\n\nI think not, quite. The astronomers can trace the story back to a very hot, very dense state. But whether that was the true beginning of everything, the beginning of time itself, or only the beginning of the universe as we know it, perhaps following something earlier, they cannot yet say. Some think time itself began then, so that asking what came before is like asking what is north of the North Pole. Others think there may have been something before, a previous phase, a larger cosmos, of which our universe is one part. Their equations do not yet reach so far.\n\nSo the philosopher's case is this. The question is not simply a question of measurement. Even when all the telescopes have done their work, we shall still have to think about what we mean by a beginning, by nothing, by before. The question belongs to philosophy as well as to physics.\n\nAnd perhaps that is fitting. It would be strange if the deepest question of all could be settled by looking through a telescope, without any thinking.",
+  "source": "Original writing in the spirit of Socrates as Plato portrays him, a paraphrase. Basis: the ancient question of whether the world had a beginning, debated by Aristotle (an eternal world), the Neoplatonists, John Philoponus (a created world, sixth century), al-Ghazali and Aquinas; Kant's first antinomy (1781), which argued that reason can prove both a beginning and no beginning; the modern Big Bang model, which describes the universe expanding from a hot dense state about 13.8 billion years ago but does not settle whether that was an absolute beginning of time."
+ },
+ {
+  "id": "p126",
+  "teacher": "herodotus",
+  "title": "Philosophers versus Historians, round four: did the universe have a beginning? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "religion",
+   "astronomy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "round": "r04",
+  "side": "historians",
+  "bridgeIn": "I have travelled among many peoples, and almost all of them have told me how the world began.",
+  "bridgeOut": "History has a sense of humour, and science sometimes comes home by a long road.",
+  "body": "The Egyptians spoke of a mound rising from the waters of chaos. The Babylonians told of the god Marduk splitting the body of the sea dragon Tiamat to make the sky and the earth. The Greeks told of Chaos, and then Earth, and the long, violent family of the gods. The Hebrews told of a God who spoke, and there was light. Almost every people I have met believed that the world had a beginning, and told a story about it.\n\nBut the philosophers of Greece, the most learned of them, came to disagree. Aristotle taught that the universe had no beginning and would have no end, that it was eternal, the heavens turning for ever. And for many centuries, the learned of Europe and the Islamic world argued about it, trying to reconcile Aristotle's eternal universe with the stories of creation in their scriptures. Some Christian and Muslim thinkers, like Philoponus in Alexandria and al-Ghazali in Persia, argued that an eternal past was impossible. Others, like Aquinas, said that reason alone could not decide, and that a beginning must be taken on faith.\n\nThen came the astronomers of the twentieth century, and the most remarkable thing happened. As late as the nineteen fifties, a group of brilliant British astronomers, Bondi, Gold and Hoyle, proposed that the universe had no beginning. They called it the steady state theory: the universe expands, but new matter is quietly created to fill the gaps, so that it always looks the same, for ever. Hoyle was a fierce critic of the idea of a beginning, and on the radio, in nineteen forty-nine, he called it, rather scornfully, the Big Bang. The name stuck, though he had meant it as a joke.\n\nThen, in nineteen sixty-five, the faint hiss of microwaves from the early universe was discovered, and the steady state theory could not explain it. Most astronomers came round to the idea that the universe had, after all, a hot and dense beginning.\n\nSo here is my case. The question of a beginning has swung back and forth through history like a pendulum. The ancient storytellers said yes. The great philosophers said no. The scriptures said yes. Many scientists said no. And now the astronomers say, in their way, something very like yes, with careful qualifications. Each age has believed its answer firmly, and each age has had good reasons.\n\nI do not know what the next swing will bring. But I notice that, after all the arguments, the oldest storytellers, sitting by their fires and saying that once there was a beginning, were closer to the modern view than the wise philosophers who scorned them.",
+  "source": "Original writing in the spirit of Herodotus, a paraphrase. Basis: creation stories in many cultures; Aristotle's eternal universe and its long influence; the medieval debate over the eternity of the world (Philoponus, al-Ghazali, Aquinas, the Paris condemnations of 1277); the steady state theory of Hermann Bondi, Thomas Gold and Fred Hoyle (1948), which proposed a universe with no beginning; Hoyle's use of the phrase Big Bang on BBC radio in 1949; the discovery of the cosmic microwave background in 1965, which persuaded most astronomers that the universe evolved from a hot dense state."
+ }
+]
