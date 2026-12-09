@@ -1,0 +1,159 @@
+[
+ {
+  "id": "e039",
+  "teacher": "smith",
+  "title": "The invisible hand sends an invoice",
+  "mood": "wry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "economics",
+   "literature",
+   "philosophy",
+   "history"
+  ],
+  "opens": "economics",
+  "closes": "philosophy",
+  "bridgeIn": "A letter arrives for me in Edinburgh, in an unfamiliar hand, or rather in no hand at all.",
+  "bridgeOut": "I have kept the letter, though I cannot decide what to do with it.",
+  "source": "Original satire in the spirit of Adam Smith. The letter is invented. Facts behind the joke: Smith used the phrase invisible hand only once in the Wealth of Nations and was no cheerleader for business; he wrote that traders conspire against the public and that the law should not help them.",
+  "body": "Dear Dr Smith, it begins. I am writing to you as the party who has been called the Invisible Hand, and I should like to raise some matters concerning my duties.\n\nYou mentioned me, as I recall, once. In passing. In a paragraph about a merchant who preferred to keep his money near home. I was not asked, and I did not have any chance to read the draft. Since then, I am told that I have been charged with the supply of bread, the price of tea, the shape of the high street, the fall of empires, and, on one occasion, the disappearance of a lady's umbrella.\n\nI should like it recorded that I deny the umbrella.\n\nI must also respectfully point out that I am regularly invoked by people who have never read you. Some say that I am always right. I have been asked to endorse mergers, and strikes, and tariffs, and I have been asked, in the same week, to oppose all three. A gentleman at a dinner party informed the company that if I were left alone, all would be well. I should like to say that I have never been left alone, since I have always required honest courts, sound money, and reasonably fair rules, none of which I provide myself.\n\nThere is also the matter of my pay. I understand that I am a metaphor, and that metaphors are not paid. But I note that a number of persons have made quite a handsome living out of me.\n\nI propose, therefore, the following terms. That I be described as a picture, and not a person. That I be quoted in full. That the passage in which you remark that people of the same trade seldom meet without conspiring against the public be printed alongside me, in the same size of type. And that no one be permitted to blame me for umbrellas.\n\nI remain, sir, yours faithfully, and not entirely visibly."
+ },
+ {
+  "id": "e040",
+  "teacher": "conway",
+  "title": "A very small neighbourhood meeting",
+  "mood": "gentle",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "mathematics",
+   "computing",
+   "literature",
+   "sociology"
+  ],
+  "opens": "mathematics",
+  "closes": "literature",
+  "bridgeIn": "The residents of one small corner of the grid have called a meeting about the state of the neighbourhood.",
+  "bridgeOut": "The meeting was adjourned, because by then there was nobody left in the room.",
+  "source": "Original satire in the spirit of John Horton Conway, not his words. The residents and the minutes are invented. Facts behind the joke: the rules of the Game of Life (a live cell with two or three live neighbours survives; fewer than two or more than three and it dies; a dead cell with exactly three live neighbours is born), and the glider, a five-cell shape that travels across the grid.",
+  "body": "The chairman, a cell in the second row, calls the meeting to order. He says that he is aware he has exactly two neighbours, and that he therefore expects to survive the next generation.\n\nA cell on his left says she has three neighbours, and expects to survive too. She would, however, like it noted that she is a little crowded.\n\nA cell from the back of the room, who has four neighbours, stands to speak. She says, very civilly, that on the basis of her number she will be dying at the next tick. She does not wish to make a fuss. She wishes only to say how much she has enjoyed the neighbourhood.\n\nThere is a short silence.\n\nA cell on the right, who has only one neighbour, says that she, too, is unlikely to see out the generation. She says that it is a little lonely, and that she had hoped to be in a bigger group. Nobody is sure what to say. The chairman says that there is nothing to be done, it is simply the rules.\n\nA visitor, a dead cell from the empty square next door, then asks to be heard. He says that he has exactly three living neighbours, which means that he is, under a section of the rules, about to be born. He thanks the meeting for its attention. A cheer goes up. A few of the cells say they hope he will like it.\n\nThe chairman asks if there is any other business. A small group in the corner announces that they are a glider, and that they are leaving the neighbourhood, travelling diagonally, and that they hope to meet in a distant corner of the grid. They are slightly puzzled to be asked who is moving. Nobody in the glider has moved at all. It is just that, each time, the people who are alive are in a slightly different place.\n\nThe chairman thanks them. The next generation arrives. The room is rearranged."
+ },
+ {
+  "id": "e041",
+  "teacher": "reynolds",
+  "title": "Flocks go to the cinema",
+  "mood": "light",
+  "thread": "wise-things",
+  "subjects": [
+   "computing",
+   "engineering",
+   "history",
+   "literature"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "Not long after the boids were invented, they were put to work in the movies.",
+  "bridgeOut": "The crowd was in the rules, and the rules were in the film.",
+  "source": "Original writing in the spirit of Craig Reynolds, a paraphrase and not his words. Basis: Reynolds's boids paper (1987); the swarms of bats and the penguins in Batman Returns (1992) are widely reported to have used flocking methods derived from boids; Reynolds is reported to have received a Scientific and Engineering Academy Award in 1998; the Massive software used for the battles in The Lord of the Rings (2001 to 2003) gave each soldier its own simple decision rules. Doubtful: the story that some computer soldiers once ran away from a test battle is told often and may be embroidered.",
+  "body": "Before the boids, crowds in films were done by hand, or by hiring a great many people.\n\nThen, in the early nineteen nineties, the idea reached the screen. The swarms of bats in Batman Returns, and the marching penguins, are usually said to have used flocking rules in the spirit of the boids. Each bat was a small agent with a few rules, and the animators shaped the flock by moving a target. In nineteen ninety-eight I was given a technical Academy Award, a pleasant surprise for someone who wrote the paper as a hobby.\n\nFor the battles of The Lord of the Rings, a team in New Zealand wrote a program called Massive, in which every soldier was an individual with a little brain, deciding what to do on seeing an enemy, a friend or a hill. There is a story, which I give with caution, that in testing some computer soldiers saw the size of the enemy army and ran away. I like it very much, and I am not sure it is true."
+ },
+ {
+  "id": "e042",
+  "teacher": "wilson",
+  "title": "Ant routes, robot swarms and a building in Harare",
+  "mood": "practical",
+  "thread": "wise-things",
+  "subjects": [
+   "computing",
+   "engineering",
+   "biology",
+   "economics"
+  ],
+  "opens": "engineering",
+  "closes": "economics",
+  "bridgeIn": "Engineers have been borrowing from the ant nest for a good while now.",
+  "bridgeOut": "It is cheaper, in the end, to learn from the colony than to try to command it.",
+  "source": "Original writing in the spirit of E. O. Wilson, a paraphrase and not his words. Basis: ant colony optimisation, introduced by Marco Dorigo in his doctoral work in 1992 and used for routing and scheduling problems; the Kilobot swarm of 1,024 small robots at Harvard (Rubenstein, Cornejo and Nagpal, Science, 2014); the TERMES robots, which build with simple rules inspired by termites (Harvard, 2014); the Eastgate Centre in Harare (architect Mick Pearce, 1996), often said to be modelled on termite mounds. Doubtful: the Eastgate Centre was inspired by the idea of a mound's ventilation, but how closely it copies a real mound, and how much of its performance comes from other design choices, is disputed.",
+  "body": "Let me give you three things that people have taken from the ants, and I will begin with the cleverest.\n\nThe first is a method for finding good routes. In the early nineteen nineties, an Italian researcher named Marco Dorigo wrote a program in which little pretend ants run around a map, leaving a pretend scent behind them that fades with time. The ants that find short ways home leave a stronger trail, so more ants follow, and the short routes win out. It sounds like a toy. It has been used to schedule deliveries, to route messages through networks, and to plan factory work.\n\nThe second is robots. In two thousand and fourteen, a group in America made a swarm of a thousand and twenty-four tiny robots, each the size of a coin. Each one could only talk to its near neighbours. The swarm was given a shape, a star, say, and in several hours the robots had sorted themselves into the shape, by passing little messages along. Another group built robots that, following termite-like rules, pile up bricks into walls, with no plan and no foreman.\n\nThe third is a building. In Harare, in Zimbabwe, a shopping and office block called the Eastgate Centre is often described as copying a termite mound, with a passage of air that cools it without machinery. The truth, as I understand it, is that it was inspired by the idea of a mound that breathes, and it does save a great deal of energy. How close it is to a real mound is something people argue about.\n\nWhat I like about all three is the shared humility. They do not try to be clever from the top."
+ },
+ {
+  "id": "e043",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: does a city need a planner? The philosopher's case",
+  "mood": "teasing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "politics",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is the question for this round, and philosophy speaks first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of Plato's Socrates. Basis: the argument that order can arise without an orderer, from ants, markets and street life; the Socratic habit of questioning a confident claim. Contest round r01 of this collection.",
+  "body": "The question is whether a city, or an economy, needs someone in charge in order to have any order at all. I shall argue that it does not, and I warn you that I shall do it by asking a few questions.\n\nLet me start with a baker. Do you know who ground the flour for your bread this morning? Who grew the wheat? Who carried it? You do not. And yet a loaf was on your table. Now tell me, who planned it? You hesitate, because you know that nobody did. Yet there was order: wheat reached the mill, and flour reached the baker, and bread reached you, day after day.\n\nLet me go to the ants. A colony with no ruler digs, forages, nurses and defends. Let me go to a flock of birds, which turns as one and has no captain. Let me go to a street, where a thousand strangers pass without collision, and each time without a rule.\n\nYou might say, but these are small things. Look at a great city. I say that is exactly where it is most true. For the more the people, the more the knowledge that is scattered among them, and the less any one head can hold. The wise ruler, if he is wise, knows that he does not know the baker's business, or the shoemaker's, or the sailor's.\n\nNow I must be fair to my opponent. I do not say that there should be no laws, or that the city should have no walls, or that it is wrong ever to plan a harbour. I am only asking for a distinction. There is the order that someone makes, as a carpenter makes a chair, and there is the order that grows, as a garden grows. A wise man can tell the two apart. And a very foolish ruler is one who tries to make by decree what can only be grown.\n\nSo my case is simple. Order does not always need an orderer. Let the historians tell us otherwise, if they can."
+ },
+ {
+  "id": "e044",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: does a city need a planner? The historian's case",
+  "mood": "amused",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "politics",
+   "law",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "I have listened with pleasure, as one does to Socrates, and I will reply in my own way, by pointing at things.",
+  "bridgeOut": "Order grows, my friend, but somebody has usually dug the bed it grows in.",
+  "source": "Original writing in the spirit of Herodotus. Basis: Herodotus, History, Book 2, on the Pharaoh Amasis and the trading town of Naucratis, which he says was given to Greek merchants as their port; Hippodamus of Miletus and the grid plans of Greek colonies; the grid layouts of Roman camps and colonies; the rebuilding of Paris under Baron Haussmann in the 1850s and 1860s; Edinburgh's New Town (planned from 1767); the rule in Hammurabi's laws on prices and wages. Contest round r01 of this collection.",
+  "body": "I have travelled a good deal, and I will say that my colleague is partly right and has left out most of the history.\n\nBegin with my own journeys. In Egypt I learned that the great king Amasis made a decision about trade. He gave the Greeks one town, called Naucratis, as the place where Greek merchants might live and do business, and he forbade them to land elsewhere. That was a market, and a very busy one. And it was made by order of a king.\n\nLook at the cities themselves. Many of them were planned. The cities of the Greek colonies were often laid out in straight streets, and a famous architect named Hippodamus of Miletus is remembered for it. The Romans drew their camps and colonies on a grid, quickly, with a surveyor. In more recent times, a Baron Haussmann tore great avenues through Paris, and the Scots built the New Town of Edinburgh from a drawing. These cities are not accidents. People enjoy living in some of them.\n\nAs for the market, Socrates talks as if it had grown like a weed. But in Babylon I was told that King Hammurabi had laid down in writing what a boatman might charge, and what a labourer should be paid, and what should happen if a debt was not repaid. Merchants need to know that a promise will be kept. And that, my friend, is the work of law, and law is the work of rulers.\n\nI do not say that nothing grows by itself. London grew by itself, in many streets, and so did many a bazaar, and I am happy to admit it. The honest record shows a mixture. Most cities have some parts that were drawn and others that just happened, and the drawn parts often shaped what happened in the rest. The streets of the market may be crooked, but the walls were built by order.\n\nSo my verdict, and I give it with some affection, is that order grows, but somebody has usually dug the bed it grows in."
+ },
+ {
+  "id": "e045",
+  "teacher": "darwin",
+  "title": "Endless forms, from so simple a beginning",
+  "mood": "serene",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "philosophy",
+   "literature",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "At the end of my long book, I stood and looked at what I had written, and I tried to say what it meant.",
+  "bridgeOut": "May you sleep well, and may the simple rules of the night do their quiet work.",
+  "source": "Original writing in the spirit of Charles Darwin. Quotations from the last paragraph of On the Origin of Species (1859), in the first edition text (Darwin died in 1882, so the text is in the public domain; Project Gutenberg ebook 1228). The first-edition wording is used; later editions add the words by the Creator. The tangled bank is the image on which Darwin closes the book.",
+  "body": "The last pages of my book describe a bank, a tangled bank, with many plants of many kinds, birds singing in the bushes, insects flitting about, and worms crawling through the damp earth. I asked the reader to reflect how these elaborately constructed forms, so different from each other, and dependent on each other in so complex a manner, have all been produced by laws acting around us.\n\nThe laws, I said, are few and simple: growth, reproduction, inheritance, variation, and a struggle for life which leads to the survival of the fitter. That is all. No designer is needed at each stage, no hand is needed to draw each leaf. And from that, the whole teeming bank.\n\nI ended with a sentence that I am rather fond of. \"There is grandeur in this view of life\". I meant it. For some people it seemed a cold, mechanical idea, which robbed nature of her wonder. For me it was the other way about. To see how much comes from so little is to see more wonder, not less.\n\nThen I wrote that, while the planet had gone cycling on according to the fixed law of gravity, \"from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved\".\n\nNow you have heard a long series of stories, and I think you can see a common thread. The ant has no overseer, and the colony works. The starling has no captain, and the flock turns. The baker has no planner, and the town is fed. The neuron has no thought, and the mind thinks. In every case, a few simple rules, met by many, in a great number of encounters, have given forms that none of the rules foretold.\n\nIt is a humble idea in one way, and a magnificent one in another. It asks us to give up the comfort of a commander, and in return it gives us a world that grows.\n\nThe night is long, and the bank is quiet, and I wish you good rest.",
+  "quotes": [
+   {
+    "text": "There is grandeur in this view of life",
+    "source": "Charles Darwin, On the Origin of Species (1859), last paragraph; Darwin died in 1882, so the text is in the public domain; Project Gutenberg ebook 1228",
+    "of": "darwin"
+   },
+   {
+    "text": "from so simple a beginning endless forms most beautiful and most wonderful have been, and are being, evolved",
+    "source": "Charles Darwin, On the Origin of Species (1859), last paragraph; Darwin died in 1882, so the text is in the public domain; Project Gutenberg ebook 1228",
+    "of": "darwin"
+   }
+  ]
+ }
+]

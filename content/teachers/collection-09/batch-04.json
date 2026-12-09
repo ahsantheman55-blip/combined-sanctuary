@@ -1,0 +1,158 @@
+[
+ {
+  "id": "e024",
+  "teacher": "wilson",
+  "title": "The queen is asked what she decided",
+  "mood": "mischievous",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "biology",
+   "science",
+   "politics",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "A visiting committee from the Human Resources Department arrives at a large ant nest, and asks to see the management.",
+  "bridgeOut": "The committee left, none the wiser, and the nest, as usual, carried on.",
+  "source": "Original satire in the spirit of E. O. Wilson, not his words. The committee and the dialogue are invented. Facts behind the joke: an ant queen lays eggs and does not direct the colony; workers follow local chemical cues; an ant is more likely to switch jobs after meeting others doing a task.",
+  "body": "The committee's chairman, a man in a very smooth suit, is shown to the royal chamber. He bows slightly. He has a clipboard.\n\n\"Your Majesty,\" he says. \"We are conducting a review of leadership. We should like to know how you decided to send out six hundred foragers this morning.\"\n\nThe queen, who is the size of a grape and surrounded by attendants, continues to lay eggs. She lays one every few seconds. She does not look up.\n\n\"I see,\" says the chairman. \"Perhaps we could talk to your deputy.\"\n\nHe is shown a worker. The worker is very busy.\n\n\"I do not have a deputy,\" says the worker, politely, between mouthfuls. \"I have a smell. I met four other ants on the way here, and each of them was carrying seeds, so I think the seeds are good today. I shall go that way.\"\n\n\"But who told you to go for seeds?\" says the chairman.\n\n\"Nobody. The number of ants coming back with seeds told me.\"\n\nThe chairman writes this down. He crosses it out, and writes something else.\n\n\"And what about the nursery? Who allocates the staff?\"\n\n\"Oh, that depends on how many of us there are, and how many larvae, and what we smell. If there are too few of us in the nursery, the smell of hungry larvae gets stronger, and a few of us drop what we are doing and go.\"\n\n\"And the strategic plan?\"\n\nThe worker thinks about this, as far as an ant can.\n\n\"I am sorry. I do not know what that means. What I know is that it was raining yesterday, and the entrance is a little wet, and so there are fewer of us outside.\"\n\nThe chairman, with some effort, thanks everyone. He asks where the minutes of the meeting are kept. The worker explains that there is no meeting. The queen lays another egg, and a small, clean smell drifts through the nest, which the worker says means that things are going well."
+ },
+ {
+  "id": "e025",
+  "teacher": "cajal",
+  "title": "Drawing the forest of the brain",
+  "mood": "devoted",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "medicine",
+   "history",
+   "literature"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "For a long time, nobody was able to see a single nerve cell clearly.",
+  "bridgeOut": "Eighty-six billion small decisions, and somewhere among them, you.",
+  "source": "Original writing in the spirit of Santiago Ramon y Cajal, a paraphrase and not his words. Basis: Cajal's drawings of neurons made with Camillo Golgi's silver stain, from the late 1880s; the dispute between Golgi, who believed nerves formed a continuous net, and Cajal, who held that neurons are separate cells; they shared the Nobel Prize in 1906; the human brain holds about eighty-six billion neurons (Herculano-Houzel, 2009) and very many more connections. Doubtful: Cajal's phrase about the mysterious butterflies of the soul is often quoted, but translations differ, so it is paraphrased here.",
+  "body": "When I was a boy in Spain, I wished to be a painter, and my father, who was a doctor, wished me to be one too, but of a different sort. In the end I became both.\n\nI trained as a doctor, and I taught anatomy. A friend showed me a method, invented by an Italian, Camillo Golgi, which stained a few nerve cells in a slice of brain, black, among thousands which remained clear. It is a mysterious stain. It picks a few cells, at random, and shows them to you complete, with every branch, like trees in a snowfield.\n\nI sat at my microscope night after night and I drew what I saw. A cell with a body and a long thin fibre, which we call the axon, and a thick bush of small branches, the dendrites. Each of these cells touched the next one, but, so far as I could see, did not join it. There was a tiny gap. This was a matter on which I disagreed strongly with Golgi himself, who believed that the whole nervous system was one continuous net, like a tangle of wires all soldered together. I held that the brain is made of separate cells, each an individual, passing messages to the next. We both received the Nobel Prize in nineteen hundred and six, and we did not become friends.\n\nI loved those cells. I once called them the mysterious butterflies of the soul, and wrote that the beating of their wings might someday clarify the secret of mental life. The words are often quoted, though they come out a little differently in different translations.\n\nToday the count is about eighty-six billion neurons in a human brain, each linked to thousands of others. Each is a small cell with a simple job, to collect signals and, if there are enough, to send one on. No single neuron knows your name, or the colour red, or what you had for breakfast. And yet something in all those cells together does."
+ },
+ {
+  "id": "e026",
+  "teacher": "hebb",
+  "title": "How a network learns without a teacher",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "education",
+   "computing"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "If no neuron knows anything, where does a memory live?",
+  "bridgeOut": "Learning, in this picture, is just a pattern of connections slowly changing.",
+  "source": "Original writing in the spirit of Donald Hebb, a paraphrase and not his words. Basis: Hebb, The Organization of Behavior (1949), proposing that when one cell repeatedly helps to fire another, the connection between them is strengthened. Doubtful: the slogan cells that fire together wire together is a later summary, usually credited to Carla Shatz in 1992, and is not Hebb's own phrase. Modern neural networks borrow loosely from the idea.",
+  "body": "I was a psychologist in Canada, and I became interested in a question that seemed to me to be at the heart of everything. How does experience change the brain?\n\nI think that I had a hunch, in nineteen forty-nine, and I wrote it into a book. Suppose that one nerve cell is regularly involved in making another one fire. It sends a signal, and then, soon afterwards, the next cell fires. Then, I suggested, something changes in one or both of them, so that the first cell becomes better at firing the second. Do it often enough, and the link is stronger.\n\nPeople have summed this up as cells that fire together wire together. It is a good slogan, though I should say it is a later summary, and it was not my phrase.\n\nNow consider what this means. Suppose that the sight of your grandmother's face makes a certain set of cells fire together, and the sound of her voice makes another set fire together. Often you see her and hear her at the same time. So the two sets become strongly linked. Later, hearing her voice alone may be enough to light up the face. A memory is a pattern that can be completed from a part.\n\nNobody has put the memory anywhere. It is not in one cell, like a book in a cupboard. It is spread across many, held in the strengths of connections, as a path is held in the trampled grass. And no teacher has told the cells what to do. The rule is local: look at what you and your neighbour are doing, and adjust. The learning is global.\n\nI am glad to say that the idea has had a long life. Computer scientists have built networks of artificial neurons, loosely inspired by it, which learn to recognise speech and faces by adjusting connections. I would not claim they are minds. But they show the principle is real."
+ },
+ {
+  "id": "e027",
+  "teacher": "leibniz",
+  "title": "Walking inside the mill",
+  "mood": "challenging",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "logic",
+   "science",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Let me set you a puzzle that I set in the year seventeen fourteen.",
+  "bridgeOut": "I leave it open, because it is still open.",
+  "source": "Original writing in the spirit of Gottfried Wilhelm Leibniz, a paraphrase and not his words. Basis: Leibniz, Monadology (1714), section 17, the argument of the mill; he held that perception cannot be explained by mechanical parts alone, and drew the conclusion that the simple substances, monads, must have perception; most modern thinkers reject his conclusion but still debate the puzzle he set. The Latta translation (1898) is in the public domain, but no direct quotation is used here.",
+  "body": "Imagine a machine which could think, and feel, and perceive. Make it so large that we can walk into it, as one walks into a mill.\n\nWe walk about inside. What do we see? Wheels, levers, pushes and pulls. One part presses on another. We look everywhere, and at no point do we find anything which explains a perception: no feeling of red, no taste of salt, no thought of Tuesday. We find only parts pushing each other.\n\nI wrote this near the end of my life, in a short summary of my philosophy, and I took it to show that perception cannot be explained by mechanism alone. I drew a strange conclusion, I confess, that the world must be made of simple things, which I called monads, each with a faint inner life. Most thoughtful people have gone another way.\n\nBut my puzzle is a good one. When many simple things join together, how does the feeling of being a creature come to be? If it is just more pushing, the feeling must be an illusion. If it is something else, then what?"
+ },
+ {
+  "id": "e028",
+  "teacher": "feynman",
+  "with": [
+   "leibniz"
+  ],
+  "title": "Feynman answers Leibniz: we have the wiring of a worm",
+  "mood": "cheerful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "philosophy",
+   "biology",
+   "computing"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Gottfried, my friend, I have good news and bad news about your mill.",
+  "bridgeOut": "The map is in the drawer, and we still cannot read it.",
+  "source": "Original writing in the spirit of Richard Feynman, a paraphrase and not his words. Basis: White, Southgate, Thomson and Brenner (1986), the complete wiring diagram of the nematode Caenorhabditis elegans, with three hundred and two neurons; the worm's wiring is known but its behaviour is still only partly explained. The line What I cannot create, I do not understand was found on Feynman's blackboard after his death in 1988; it is a note, not a published saying. The reply is imagined.",
+  "body": "The bad news first. You are quite right that if you walk around inside a brain, you just see cells pushing signals around. Nobody has ever found the feeling of red lying between two neurons.\n\nNow the good news, and it is a very nice one. We have actually walked all the way through a mill, a small one. It is a roundworm, called Caenorhabditis elegans, about a millimetre long, and it has exactly three hundred and two nerve cells. It is the same in every worm. In the nineteen eighties, a team in Cambridge sliced one up, thinner than you would believe, and photographed the slices under an electron microscope, and traced every one of those cells and every one of its connections. It took years. They have a complete wiring diagram of a mind, a very small mind. A worm.\n\nSo what do we know now? Quite a lot. We know which cells sense the touch of a twig, and which ones drive the muscles. We have found, for example, how the worm backs away.\n\nBut here is the surprise. Having the whole diagram is not the same as understanding the worm. We still cannot reliably say, from the wiring, what the worm will do next. Some of its behaviour depends on chemicals floating about, on the state of its stomach, on its past. The map is complete, and the territory remains a bit of a mystery.\n\nI think there is a lovely lesson in it. When I died, they found a note on my blackboard that said, What I cannot create, I do not understand. It was only a note to myself. But it tells you how I think. If you want to know whether you understand the worm, build one that behaves like the worm. People are trying.\n\nSo, Gottfried, you were right that the parts are not the whole story. And you were wrong that it must be magic. It is more that the whole story is very long."
+ },
+ {
+  "id": "e029",
+  "teacher": "lewes",
+  "title": "The man who gave us the word emergent",
+  "mood": "scholarly",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "literature",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "I was a writer, and a critic, and a student of the sciences, and I was not afraid to coin a word.",
+  "bridgeOut": "The word was ready, and the debate began.",
+  "source": "Original writing in the spirit of George Henry Lewes, a paraphrase and not his words. Basis: Lewes, Problems of Life and Mind, volume 2 (1875), which distinguishes resultants, in which the effects of causes can be added and traced, from emergents, which are new and cannot be so traced; he drew on Mill's heteropathic effects; Lewes lived with the novelist George Eliot. The distinction between a resultant and an emergent is his; later writers refined it.",
+  "body": "If you have heard of me at all, it is probably as the companion of George Eliot, the novelist. I was proud of that, and I think she was too. But I also had a life as a thinker, and it is for a word that I am remembered in the history of science.\n\nIn my book on life and mind, I wanted to make a distinction that I thought had been blurred. Take a cart loaded with bricks. The weight of the cart is the sum of the weight of the bricks and the weight of the wood. You can take the load apart, brick by brick, and see exactly how the whole is made from the parts. I called such an effect a resultant. It is the sum, and nothing more.\n\nBut now take Mr Mill's example of water. Hydrogen and oxygen, put together, give a liquid that does not resemble either. You cannot see the wetness by adding the gases. I called such an effect an emergent, for it emerges. It is new, and cannot be foreseen by adding.\n\nI should like to be honest about what I was claiming. I was saying that there are two kinds of cases, and that the second kind is real. I was not saying that emergent things are magic, or that they come from nowhere. Water is entirely made of hydrogen and oxygen. I was saying that, in some cases, we cannot read off the properties of the whole from our knowledge of the parts, until we have seen the whole.\n\nThat is a modest claim, and also a large one, for it applies to life, and to mind, which were my chief concerns. In a living creature, the parts are chemical, and the whole is alive. In a thinking creature, the parts are nerves, and the whole is aware.\n\nLater writers took my word and ran with it. Some meant by it only that we cannot yet calculate the whole. Others meant that the whole could never be calculated. Which of them is right is the great question of this series."
+ },
+ {
+  "id": "e030",
+  "teacher": "broad",
+  "title": "The archangel who has never smelled ammonia",
+  "mood": "whimsical",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "logic",
+   "science",
+   "chemistry"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Let us imagine an archangel, who knows everything there is to know about mathematics and about the atoms.",
+  "bridgeOut": "Some truths about wholes, it seems, can only be learned by meeting the whole.",
+  "source": "Original writing in the spirit of C. D. Broad, a paraphrase and not his words. Basis: Broad, The Mind and Its Place in Nature (1925), chapter 2, where he imagines a mathematical archangel and the smell of ammonia as a test of what can be deduced from a thing's structure; he called the laws of such cases trans-ordinal laws. Broad died in 1971, so his book is in copyright and is paraphrased only.",
+  "body": "He knows all the laws that govern atoms, and he can work out how any group of atoms will behave, if he is told how they are arranged.\n\nNow give him a bottle of ammonia, and say: here is a gas made of nitrogen and hydrogen atoms in such and such an arrangement. Can he tell you what it will smell like?\n\nMy answer was that he could not, if he had never smelled it. He could give you the shape of the molecule, how it spreads through the air. But the smell itself, as a quality of experience, would not follow. He would have to take a sniff.\n\nTwo bottles with the same structure smell alike, so there is a law, which I call a trans-ordinal law, that atoms arranged thus give a smell like this. But we can learn it only by observing wholes, not by reasoning from the parts alone. That is what I thought emergence was: a gap in what can be deduced, however clever the deducer."
+ },
+ {
+  "id": "e031",
+  "teacher": "kim",
+  "title": "Kim and the problem of the idle mind",
+  "mood": "probing",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "logic",
+   "science",
+   "medicine"
+  ],
+  "opens": "philosophy",
+  "closes": "philosophy",
+  "bridgeIn": "Suppose that you decide to lift your arm, and your arm goes up.",
+  "bridgeOut": "I do not think anyone has yet fully escaped from that argument.",
+  "source": "Original writing in the spirit of Jaegwon Kim, a paraphrase and not his words. Basis: Kim's causal exclusion argument, developed from the 1990s (for example Mind in a Physical World, 1998): if every physical event has a sufficient physical cause, a mental cause of a physical event seems to be redundant. The replies include the view that causes can be real at more than one level, and that interventions at a higher level make a difference. Kim died in 2019.",
+  "body": "I was a philosopher, born in Korea and working in America, and I devoted much of my life to a puzzle that I never managed to solve. I only managed to state it more sharply, which is a thing philosophers are rather proud of.\n\nSuppose that you decide to lift your arm, and it rises. In ordinary life, we say that your decision caused your arm to move. The mind moves the body.\n\nNow consider the brain. When you decide, certain neurons fire. They send signals to other neurons, and these send signals to muscles, and the muscles contract. At every step there is a physical story, with a physical cause that is enough to explain the physical effect. Nothing in the chain is missing.\n\nHere is the puzzle. You have said that the decision caused the arm to rise. But the arm's rising is already fully accounted for by the neurons. What, then, is the decision doing? If your mental state is something over and above the brain state, it seems to have nothing left to do. It is like a passenger who is thanked for steering the car, when the engine and the driver have done all the work.\n\nI called this the exclusion problem, because the physical cause seems to exclude the mental one. And it gives us only two choices. Either the mind is nothing over and above the brain, so that the decision is the brain event, and the question goes away. Or else the mind is something new and real, but without any power. A shadow cast by the machine.\n\nMany philosophers have replied, and the replies are interesting. Some say that causes can be real at more than one level, as the pressure of a gas is a real cause of a burst balloon, though it is made of molecules bouncing. Some say that if changing the high level would change the outcome, then the high level is doing real work.\n\nI admit the replies are clever. But I have never been wholly persuaded, and neither, I think, has anybody."
+ }
+]

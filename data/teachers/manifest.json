@@ -301,6 +301,56 @@
     "wise-things": 4,
     "contest": 4
    }
+  },
+  {
+   "id": "emergence",
+   "name": "Emergence: how simple rules make minds and cities",
+   "date": "2026-12-09",
+   "description": "The Emergence series: intuition over equations, from ant colonies, termite mounds, the bee's hexagon and starling flocks (the boids rules) to Conway's Game of Life, Turing's spots and stripes, Adam Smith's invisible hand, Hayek's prices, Jane Jacobs's cities, traffic jams from nowhere, neurons and the emergence of mind, weak and strong emergence, and Anderson's More is different, with a wise-things thread on inventions, cross-commentary between teachers, a Philosophers versus Historians round, and four satires.",
+   "file": "emergence.json",
+   "pieces": 46,
+   "minutes": 122,
+   "teachers": [
+    "mill",
+    "solomon",
+    "wilson",
+    "grasse",
+    "darwin",
+    "huygens",
+    "selous",
+    "reynolds",
+    "conway",
+    "turing",
+    "smith",
+    "hayek",
+    "galton",
+    "ibnkhaldun",
+    "jacobs",
+    "johnson",
+    "lighthill",
+    "blackstone",
+    "cajal",
+    "hebb",
+    "leibniz",
+    "feynman",
+    "lewes",
+    "broad",
+    "kim",
+    "laplace",
+    "anderson",
+    "schelling",
+    "bak",
+    "condorcet",
+    "james",
+    "socrates",
+    "herodotus"
+   ],
+   "threads": {
+    "core": 37,
+    "wise-things": 4,
+    "cross-commentary": 3,
+    "contest": 2
+   }
   }
  ]
 }

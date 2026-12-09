@@ -1,0 +1,185 @@
+[
+ {
+  "id": "e001",
+  "teacher": "mill",
+  "title": "Water is not a pile of hydrogen and oxygen",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "chemistry",
+   "science",
+   "logic"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Put two gases together and something happens that neither gas could have told you about.",
+  "bridgeOut": "That gap between the parts and the whole is what this whole series is about.",
+  "source": "Original writing in the spirit of Mill. Basis: Mill, A System of Logic (1843), Book 3, chapter 6, on the composition of causes and the chemical combination of substances; the word emergent was coined later, by George Henry Lewes in 1875. A popular slogan says the whole is more than the sum of its parts and credits Aristotle; Aristotle wrote something close in the Metaphysics, but the exact slogan is a later paraphrase.",
+  "body": "I am John Stuart Mill, and I should like to begin this long and gentle series with a glass of water.\n\nIn my System of Logic I was trying to explain how causes add up. Push a ball with one hand, and then push it with the other, and the ball moves as the two pushes together would move it. That is a simple sum, and a great deal of nature works like that. But I noticed that some things do not. As I put it, \"The chemical combination of two substances produces, as is well known, a third substance, with properties different from those of either of the two substances separately, or of both of them taken together.\"\n\nThink what that means. Hydrogen is a gas that burns. Oxygen is a gas that makes things burn. Join them in the right way and you get something that puts fires out. In my words, \"Not a trace of the properties of hydrogen or of oxygen is observable in those of their compound, water.\" You could study the two gases for a lifetime, and nothing in your notes would say wet.\n\nI called laws of this kind by an unlovely name, heteropathic, which just means that the effects are of a different kind from the causes. A later writer, George Lewes, found a better word. He called such new things emergent, because they emerge, like a swimmer coming up for air.\n\nNow, a caution, since I am meant to be honest. People often say the whole is more than the sum of its parts, and they like to say that Aristotle said it. He said something near it, in the Metaphysics, about a syllable being more than its letters. But the neat slogan is a later paraphrase, so hold it lightly.\n\nHere is the question that I could not settle in my own century, and that this series will keep turning over like a stone in the hand. When a new property appears, such as wetness, is it a real new thing in the world? Or is it only that we cannot yet see how the parts must give rise to it? We shall meet ants, birds, markets, cities and brains, and each will ask us the same thing again.",
+  "quotes": [
+   {
+    "text": "The chemical combination of two substances produces, as is well known, a third substance, with properties different from those of either of the two substances separately, or of both of them taken together.",
+    "source": "John Stuart Mill, A System of Logic (1843), Book 3, chapter 6; Mill died in 1873, so the text is in the public domain; Project Gutenberg ebook 27942",
+    "of": "mill"
+   },
+   {
+    "text": "Not a trace of the properties of hydrogen or of oxygen is observable in those of their compound, water.",
+    "source": "John Stuart Mill, A System of Logic (1843), Book 3, chapter 6; Mill died in 1873, so the text is in the public domain; Project Gutenberg ebook 27942",
+    "of": "mill"
+   }
+  ]
+ },
+ {
+  "id": "e002",
+  "teacher": "solomon",
+  "title": "Go to the ant, thou sluggard: a colony without an overseer",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "religion",
+   "history",
+   "biology"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Long ago, someone watched an ant and noticed something odd.",
+  "bridgeOut": "There is no ruler anywhere in that picture, and yet the work gets done.",
+  "source": "Original writing in the spirit of the Book of Proverbs, which tradition ascribes to King Solomon; modern scholars think it was gathered over several centuries, so the attribution is traditional and uncertain. Quotations from the King James Version (Proverbs 6:6 to 8), which is in the public domain. Facts: ant colonies have no managing ant; the queen lays eggs but does not give orders.",
+  "body": "I am speaking in the spirit of the old wisdom book of Proverbs, which tradition gives to King Solomon. Scholars think it was gathered by many hands, so take the name as a label on the jar.\n\nThe proverb says, in the English of King James, \"Go to the ant, thou sluggard; consider her ways, and be wise.\" The sluggard is a lazy person, and the advice is to go and look at a small insect for a while.\n\nThen comes the line I love. The ant is described as \"Which having no guide, overseer, or ruler\". She has none of the things any human workshop would insist on. And yet she \"Provideth her meat in the summer\", and puts food by for the winter.\n\nThe writer meant a lesson about diligence. But he noticed something larger. Where there is order, we assume an orderer. The ant is a small, patient reminder that this is not always so. Today we know that the queen is not a ruler at all. She lays eggs, and the colony runs by many small meetings between ants.",
+  "quotes": [
+   {
+    "text": "Which having no guide, overseer, or ruler",
+    "source": "Proverbs 6:7, King James Version of the Bible (1611), in the public domain; Project Gutenberg ebook 10",
+    "of": "solomon"
+   },
+   {
+    "text": "Provideth her meat in the summer",
+    "source": "Proverbs 6:8, King James Version of the Bible (1611), in the public domain; Project Gutenberg ebook 10",
+    "of": "solomon"
+   }
+  ]
+ },
+ {
+  "id": "e003",
+  "teacher": "wilson",
+  "title": "A few smells and a whole society: how ants talk",
+  "mood": "fascinated",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "history",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "If an ant colony has no manager, how does anything get decided?",
+  "bridgeOut": "No ant knows the shortest way, and yet the colony finds it again and again.",
+  "source": "Original writing in the spirit of E. O. Wilson, a paraphrase and not his words. Basis: Wilson and Holldobler on ant communication and the superorganism (The Ants, 1990; The Superorganism, 2008); the two-bridge experiment with Argentine ants by Goss, Aron, Deneubourg and Pasteels (1989); the army ant mill, first described by William Beebe in 1921 and studied by T. C. Schneirla. Details such as the number of distinct chemical signals vary by species; ten to twenty is a common round figure.",
+  "body": "I spent my life lying on forest floors, and I would like to tell you what I learned about the ant, which is that she is much cleverer as a society than as a person.\n\nAn ant has no way to say a sentence. What she has is smell. She carries a small vocabulary of chemical signals, perhaps ten or twenty in many species, and each one means something simple. Follow me. Danger. This is a nestmate. Come and help. The signals are made in tiny glands, laid on the ground or passed from one ant to another by a touch of the antennae.\n\nNow watch a trail form. A scout ant wanders until she finds food, then walks home leaving a faint scent line. A second ant, meeting the line, is a little more likely to follow it than to wander. She finds the food, and walks home, and adds her own scent. The line is now stronger, so the next ant is even more likely to follow it. It is a kind of rolling snowball of attention.\n\nHere is the clever part. The scent fades. A trail that is not being used soon disappears. So the colony forgets old news as easily as it makes new news.\n\nNow consider how a colony decides how many ants to send out for food. A researcher who studied harvester ants in the Arizona desert found a lovely rule. A forager will not leave the nest until it has met enough ants coming back with food. When food is plentiful, the returning ants arrive quickly, and more ants go out. When food is scarce, or a rival colony is near, the returners come back slowly, and fewer ants go out. The colony adjusts its workforce to the weather, and nobody does the sum.\n\nAn ant's job also changes as she grows older. The young ones stay inside and tend the brood, and the old ones go out to forage, which is the most dangerous work. It is as if a society had arranged that those with the least left to lose should take the risks.\n\nAnd in the tropics, leafcutter ants cut leaves, not to eat them, but to grow a fungus in gardens deep underground, as farmers do. A colony may have millions of members, and not one of them has any idea of the whole.\n\nNow a famous experiment. Researchers gave a colony of Argentine ants a choice of two bridges to food, one short and one long. At first the ants used both. But ants on the short bridge got back sooner, so the short trail was topped up sooner, and it grew stronger. Within a few minutes most of the traffic was on the short bridge. Nobody measured anything. Nobody decided.\n\nThere is a darker footnote, and I tell it because it is true. In army ants, if the leaders are cut off from the trail, the followers can follow each other round in a circle, each following the ant in front, until they die of exhaustion. It was first noticed by the naturalist William Beebe in the nineteen twenties. It shows that the same rule that makes a clever colony can, in the wrong setting, make a foolish one."
+ },
+ {
+  "id": "e004",
+  "teacher": "grasse",
+  "title": "Termite mounds and the blackboard in the air",
+  "mood": "marvelling",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "engineering",
+   "architecture"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "A termite is smaller than a grain of rice, and yet termites build towers taller than a house.",
+  "bridgeOut": "It is a thought that engineers have been trying to borrow ever since.",
+  "source": "Original writing in the spirit of Pierre-Paul Grasse, a paraphrase and not his words. Basis: Grasse coined the word stigmergy in 1959 from his study of Bellicositermes termites; Macrotermes mounds in Africa can exceed five metres; the termites farm a fungus (Termitomyces) in the nest. Doubtful: how the mound ventilates is still debated. The old picture of a mound as a built-in air conditioner has been challenged by research suggesting that daily temperature cycles drive the airflow, so the account here is deliberately cautious.",
+  "body": "I am a French zoologist, and I am going to tell you about my favourite puzzle, which is a heap of mud with a society inside it.\n\nIn the savannas of Africa, certain termites build mounds which can be taller than a house. Inside there are chambers, passages and fungus gardens. The termites feed on a fungus that they grow themselves, so the mound is in part a farm. Now, the first thing I asked was the obvious one. Who is the architect? Who holds the plan?\n\nThe queen is the first suspect, and she can be ruled out at once. She is a huge egg-laying machine, buried deep in the nest, and she cannot even walk about. The soldiers are not architects either. And the workers are blind.\n\nSo how is it done? In the nineteen fifties I watched workers building the first pillars of a new nest. A worker picks up a small pellet of earth and moistens it with a little saliva, which carries a scent. She puts it down where she happens to be. Then another worker comes by, smells the scent, and is just a little more inclined to put her own pellet in the same place. Soon there is a small heap, which smells even more. Heaps become pillars. And when two pillars are near enough, workers begin, at some height, to lean the tops towards each other, because of how the scent drifts, and an arch appears.\n\nI gave this a name, stigmergy, from two Greek words meaning work and sign. The termites do not talk to one another about the job. The job itself speaks. The half-built wall is a blackboard in the air, and each worker reads it and adds a line.\n\nThe mound itself is a kind of memory. A worker termite lives only a year or two, yet a mound may stand for decades. Each generation of workers inherits a building that none of them began, reads it, and adds to it. The colony outlives all its builders, and the structure carries the plan from one generation to the next, written in mud and scent.\n\nYou may say that this is a peculiar trick of insects. I would answer that people do it too. Think of a path worn across a lawn by many hurrying feet. Nobody drew it. The first walker left a faint trace, and the next walker found it easier to follow, and the trace grew. A path is a pillar of pellets, made of footprints.\n\nA word of caution. People like to say a mound is an air conditioner that keeps the nest at a steady temperature, and some famous buildings are said to be modelled on that idea. The truth is less settled. Recent work suggests the mound breathes more like a lung, driven by the daily warming and cooling of the day, and the arguments continue."
+ },
+ {
+  "id": "e005",
+  "teacher": "darwin",
+  "title": "The bee, the wax and the hexagon nobody drew",
+  "mood": "observant",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Open a honeycomb and you find a pattern so tidy that people have called it a miracle of design.",
+  "bridgeOut": "A pattern can look planned without anyone having drawn it.",
+  "source": "Original writing in the spirit of Charles Darwin. Quotation from On the Origin of Species (1859), chapter 7 (Darwin died in 1882, so the text is in the public domain; Project Gutenberg ebook 1228). Doubtful: modern researchers disagree about how the hexagons arise. One view holds that bees build round cells and that warm wax flows into six-sided shapes; others say bees shape hexagons directly. Darwin's own account, that bees follow a simple rule of building spheres that overlap, is one of several proposals.",
+  "body": "I kept bees at Down House, and I will confess that of all the puzzles in my book, the honeycomb troubled me most.\n\nHere is the trouble. A bee cell is a six-sided tube, and the cells fit together with no gaps. A mathematician will tell you that the hexagon is the best shape for the job: it holds the most honey for the least wax. So are the bees mathematicians? In the chapter on instinct I listed some of the strangest behaviours I knew, including slave-making ants, and then \"the comb-making power of the hive-bee: these two latter instincts have generally, and most justly, been ranked by naturalists as the most wonderful of all known instincts\".\n\nI wanted to show that the wonder came by small steps. So I looked at other bees. Humble bees make rough round pots of wax, placed carelessly near each other. Some stingless bees make cells in neat, nearly round shapes. The hive-bee stands at the end of a long ladder, and each step on it is a small improvement on the one below. The same wax-saving habit that made a slightly better bee has, over a great many generations, built the hexagon.\n\nNow the modern part, which I am delighted to hear about. Some researchers believe that bees may not build hexagons on purpose at all. They may build round cells packed together, and the wax, warmed by the busy bodies of the workers, softens and flows. Surface tension pulls it into six-sided walls, as the bubbles in a bowl of soap suds pull themselves into flat sides. Others think the bees do shape the corners directly. The argument is still open.\n\nBut either way the lesson stands. The hexagon is not in the head of any bee. It is a result of simple rules in a crowd of insects, working in a material which has its own habits.",
+  "quotes": [
+   {
+    "text": "the comb-making power of the hive-bee: these two latter instincts have generally, and most justly, been ranked by naturalists as the most wonderful of all known instincts",
+    "source": "Charles Darwin, On the Origin of Species (1859), chapter 7; Darwin died in 1882, so the text is in the public domain; Project Gutenberg ebook 1228",
+    "of": "darwin"
+   }
+  ]
+ },
+ {
+  "id": "e006",
+  "teacher": "huygens",
+  "title": "Two clocks that fell into step",
+  "mood": "delighted",
+  "thread": "wise-things",
+  "subjects": [
+   "science",
+   "engineering",
+   "history",
+   "mathematics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "One of the sweetest accidents in science happened to me when I was ill in bed.",
+  "bridgeOut": "Order can creep in through a shared wall.",
+  "source": "Original writing in the spirit of Christiaan Huygens. Basis: Huygens observed in February 1665 that two pendulum clocks hung on the same beam swung in opposite directions; he called it a sympathy and tried to explain it by tiny motions of the beam; in 1665 he wrote about it to his father and to the Royal Society in London. The modern name is synchronisation. Similar effects are seen in fireflies, applauding audiences and the London Millennium Bridge in 2000.",
+  "body": "In the winter of sixteen sixty-five I was confined to my room with a cold, and so I watched my clocks.\n\nI had two pendulum clocks hanging side by side from one wooden beam. After a while I noticed that they swung in perfect opposition. When one went left, the other went right, always. I disturbed them, and within half an hour they had settled back into the same dance.\n\nWhen I stood the clocks on separate chairs, they drifted apart. So the answer was the beam. Each clock gave it a tiny push with every swing, and the beam passed the shaking to the other clock. Over time the nudges pulled the two into step. I wrote to a colleague at the Royal Society that the clocks had a sort of sympathy.\n\nYou will see the same thing everywhere. Fireflies in the trees of Siam begin to flash together. A crowd applauds, and the clapping slowly becomes a rhythm. In the year two thousand, walkers on a new London footbridge began to sway in step with it, and it had to be closed and fitted with dampers."
+ },
+ {
+  "id": "e007",
+  "teacher": "selous",
+  "title": "The flock that seemed to think as one",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "literature",
+   "science",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Late in the afternoon, at the edge of a reed bed, I used to watch the starlings come in.",
+  "bridgeOut": "It is a short step from that feeling to the idea that something invisible joins the birds together.",
+  "source": "Original writing in the spirit of Edmund Selous, English naturalist and bird watcher, who died in 1934. Basis: Selous published Thought-Transference (or What?) in Birds in 1931, suggesting that flocks might move together by a kind of thought-transference; he was a pioneer of watching birds closely without killing them. The suggestion was not taken up by later researchers. Starling murmurations can number many thousands of birds.",
+  "body": "I should explain that I am a man who gave up shooting birds in order to watch them, which in my day was thought rather odd. I sat very still, with a notebook, and I looked.\n\nAnd what I saw, many times, I found hard to describe. A flock of starlings comes in towards its roost. Thousands of birds. They stream across the sky like smoke, they thin, they thicken, they twist all at once, and the whole cloud turns from dark to pale as the wings catch the light. There is no leader that I could ever find. There is no signal that I could ever see. And yet the birds turn together, as though each of them knew the others' minds.\n\nIn nineteen thirty-one I wrote a small book on this, with the cautious title, Thought-Transference, or What, with a question mark. I argued that the quickness and unity of such movements seemed to me to be beyond what ordinary seeing and hearing could explain. I suggested that something like a sharing of thought might pass among the birds.\n\nI will be plain with you. I think my suggestion has not stood. Later workers did not find any need for such a thing, and I am not at all sure that I found one either. What I did was to put down honestly what I saw, and to say that it was strange. If a guess of mine was wrong, I hope the watching was right.\n\nI also hope that someone clever will come along and answer me. I should very much like to be told how it is done."
+ },
+ {
+  "id": "e008",
+  "teacher": "reynolds",
+  "title": "Boids: three rules for a flock",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "computing",
+   "biology",
+   "mathematics",
+   "engineering"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Here is a flock that you can build on a computer in an afternoon.",
+  "bridgeOut": "The flock was in the rules all along, and nobody had to write it.",
+  "source": "Original writing in the spirit of Craig Reynolds, a paraphrase and not his words. Basis: Reynolds, Flocks, Herds, and Schools: A Distributed Behavioral Model (SIGGRAPH, 1987), made in 1986; the three rules are separation, alignment and cohesion; each boid sees only its neighbours. Studies of real starlings by Ballerini and colleagues (2008) found that each bird tracks roughly six or seven neighbours, regardless of the flock's density.",
+  "body": "In nineteen eighty-six I wanted to make a flock of birds for a computer animation. The usual way was to draw the path of every bird by hand. That was slow, and the result looked stiff, like a hall full of people marching.\n\nSo I tried something different. I made each bird a small dot on the screen, which I called a boid, a joke on the way some people say bird. And I gave each boid just three rules.\n\nThe first rule is separation. Do not get too close to your neighbours. Steer away from anyone who crowds you.\n\nThe second is alignment. Try to head in the same direction as the boids around you.\n\nThe third is cohesion. Move towards the middle of the boids near you, so that you do not get left behind.\n\nThat is all. Each boid sees only the few boids close to it. It has no idea where the flock is going, and no idea how big the flock is. There is no leader boid, and no master plan.\n\nWhen I pressed the button, the dots drew together into a flock. They swerved around obstacles and split and joined again. The movement looked so lifelike that people asked how I had choreographed it. I had not. The flock was in the rules.\n\nI tried taking the rules away, one at a time, and I learned something from each. Without separation, the boids pile up into a blob and collide. Without alignment, they mill about like gnats, with no common direction. Without cohesion, they drift apart, and the flock evaporates. All three are needed, and none is enough alone.\n\nThen I added a few things. I put pillars in the way, and the boids split around them and joined up again on the far side, with nobody telling them to. I put in a predator, and the flock rippled away from it. By changing the numbers a little, I could make something like a school of fish, or a herd, or a swarm of insects.\n\nThis is the point that interests me most. I never wrote a line of program that says flock. I wrote what one boid does next to another, and the flock turned up on its own.\n\nReal flocks are harder than my boids, I should add. A bird cannot see directly behind it, and it has weight, and it tires, and a hawk does not play by the rules. So the three rules are only a first draft of a flock. But a first draft that already looks alive is a remarkable thing.\n\nReal starlings seem to work along similar lines. Careful measurements in the skies above Rome found that each bird pays attention to about six or seven neighbours, not to all the birds within a certain distance. It is a modest rule, and it gives one of the most beautiful sights in nature."
+ }
+]

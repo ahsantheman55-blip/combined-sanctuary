@@ -1,0 +1,24 @@
+[
+ {
+  "id": "e046",
+  "teacher": "reynolds",
+  "with": [
+   "selous"
+  ],
+  "title": "Reynolds answers Selous: no telepathy needed",
+  "mood": "respectful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "computing",
+   "biology",
+   "science",
+   "philosophy"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Mr Selous, I have read your book on the flocks of starlings with a great deal of affection.",
+  "bridgeOut": "The birds were not reading one another's minds, only one another's wings.",
+  "source": "Original writing in the spirit of Craig Reynolds, a paraphrase and not his words, replying to Edmund Selous, who died in 1934 and could not have read the boids paper of 1987. The reply is imagined. Basis: Selous (1931) on thought-transference in flocks; Reynolds (1987); studies of starling flocks by Ballerini and colleagues (2008) and Attanasi and colleagues (2014), which found that changes of direction travel through a flock as a wave, passing from each bird to its near neighbours within a fraction of a second.",
+  "body": "You wrote, in nineteen thirty-one, that the turning of a flock seemed too quick and too united to be explained by ordinary seeing, and you suggested, with a question mark, that something like thought might pass between the birds. I should say first that you were right about the thing that matters most. You saw it clearly, and you wrote it down honestly, and without your sort of watching, nobody would have known there was a puzzle.\n\nNow let me tell you how I think the trick is done. I am a computer person, and so I tried to make a flock out of pieces I understood. I gave each bird just three rules: keep a little distance from your neighbours, steer the way they are steering, and drift towards the middle of them. A bird follows these rules by looking only at the few birds nearest to it. That is all. And the flock that came out turned and swerved and split and joined, exactly as yours did.\n\nWhy does it look as if the birds all knew at once? Because a turn is passed from one bird to the next, very fast. When a hawk comes in, the birds nearest to it veer away. Their neighbours see the veer, and follow it, and their neighbours follow them. A wave of turning runs through the flock. Careful filming of real starlings, since your time, has shown just such waves, moving through the flock in a small fraction of a second. A bird's reaction takes only a very short time, and the flock is made of many such reactions, in a row. To the eye the thing looks simultaneous, because it is quick.\n\nSo I do not think that anything invisible joins the birds. I think the visible things join them: the wings, the gaps, the bodies, the nearest neighbours.\n\nI do not at all mean to be unkind. A guess with a question mark on it is a good thing in science. And your question, in the end, was the right one, which is how a crowd of minds becomes one motion. It turns out that it does so by each one watching a few others."
+ }
+]

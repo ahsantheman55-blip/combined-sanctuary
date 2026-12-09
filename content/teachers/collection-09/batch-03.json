@@ -1,0 +1,165 @@
+[
+ {
+  "id": "e016",
+  "teacher": "hayek",
+  "with": [
+   "smith"
+  ],
+  "title": "Hayek answers Smith: the price is a message nobody wrote",
+  "mood": "thoughtful",
+  "thread": "cross-commentary",
+  "subjects": [
+   "economics",
+   "philosophy",
+   "history",
+   "mathematics"
+  ],
+  "opens": "economics",
+  "closes": "philosophy",
+  "bridgeIn": "Dr Smith, I think I can say a little more about your hand, and about what it carries.",
+  "bridgeOut": "No mind could hold all that knowledge, and the price system holds it without a mind.",
+  "source": "Original writing in the spirit of Friedrich Hayek, a paraphrase and not his words. Basis: Hayek, The Use of Knowledge in Society (American Economic Review, 1945), including his tin example; the idea of spontaneous order; Hayek shared the 1974 Nobel Memorial Prize in Economics. Doubtful: his views are disputed, and many economists stress that real markets need laws, courts and rules to work well, and can fail.",
+  "body": "What troubled me, in the nineteen forties, was a question that sounds easy, and is not. Suppose you wished to run an economy sensibly. What would you need to know?\n\nYou would need to know, of course, how many farms and factories there are. But you would also need to know a great deal that is not written in any book. That a certain machine in a certain workshop is running slightly slow. That a lorry driver has a free seat on Thursday. That a baker's flour is going stale. Each of these small facts is known to one person, perhaps, and is hard to put into words, and changes by the hour. I called it knowledge of the particular circumstances of time and place.\n\nNow no committee can gather that, because most of it never leaves the head of the person who has it. So how does the economy use it at all?\n\nHere is my example, with tin. Suppose that somewhere in the world a mine closes, or a new use for tin is found. Tin becomes scarcer. What happens? The price goes up. Thousands of people who use tin, who have never heard of the mine and never will, look at the new price and use a little less. A man who makes cans tries a different metal. A buyer in another country holds off. Nobody had to be told why. They were told, in one number, what they needed to know: act as if tin is dearer.\n\nYour hand, Dr Smith, is in part this. The price is a message that no one wrote and everyone reads, and which, in a few words, carries what a million heads know.\n\nI would add the cautions I have always tried to add. A price system works within rules, and it works poorly where rules are weak. It does not make people wise or kind. It is a way of using knowledge that nobody has in full. That is its whole boast, and it is a modest one."
+ },
+ {
+  "id": "e017",
+  "teacher": "galton",
+  "title": "The ox at Plymouth: the crowd that guessed right",
+  "mood": "amused",
+  "thread": "wise-things",
+  "subjects": [
+   "mathematics",
+   "science",
+   "history",
+   "economics"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "At a country fair in the west of England, I once had a very good afternoon with a pencil.",
+  "bridgeOut": "Wisdom, it seems, can be found in a crowd, if everyone is allowed to guess for themselves.",
+  "source": "Original writing in the spirit of Francis Galton. Basis: Galton, Vox Populi, Nature, March 1907: at the Plymouth fat stock show of 1906, about eight hundred visitors guessed the dressed weight of an ox; the middle guess was 1,207 pounds against a true weight of 1,198 pounds (later authors computed the average as about 1,197). Galton held eugenic beliefs that are rejected today; that does not alter the arithmetic. A crowd only guesses well when the guesses are independent and unbiased.",
+  "body": "It was nineteen hundred and six, and a fat ox was on show. Visitors were invited to buy a card, write down a guess at the weight the ox would have once it was killed and dressed, and win a prize.\n\nAbout eight hundred cards came in, and I was allowed to borrow them. I laid them out in order and took the middle one. It said twelve hundred and seven pounds. The ox, when weighed, came to eleven hundred and ninety-eight. The crowd, taken together, had done better than almost any single guesser.\n\nI called my note in Nature Vox Populi, the voice of the people. I had expected to prove the opposite, and I held views on heredity which I now think wrong. But the numbers do not care.\n\nEach guesser errs, too high or too low, and the errors are random, so many errors cancel and what is left is the shared knowledge. A warning, though: it works only if the guesses are independent. When people copy each other, the errors pile up instead."
+ },
+ {
+  "id": "e018",
+  "teacher": "ibnkhaldun",
+  "title": "Why a city is more than its people",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "sociology",
+   "economics",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "No single person, however strong, can do what a town does every day.",
+  "bridgeOut": "The city is what cooperation looks like when it has been going on for centuries.",
+  "source": "Original writing in the spirit of Ibn Khaldun, a paraphrase and not his words. Basis: the Muqaddimah (1377), on the need for human cooperation, the division of labour, group feeling (asabiyya) and the rise and fall of cities and dynasties; the standard English translation by Franz Rosenthal (1958) is in copyright, so there are no quotations. Smith wrote nearly four centuries later.",
+  "body": "I was born in Tunis, and I served kings in North Africa and Spain, and I watched dynasties fall. So I took to wondering how any society holds together, and why it eventually does not.\n\nBegin with a single man. He needs food. Suppose he wants bread. He must plough, sow, harvest, thresh, grind, knead and bake, and each of these needs tools, which need smiths, who need iron, which needs miners. No single person could do all that in one lifetime. And a man alone, in a fight with a lion, has no hope at all. Human beings are weak as animals go, so we are made for company.\n\nFrom this I draw a plain lesson. People must cooperate, and when they do, a strange thing happens. A group of many workers produces much more than the same number could produce alone, and more than the group needs. That surplus is where towns come from. It pays for the baker who does nothing but bake, and for the scholar who does nothing but think.\n\nCities, as I saw it, are what you get when this goes on for a long time. They are not simply large villages. They have crafts, and law, and learning, and luxury, and their comforts draw still more people in. A city of a hundred thousand supports skills that a village of a hundred never could.\n\nBut I noticed the other side as well. The very luxury that a city grows breeds softness, and the strong group feeling that gave the founders their courage fades with the generations. I called that feeling asabiyya, a bond among kin and friends. When it thins, the city falls to a hardier people from outside, and the cycle begins again.\n\nI do not claim to have a law. But I think that I saw a pattern, that the whole is something other than the sum of its citizens, and that it has a life, a youth and an age."
+ },
+ {
+  "id": "e019",
+  "teacher": "jacobs",
+  "title": "The ballet on Hudson Street",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "sociology",
+   "architecture",
+   "history",
+   "economics"
+  ],
+  "opens": "history",
+  "closes": "economics",
+  "bridgeIn": "Every morning, from my window on Hudson Street in New York, I watched a dance.",
+  "bridgeOut": "The city is safe because it is full of ordinary people having ordinary reasons to be there.",
+  "source": "Original writing in the spirit of Jane Jacobs, a paraphrase and not her words. Basis: The Death and Life of Great American Cities (1961), chapter 2, on the sidewalk ballet and eyes on the street, and chapter 1 on safety; Jacobs lived at 555 Hudson Street in Greenwich Village. Her works are in copyright, so there are no quotations. The small episodes are retold from her book in general terms; details may differ.",
+  "body": "I am a writer, not an architect, and it was because I was only a writer that I could sit at my window and just look.\n\nAt about eight o'clock in the morning, the street begins. A shopkeeper rolls up the shutters. A man carries bundles of laundry out of the building across the road. Children go to school, with a pause at the sweet shop, and the mothers who are not working watch from stoops. At lunchtime there are the people from the offices and the printing works. In the afternoon the schoolchildren come back, and in the evening there are those who come home and those who go out to the bar. Late at night, the last revellers leave, and the next morning the bakers start again.\n\nI came to call this the sidewalk ballet. Nobody directs it. Each person has a part, and they improvise, but the whole has a shape. And the shape does something valuable: it keeps the street safe. It is not the police who do this, though they matter. It is the eyes. A street is safe when there are many people with their own reasons to be on it, at different hours, and who glance at it as they pass. I called them the eyes on the street.\n\nThe street has a kind of trust, too, and it is built from small things. You nod to the man at the newsagent. You leave a spare key with the grocer, in case a friend calls. These contacts are slight. But a street with thousands of them is a street where, when something goes wrong, someone steps forward. I have seen it happen. A child in distress, and within seconds, from every shop and window, neighbours were out.\n\nNow for a point which the planners of my day did not like. This safety cannot be designed in a drawing. It grows from the mixture of homes, shops, workplaces, bars and parks, and from the people those places draw. Where one kind of building is repeated for blocks, the street is empty for most of the day, and there is nobody to keep the peace."
+ },
+ {
+  "id": "e020",
+  "teacher": "jacobs",
+  "title": "A city is a problem of organised complexity",
+  "mood": "firm",
+  "thread": "core",
+  "subjects": [
+   "sociology",
+   "architecture",
+   "politics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "The men who planned cities in my time thought of a city as a machine that needed a better design.",
+  "bridgeOut": "A city, she would say, is not a machine but something more like a living thing.",
+  "source": "Original writing in the spirit of Jane Jacobs, a paraphrase and not her words. Basis: The Death and Life of Great American Cities (1961), the last chapter on problems of organised complexity, which she took from Warren Weaver's 1948 essay on science and complexity; her fights over Washington Square Park and the Lower Manhattan Expressway in the 1950s and 1960s, and her arrest at a public hearing in 1968; her move to Toronto in 1968. The plans she opposed were driven by Robert Moses and others.",
+  "body": "I never went to university for any of this. What I had was a good pair of eyes and a stubborn nature.\n\nWhen I wrote my book, in the late fifties, the fashion in city planning was to clear away old districts and build in their place tall towers with open space between, and wide roads to carry cars. The idea was that you could draw a perfect city, as an engineer draws a bridge. You decide what each part is for, and put it in its place.\n\nI found a helpful idea in a short essay by a scientist named Warren Weaver. He pointed out that science has dealt with two kinds of problem. There are problems with a few variables, like two billiard balls, which can be solved exactly. And there are problems with millions of variables, like gas in a room, which can be handled by averages. But there is a third kind, in the middle, where there are quite a lot of variables, and they are all connected, and each depends on the others. He called it organised complexity. Living things are like that. And, I said, cities are like that.\n\nYou cannot run a problem of organised complexity from a drawing board, because the parts affect each other in ways no one can foresee. What you can do is to watch how it works, and help the conditions in which it works well. That is a humbler kind of planning, and it is much harder.\n\nIn the book I tried to say what makes a city street work. I found four conditions, which I thought were the basic ones. First, a district should serve more than one purpose, so that people are on the street at all hours, for different reasons. Second, the blocks should be short, so that there are many corners, and many ways to walk from one place to another, and chance meetings are frequent. Third, there should be old buildings as well as new, because old buildings are cheap, and cheap rents let small shops and odd ideas start. And fourth, there should be enough people, a dense enough crowd, to support all this variety.\n\nNone of these is a plan for a particular street. They are conditions in which good streets tend to grow. A gardener, you might say, does not draw the flower, but sees that it has water, earth and light.\n\nI did not merely write. When they proposed to run a road through Washington Square, my neighbours and I fought it, and the road was stopped. When they proposed a great expressway across lower Manhattan, we fought that, too, and it was never built. I was arrested at a hearing in nineteen sixty-eight, for what was called disorderly conduct, and I took that as a sign that I was doing something right. I then moved to Toronto, where I joined neighbours who were fighting another expressway.\n\nI do not say all planning is wrong. I say that a plan must respect what it cannot see."
+ },
+ {
+  "id": "e021",
+  "teacher": "johnson",
+  "title": "London: a city nobody drew",
+  "mood": "hearty",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "economics",
+   "architecture"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "Sir, I have walked the streets of London for the greater part of my life, and I have never once found the plan.",
+  "bridgeOut": "A great city, Sir, is made by a great many people each pursuing their own business.",
+  "source": "Original writing in the spirit of Samuel Johnson. Quotation from Boswell's Life of Johnson (the conversation of 20 September 1777; public domain, Project Gutenberg ebook 1564), in Boswell's report of his words. Facts: after the Great Fire of 1666, plans by Christopher Wren, John Evelyn and others for a new street layout were put forward but not adopted; London was rebuilt largely on its old pattern, with brick replacing timber under the Rebuilding Act of 1667. Doubtful: Boswell recorded Johnson from memory and notes, so the wording is Boswell's account.",
+  "body": "I will tell you why I love this place, and then you may tell me why you do not. Boswell, who writes down all my sayings, whether I like it or not, has me declare that \"when a man is tired of London, he is tired of life; for there is in London all that life can afford.\" Whether I said it just so, I cannot swear. It is his report. But I stand by the sentiment.\n\nConsider how this city came to be. In sixteen sixty-six, the greater part of it burned down in four days. A fine opportunity for the architects. Sir Christopher Wren drew a magnificent plan, with broad avenues and grand squares, and Mr Evelyn drew another. They were laid before the King. And what was done? Nothing of the sort.\n\nThe reason is plain. The land belonged to thousands of owners, each of whom wanted his own plot back, and wanted it quickly, before his neighbour. The King could not afford to buy them out. The law was changed to make people build in brick instead of timber, and to widen a lane here and there, and that was all. London was rebuilt along the very same crooked streets that had been there before.\n\nAnd what a gift that has been! Look at the variety. A bookseller next to a banker next to a tavern next to a church. A rich man's house within a stone's throw of a poor man's lodging. There is nothing in it that a grand plan would have given us, and a great deal that it would have forbidden.\n\nI do not say that planning is foolish. There are fine squares that were laid out by owners who did plan, and I am happy to walk in them. But the city as a whole, which now holds some three quarters of a million souls, was drawn by nobody. It is the sum of a great many people each doing their own business, bumping into one another.\n\nAnd that, Sir, is its charm and its filth together.",
+  "quotes": [
+   {
+    "text": "when a man is tired of London, he is tired of life; for there is in London all that life can afford",
+    "source": "James Boswell, Life of Johnson (1791); Boswell died in 1795, so the text is in the public domain; Project Gutenberg ebook 1564",
+    "of": "johnson"
+   }
+  ]
+ },
+ {
+  "id": "e022",
+  "teacher": "lighthill",
+  "title": "A traffic jam is a wave that travels backwards",
+  "mood": "clear",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "engineering",
+   "science",
+   "sociology"
+  ],
+  "opens": "mathematics",
+  "closes": "engineering",
+  "bridgeIn": "You are on a motorway, the traffic slows to a crawl, you creep forward for ten minutes, and then it all clears for no reason.",
+  "bridgeOut": "Nobody caused it, and everybody can help to dissolve it.",
+  "source": "Original writing in the spirit of Sir James Lighthill, a paraphrase and not his words. Basis: Lighthill and Whitham, On kinematic waves II: a theory of traffic flow on long crowded roads (1955); the Nagoya ring experiment by Sugiyama and colleagues (New Journal of Physics, 2008), in which about two dozen cars on a circular track of roughly two hundred and thirty metres produced a jam from nothing; jam fronts typically move backwards at about fifteen to twenty kilometres an hour. Figures are approximate.",
+  "body": "I am a mathematician who liked fluids, and in the nineteen fifties a colleague and I asked a slightly cheeky question. What if cars on a road behave like water in a pipe?\n\nThink of the traffic as a kind of stream. When the road is empty, the cars move freely. As the road fills, they slow. And at some point, a small disturbance can grow. Imagine one driver brushes his brakes, for whatever reason, a sneeze or a glance at a sign. The driver behind him sees the brake lights and brakes a little harder, because he is a little late. The one behind him brakes a little harder still. By the time the disturbance has passed back through twenty cars, the one at the back has had to stop completely.\n\nNow, here is the lovely and odd part. The jam, as a thing, moves backwards. The cars move forwards, edging up to the tail of the jam, getting through it, and speeding away at the front. But the jam itself, the place where traffic is thickest, drifts back up the road, at about the speed of a brisk cycle ride. Cars are the material, and the jam is the wave.\n\nIn two thousand and eight a team in Japan put the idea to a test. They placed about two dozen cars on a circular track, with no junctions, no lights, and no accidents, and they asked the drivers to keep a steady speed and a steady gap. For a few minutes it worked. Then, with nobody doing anything remarkable, a jam appeared, and travelled backwards round the circle.\n\nThere is a cheerful footnote, which I like to add. In nineteen sixty-eight a German mathematician named Dietrich Braess showed that adding a new road to a network can make everyone's journey longer. Each driver picks the quickest route for himself, and when all do so, the roads can become more congested, though every driver acted sensibly. It is called Braess's paradox. Some cities are said to have found that closing a road eased their traffic, though the reports vary, and I would not rely on any single one.\n\nAll of this is quite consistent with the same lesson. The traffic is more than the cars. It has a behaviour of its own, and the behaviour is not what any driver intends.\n\nEngineers have since built cars that watch the car in front and ease off smoothly, rather than waiting for a brake light. In an American trial reported in two thousand and eighteen, a single such car among about twenty ordinary ones was enough to smooth out the waves. A very small share of gentle drivers, in other words, can change the whole road.\n\nSo the jam has no culprit. It is built into the way people react, with a short delay and a slight overreaction. And the remedy, which is gentle and dull, is to leave a good gap and to avoid hard braking. If enough drivers do it, the wave is absorbed, as a good cushion absorbs a thump."
+ },
+ {
+  "id": "e023",
+  "teacher": "blackstone",
+  "title": "Blackstone holds an inquest on a traffic jam",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "law",
+   "engineering",
+   "history",
+   "sociology"
+  ],
+  "opens": "law",
+  "closes": "engineering",
+  "bridgeIn": "I have been asked, as a lawyer, to determine who is to blame for a traffic jam.",
+  "bridgeOut": "The court rose, and, at that very moment, the road ahead cleared.",
+  "source": "Original satire. The witnesses and the court are invented. Basis: the phantom traffic jam, or jam without a bottleneck, as in the Nagoya ring experiment of 2008; stop-and-go waves arise from delays in drivers' reactions.",
+  "body": "The first witness was a gentleman in a grey saloon car, who stated that he had been going perfectly well at sixty miles an hour when, without warning, the vehicle in front of him began to slow.\n\nI asked him why he, in his turn, had slowed. He replied that he had no choice, since the vehicle in front was slowing.\n\nI called the next witness, a lady in a green hatchback, who said that she had braked on seeing the red lights of the grey saloon. I asked if she considered this a prudent act. She said she did. I asked whether she had seen the cause of the original braking. She said she had not, but that it must have been important.\n\nWe called the next in line, a lorry driver, who was very frank. He said that he saw the lights go on in front, slammed on the brakes with a great deal of feeling, and has been thinking about it ever since.\n\nBy now the court had heard fourteen drivers, each of whom had behaved with perfect propriety, and not one of whom had caused anything. I turned my attention to the first car in the line. He proved impossible to find. When the road ahead had been examined, it was found to be clear, flat, dry, and perfectly empty. The first driver, on being traced, recalled that he might, at about eleven o'clock, have touched the brakes for a moment, because a pigeon had looked at him.\n\nI must tell you, as a matter of law, that this is a difficult case. An act is the cause of an injury when the injury would not have happened without it. But here, the injury was suffered by thousands of persons, several miles back, an hour later, and the original act was a mere flutter on a pedal.\n\nMy finding was as follows. The jam was caused by nobody. It was caused by everybody, each being entirely reasonable. I recommended that all parties leave a decent interval between themselves and the car in front, and that pigeons be treated with a degree of firmness."
+ }
+]

@@ -1,0 +1,176 @@
+[
+ {
+  "id": "e009",
+  "teacher": "conway",
+  "title": "Life: four rules on a grid",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "computing",
+   "philosophy",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Imagine an endless sheet of squared paper, and a game that you do not play, only watch.",
+  "bridgeOut": "Everything that follows in that grid is already settled by those few lines, and yet none of it is obvious.",
+  "source": "Original writing in the spirit of John Horton Conway, a paraphrase and not his words. Basis: the Game of Life, devised by Conway at Cambridge in 1970 and made famous by Martin Gardner in Scientific American in October 1970; the rules as stated here are the standard ones (survival with two or three live neighbours, birth with exactly three). Conway first played it by hand with counters on a Go board. He died in April 2020.",
+  "body": "I am going to describe a game that is not really a game, since nobody ever wins, and nobody ever plays.\n\nTake a sheet of squared paper that goes on for ever. Every square is a cell, and each cell is either alive or dead. We shall call a living cell a dark one. Each cell has eight neighbours: the four that share its sides and the four that touch its corners.\n\nNow time ticks forwards in steps, which we call generations. At each tick, every cell looks at its eight neighbours and counts how many are alive, and it follows four tiny rules.\n\nIf a living cell has fewer than two living neighbours, it dies, of loneliness. If a living cell has two or three living neighbours, it survives. If a living cell has more than three, it dies, of crowding. And if a dead cell has exactly three living neighbours, it comes to life.\n\nThat is the whole of it. I invented it at Cambridge in nineteen seventy, and for the first experiments we used counters on a Go board, moving them by hand, which was slow and gave us errors. Then Martin Gardner wrote about it in Scientific American, and computers across the world began running it.\n\nNow here is what astonished me, and still does. Scatter some dark cells on the grid at random, and the pattern does not just die down or fill up. It boils. Some shapes sit still like stones. Some blink on and off like lighthouses. And some crawl across the grid, and we called them gliders. A glider is five cells which, over four generations, reshape themselves and end up one square along a diagonal. Not one cell moves, strictly speaking. A whole travelling thing appears out of cells that stay put.\n\nPeople began to catalogue what turns up on the grid, as naturalists catalogue creatures. There is the block, a square of four cells, which sits for ever. There is the blinker, three cells in a row, which flips from horizontal to vertical and back, like a lighthouse. There is the beehive, and the beacon, and the toad. Whole zoos of patterns have been named.\n\nAnd the grid has its own physics. No effect can travel faster than one cell per tick, because each cell looks only at its immediate neighbours. That is a speed of light for this little universe. A glider crawls along at a quarter of it.\n\nWhat delights me is not that the game is about biology, for it is not. It is that we wrote down a few rules, quite small enough to put on a postcard, and then found ourselves exploring a world that we had not designed and could not have predicted.\n\nOne tiny starting shape of five cells, called the R-pentomino, runs for eleven hundred and three generations before it settles. Nobody can look at those five cells and say what will happen without running the game."
+ },
+ {
+  "id": "e010",
+  "teacher": "conway",
+  "title": "Gliders, guns and a computer built from nothing",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "computing",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "mathematics",
+  "closes": "engineering",
+  "bridgeIn": "Once the gliders were found, the question became how far this little universe could go.",
+  "bridgeOut": "A few rules about neighbours were enough to hold a computer.",
+  "source": "Original writing in the spirit of John Horton Conway, a paraphrase and not his words. Basis: the Gosper glider gun (Bill Gosper and colleagues at MIT, 1970), found after Conway offered a prize of fifty dollars for a pattern that grows without limit; Conway and colleagues showed in Winning Ways (1982) that Life can simulate a computer; Paul Rendell built a working Turing machine in Life in 2000. Doubtful: Conway is reported in interviews and in Siobhan Roberts's biography to have become weary of Life's fame, and to have wished to be known for other work; the exact words vary in the telling.",
+  "body": "When we had our first gliders, my friends and I started asking an impertinent question. Does anything in this grid grow for ever?\n\nI offered a prize of fifty dollars to anyone who could find a pattern that would keep growing, without limit. I rather thought it was impossible. It was a month or two before a group at the Massachusetts Institute of Technology, led by a young man called Bill Gosper, found one. They called it a glider gun. It is a small, busy shape that sits on the grid and, every thirty generations, spits out a new glider, which flies away. It will go on doing so for ever. I paid the fifty dollars.\n\nOnce you have a gun, you have a stream of gliders, and once you have a stream of gliders, you have something very like a stream of electrical pulses. Gliders can collide, and some collisions destroy both, some leave one, some make something new. You can arrange guns so that streams cross, and treat the collisions as logic. And with logic, we reasoned, you could build a computer.\n\nMy friends and I wrote this up in a book called Winning Ways, in nineteen eighty-two, and said that Life can do anything a computer can do. Years later, a man called Paul Rendell actually built a complete working Turing machine, out of cells on the grid, with a tape and all. It is ridiculous. It is slow. It works.\n\nThink what this says. Four rules about neighbours in a square grid are enough to compute anything that can be computed. And therefore there are questions about the future of that grid that nobody can answer without running it, because if we could, we could answer questions that are known to be unanswerable.\n\nA small confession, and I give it with a caution, because I am told that I said it on several occasions in several ways. I did sometimes get weary of being the man who invented Life, as if I had done nothing else. But a good toy has a life of its own, and I am rather glad of this one."
+ },
+ {
+  "id": "e011",
+  "teacher": "turing",
+  "title": "How the leopard got its spots",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "biology",
+   "science",
+   "computing"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "A man who had broken the German codes and imagined the modern computer turned, in his last years, to flowers and animal coats.",
+  "bridgeOut": "A pattern can appear from nothing but chemistry, and the pattern makes the animal.",
+  "source": "Original writing in the spirit of Alan Turing, a paraphrase and not his words. Basis: Turing, The Chemical Basis of Morphogenesis, Philosophical Transactions of the Royal Society B, August 1952; he proposed morphogens that react and diffuse; the fire and firefighters picture is a later popular explanation, not Turing's. The later activator and inhibitor version is due to Gierer and Meinhardt (1972). Turing died in June 1954.",
+  "body": "I am going to speak gently of a piece of work that I loved. It was published in nineteen fifty-two, and it began as a question about a small thing: how does an animal, which begins as one round egg, become something with a front and a back, with spots or stripes, with fingers?\n\nAll of a sudden, an egg is a ball of cells which look alike. How does the first difference arise, if everything is the same? My answer was that it might arise by itself.\n\nImagine two chemicals in a patch of tissue. I called them morphogens, which just means form-makers. One of them I will call the activator. Where there is a little of it, it makes more of itself, and it also makes the other chemical. The other I will call the inhibitor, and it damps down the activator. Now here is the crucial detail. The inhibitor spreads out faster than the activator.\n\nPicture a dry forest, with fires, and firefighters who can run quicker than the flames. A fire starts in one place, and it grows. But the firefighters run ahead of it in every direction and put out any new sparks nearby. So fires can start only some way from each other. The result is a scatter of burnt patches with unburnt ground between. That picture is a later way of explaining it, not mine, but it gets it right.\n\nStart with a perfectly even mix of the two chemicals, and just a trace of random disturbance. The disturbance grows, in some places more than others, and the even mix breaks up into spots, or into stripes. Change the numbers a little and you change spots to stripes. You can see that this would explain why a big cat's spots and a zebra's stripes are cousins.\n\nThere is one thing in the sums that struck me as quite beautiful. Begin with a ring of identical cells, a perfectly even ring, with no top and no bottom, no front and no back. By symmetry, there is nothing to say where the first spot should be. The even state is a perfect balance, like a pencil standing on its point. But such a balance cannot last. The smallest random disturbance, a stray molecule or a trace of warmth, tips it, and the pattern grows from that. Nothing has to be told where to put the first spot. The chemistry, with a little chance, decides.\n\nI admired a book by D'Arcy Thompson, called On Growth and Form, which argued that many shapes in living things are shapes that physics and chemistry make. I hoped to add a little to that. I also worked on the spirals of sunflower seeds, and I was hoping to say something about them too.\n\nI used the new Manchester computer to work on the sums, which was a pleasure. I was not able to carry on very long. But I would like to think that someone, in time, might look at an animal's coat, and see in it the answer to a sum."
+ },
+ {
+  "id": "e012",
+  "teacher": "turing",
+  "title": "Do real animals paint themselves this way?",
+  "mood": "careful",
+  "thread": "core",
+  "subjects": [
+   "biology",
+   "science",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "It is one thing to dream up a pattern in a sum, and another to find it in a fish.",
+  "bridgeOut": "A good idea does not have to be the whole truth to be one of the great ones.",
+  "source": "Original writing in the spirit of Alan Turing, a paraphrase and not his words. Basis: lab chemical patterns first made in 1990 by a Bordeaux group (the CIMA reaction) and in 1991 by Ouyang and Swinney in Texas; Kondo and Asai (1995) on the moving stripes of the angelfish Pomacanthus; Raspopovic and colleagues (2014) and Sheth and colleagues (2012) on the patterning of fingers in mice; J. D. Murray's observation that a thin tail tends to carry stripes where a broad body carries spots. Doubtful: the molecules in real animals are rarely those Turing imagined, and many biologists treat cell interactions as part of the story. Reported rule of thumb, not a law.",
+  "body": "For about forty years after my paper, hardly anyone tested the idea, and I understand why. A mathematical possibility is only that. Nature may do something different.\n\nThe first good news came in nineteen ninety, in a laboratory in Bordeaux. Chemists were mixing a particular set of chemicals in a thin gel, and out of an even, clear mixture came a regular pattern of spots. A year later, a group in Texas made stripes as well. So it was demonstrated that real chemicals, with nothing but reaction and diffusion, can make a pattern from nothing.\n\nThen came the animals. There is a tropical fish called the angelfish, whose body is covered with stripes. As the fish grows, the stripes do not stretch like the lines on a balloon. They move. New stripes fork in between the old ones, as if the pattern is remaking itself. The sums predict exactly that, and a Japanese team recorded it in nineteen ninety-five.\n\nThen fingers. When a mouse embryo grows a paw, the places where the bones will form seem to be laid down by a spacing pattern, which looks very much like my stripes. If the spacing is changed by a gene, the animal can get extra fingers.\n\nThere is a charming rule of thumb that a mathematician named Murray pointed out. Cheetahs have spots on the body and stripes on the tail. A narrow tail leaves no room for a spot, and the sums make it a stripe. It is a rule that holds for many cats, though I would not swear to every animal.\n\nA caution, because honesty matters more than a good story. The actual molecules in animals are often not the ones I imagined. Cells talk to one another in many ways besides drifting chemicals. So the simple version is probably too simple. But a good idea does not have to be the whole truth to be one of the great ones."
+ },
+ {
+  "id": "e013",
+  "teacher": "smith",
+  "title": "The butcher, the brewer and the baker",
+  "mood": "genial",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "history",
+   "philosophy",
+   "literature"
+  ],
+  "opens": "economics",
+  "closes": "history",
+  "bridgeIn": "Nobody has ever asked the baker to love them.",
+  "bridgeOut": "The dinner arrives, and it was arranged by nobody in particular.",
+  "source": "Original writing in the spirit of Adam Smith. Quotations from The Wealth of Nations (1776), Book 1, chapter 2 (public domain; Project Gutenberg ebook 3300). Doubtful: a well-known story says Smith, lost in thought, once walked many miles in his dressing gown; it is repeated in nineteenth-century lives of Smith and may be exaggerated. Smith also wrote The Theory of Moral Sentiments (1759), which stresses sympathy, so he did not think people were only selfish.",
+  "body": "I am Adam Smith, a professor of moral philosophy, which means I spend my time wondering why people behave as they do. I am also, I am told, extremely absent-minded. There is a story that I once walked fifteen miles in my dressing gown before I noticed. It may be so, or it may be one of those stories that grow in the retelling.\n\nLet me tell you something I noticed about dinner. Every day, in a large town, thousands of people eat. The food has been grown by farmers they will never meet, carried by carters they do not know, ground, baked, salted and sold. And nobody ordered all that. No committee sat down and said, on Tuesday, the town shall have bread.\n\nHow does it come about? I thought about it for years, and the answer is quite ordinary. As I wrote, \"It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.\" Each of them wants to make a living. And I added, \"We address ourselves, not to their humanity, but to their self-love\".\n\nDo not hear that as a cold remark. I wrote another book, before this one, which was entirely about sympathy, our natural wish to share the feelings of others and to be approved of. I never thought we were only selfish. My point was a narrower one. You do not need everyone to be saintly in order to have a loaf. You need them to be able to trade.\n\nAnd notice what trade does. The baker does not know who will buy this loaf. The farmer does not know who will bake this flour. Each looks only at what he is offered, and each adjusts. Out of millions of small bargains, a town is fed. That is not a miracle and not a plan. It is something in between, which we do not yet have a good word for.",
+  "quotes": [
+   {
+    "text": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   },
+   {
+    "text": "We address ourselves, not to their humanity, but to their self-love",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   }
+  ]
+ },
+ {
+  "id": "e014",
+  "teacher": "smith",
+  "title": "Ten people, forty-eight thousand pins",
+  "mood": "practical",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "engineering",
+   "history",
+   "philosophy"
+  ],
+  "opens": "economics",
+  "closes": "engineering",
+  "bridgeIn": "Let me take you into a very small factory, where they make pins.",
+  "bridgeOut": "The whole is far richer than any one of those ten workers could ever have been alone.",
+  "source": "Original writing in the spirit of Adam Smith. Quotations from The Wealth of Nations (1776), Book 1, chapters 1 and 2 (public domain; Project Gutenberg ebook 3300). Facts: Smith described the pin trade as split into about eighteen distinct operations; his figure of forty-eight thousand pins a day for ten workers was an estimate from a small workshop he said he had seen. Smith also warned, in Book 5, that endless repetition could dull a worker's mind.",
+  "body": "A pin is a trifling thing, but it taught me more than a great many large ones.\n\nSuppose you hire one workman who has never made a pin before, and you ask him to do the whole job. He must draw out the wire, straighten it, cut it, point one end, grind the other end to take a head, make the head, fix it on, and then whiten the pin and stick it in paper. As I wrote, such a man \"could scarce, perhaps, with his utmost industry, make one pin in a day\". Twenty would be a miracle.\n\nNow divide the work. One draws the wire, another straightens it, a third cuts it, a fourth points it, and so on. I counted about eighteen separate operations, and in a small workshop I once saw, ten people shared them out. They were poor, and their machines were poor. Even so, \"Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day.\" Each one, in effect, was making four thousand eight hundred. That is hundreds of times more than one man working alone, and perhaps far more still.\n\nWhy does this work? Practice makes each person quick at a small task. Nobody wastes time switching tools. And, I suspect, people who do one thing all day are likely to invent a better way of doing it.\n\nNow, the point that interests me as a philosopher. I did not say that someone planned this. In the next chapter I said that the division of labour \"is not originally the effect of any human wisdom, which foresees and intends that general opulence to which it gives occasion.\" People did not set out to make the world rich. They set out to swap one thing for another, and the habit of swapping slowly sorted us into trades.\n\nAnd I must end with a warning, for I do not want to be taken for a cheerleader. Later in the book I said that a man who spends his whole life on a few simple movements may grow dull. Wealth comes at a price, and the price is paid by persons.",
+  "quotes": [
+   {
+    "text": "is not originally the effect of any human wisdom, which foresees and intends that general opulence to which it gives occasion",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   },
+   {
+    "text": "could scarce, perhaps, with his utmost industry, make one pin in a day",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   },
+   {
+    "text": "Those ten persons, therefore, could make among them upwards of forty-eight thousand pins in a day.",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   }
+  ]
+ },
+ {
+  "id": "e015",
+  "teacher": "smith",
+  "title": "The invisible hand, which he mentioned only once",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "philosophy",
+   "history",
+   "literature"
+  ],
+  "opens": "economics",
+  "closes": "philosophy",
+  "bridgeIn": "My most famous phrase is one I used so lightly that I hardly noticed it.",
+  "bridgeOut": "The hand is a picture, and a good picture is a way of seeing, not a rule of conduct.",
+  "source": "Original writing in the spirit of Adam Smith. Quotations from The Wealth of Nations (1776), Book 4, chapter 2 and Book 1, chapter 10 (public domain; Project Gutenberg ebook 3300). Facts: the phrase invisible hand appears once in each of the Wealth of Nations, the Theory of Moral Sentiments (1759) and an early essay on the history of astronomy, where it refers to the hand of Jupiter; Smith used it as a passing image, and it became a slogan long after his death.",
+  "body": "I am told that two words of mine are now said more often than anything else I wrote. They are invisible hand. I should like to explain, rather humbly, how little I made of them.\n\nIn the Wealth of Nations the phrase appears exactly once. I was describing a merchant who prefers to invest his money near home, for the safety of it. Of this man I wrote that \"he intends only his own gain; and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention\". And I added, a little drily, that I had never known much good done by those who affected to trade for the public good.\n\nHere is a curious fact. I used the same phrase once in my earlier book on moral sentiments, about the rich who, though they are selfish, end up sharing their wealth by employing others. And I once used it in an early essay on astronomy, where it means the hand of Jupiter, in the way ancient peoples explained thunder. I think it was simply an image I liked. It was nothing like a law.\n\nI never said markets are always right. Look at what I wrote in an earlier book of the same work: \"People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices.\" Does that sound like a man who believed businessmen to be benevolent? I distrusted them, and wanted the law not to help them in their plotting.\n\nSo what was the picture? It was a picture of an order that comes from below. Millions of people, each looking after their own affairs, with their own knowledge, can fall into a pattern that none of them intended, and the pattern may be good. It may also be bad. A pattern from below needs good law, honest courts and fair rules of the game, to keep it kind.\n\nIn my earlier book on moral sentiments, I drew a portrait that I think is the other half of the picture. I called him the man of system. He is a clever reformer, in love with his own plan, who imagines that he can arrange the members of a great society as easily as a hand arranges the pieces on a chessboard. He forgets that on the great chessboard of human society every single piece has a principle of motion of its own, quite different from the one the reformer might choose to impress upon it. If the two happen to agree, the game goes on smoothly. If they are opposed, it goes on miserably, and in disorder.\n\nI put that in my own words here, as I wrote it long ago. It is the best warning I know against planning a society from a drawing, and the best argument for the hand, such as it is.\n\nAn image like this is a way of seeing, and I should like it to be used that way.",
+  "quotes": [
+   {
+    "text": "he intends only his own gain; and he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   },
+   {
+    "text": "People of the same trade seldom meet together, even for merriment and diversion, but the conversation ends in a conspiracy against the public, or in some contrivance to raise prices.",
+    "source": "Adam Smith, An Inquiry into the Nature and Causes of the Wealth of Nations (1776); Smith died in 1790, so the text is in the public domain; Project Gutenberg ebook 3300",
+    "of": "smith"
+   }
+  ]
+ }
+]

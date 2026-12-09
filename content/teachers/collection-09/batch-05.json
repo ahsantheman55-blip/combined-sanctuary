@@ -1,0 +1,142 @@
+[
+ {
+  "id": "e032",
+  "teacher": "laplace",
+  "title": "Laplace's demon and the limits of looking down",
+  "mood": "confident",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "There was a time, not long after the French Revolution, when people believed that the universe was a clock.",
+  "bridgeOut": "To know the rules is one thing, and to know the world is another.",
+  "source": "Original writing in the spirit of Pierre-Simon Laplace, a paraphrase and not his words. Basis: Laplace, Essai philosophique sur les probabilites (1814), the passage about an intellect that knows all forces and positions; the name Laplace's demon is a later label. Doubtful: the story that Laplace told Napoleon he had no need of the God hypothesis is widely repeated and may be embroidered; accounts of the exchange differ. Limits: chaos in the Poincare sense, quantum randomness, and the sheer cost of calculation.",
+  "body": "I was a mathematician and astronomer, and I lived through the Revolution, the Terror, and Napoleon, and kept my position under all of them. So you can see that I am a careful man.\n\nIn my book on probability, in eighteen fourteen, I put forward an idea that has been called by my name ever since, though I never called it that. Suppose that there were a mind vast enough to know, at one moment, the position and force of every particle in the universe. And suppose it had the power to calculate. For such a mind, I said, nothing would be uncertain. The future, like the past, would be present to its eyes.\n\nI meant it as a statement of what determinism would be, not as a boast. In my own work on the motions of the planets, I had found that the solar system, which people feared might fly apart, is stable, and that the strange wobbles of Jupiter and Saturn could be explained by their pulling on each other. The heavens, it seemed to me, ran like clockwork.\n\nThere is a story that when I presented my great work on the heavens to Napoleon, he asked why I had not mentioned God, and that I replied that I had no need of that hypothesis. It is a good story. It is told in several versions, and I would not swear to any of them.\n\nNow, how has my demon fared? Not very well. Henri Poincare showed, soon after me, that even in a clockwork world, tiny differences can grow enormously, so that a prediction needs more and more exact knowledge the farther ahead you look. Then physicists found that at the smallest scale, nature does not behave as I supposed. And there is a more homely point. Even if I could know everything, the calculation of a city, or of a mind, from the atoms upward would take longer than the thing itself takes to happen.\n\nSo the dream of reducing everything to a start and a rule was a good dream, but it is a dream of what is true in principle, and not of what anyone can do."
+ },
+ {
+  "id": "e033",
+  "teacher": "anderson",
+  "title": "More is different",
+  "mood": "decisive",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In nineteen seventy-two a physicist wrote a short article with a title of three words.",
+  "bridgeOut": "Each level has its own laws, and each is as fundamental as the one beneath.",
+  "source": "Original writing in the spirit of Philip W. Anderson, a paraphrase and not his words. Basis: Anderson, More Is Different, Science, 4 August 1972, which accepts reductionism as a statement about what things are made of but rejects constructionism, the idea that one can start from the fundamental laws and rebuild the universe; he lists a ladder from particle physics through many-body physics, chemistry and biology to psychology and the social sciences. Anderson shared the 1977 Nobel Prize in Physics and died in 2020; his article is in copyright, so there are no quotations.",
+  "body": "I worked on the physics of solids, which is the study of why a lump of metal is a conductor and a lump of glass is not, and why some metals, when cold enough, lose all their electrical resistance. It is a field in which one sees the same thing over and over: that a very large collection of atoms does things that no single atom does.\n\nIn the nineteen sixties, many of my colleagues in particle physics held that their work was the most fundamental, because it was about the smallest things. And, in a way, I agree. I accept what I called the reductionist hypothesis. Everything is made of the same stuff, and the laws that govern the stuff do not change just because it is in a cat instead of a cloud.\n\nBut then there is a second claim, which I call the constructionist hypothesis. It says that if you know the fundamental laws, you can start from them and rebuild the whole universe, and explain all of chemistry, all of biology, all of the mind. That, I said, is not true. And I put it in three words. More is different.\n\nLet me say what I mean. When you put many particles together, you do not just get more of the same. Entirely new properties appear, which are not found in the smaller parts, and which do not follow in any practical way from the laws of the parts. A single atom of copper is not a conductor. Ten atoms are not a conductor. A lump of copper is. A single water molecule is not wet.\n\nI described a ladder. At the bottom is particle physics. Above it is the physics of many bodies. Then chemistry, then molecular biology, then cell biology, then the study of whole organisms, then psychology, then the social sciences. At each rung, I said, entirely new laws, concepts and methods are needed. Psychology is not just applied biology, and biology is not just applied chemistry.\n\nI did not want to be rude to the particle physicists, and I was not. What I meant is that every level has its own kind of fundamental. The elementary entities of one science obey the laws of the science below them, and still need their own laws, to be understood at all.\n\nLet me give an example from my own field. In nineteen eleven, a Dutch physicist found that if you cool mercury to a few degrees above absolute zero, its electrical resistance vanishes entirely. The laws of quantum mechanics, which were supposed to explain everything about atoms, were written down by about nineteen thirty. And yet nobody could explain superconductivity from them until nineteen fifty-seven, and the explanation then had to be a new idea about how electrons in a metal behave together, in pairs. So knowing the foundations was not enough. The new idea was needed, and it belonged to the large.\n\nI did not mean that the higher levels disobey the lower ones. I meant that the lower ones cannot tell you the whole story. And each level needs its own kind of genius."
+ },
+ {
+  "id": "e034",
+  "teacher": "anderson",
+  "title": "Why bigger things forget the details",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "chemistry",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "There is one more thing about big collections, and it is a rather beautiful one.",
+  "bridgeOut": "The loss of detail is what lets the pattern show.",
+  "source": "Original writing in the spirit of Philip W. Anderson, a paraphrase and not his words. Basis: Anderson's examples of broken symmetry (the handedness of sugar molecules, and crystals) in More Is Different (1972); universality in phase transitions, where very different substances show the same behaviour near a critical point (the work of Kadanoff, Fisher and Wilson in the 1960s and 1970s). Simplified for listening.",
+  "body": "I should like to say something about why the large behaves differently from the small, and I will use a picture of sugar.\n\nMany molecules in nature come in two forms, which are mirror images of each other, like a left hand and a right hand. Sugar, as made by living things, always comes in one form. A single small molecule, if you left it alone, could quite easily flip from one hand to the other, in a tiny fraction of a second, because the two forms are equally good. The laws of the molecule do not care which hand it takes.\n\nBut a large molecule, with many atoms, is different. To flip it, many atoms would have to shift together, which is much harder. The bigger it is, the harder. And so a large molecule gets stuck in one form, and stays there. The laws are the same on both sides. The fact is one-sided.\n\nThis is called broken symmetry, and it is one of the ways in which the large is different from the small. The rules do not prefer left to right. But the world, in any given case, has to choose one.\n\nHere is a second thing. If you look at a pot of water near the point where it turns to steam, and at a magnet near the temperature where it loses its magnetism, and at a mixture of two liquids about to separate, you find, remarkably, that they behave in the same way. The numbers that describe how they change come out alike. Yet these are entirely different substances, with different atoms and different forces.\n\nThe reason is that close to such a point, the details of the small things stop mattering. What matters is how the many cooperate. Think of a crowd in a stadium doing a wave. It does not matter who the people are, or what they have for lunch.\n\nIt is as if, with large numbers, the system forgets what it is made of, and remembers only how it is arranged."
+ },
+ {
+  "id": "e035",
+  "teacher": "schelling",
+  "title": "The coins on the chessboard",
+  "mood": "sober",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "sociology",
+   "mathematics",
+   "history"
+  ],
+  "opens": "economics",
+  "closes": "history",
+  "bridgeIn": "Take a chessboard and a handful of pennies and dimes, and play a very small game with a very big lesson.",
+  "bridgeOut": "What happens in the whole may be something none of the parts wanted.",
+  "source": "Original writing in the spirit of Thomas Schelling, a paraphrase and not his words. Basis: Schelling, Dynamic Models of Segregation (Journal of Mathematical Sociology, 1971) and Micromotives and Macrobehavior (1978); the coin-and-board model in which each coin wants at least a modest share of neighbours like itself, often illustrated with about a third; Schelling shared the 2005 Nobel Memorial Prize in Economics and died in 2016. The model is a warning about how outcomes can differ from intentions; it does not describe real cities in full, and it does not excuse real segregation, which has also been caused by law and discrimination.",
+  "body": "I am an economist who likes to play with small models, and one of my models, in the early nineteen seventies, used coins on a chessboard.\n\nScatter some pennies and some dimes at random over the squares, leaving some squares empty. Each coin is a household. Now give each coin a mild preference: it would like at least a third of its neighbours to be of its own kind. Not a majority. Not even half. Just a third. A coin is content to be in a minority of two thirds, as long as there is a modest number like itself near by.\n\nNow let the game run. Look at the board and find a coin that is unhappy, because fewer than a third of its neighbours are like it, and move it to the nearest empty square where it would be content. Do this again and again.\n\nWhat happens? You would expect, if you started from a mixed board and everybody was easy-going, a mixed board. Instead, the coins sort themselves into big clumps. A region of pennies, a region of dimes, with a sharp border. A neighbourhood in which nearly everyone has neighbours of the same kind, when no one in it demanded that.\n\nHere is why. Each move that makes one coin content may make another coin discontent, because it changes who lives next to whom. That coin moves, and the same thing happens again. The little preferences feed on one another.\n\nI must be careful about what I claim. The board is not a city, and my model does not say that real segregation is caused only by mild preferences. In real life, much of it was produced by laws, by prejudice, and by money. What the coins show is only that a result can be extreme even when each person's wishes are moderate. You cannot read the pattern off the people.\n\nThat is a useful warning for anyone who tries to understand a city or a society by looking only at what each person says they want."
+ },
+ {
+  "id": "e036",
+  "teacher": "bak",
+  "title": "The sandpile that organises itself",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "mathematics",
+   "engineering",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Drop grains of sand, one at a time, onto the middle of a table.",
+  "bridgeOut": "A system can tune itself to the edge of disaster without anyone turning a dial.",
+  "source": "Original writing in the spirit of Per Bak, a paraphrase and not his words. Basis: Bak, Tang and Wiesenfeld (1987), the sandpile model of self-organised criticality, and Bak's book How Nature Works (1996). Doubtful: how far real sandpiles, earthquakes, forest fires and stock markets follow this model is hotly disputed; real rice piles come closer than sand. Treat the wider claims with caution.",
+  "body": "I am a Danish physicist, and I liked to say that the best way to understand a complicated thing is to find the simplest toy that behaves like it. The toy I found was a pile of sand.\n\nImagine a flat table, and a stream of sand falling gently onto it, one grain at a time. The sand builds a heap. At first, each grain just lands and stays. Then the heap gets steeper, and sometimes a grain sets off a little slide. A few grains tumble. Then, as the heap grows, the slides get bigger. Eventually, the slope reaches a particular steepness, and it stops getting steeper. The sand that falls on the top is balanced by the sand that falls off the edge.\n\nHere is the odd thing. At that steepness, the heap is in a very special condition. A single grain may do nothing. Or it may set off a few grains. Or, now and again, it may trigger an avalanche that runs right down the pile. And there is no way to tell, from looking at the grain, which it will be. The small avalanches are common, the big ones are rare, and there is no typical size. There is a smooth sliding scale from tiny to enormous.\n\nMy friends and I called it self-organised criticality. Critical, because the pile sits at the edge, like water about to boil. Self-organised, because nobody sets the slope. The sand finds its own way to it.\n\nI thought this might be a general idea. Earthquakes have the same character, small ones often, and great ones rarely, on a smooth scale. So, perhaps, do forest fires, and landslides, and the crashes of markets. I made some people cross, by suggesting so.\n\nI should be fair. When people looked at real piles of sand, they found that sand does not behave quite like the model. Rice does a little better. And the grander claims, about earthquakes and economies, remain argued over. But I still love the picture. A pile that tunes itself to the edge, with no one touching the controls."
+ },
+ {
+  "id": "e037",
+  "teacher": "condorcet",
+  "title": "Condorcet and the jury of the many",
+  "mood": "earnest",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "politics",
+   "history",
+   "law"
+  ],
+  "opens": "mathematics",
+  "closes": "law",
+  "bridgeIn": "If you wanted to decide something by a vote, how many voters would you need?",
+  "bridgeOut": "A vote is only as wise as the people who vote and the way they are asked.",
+  "source": "Original writing in the spirit of the Marquis de Condorcet. Basis: Condorcet, Essay on the Application of Analysis to the Probability of Majority Decisions (1785), which shows that if each voter is more likely right than wrong, and votes independently, the majority is more likely to be right as the group grows, and the reverse if each is more likely wrong. Condorcet was a reformer in the French Revolution, was condemned, and died in prison in 1794. The independence of voters is the crucial and often unrealistic assumption.",
+  "body": "I was a mathematician who wished to improve the world, and in my time that meant taking an interest in juries, elections and committees.\n\nHere is a question I asked myself in seventeen eighty-five. Suppose a jury of twelve must decide whether a man is guilty. Suppose each juror, on their own, has a better than even chance of being right. Say, six chances in ten. They do not talk. They each decide alone. Now we take the majority. How likely is the majority to be right?\n\nThe answer, which pleased me very much, is that the majority is more likely to be right than any single juror. With twelve, it is notably better, and with a hundred, better still, and with a thousand, almost certainly right. Small personal advantages, each a little better than a coin toss, add up to a large advantage for the group.\n\nThat is the good half of my result. The other half is not so cheering. Suppose that each juror has a worse than even chance of being right, say four in ten. Then the larger the group, the more certainly the majority is wrong. A crowd of the slightly mistaken is a very confident error.\n\nSo the lesson is that a crowd is no wiser than the people who make it up, only more so. And there is another condition, which I must stress. The jurors must be independent. If they copy one another, or take their opinions from a single newspaper, or from a single orator, then the count of voters is a pretence. You have one opinion, counted a thousand times.\n\nI was a believer in education, and in votes, and I wrote a constitution for the Republic. But I fell out with the leaders of the Terror, and I was condemned, and I was in hiding for months. I was found, and I died in prison in seventeen ninety-four, before my trial. I do not know whether I was a wise juror in my own case.\n\nBut I still believe in the arithmetic."
+ },
+ {
+  "id": "e038",
+  "teacher": "james",
+  "title": "A sentence of twelve men",
+  "mood": "lively",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "biology",
+   "literature",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "literature",
+  "bridgeIn": "You might think that a mind could be built from many tiny minds, the way a wall is built from bricks.",
+  "bridgeOut": "If the parts do not add up to the whole, then something else must be going on.",
+  "source": "Original writing in the spirit of William James. Quotation from The Principles of Psychology (1890), volume 1, chapter 6 (James died in 1910, so the text is in the public domain; Project Gutenberg ebook 57628). James was making an argument against the mind-stuff theory; this is now called the combination problem. Doubtful: his own solution is debated, and he later became interested in other views of mind.",
+  "body": "I was a doctor, and then a psychologist, and then a philosopher, and I was never quite sure which I was. In the year eighteen ninety I published a very long book on the mind, and in it I argued with a fashionable theory that I thought was quite wrong.\n\nThe theory held that the mind is made of tiny bits of feeling, a sort of mental dust. A big thought is just a great many little feelings stuck together, as a wall is a great many bricks. It seemed tidy. It was a way of saying that there is no mystery in the mind, only addition.\n\nI did not think it would do. And I put my objection as a little scene. \"Take a sentence of a dozen words, and take twelve men and tell to each one word. Then stand the men in a row or jam them in a bunch, and let each think of his word as intently as he will; nowhere will there be a consciousness of the whole sentence.\"\n\nDo you see the point? Each man knows his word. Nobody knows the sentence. You can put the men as close together as you like, and the sentence is nowhere. Piling up little minds does not give you a big mind. And if that is true of men, it is true of any bits of feeling.\n\nSo, I said, the idea that a thought is built up from simple feelings by mere addition will not work. The sentence needs somebody who takes it in all at once.\n\nI want to be careful not to claim too much. I am not saying that the mind is magic, or that it is made of some strange stuff. I am saying that the unity of a thought is a fact, and that it needs explaining, and that a mere heap of separate bits does not explain it. In the same book I described consciousness as a stream. It does not come in separate pieces, like a string of beads. It flows, and each moment of it carries something of the moment before. A river is not a heap of buckets of water, and a thought is not a heap of feelings.\n\nNowadays this is called the combination problem. How do many separate things, each of which has some bit of experience or some bit of activity, come to make one experience, with one point of view? It is a question that has not been answered. Some say there are no tiny minds, only tiny physical things, and a mind arises when they are connected in the right way. Some say the whole is a new kind of thing. But I will say what I said then. Whatever the answer, it is not mere addition.",
+  "quotes": [
+   {
+    "text": "Take a sentence of a dozen words, and take twelve men and tell to each one word. Then stand the men in a row or jam them in a bunch, and let each think of his word as intently as he will; nowhere will there be a consciousness of the whole sentence.",
+    "source": "William James, The Principles of Psychology (1890), volume 1, chapter 6; James died in 1910, so the text is in the public domain; Project Gutenberg ebook 57628",
+    "of": "james"
+   }
+  ]
+ }
+]
