@@ -1,0 +1,99 @@
+[
+ {
+  "id": "i021",
+  "teacher": "johnson",
+  "title": "Doctor Johnson tries to define the word infinite",
+  "mood": "magisterial",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "literature",
+   "linguistics",
+   "philosophy",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "Doctor Johnson spent nine years on his Dictionary, and I imagine that the word infinite gave him a particularly bad afternoon.",
+  "bridgeOut": "He finished the Dictionary in seventeen fifty-five, and, remarkably, it has an end.",
+  "source": "Original satire in the spirit of Samuel Johnson, with no quotations from him. Facts: Johnson's Dictionary of the English Language was published in 1755 after about nine years' work; Boswell reports Johnson's joke about forty Frenchmen and forty years, which is a reported remark and not certain. Joke only.",
+  "body": "This is an imagined piece in the spirit of Doctor Johnson, and none of it is in his own words. I am working at the letter I. It is a dreary afternoon, and a young man has asked me for the meaning of the word infinite.\n\nI begin, as is my custom, with a plain explanation. It is, I write, a thing without an end. But then the word end is a difficulty, for I must also explain that, and I find that it means a limit, and a limit is where a thing stops, and a thing without an end is a thing that does not stop, and so I have written the word stop in a sentence about a thing that never does.\n\nI try again. It is that which cannot be counted. A gentleman objects that I can count to a hundred, and that a hundred is a great many. I tell him that a hundred is a very small thing, once the counting is done.\n\nMr Boswell, who is at my elbow, asks whether I might say something quotable. I say that a dictionary is not a place for wit, but for the exact. He says that this is the dullest thing I have said this week. I remind him that it was reported I once said forty Frenchmen would take forty years over a dictionary, and that I would do it in three. I may have said it. Mr Boswell is the only witness.\n\nIn the end I settle on a definition, and I put down my pen. The printer says that there is no space left. I say that is a fair illustration of the thing."
+ },
+ {
+  "id": "i022",
+  "teacher": "ramanujan",
+  "title": "Ramanujan files his tax return: the sum of all the numbers",
+  "mood": "wry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "economics",
+   "mathematics",
+   "law",
+   "literature"
+  ],
+  "opens": "economics",
+  "closes": "law",
+  "bridgeIn": "A short satire now, about a mathematician, a tax form and the most mischievous sum in mathematics.",
+  "bridgeOut": "The tax office has asked him to resubmit using only the ordinary kind of addition, and he is considering an appeal.",
+  "source": "Original satire. Facts: in his first letter to Hardy in 1913 Ramanujan reportedly wrote that he had a value for the sum of all the positive whole numbers, minus one twelfth, and feared he would be thought mad; ordinary addition of all the whole numbers grows without limit, and minus one twelfth is the value given by a special method of assigning values to such sums, which also appears in some physical calculations; the tax office is invented.",
+  "body": "This is an imagined satire in the spirit of Ramanujan, not his own words, and the tax office is made up.\n\nI have been sent a form. Box one: income. I write down all the positive whole numbers added together. One plus two plus three plus four, and so on without end. The clerk asks what the total is. I tell her that, in my own way of reckoning, it is minus one twelfth.\n\nShe asks me whether I owe the tax office money, or whether they owe me a twelfth. I say the second. She asks me to sit down.\n\nNow I must be honest, because a satire should not lie. This is not the ordinary kind of adding. If you add the whole numbers in the ordinary way, the running total just keeps growing, past any number you care to name. There is no answer, only a runaway. What I did, as I am reported to have written to Professor Hardy in nineteen thirteen, was to use a different way of giving such sums a value, a special way that is useful and consistent, but is a different game. In that game, the answer is minus one twelfth. I also wrote to Hardy that he would probably think me mad. That is reported to be true.\n\nThe clerk says that she has never been given a negative income before. I say that this is how mathematicians feel every month."
+ },
+ {
+  "id": "i023",
+  "teacher": "leibniz",
+  "title": "Leibniz and the infinitely small: how to catch a moment",
+  "mood": "warm",
+  "thread": "wise-things",
+  "subjects": [
+   "mathematics",
+   "natural philosophy",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "engineering",
+  "bridgeIn": "If something falls, how fast is it going at a single instant, when no time has passed at all?",
+  "bridgeOut": "Every bridge, aeroplane and weather forecast rests on that careful use of the infinitely small.",
+  "source": "Original paraphrase. Facts: Leibniz, 1646 to 1716, introduced the integral sign, a stretched letter S for summa, in 1675 and published his differential calculus in 1684; Newton worked earlier but published later, and the two quarrelled over priority; Leibniz is reported to have treated infinitesimals as well-founded fictions; limits were made rigorous by Cauchy and Weierstrass in the nineteenth century, and Abraham Robinson gave infinitesimals a rigorous form in the 1960s.",
+  "body": "I am Leibniz, and this is an original paraphrase in my spirit, not my own words. I would like to explain a tool that makes the infinite useful.\n\nA stone falls from a tower. It speeds up as it falls. How fast is it going at exactly one moment? An instant has no length. If no time passes, then the stone moves no distance, and nought divided by nought tells you nothing.\n\nHere is the trick. Do not look at the instant. Look at a short interval of time around it, and work out the average speed over that interval. Then make the interval shorter, and shorter again. The average speeds change, but they settle down and head towards a number. That number is the speed at the instant. I wrote the change in distance over the change in time with a small letter d in front of each, to remind us that these are tiny pieces. I imagined those pieces as infinitely small.\n\nThe same idea works in the other direction. To find the area under a curve, cut it into thin slices, find the area of each, and add them. Make the slices thinner, and the sum gets better. In the limit of infinitely many infinitely thin slices, you get the exact area. I chose a long S for the sign, standing for the Latin word for sum, and the sign is still in use.\n\nThe great surprise is that these two operations, finding the speed and finding the area, undo one another. That is the heart of what is now called calculus. Sir Isaac Newton found it before me, in a different notation, and published later. We spent years quarrelling about who owned it. I think it was big enough for both of us.\n\nNow a note on honesty. I did not claim that the infinitely small things really exist. I am reported to have described them as well-founded fictions, useful in the way that imaginary numbers are useful, even though they are not quite real. Later, in the nineteenth century, men like Cauchy and Weierstrass found a way to do the same work using limits, with no infinitely small quantity at all. And, much later, in the nineteen sixties, a logician called Robinson showed that my infinitesimals could be made respectable too. So we were both right.\n\nThink of what it carries. The strength of a bridge, the curve of a wing, the track of a planet. All use this trick of catching the moment by closing in on it. The infinite, here, does the humble job of making the finite exact."
+ },
+ {
+  "id": "i024",
+  "teacher": "newton",
+  "title": "The sideways eight",
+  "mood": "quiet",
+  "thread": "wise-things",
+  "subjects": [
+   "mathematics",
+   "history",
+   "literature",
+   "engineering"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "The symbol for infinity is a sideways eight, and it was first printed in the year sixteen fifty-five.",
+  "bridgeOut": "Nobody knows exactly why he chose it, and that seems appropriate for a sign about the unlimited.",
+  "source": "Original paraphrase. Facts: the sign was introduced by John Wallis in 1655 in his work on conic sections and in the Arithmetica Infinitorum of 1656; Newton read the Arithmetica Infinitorum as a young man; scholars suggest Wallis may have adapted a Roman sign for one thousand or the Greek letter omega, but he did not say.",
+  "body": "I am Isaac Newton, and this is an original paraphrase in my spirit, not my own words.\n\nWhen I was a young man, I read a book by John Wallis, called the Arithmetica Infinitorum. It taught me to treat areas as the sum of endlessly many thin pieces, and it changed my life.\n\nWallis also gave us a small sign. Before him, people wrote the word for infinite in words. He drew a lazy eight lying on its side, a loop with no start and no finish. You may trace it with a finger forever.\n\nWhy that shape? He never said, so the reason is flagged as unknown. Some scholars think it was a Roman sign for a thousand, which looked a little like a sideways eight. Others suggest the Greek letter omega, the last letter, meaning the end of the alphabet. Both are guesses.\n\nI like the mystery. It is a sign for something you can go round, and never come to the end of, and nobody quite knows where it began."
+ },
+ {
+  "id": "i025",
+  "teacher": "feynman",
+  "title": "How a computer holds a number that never ends",
+  "mood": "delighted",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "mathematics",
+   "science",
+   "economics"
+  ],
+  "opens": "engineering",
+  "closes": "economics",
+  "bridgeIn": "A computer's memory is finite, and yet it can work with numbers that go on for ever, by being clever.",
+  "bridgeOut": "The next time your telephone gives you a total, remember that it may be quietly rounding a number that never ends.",
+  "source": "Original paraphrase. Facts: Feynman gave lectures on computation at Caltech in the mid nineteen-eighties, published in 1996; computers store numbers with a fixed number of binary digits; a tenth is a repeating fraction in binary and cannot be stored exactly; the IEEE 754 standard, adopted in 1985, includes values for plus and minus infinity and for not-a-number so that overflow or dividing by zero does not stop a program.",
+  "body": "I am Feynman, and this is an original paraphrase in my spirit, not my own words. I like machines, and I want to tell you about a pleasing trick.\n\nA computer holds each number in a small fixed row of switches, each one on or off. So every number it stores has only so many digits. That raises an immediate puzzle. How can it handle a number like a third, which in decimals goes on for ever, or pi, which never repeats?\n\nThe answer is that it does not hold the whole number. It holds a good approximation. For most numbers, it keeps about sixteen decimal digits, and rounds off the rest. For most purposes, that is more than enough. The difference between sixteen digits and the true number is far smaller than the width of an atom compared with the size of the Earth.\n\nThere is a funny effect. The computer counts in twos, not tens. A tenth, which seems so simple to us, becomes a repeating pattern that goes on for ever in the computer's own counting, like a third does in ours. So the machine cannot hold exactly one tenth. If you add a tenth to itself ten times, you may be slightly off from one. It is a very small error. But it is real.\n\nNow the more interesting thing. Sometimes the answer to a calculation is too big for the machine's switches. A careless machine would crash. In nineteen eighty-five, engineers agreed a standard, now used almost everywhere, which includes a special value for plus infinity and minus infinity, and another that means not a number. If you divide one by nought, the machine does not stop. It writes infinity, and goes on. The infinite is a respectable thing to hold, even for a machine that cannot hold the endless.\n\nI should add the real lesson. A rule for making an endless number is something finite. A short program can produce pi's digits for as long as you wish to wait. We hold the rule, not the digits. That is what Euclid did with the primes. It is what Leibniz did with slices. Always a finite rule, and always a promise of more.\n\nSo when a machine shows you a total, and a slightly strange tail of digits, don't be alarmed. It is only telling you that the thing it is thinking about is bigger than the room it was given."
+ }
+]

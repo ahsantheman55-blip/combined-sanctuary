@@ -1,0 +1,98 @@
+[
+ {
+  "id": "i016",
+  "teacher": "ramanujan",
+  "title": "Ramanujan and the series that runs faster than a train",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "philosophy",
+   "literature"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "A clerk in Madras, with almost no formal training, wrote down formulas for pi that mathematicians are still admiring.",
+  "bridgeOut": "He lived for only thirty-two years, and the notebooks are still being read.",
+  "source": "Original paraphrase. Facts: Srinivasa Ramanujan, born 1887 at Erode, grew up in Kumbakonam, worked as a clerk at the Madras Port Trust; wrote to G. H. Hardy in January 1913; went to Trinity College, Cambridge, in 1914; returned to India in 1919; died in April 1920; his 1914 infinite series for the reciprocal of pi gives about eight more correct digits with each term; he is reported to have credited the goddess Namagiri of Namakkal with his formulas, which is his own claim as recorded by others; the taxi number story, 1729 as the smallest number that is a sum of two cubes in two ways, is told by Hardy and the wording is retold.",
+  "body": "I am Srinivasa Ramanujan, born in a small town in south India, and this is an original paraphrase in my spirit, not my own words. I am a shy man, and I will try to be simple.\n\nLet me begin with a story about numbers that go on for ever. Everyone knows that pi, the number that links a circle's edge to its width, is a decimal that never ends and never repeats. People have worked for thousands of years to find more of its digits. A few of the old methods were slow: you add a long string of small corrections, and each correction gives you only a little more accuracy. You add a thousand terms and you might gain three or four digits.\n\nIn nineteen fourteen I wrote down an infinite series for the reciprocal of pi, a pattern of terms that you add together one after another. It was very different. The first term alone gets you right to about seven places. Each further term adds about eight more correct digits. Imagine climbing a staircase where each step carries you a hundred million times closer to the top. Later mathematicians built on that idea, and the fastest computer calculations of pi use cousins of my series.\n\nI did not always give proofs. I often saw a formula, and felt it was true, and wrote it in my notebook. I have said, and I tell you only what was reported, that I owed many of them to a goddess, Namagiri, who in my dreams wrote them on my tongue. Others in India and England have told that story in different ways, and I do not ask you to believe it. I only report that this is how I understood it.\n\nIn January nineteen thirteen I was working as a clerk in Madras, and I sent a letter with a few pages of results to a famous Cambridge mathematician, G. H. Hardy. Hardy was puzzled. Some results he knew. Some he could prove. And a few, he said, he could scarcely believe, and yet they must be true, because nobody could have the imagination to invent them. He brought me to Cambridge in nineteen fourteen.\n\nThere is a story that Hardy took a taxi numbered seventeen twenty-nine to visit me when I was ill, and remarked that it was a dull number. I said no, it is the smallest number that is the sum of two cubes in two different ways. That is as Hardy told it, and the exact wording has been retold many times, so take it as a legend, though the number is true.\n\nI was ill for much of my time in England. I returned to India in nineteen nineteen and died in April nineteen twenty, at thirty-two.\n\nWhat I would like you to take away is this. An endless sum is not a threat. If it is arranged with care, it is the quickest route to a number that cannot be reached any other way. Infinity, here, is not the problem. It is the shortcut."
+ },
+ {
+  "id": "i017",
+  "teacher": "einstein",
+  "title": "Is the universe infinite? Einstein's finite universe with no edge",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "science",
+   "mathematics",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Does space go on for ever, or does it have an edge, or is there a third possibility that is gentler than either?",
+  "bridgeOut": "The honest answer today is that nobody knows whether space is infinite, and perhaps nobody ever will.",
+  "source": "Original paraphrase. Facts: Einstein's 1917 paper on cosmological considerations proposed a closed, static universe, finite in volume without a boundary, like the surface of a sphere in three dimensions; Friedmann 1922 and Lemaître 1927 found expanding solutions and Hubble 1929 observed expansion; the remark that the cosmological constant was his biggest blunder is reported by Gamow and cannot be checked; present measurements find space very close to flat, which is compatible with an infinite space or a very large finite one; the observable universe has a radius of about forty-six billion light-years; this is as understood in the mid twenty-twenties.",
+  "body": "I am Einstein, and this is an original paraphrase in my spirit, not my own words. I would like to tell you how I once tried to avoid an edge, and how the universe corrected me.\n\nThink of space as it looks from the middle of a field. It seems to go on and on. If it truly goes on for ever, then it has infinite volume, and that causes trouble, such as how gravity should behave very far away. If it stops, there is an edge, and then what is beyond the edge? Both answers seem uncomfortable.\n\nIn nineteen seventeen I proposed a third way. Think of the surface of the Earth. It is finite. You can work out its area. But it has no edge. Walk in a straight line, and you never fall off. You eventually come back to where you started. Two dimensions, finite, with no boundary.\n\nNow imagine the same thing in three dimensions. A space that is finite in volume, but you can travel for ever in a straight line without finding a wall, and eventually you would return to your starting point. We cannot picture it, but the surface of the Earth is a good guide. That was my closed universe.\n\nI was so pleased with this that I made an error. I wanted the universe to stay still, so I added a term to my equations to hold it up. Within a few years, a Russian, Friedmann, and a Belgian priest, Lemaître, showed that my equations allowed a universe that expands. Then Hubble saw that distant galaxies are in fact flying away. I am reported to have called my added term my greatest blunder, though that comes to us from a friend's memory, and I flag it as doubtful.\n\nWhere do we stand now, and I speak here as understood in the middle of the twenty-twenties? Careful measurements of the glow left over from the early universe suggest that space is very nearly flat. That fits an infinite space. It also fits a finite space so enormous that its curve is too gentle to see. We cannot tell the difference with what we have.\n\nAnd there is a second, simpler limit. Light has had only so long to reach us. So we can see only an observable region, about forty-six billion light-years in every direction. Beyond that, there may be more of the same, for ever, or there may be an end that we will never learn about.\n\nI find that comfortable. The universe has the courtesy to be vast enough for everyone, and the humility to leave a question open. Tonight, the sky is as big as you need it to be."
+ },
+ {
+  "id": "i018",
+  "teacher": "feynman",
+  "title": "Feynman and the infinities that physics sweeps under the rug",
+  "mood": "impish",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "science",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Sometimes when a physicist asks nature a question, the answer on paper comes out as infinity, and then a delicate trick is needed.",
+  "bridgeOut": "The infinite answer, in the end, was a message that the theory must stop somewhere.",
+  "source": "Original paraphrase. Facts: in quantum electrodynamics, early calculations of how an electron interacts with its own field gave infinite answers; Hans Bethe in 1947 showed how to handle one such calculation, the Lamb shift; Schwinger, Tomonaga and Feynman developed renormalisation and shared the 1965 Nobel Prize; in his 1985 book QED Feynman called the procedure a dippy process and hocus-pocus, which is reported here in sense only; Kenneth Wilson's work, Nobel Prize 1982, showed the infinities mean the theory only holds above a certain scale; singularities in general relativity are also read as a sign that a theory is failing.",
+  "body": "I am Feynman, and this is an original paraphrase in my spirit, not my own words. I would like to talk about a time when infinity was a nuisance, and how we dealt with it, and I should say it was not entirely respectable.\n\nHere is the problem. An electron is a tiny charged particle, and it is surrounded by its own electric field. In the quantum picture, it is also constantly sending out and taking back little bits of light, which come to be called virtual photons. When you try to calculate how much the electron's mass or charge is affected by this cloud, you have to add up contributions from all the possible ways the cloud can behave, including incredibly short-lived, incredibly energetic ones. And when you add them all up, the answer comes out infinite.\n\nThat was the state of things in the nineteen thirties, and it was awful. A theory that predicts an infinite mass for an electron is a theory that is telling you it has gone wrong. People tried this and that. For a decade, the best minds mostly looked the other way.\n\nThen in nineteen forty-seven, an experiment found a tiny gap between two energy levels in hydrogen that the theory had said should be identical. Hans Bethe, on the train home from the conference, worked out a rough number, by an ingenious trick. The trick, which was refined by Schwinger and Tomonaga and, in my own way, by me, was this. You say: the electron I measure in the laboratory is not a bare electron. It is an electron wearing its cloud. And what I can measure is its mass and charge with the cloud included. So I write the infinite part of the answer into the quantities I measure, and keep only the leftover. The leftover is finite, and it fits the experiments to many decimal places.\n\nThink of weighing a person walking through a crowd. The person plus the crowd pushing around them is heavier than the person alone. If you can only weigh the pair, you do not need to know the bare weight at all. You simply measure the pair, and then predict how the pair behaves.\n\nIt works astonishingly well. It is the best-tested prediction in physics. I shared the Nobel Prize for it in nineteen sixty-five. But I was never entirely happy. I called it, in my later writing, a dippy process, and talked of hocus-pocus. I give you the sense and not the exact words. I felt you should not need to do that.\n\nThe modern view, from Kenneth Wilson and others, is kinder. The infinities appear because we pushed the theory into very tiny distances where it was never meant to hold. A map of Yorkshire is perfect for walking and silly for the inside of an atom. The infinite answer is not a failure of nature. It is a sign that our map has run off its edge.\n\nRemember that tonight. When nature says infinity, it usually means you have asked a question that is too small for your tool."
+ },
+ {
+  "id": "i019",
+  "teacher": "einstein",
+  "title": "The saying with my name on it",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "A famous sentence about infinity is printed on mugs, and the man it is attributed to probably never said it.",
+  "bridgeOut": "If you want to say something clever, write it down, and it may be mine for a hundred years.",
+  "source": "Original paraphrase. Facts: the line that two things are infinite, the universe and human stupidity, with doubt about the universe, is widely attributed to Einstein; no reliable source before his death has been found in the standard research, and the attribution is generally regarded as unverified.",
+  "body": "I am Einstein, and this is an original paraphrase in my spirit, not my own words. I wish to say something about myself that I have been told is a very common problem.\n\nThere is a saying that is printed on mugs and posters and in after-dinner speeches. It says that two things are infinite, the universe and human stupidity, and that I am not sure about the universe. It is attributed to me. I am told that those who have looked for the source have found nothing from my lifetime. The saying is catchy. It may be older than me, or younger. I would call it unverified, and you should treat it as a joke told in my name.\n\nThe truth is a little duller. A good joke needs a famous person to give it weight, and I seem to be one of those people. Whatever clever sentence anyone wants believed, they put my name beside it. I am told that this will happen to many of the teachers in this collection.\n\nSo here is my advice, as someone who is attributed. When you hear a saying in praise of infinity, ask where it came from. And if nobody knows, enjoy it anyway, but with a smile, and with the word reported, as in: reported to be mine."
+ },
+ {
+  "id": "i020",
+  "teacher": "hilbert",
+  "title": "Hilbert's hotel: the night porter's complaints book",
+  "mood": "teasing",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "economics",
+   "mathematics",
+   "literature",
+   "law"
+  ],
+  "opens": "economics",
+  "closes": "law",
+  "bridgeIn": "The management of the infinite hotel has asked me to read out some letters from guests.",
+  "bridgeOut": "The management regrets that complaints cannot be dealt with until every guest has been moved, and that may take some time.",
+  "source": "Original satire. Facts: the infinite hotel story is attributed to Hilbert and was popularised by Gamow; the shifting of guests from room n to room n plus one is as described in the earlier piece; Hilbert never ran a hotel. Joke only.",
+  "body": "This is an original satire in the spirit of Hilbert, not his own words, and he never ran a hotel. I should say so, as a precaution against the hotel inspectors.\n\nLetter one, from the guest in room one. He writes that he has been moved every time anyone arrives. He is now very good at packing, but he has not unpacked since Tuesday. He asks whether the management could, as a courtesy, allow him to stay put. The management replies that he has the best location in the hotel, as he is always first. He is also, regrettably, the person most affected.\n\nLetter two, from the guest in room one million. He complains that the receptionist keeps telling him it is only a short walk to the lift. The management replies that this is true, because the walk is short in comparison with the walk to the end of the corridor, which does not exist.\n\nLetter three, from a guest who arrived on coach number seventeen. He says he was told he would get a room, and two hours later has been given one. He asks what took so long. The management replies that his coach was behind sixteen others on the road, which by the standards of this hotel is an admirable result.\n\nLetter four, from a bank. They would like to know whether the hotel could look into an unpaid bill. The management replies that every room has been paid for in advance, and that, since the hotel is full, the money has nowhere to go.\n\nLetter five is a polite note from the hotel inspector, who wishes to see the fire exits. The management says that every door in the hotel is a fire exit, and that this has been the problem all along."
+ }
+]

@@ -1,0 +1,120 @@
+[
+ {
+  "id": "i026",
+  "teacher": "aristotle",
+  "with": [
+   "galileo"
+  ],
+  "title": "Aristotle and Galileo and the wheel that rolls too far",
+  "mood": "amused",
+  "thread": "cross-commentary",
+  "subjects": [
+   "natural philosophy",
+   "philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "A puzzle about a wheel rolling along a road is two thousand years old, and Galileo was glad to meet it.",
+  "bridgeOut": "The wise man's rule is to say less about the infinite than he is tempted to, and the bold man's rule is to say a little more.",
+  "source": "Original paraphrase. Facts: the wheel puzzle appears in the Mechanica, a work from Aristotle's school whose authorship is doubted; Galileo treated it in the first day of Two New Sciences, 1638, and explained it with infinitely many tiny gaps; the Aristotelian speaker in Galileo's dialogue is Simplicio.",
+  "body": "I am Aristotle, with Galileo beside me, and this is an original paraphrase, not our own words. I should flag that the wheel puzzle comes from a book in my school's collection whose authorship is doubted, so it may not be mine at all.\n\nPicture two wheels fixed together, one small, one large, sharing a centre, like a coin glued to a cartwheel. Roll the pair along the ground, so that the big wheel makes one full turn. It travels a distance equal to its rim. But the small wheel, fixed to it, also turns exactly once, and it travels the very same distance. Yet its rim is shorter. How can a short rim cover a long road?\n\nGalileo took it up with delight. In his dialogue, Salviati says that the small rim must leave out tiny gaps. Imagine the big rim as made of endlessly many tiny points, and the small rim as endlessly many points too, with endlessly many tiny empty gaps between them. The small wheel jumps across them.\n\nI am not sure I would say it that way. Where I would have said that a rim may be cut into as many pieces as you like, but never has all those pieces at once, Galileo dares to say that the rim is made of an endless number of indivisible bits. It is the sort of thing my followers in his book, the cautious Simplicio, do not like. And Galileo's own conclusion, to his credit, is careful. He says that you cannot call such collections equal or greater or less.\n\nI think we are closer than either of us thought. He says the infinite exists but defies comparison. I say it exists only as a process, and so cannot be completed. Neither of us says that the infinite behaves like an ordinary number. Both of us leave the door ajar.\n\nPerhaps that is the right posture for you, tonight. Do not shut the door. Do not walk through it, either. Simply notice that it is there, and that a wheel can go around the room without crossing every point."
+ },
+ {
+  "id": "i027",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: is infinity real? The philosopher's case",
+  "mood": "teasing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "history",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a question for two old friends to argue gently: is infinity real, or only a way of speaking?",
+  "bridgeOut": "Let the historian answer from the record.",
+  "source": "Original paraphrase in the spirit of Plato's Socrates, with no quotations. Facts: Euclid's proof that the primes never run out; Cantor's diagonal argument; Aristotle's doubt about the actual infinite; physical measurement has never found an infinite quantity.",
+  "body": "I am Socrates, and this is an imagined lesson in my spirit. I take the part of the philosophers, and my friend Herodotus will take the part of the historians. We shall be friendly. We always are, until the second cup.\n\nLet me begin with a question. When we say that there is no largest prime number, is that true, or is it just a manner of speaking?\n\nMy friend, you cannot make it false by wishing. Euclid's argument is there, and anyone can follow it. It was true before Euclid, if it is true at all. It would be true if no one had thought of it. It does not depend on what you or I feel. In that sense, it has a kind of reality, which does not come from being touched or seen, but from being forced on us by reason.\n\nThe same holds for Cantor's diagonal. Anyone who follows it is compelled to see that no list can contain all the points on a line. If the argument had gone differently, we might say it was a game. But it did not go differently. It resisted. And a thing that resists us when we try to bend it has some independence from us.\n\nSo, I say, infinity is real in the way that a number is real, or a triangle, or justice. We find it. We do not make it.\n\nNow let me be fair to the other side. Is there any infinity in the world? Has anyone found an infinite length, or an infinite weight, or an infinite number of anything in a cupboard? Aristotle doubted it, and, to this day, no measurement has found one. The infinite may belong only to thought.\n\nBut that is no insult. The best things belong to thought. If a city has justice, you cannot point to it in the market. Still it governs what happens there.\n\nSo, my case for the philosophers: infinity is real as an object of reason, and honest speakers will say that they do not know if it is real in the world. Over to the historian, who will, I expect, say that I have forgotten to look at the dates."
+ },
+ {
+  "id": "i028",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: is infinity real? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "Socrates has argued that infinity is found by reason, and the historian says it was found by necessity, which is rather less grand.",
+  "bridgeOut": "I leave the decision to the listener, who has had a long evening and may wish to sleep on it.",
+  "source": "Original paraphrase in the spirit of Herodotus, with no quotations. Facts: Herodotus, Histories book two, says the Egyptian priests told him that geometry arose from re-measuring fields after the Nile flood, and that the Greeks learned it from Egypt; Jain thinkers in India classified several kinds of infinity, though the dates and details are debated; Madhava of Sangamagrama, about 1340 to 1425, found infinite series for sine and for pi long before Newton.",
+  "body": "I am Herodotus, and this is an imagined lesson in my spirit. I speak for the historians. My friend Socrates has just said that infinity is found by reason, like justice. I will say, kindly, that it was found by trouble.\n\nWhen I travelled in Egypt, I asked how geometry began. The priests told me, and I report what they said, that when the Nile flooded and washed away the boundaries of the fields, the king sent surveyors to measure the land again, so that each man would be taxed fairly. And so the art of measuring began, and the Greeks, I was told, learned it from there. I do not vouch for it. I tell you only what I heard.\n\nNotice what this tells us. Measuring a field is a finite job. But if you want to measure a curved field, or the area inside a circle, you find yourself, in the end, cutting it into smaller and smaller pieces. The infinite crept in through the back door, because the surveyors needed it.\n\nThe record is full of this. In India, the Jain thinkers sorted the endless into kinds, several centuries before our era, though scholars argue over the dates and the detail, so I flag it as uncertain. Archimedes squeezed a circle between shapes with more and more sides. And, long after, in southern India, a mathematician called Madhava found endless series for pi and for the sine of an angle, about two hundred years before Europe rediscovered them.\n\nSo here is my case for the historians. Nobody asked first whether infinity was real. They used it because it worked. They used it for fields, for circles, for the motion of the stars. They used it for centuries before they could justify it, and the justification came later, like a carriage that arrives after the guests have gone in.\n\nAnd what I conclude is not that infinity is unreal. I conclude that it is useful, and that usefulness is how most things become real to people. A river is real because you can drown in it. Infinity is real because you can build a bridge with it."
+ },
+ {
+  "id": "i029",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r02",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round two: was Zeno ever answered? The philosopher's case",
+  "mood": "playful",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "science",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "The second round asks whether anyone has ever really answered Zeno, and the philosopher says not quite.",
+  "bridgeOut": "Let the historian tell us how many times it has been answered already.",
+  "source": "Original paraphrase in the spirit of Plato's Socrates, with no quotations. Facts: James Thomson's lamp, 1954, switches on and off at intervals of one minute, half a minute, a quarter of a minute and so on; Paul Benacerraf argued in 1962 that the description does not settle whether the lamp is on or off at the end; philosophers still disagree about whether such endless sequences of tasks are possible.",
+  "body": "I am Socrates, in the spirit of the old man of Athens, and this is an imagined lesson. I speak for the philosophers, in the second round.\n\nIt is said that Zeno has been answered. The sums add up. A half, a quarter, an eighth, and so on, make one. The runner reaches the tortoise. What more could a philosopher want?\n\nI am happy with the sum. It is correct. But it answers a question about numbers, and Zeno also asked a question about doing. Is it possible to do endlessly many things, one after another, and finish?\n\nLet me tell you a puzzle from our own age, devised by a philosopher, James Thomson, in nineteen fifty-four. A lamp is on. After one minute, someone switches it off. After another half minute, they switch it on. After another quarter minute, they switch it off. Each wait is half the one before. The waits add up to two minutes, exactly. So, by the end of two minutes, the lamp has been switched endlessly many times. The question is this: at two minutes, is the lamp on, or off?\n\nThink. At every moment before two minutes, it was either on or off, and every switch was followed by another. There is no last switch. So nothing in the story says which way it ends. And yet the lamp must be one or the other.\n\nAnother philosopher, Paul Benacerraf, argued some years later that the story simply does not decide the matter. The description gives you the lamp at every moment before two minutes, and says nothing about the moment itself. The sum is not at fault. It is the idea that endless tasks can be strung together and completed as if they were a short list.\n\nSome philosophers still say it is perfectly possible, and some say not. I flag that the question is open.\n\nSo, my case: the sums answered the arithmetic of Zeno. They did not answer the sense of wonder. Is the world cut into endlessly many parts? Can a thing be done in endless stages? That puzzle is still with us, and I am rather glad of it."
+ },
+ {
+  "id": "i030",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r02",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round two: was Zeno ever answered? The historian's case",
+  "mood": "dry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "Socrates says that Zeno has not been answered, and the historian says that he has been answered rather a lot.",
+  "bridgeOut": "So perhaps the right way to honour Zeno is to keep answering him, a little differently, each time.",
+  "source": "Original paraphrase in the spirit of Herodotus, with no quotations. Facts: Aristotle answered with the potential infinite; the sums of series were developed from the seventeenth century and made rigorous in the nineteenth by Cauchy and Weierstrass; Bertrand Russell, in 1903, wrote that Zeno's arguments were subtle and profound and believed modern mathematics had dealt with them; speculation about a smallest length in quantum gravity is not established; the Diogenes story is a later anecdote.",
+  "body": "I am Herodotus, in the spirit of the old historian, and this is an imagined lesson. I speak for the historians in the second round.\n\nI have studied the record on Zeno, and the history is a long string of people announcing that they have solved him.\n\nFirst came Aristotle, who said that the endless halves are only potential. They are not all there. You do not cross them one by one. That seemed to settle the matter for a while.\n\nThen came a story about Diogenes, which I flag as a later tale and probably not true. They say that Diogenes simply stood up and walked, as an answer. It is a funny way to answer a philosopher, but it shows how many people wished it could be done with a gesture.\n\nThen, in the seventeenth century, came calculus, with sums that settled down. Many people felt that now Zeno was finished. But the calculus used infinitely small things whose meaning was unclear, and some critics said that it was no better than Zeno.\n\nThen, in the nineteenth century, the mathematicians made the idea of a limit rigorous. Now the sums were on firm ground. And in nineteen hundred and three, Bertrand Russell wrote that Zeno's arguments were subtle and profound, and that the new mathematics had dealt with them at last.\n\nAnd yet. In our own time, some physicists wonder whether space is cut into endless pieces at all. There is speculation, only speculation, that space might have a smallest grain. If it did, the halves would stop, and Zeno's staircase would end in a floor. Nobody has shown this, and I flag it as unproven.\n\nSo the historian's case is a modest one. Zeno has been answered by every age, each with its own tools, and each time the answer opened a new question. Aristotle's answer led to the infinite. The sums led to limits. The limits led to the real numbers. The real numbers led to Cantor. A good question, like a good road, does not end. It leads you to the next town.\n\nI would say that Zeno has been honoured more than he has been refuted. Which is a happy fate for a man whose book we have lost."
+ }
+]

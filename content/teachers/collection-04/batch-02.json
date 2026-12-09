@@ -1,0 +1,100 @@
+[
+ {
+  "id": "i006",
+  "teacher": "cantor",
+  "title": "Cantor counts the fractions, and finds there are no more of them than whole numbers",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "Between any two fractions there is always another fraction, and yet they can be counted off one by one.",
+  "bridgeOut": "Some endless things can be counted, and the next question is whether all of them can.",
+  "source": "Original paraphrase. Facts: Georg Cantor, born 1845, professor at Halle; his letters to Dedekind of November and December 1873; the zigzag picture through a grid of fractions is the later textbook form, since his first published proof of 1874 used a different method; the countable infinity is called aleph-null after the Hebrew letter.",
+  "body": "I am Georg Cantor, a professor in the German town of Halle. This is an original paraphrase in my spirit, not my own words, and I am afraid I shall make one small simplification, which I will flag as I go.\n\nLet us start with the ordinary counting numbers, one, two, three, and so on. They have no end. I call such a collection countable, because you can walk along it and touch each member once, in order, and reach any member you like after a finite number of steps.\n\nNow think of the fractions. Halves, thirds, quarters, two thirds, seven eighths. Between any two fractions, however close, there is another, for you can always take the point halfway between them. They are packed together like grains of sand. It looks as though there must be vastly more fractions than counting numbers.\n\nHere is the surprising thing. They can be counted.\n\nImagine a very large sheet of squared paper, going on for ever to the right and downward. In the first row, write the fractions with top number one: one over one, one over two, one over three, and so on. In the second row, write those with top number two. In the third row, top number three. Every fraction you can think of has a square waiting for it on the sheet.\n\nNow draw a path. Start at the top left corner. Take one step to the right, then go diagonally down and to the left until you hit the edge. Then step down, and diagonally up and to the right. Zigzag like that, sweeping the sheet one short diagonal at a time. Each diagonal is finite, so you finish it and move on. And every square on the sheet lies on some diagonal, so your path eventually reaches every square.\n\nCount as you walk: this is the first fraction, this is the second, this is the third. Whenever you meet a fraction you have already met in disguise, such as two over four, which is a half again, you simply skip it. In the end, every fraction gets a number. The fractions can be matched, one for one, with the counting numbers.\n\nI name the size of the counting numbers aleph-null. The aleph is the first letter of the Hebrew alphabet, and I chose it because I felt this was a beginning. And I say that the fractions have size aleph-null too. They are no more numerous than the whole numbers, even though they seem to crowd every gap.\n\nNow the flag I promised. The zigzag picture is how textbooks teach it today. In my first published proof in eighteen seventy-four I argued in a different way, and I should not claim the picture as exactly mine. Think of it as the pleasant modern version.\n\nHere is the question that kept me awake. If the fractions, which fill every gap, can be counted, can everything be? Can every endless collection be walked, one step at a time? I wrote to my friend Dedekind in Brunswick in the winter of eighteen seventy-three with that very question, and I will tell you what came of it next.\n\nRest now, and let the fractions line up. They are patient, and they take turns."
+ },
+ {
+  "id": "i007",
+  "teacher": "dedekind",
+  "with": [
+   "cantor"
+  ],
+  "title": "Dedekind and Cantor: two friends, one cut in the number line, and a definition of infinity",
+  "mood": "warm",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "Two mathematicians who wrote to each other for years shared the work that made infinity respectable.",
+  "bridgeOut": "An infinite collection, said Dedekind, is simply one that can be matched with a part of itself.",
+  "source": "Original paraphrase. Facts: Richard Dedekind, born 1831 in Brunswick; his 1872 essay Continuity and Irrational Numbers introduced the cut; his 1888 book What Are Numbers and What Should They Be defined an infinite set as one that can be put in one to one correspondence with a proper part of itself; the two men are reported to have met in Switzerland in 1872 and corresponded from 1872; Dedekind helped with a proof in December 1873, and Cantor's 1874 paper did not credit it by name.",
+  "body": "I am Dedekind, a quiet professor in Brunswick, and this is a paraphrase in my spirit, not my own words. My friend Cantor is here with me, and I shall try to be fair to him.\n\nWe met, so it is reported, in Switzerland in eighteen seventy-two, on holiday, and we wrote to one another for many years. Cantor was bold and quick, and I was careful and slow. He would send a daring question. I would think for a week and send back a proof. It was a good partnership.\n\nMy own great problem, the one I solved that same year, was a gap in the number line. The fractions are everywhere, but they have holes. The number you get by asking for a length whose square is two is not a fraction, as the Greeks knew. How can the line be made solid?\n\nMy answer is called a cut. Imagine taking a knife and slicing all the fractions into two piles. In the left pile, every fraction below the cut. In the right pile, every fraction above it. Sometimes the knife falls at a fraction, and we know what the cut is. But sometimes it falls in a hole, and the two piles meet at nothing. I say that the cut is itself the number. It is defined by the way it divides the fractions. So the line becomes solid, because every cut is a point.\n\nThat is what Cantor needed. Without the line being solid, his question about the real numbers could not be asked.\n\nIn December eighteen seventy-three Cantor wrote that he had found a puzzle about the counting numbers and the line, and could not decide whether they could be matched. I helped him with one proof, about a family of numbers called algebraic. I will say, without bitterness, that I was not named when his paper appeared in eighteen seventy-four. I suspect he was in a hurry. Some accounts say more about this and some say less, so treat my small complaint as a flagged and uncertain tale.\n\nNow my other contribution, which I made in eighteen eighty-eight, and which I am proudest of. Think about Galileo's squares. Everyone found it strange that each number could be matched with its square, so that the part seemed as big as the whole. I say that this is not a paradox. It is a definition. A collection is infinite exactly when it can be matched, one to one, with a part of itself that leaves something out.\n\nNotice what this does. It makes infinity something you can test, without counting. Take the whole numbers. Match each number with its double. The doubles are only the even numbers, a part of the whole, so the whole numbers are infinite. Take a bag of five sweets. Any part of it has fewer than five, so no matching is possible, and the bag is finite.\n\nThe thing that frightened Galileo had become the thing that defines infinity. I find that very restful. A fear can become a definition, and then it is only a tool."
+ },
+ {
+  "id": "i008",
+  "teacher": "cantor",
+  "title": "The diagonal: a list that can never be complete",
+  "mood": "intense",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "There is a short argument, using nothing but a list and a pencil, which shows that one endless collection is bigger than another.",
+  "bridgeOut": "There is more than one kind of endless, and the bigger kind can never be fully listed.",
+  "source": "Original paraphrase. Facts: Cantor's first proof that the real numbers cannot be counted was published in 1874, and the diagonal argument in 1891; the list is of decimal expansions between nought and one; to avoid two decimals naming the same number, the new digit is chosen to avoid nine and nought; Cantor's theorem says any collection has fewer members than the collection of its sub-collections.",
+  "body": "I am Cantor again, and this is an original paraphrase in my spirit, not my own words. Tonight I want to tell you the argument that I am proudest of. It is short, and it is gentle, and you can follow it by ear.\n\nThe question is this. The fractions can be counted. What about the points on a line, every length, including the ones that are not fractions? We can write each of them as a decimal that goes on for ever, like nought point three one four one five and so on. Can all of these be listed, one after another, first, second, third, in a single endless list?\n\nSuppose, for argument's sake, that somebody claims they can. They hand me a list. The first entry is a long decimal. The second is another. The third, the fourth, and on and on. They say that every decimal between nought and one is somewhere on this list.\n\nI shall now build a decimal that is not on it.\n\nLook at the first entry, and at its first digit after the point. Whatever that digit is, I write down a different one for the first digit of my new number. Look at the second entry, at its second digit, and write down a different digit for the second place of my number. Look at the third entry and its third digit, and make mine different again. Continue down the diagonal, entry by entry, digit by digit.\n\nThe number I have built is different from the first entry in the first place, from the second entry in the second place, from the third in the third place, and so for every entry. So it cannot be the first, or the second, or the third, or any number on the list. It is a perfectly good decimal, and it is missing.\n\nThere is a small technical care. Some numbers have two disguises, such as point four nine nine nine for ever, which is the same as point five. To keep this from spoiling the argument, I choose my digits from a safe pair, say a four or a five, and never nine or nought. Then my new number has only one way of being written, and it truly is a different number.\n\nSo the list was not complete. And this works whatever the list is. Anyone who claims to have listed every point of the line has missed at least one. The points of the line cannot be counted. They are a larger infinity than the whole numbers.\n\nI wrote to Dedekind in the summer of eighteen seventy-seven, as I recall it, and said in French that I saw it, but did not believe it. That is how strange it felt, even to me.\n\nThere is more. The same trick shows that for any collection, the collection of all its sub-collections is bigger. So there is no largest infinity. There is a staircase of infinities, with no top step.\n\nI would like you to imagine that staircase tonight. Each step is endless, and each is higher than the last. And you are not afraid, because every step is stable, and the staircase has been there all along."
+ },
+ {
+  "id": "i009",
+  "teacher": "cantor",
+  "title": "Cantor and the storm: Kronecker, illness, and the long road to recognition",
+  "mood": "quiet",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "mathematics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "New ideas do not always get a warm welcome, and Cantor's came with a cold wind.",
+  "bridgeOut": "Cantor lived to see only the beginning of the kindness that history would eventually show him.",
+  "source": "Original paraphrase. Facts: Leopold Kronecker, Cantor's former teacher, opposed his work and died in 1891; the saying that God made the integers and all else is the work of man is attributed to Kronecker through Heinrich Weber's 1893 obituary and may be a paraphrase; Cantor had his first recorded breakdown in 1884, was treated in hospitals at several later points, and died on 6 January 1918 in a sanatorium at Halle; Cantor received the Royal Society's Sylvester Medal in 1904; Hilbert's remark about the paradise is from 1926; the line attributed to Poincare that set theory is a disease is reported rather than certain.",
+  "body": "I am Cantor, and this is an original paraphrase in my spirit, not my own words. Tonight my story is a quiet one, and I will tell it gently, because it is true.\n\nWhen I first published my ideas about sizes of infinity, I expected curiosity. Instead I met hostility. The strongest voice was that of Leopold Kronecker, in Berlin, who had once been my teacher. He believed that mathematics should be built from the whole numbers and nothing else, by finite steps that a person could actually carry out. An infinity that was a completed object seemed to him not merely wrong but unhealthy. He is reported to have called me a corrupter of youth. A famous saying is attached to him, that God made the whole numbers and everything else is the work of man. I should flag that this comes to us from an obituary of Kronecker written after his death, and it may be a paraphrase rather than his exact words. He died in eighteen ninety-one.\n\nOthers were uneasy as well. A great French mathematician is reported to have called set theory a disease from which mathematics would one day recover. Again, I give you that as a reported saying, not a certain one.\n\nI will not tell you that the quarrels made me ill. I do not know, and nobody does. I had a first breakdown in eighteen eighty-four, when I was thirty-nine, and there were later times of deep sadness and exhaustion, and spells in hospital. Today these are better understood than in my day, and I think they would have been treated with more kindness. People have written many theories about whether the opposition caused them, or my work caused them, or neither. I would only say that I was a man who felt things strongly, and that I kept working, kept writing, and kept my friends.\n\nThere were also those who stood by me. Dedekind wrote. A Swedish friend, Mittag-Leffler, gave my papers a home. And I found comfort in my faith. I thought of the Absolute, the endless beyond every endless thing, as a name for God, and I corresponded with theologians who understood that I was not trying to make the infinite small.\n\nRecognition did come. In nineteen four the Royal Society in London gave me its Sylvester Medal. I died in January nineteen eighteen, in a sanatorium in Halle, at the age of seventy-two. Some years later David Hilbert, perhaps the most respected mathematician of his day, said, in a sentence widely quoted, that no one should drive us from the paradise that Cantor had created.\n\nI like that image. The staircase of infinities was not a disease. It was a garden, and it was there before I found it, and now anyone may walk in.\n\nLet that be a comfort tonight. An idea may be ahead of its time, and it can still wait patiently, as the staircase does, for people to be ready."
+ },
+ {
+  "id": "i010",
+  "teacher": "hilbert",
+  "title": "Hilbert's hotel, where there is always a room",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "economics",
+   "literature"
+  ],
+  "opens": "mathematics",
+  "closes": "economics",
+  "bridgeIn": "Imagine a hotel with infinitely many rooms, every one of them full, and a tired traveller at the door.",
+  "bridgeOut": "But there is a limit even to a hotel like this, and a bigger infinity would have to sleep outside.",
+  "source": "Original paraphrase. Facts: the hotel is attributed to David Hilbert, reportedly in a lecture of 1924, and was popularised by George Gamow in One Two Three Infinity in 1947; the printed record of the lecture is thin and the details are retold in different ways; the grid argument handles infinitely many coaches of infinitely many guests; a collection of the size of the points on a line cannot be given rooms numbered one, two, three.",
+  "body": "I am David Hilbert, of Göttingen, and this is a paraphrase in my spirit, not my own words. I should flag at once that the story you are about to hear is attributed to me, in a lecture said to be from nineteen twenty-four. The record is thin, and it was made famous by a popular writer, George Gamow, many years later. I do not mind. A good story deserves to be told by whoever tells it best.\n\nThere is a hotel. It has infinitely many rooms, numbered one, two, three, and on without end. Tonight, every room is occupied. The sign outside says no vacancy, and the night porter is polishing his shoes.\n\nA traveller knocks at the door, tired and rain-soaked. He asks for a room. The porter is a mathematician, so he does not say no. He rings every guest and says: would you mind moving to the next room along? The guest in room one moves to room two. The guest in room two moves to room three. In general, the guest in room number n moves to room number n plus one. Every guest has a room. And room one is now empty.\n\nThe traveller sleeps well. Nobody was turned out, and nobody lost their bed. Only the numbers changed.\n\nNow a coach arrives, with infinitely many passengers, seat one, seat two, seat three, without end. They are all cold and hungry. Can the porter manage? He rings his guests again. This time he says: please move to the room with twice your number. Room one goes to room two, room two to room four, room three to room six. All the even rooms fill up with the old guests. All the odd rooms, one, three, five and on without end, are now free. The porter gives the new passengers the odd rooms, one by one. Everyone is housed.\n\nAnd if an endless line of coaches arrives, each with endless passengers? It can still be done. The porter lays them out in a great grid, and walks across it in a zigzag, exactly as my colleague Cantor counted his fractions. Every passenger on every coach gets a room in the end. I will not give you the full arrangement, but you can trust that it works.\n\nI like to stress what this teaches. A hotel that is full can still take more guests, if it has infinitely many rooms. This is not magic. It is simply how the whole numbers behave. It is exactly the thing Galileo noticed.\n\nBut the hotel has a limit. Suppose that as many guests arrive as there are points on a line. Cantor showed that those cannot be listed. No matter how the porter numbers his rooms, some of the new guests will be missed. They must stand in the rain.\n\nTonight, then, imagine that endless corridor. All the lights are low. Every door has a sleeper behind it. And somewhere, far ahead, a guest is moving gently next door, making room for you."
+ }
+]

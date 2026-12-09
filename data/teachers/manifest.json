@@ -104,6 +104,40 @@
    }
   },
   {
+   "id": "infinity",
+   "name": "Infinity, collection 1: from Zeno's race to the continuum hypothesis",
+   "date": "2026-12-09",
+   "description": "The first Infinity collection: intuition over equations, from Zeno's racetrack and Aristotle's endless-but-never-finished, Euclid's primes and Galileo's squares, through Dedekind, Cantor's sizes of infinity and diagonal, Hilbert's hotel, the continuum hypothesis, Gödel and Cohen, to Ramanujan, infinities in physics and cosmology, with a wise-things thread on tools for the infinite, cross-commentary between teachers, Philosophers versus Historians rounds, and four gentle satires.",
+   "file": "infinity.json",
+   "pieces": 30,
+   "minutes": 93,
+   "teachers": [
+    "zeno",
+    "aristotle",
+    "euclid",
+    "galileo",
+    "cantor",
+    "dedekind",
+    "hilbert",
+    "godel",
+    "cohen",
+    "ramanujan",
+    "einstein",
+    "feynman",
+    "johnson",
+    "leibniz",
+    "newton",
+    "socrates",
+    "herodotus"
+   ],
+   "threads": {
+    "core": 19,
+    "cross-commentary": 4,
+    "wise-things": 3,
+    "contest": 4
+   }
+  },
+  {
    "id": "libraries",
    "name": "The Lost Libraries, from Nineveh to Herculaneum: what was lost, what was saved, and why",
    "date": "2026-12-09",

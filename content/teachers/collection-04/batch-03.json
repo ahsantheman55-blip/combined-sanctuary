@@ -1,0 +1,103 @@
+[
+ {
+  "id": "i011",
+  "teacher": "cantor",
+  "title": "Is there anything in between? The continuum hypothesis",
+  "mood": "earnest",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "literature"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "One question about the sizes of infinity kept the best mathematicians awake for nearly a century, and it fits in one sentence.",
+  "bridgeOut": "Hilbert put it first on his list for the new century, and there it stayed.",
+  "source": "Original paraphrase. Facts: Cantor stated the continuum hypothesis in 1878; the question is whether any size lies strictly between the size of the whole numbers and the size of the points on a line; Hilbert put it first among his twenty-three problems at the International Congress of Mathematicians in Paris in 1900; accounts differ on whether Cantor's repeated attempts contributed to his breakdowns.",
+  "body": "I am Cantor, and this is an original paraphrase in my spirit, not my own words. There is one question I could not answer, and I have carried it all my life.\n\nYou will remember the staircase. The bottom step is the size of the counting numbers, which I called aleph-null. The points on a line form a higher step. The line is larger, and I proved it with my diagonal. Written in a simple way, we may say the line has the size of every possible way of choosing from the counting numbers, and that is the second kind of endless.\n\nNow ask the simple question. Is the line on the very next step? Or is there some size in between, a collection that is bigger than the counting numbers but smaller than the line?\n\nI thought the answer was no. I thought there was nothing between. I called this the continuum hypothesis, because the line was called the continuum, and the statement was just a guess. In eighteen seventy-eight I set it out, and I spent years trying to prove it. Sometimes I thought I had. Sometimes I thought I had proved the opposite. In each case, I found a mistake the next morning.\n\nLet me explain what a proof would have to do. Take any collection of points on a line. We would need to show that it can be matched either with the counting numbers or with the whole line. No third possibility. And nobody could find a collection that failed to fit, and nobody could prove that none existed. Picture a long road, with a signpost at one end and a signpost at the other. Between them, nobody has seen a single house. But nobody can prove that no house exists.\n\nIt is a great irony that this simple question, which a child could ask, turned out to be so hard that it needed new foundations for mathematics. When David Hilbert stood up in Paris in nineteen hundred and listed the problems that he hoped the new century would solve, he placed this one first. Mine. I was pleased, and I was also very tired.\n\nI should say, in fairness, that accounts differ about whether my fight with the question had anything to do with my illness. Some biographers say that it did, and others say it was incidental. I do not think anyone knows.\n\nI will tell you what happened afterwards, because I did not live to see it. The answer, when it came, was neither yes nor no, and it astonished everyone. Two men gave it, a quarter of a century apart. One of them is next.\n\nFor now, take comfort in a simple picture. A road with nothing on it. We don't know if there is a house. And the not-knowing, it turns out, is not a failure. It is a discovery."
+ },
+ {
+  "id": "i012",
+  "teacher": "godel",
+  "title": "Gödel builds the thinnest possible universe, and the continuum question cannot be disproved",
+  "mood": "quiet",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "mathematics",
+  "bridgeIn": "A very shy man at Princeton once built the smallest universe that mathematics would allow, and found that one question was safe inside it.",
+  "bridgeOut": "The answer could not be disproved, but nobody yet knew whether it could be proved.",
+  "source": "Original paraphrase. Facts: Kurt Gödel, born 1906 in Brno, later at the Institute for Advanced Study in Princeton; in 1938 he announced, and in 1939 and 1940 published, a proof that the continuum hypothesis cannot be disproved from the usual axioms of set theory, provided those axioms are themselves consistent, using the constructible universe; he suspected that the hypothesis was false and wrote about it in 1947 in What is Cantor's Continuum Problem; the library picture is an analogy, not his own.",
+  "body": "I am Kurt Gödel, and this is an original paraphrase in my spirit, not my own words. I am a quiet person, and I will try to be brief and kind.\n\nHere is the situation in the nineteen thirties. Mathematicians had agreed on a list of basic rules for talking about collections. They are the rules about sets, and they say what you may build from what you already have. You may gather things into a collection. You may take all the sub-collections of a collection. And so on. With these rules, one can do nearly all of mathematics. The question was whether Cantor's continuum hypothesis could be settled using them. Is there a size between the counting numbers and the line?\n\nI decided to try something that sounds odd. Instead of asking what is true in all possible universes, I would look at the smallest possible universe.\n\nImagine a library. In the full library of mathematics, there are books of every kind, including strange and wild ones that can never be described. In my thinner library I keep only the books that can be written down by a definite rule, from the books already on the shelves. You begin with the empty shelf. At the first stage you add whatever you can define from what is there. At the next stage, whatever you can define from that. And you keep going, stage after stage, through the endless ranks, and never admit anything wild.\n\nI call the result the constructible universe. It is a tidy, orderly place. And here is what I proved. All the usual rules about sets still hold inside it. Everything you are permitted to do, you can still do. And inside this tidy library, the continuum hypothesis is true. There is no collection of points between the counting numbers and the line, because there are simply not enough wild books to make one.\n\nWhat follows? If someone could prove from the usual rules that the hypothesis is false, then it would be false in my library too, and it is not. So nobody can disprove it, provided that the usual rules are consistent at all. A word of care: I could never prove those rules are consistent, and I had good reason, as I showed in another paper, to know that no one could. So my result says: if there is trouble, it is not trouble about this question.\n\nBut I did not conclude that the hypothesis was true. My private belief, which I wrote about some years later, was the opposite. I thought the true universe was richer and wilder than my library, and that the line was larger than the next step. I thought we would find the answer through new rules that nobody had yet written down.\n\nI am told this is a strange way to feel. I built the proof that the hypothesis was safe, and I believed it was false. But a proof is only a proof of what it says. It does not make the library the world.\n\nTonight, think of my tidy library. A great many shelves. Everything in its place. And outside, somewhere in the dark, another library that no one has yet visited."
+ },
+ {
+  "id": "i013",
+  "teacher": "cohen",
+  "title": "Paul Cohen and forcing: the answer was neither",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "In nineteen sixty-three a man who had never worked in logic found a way to build a larger universe, and answered Cantor's question for good.",
+  "bridgeOut": "The line can be as rich or as thin as you please, and the rules we have are content with either.",
+  "source": "Original paraphrase. Facts: Paul Cohen, born 1934, a mathematician at Stanford, proved in 1963 that the continuum hypothesis cannot be proved from the usual axioms of set theory, provided they are consistent, using forcing, a method he invented; together with Gödel's 1938 result, this makes the hypothesis independent of those axioms; he also showed the axiom of choice independent; he received the Fields Medal in 1966; he wrote Set Theory and the Continuum Hypothesis in 1966; he is reported to have thought the hypothesis false, though accounts of his views differ; the story of the construction is simplified.",
+  "body": "I am Paul Cohen, a mathematician at Stanford, and this is an original paraphrase in my spirit, not my own words. I came to this problem from a different part of mathematics, analysis, and some of the logicians were politely surprised.\n\nYou have heard how Gödel built a thin universe in which the continuum hypothesis is true. The remaining question was whether it could be proved from the usual rules, for all universes at once. To show that it cannot be proved, I needed a universe that obeys all the same rules and in which the hypothesis is false. That meant building a fatter one.\n\nHere is the intuition. Start with a universe, any universe that obeys the rules. Now I want to add a new line, a new point on the number line, one that the old universe does not contain. Easy to say, hard to do, because if I add it carelessly, I may break the rules.\n\nI solved it by making the new point generic. That is my word for a point that has no special features that the old universe could notice. Think of a stranger arriving in a village. If the stranger is exactly like the baker, you will know at once that he is the baker. If he is built to avoid every description you can write down, you cannot tell anything about him in advance, and so you must deal with him only through questions you can ask in the village. I call those questions conditions. They tell you what is forced to be true as the stranger arrives, bit by bit. That is why the method is called forcing.\n\nWith this method, I could add not one but many new points. I added so many that the line grew much larger. The line in my new universe has a size well beyond the next step above the counting numbers. There are collections in between. In this universe, the hypothesis is false. And every rule of set theory still holds.\n\nSo the situation is this. Gödel showed that you cannot disprove the hypothesis. I showed that you cannot prove it. Together we say that it is independent of the usual rules. Those rules are silent. The line can be thin or fat, and the rules do not mind.\n\nIn nineteen sixty-six I received the Fields Medal at Moscow. By the way, I used forcing for another old puzzle, the axiom of choice, and showed that one also independent of the rest.\n\nYou may ask what I believed about the answer. I am reported to have thought that the continuum hypothesis is false, that the line is surely richer than the next step. I should flag that accounts of my views differ, and that I expressed them in more than one way over the years.\n\nThere is a gentler meaning. For centuries people assumed there was one true mathematics. Now we have found a question that the rules cannot answer. It is neither a failure of the question nor of us. It means that the world of the infinite has room in it for more than one picture."
+ },
+ {
+  "id": "i014",
+  "teacher": "godel",
+  "with": [
+   "hilbert"
+  ],
+  "title": "Hilbert said we must know, and Gödel said not everything can be known by rules",
+  "mood": "grave",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "mathematics",
+   "history",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "In September nineteen thirty, in a town now called Kaliningrad, a famous old man and a shy young one made the same week memorable.",
+  "bridgeOut": "Hilbert's words are still carved on his gravestone in Göttingen, and Gödel's theorem still stands beside them.",
+  "source": "Original paraphrase. Facts: the Königsberg conference of September 1930; Gödel, then twenty-four, announced his incompleteness result at a round table on 7 September; Hilbert gave his retirement address on 8 September, ending with the words we must know, we shall know, which are on his gravestone; whether Hilbert heard of the result then is uncertain, and the story that he was angry when he learned of it is reported, not certain; Gödel published the theorem in 1931; the theorem applies to consistent systems that can do arithmetic.",
+  "body": "I am Gödel, with Hilbert beside me, and this is an original paraphrase in my spirit, not our own words. Hilbert is much older than I am, and kinder than his reputation.\n\nIn September nineteen thirty there was a conference in Königsberg. Hilbert was about to retire. He gave an address on the knowledge of nature and logic, and he finished with a sentence that became famous. We must know, he said. We shall know. He meant that in mathematics there is no problem that cannot be solved. Those words are carved on his gravestone in Göttingen.\n\nI will say what he believed. Hilbert hoped that all of mathematics could be put into a finite list of rules, and then proved safe by finite means. Any true statement, he thought, would eventually be reached by those rules. It was a noble plan, and it was a plan to tame the infinite with a finite net.\n\nThe day before his address, at a quiet round table, I announced something different. I was twenty-four. Whether Hilbert heard me, I do not know, and accounts differ. I think he did not hear of it until later.\n\nHere is what I had shown. Take any system of rules that is consistent and strong enough to do ordinary arithmetic. Then I can write down a sentence about whole numbers which says, in effect, that this sentence cannot be proved by those rules. If the sentence could be proved, the system would be proving something false, and so would be inconsistent. If the system is consistent, the sentence cannot be proved. But then what it says is true. So the system has a truth that it cannot reach.\n\nNotice what this means for infinity. The whole numbers go on for ever, and the true statements about them go on for ever, in a way that no finite list of rules can ever capture. Add the missing sentence as a new rule, and a new unprovable sentence appears. The list can grow for ever and never be finished. It is Aristotle's endlessness again, but in the realm of truth.\n\nIt is said that Hilbert was angry when he learned of this. I give you that as a reported story, not a certain one. In later years, he and I were on civil terms, and many of his pupils took my result to heart.\n\nI would like to say this last thing, which Hilbert would have enjoyed. His sentence, we must know, is not refuted. We can keep trying to know. But we cannot reduce knowing to a finite machine. Truth, in this part of mathematics, is larger than any proof.\n\nSo let both sentences rest together tonight. One is on a gravestone. The other is on a page. They are not enemies. They are two halves of a long conversation."
+ },
+ {
+  "id": "i015",
+  "teacher": "godel",
+  "with": [
+   "cohen"
+  ],
+  "title": "Gödel reads Cohen's proof",
+  "mood": "warm",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "history",
+   "philosophy",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "When young Paul Cohen sent his new proof to Princeton, it landed on the desk of the one man who had the most to lose.",
+  "bridgeOut": "They agreed on the result and disagreed about what it meant, which is a very good way to remain friends.",
+  "source": "Original paraphrase. Facts: in 1963 Cohen showed Gödel his work on the independence of the continuum hypothesis; accounts of the meeting and of Gödel's response come from Cohen's later recollections and differ in detail; Gödel is reported to have been generous and quick to understand it; Gödel believed the hypothesis was false and hoped new axioms would decide it.",
+  "body": "I am Gödel, with Cohen beside me, and this is an original paraphrase, not our own words.\n\nI am told that in the spring of nineteen sixty-three, Cohen came to Princeton and left a draft of his proof with me. My work had shown that the continuum question could not be disproved. His would show that it could not be proved. If he was right, my own hope that the rules would decide the matter would fail.\n\nI read it with care. Accounts of what I said afterwards come from Cohen's own memory, and they vary, so I will only say that I was quick to see that it was correct, and generous in saying so. It is the habit of a mathematician to admire a good idea, even when it overturns something dear.\n\nCohen has just said that the rules are silent. I agree. But I still think the hypothesis is false. I think we have not yet found the right new rules. He is less sure.\n\nThat is a good place to stop, and to sleep."
+ }
+]

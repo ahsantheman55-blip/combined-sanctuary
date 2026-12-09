@@ -1,0 +1,9 @@
+{
+ "id": "infinity",
+ "name": "Infinity, collection 1: from Zeno's race to the continuum hypothesis",
+ "date": "2026-12-09",
+ "description": "The first Infinity collection: intuition over equations, from Zeno's racetrack and Aristotle's endless-but-never-finished, Euclid's primes and Galileo's squares, through Dedekind, Cantor's sizes of infinity and diagonal, Hilbert's hotel, the continuum hypothesis, Gödel and Cohen, to Ramanujan, infinities in physics and cosmology, with a wise-things thread on tools for the infinite, cross-commentary between teachers, Philosophers versus Historians rounds, and four gentle satires.",
+ "teachers": ["zeno","aristotle","euclid","galileo","dedekind","cantor","hilbert","godel","cohen","ramanujan","einstein","feynman","leibniz","newton","johnson","socrates","herodotus"],
+ "threads": ["core","wise-things","cross-commentary","contest"],
+ "targetMinutes": 90
+}

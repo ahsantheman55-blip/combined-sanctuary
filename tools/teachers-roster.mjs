@@ -54,7 +54,14 @@ export const TEACHERS = {
   cassiodorus: { name: "Cassiodorus of Vivarium", short: "Cassiodorus", era: "about 485 to about 585", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase, never his words." },
   aristotle: { name: "Aristotle of Stagira", short: "Aristotle", era: "384 to 322 BC", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
   archimedes: { name: "Archimedes of Syracuse", short: "Archimedes", era: "about 287 to 212 BC", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
-  pliny: { name: "Pliny the Elder, Roman naturalist", short: "Pliny", era: "AD 23 or 24 to 79", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." }
+  pliny: { name: "Pliny the Elder, Roman naturalist", short: "Pliny", era: "AD 23 or 24 to 79", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
+  zeno: { name: 'Zeno of Elea', short: 'Zeno', era: 'about 490 to 430 BC', modernOnly: true, pron: 'his', added: true, why: 'His own book is lost and his arguments reach us through reports, so every piece is an original paraphrase.' },
+  cantor: { name: 'Georg Cantor of Halle', short: 'Cantor', era: '1845 to 1918', modernOnly: true, pron: 'his', added: true, why: 'Every piece is an original paraphrase of his ideas, never a translation of his words.' },
+  dedekind: { name: 'Richard Dedekind of Brunswick', short: 'Dedekind', era: '1831 to 1916', modernOnly: true, pron: 'his', added: true, why: 'Every piece is an original paraphrase of his ideas, never a translation of his words.' },
+  hilbert: { name: 'David Hilbert of G\u00f6ttingen', short: 'Hilbert', era: '1862 to 1943', modernOnly: true, pron: 'his', added: true, why: 'Every piece is an original paraphrase of his ideas, never a translation of his words.' },
+  godel: { name: 'Kurt G\u00f6del', short: 'G\u00f6del', era: '1906 to 1978', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  cohen: { name: 'Paul Cohen of Stanford', short: 'Cohen', era: '1934 to 2007', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  ramanujan: { name: 'Srinivasa Ramanujan', short: 'Ramanujan', era: '1887 to 1920', modernOnly: true, pron: 'his', added: true, why: 'Every piece is an original paraphrase of his ideas, never a translation of his words.' }
 };
 export const THREADS = ['core', 'wise-things', 'cross-commentary'];
 export const SUBJECTS = LINK.SUBJECTS;

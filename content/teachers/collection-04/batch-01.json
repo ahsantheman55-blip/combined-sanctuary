@@ -1,0 +1,98 @@
+[
+ {
+  "id": "i001",
+  "teacher": "zeno",
+  "title": "Zeno of Elea and the race that can never begin",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "mathematics",
+   "science"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Let us begin where the argument about infinity began, on a dusty racetrack in southern Italy.",
+  "bridgeOut": "The race, it turns out, is won by adding up pieces that grow ever smaller.",
+  "source": "Original paraphrase. Facts: Zeno of Elea, born about 490 BC, pupil of Parmenides; his book is lost and the paradoxes survive mainly through Aristotle's Physics, book six; the Achilles and the dichotomy arguments; Plato's Parmenides says Zeno wrote to defend Parmenides against mockery; the story of Diogenes the Cynic standing up and walking is a late anecdote.",
+  "body": "I am Zeno, from the town of Elea, in the south of Italy, about two and a half thousand years ago. Please do not trust the wording of what follows. My own book is lost, and what is left of me comes from other people's reports, mainly Aristotle's. So this is a gentle retelling, in my spirit, and not my words.\n\nMy teacher, Parmenides, held a strange belief. He said that all is one, and that change and motion are illusions. People laughed at him. They said, look, a man walks across a room, so motion is plainly real. I was young and loyal, and I decided to repay the laughter. If you say that motion is obvious, I thought, let me show you that it leads to nonsense.\n\nImagine a fast runner called Achilles, and a slow tortoise. The tortoise is given a head start, a little way ahead. The signal is given and Achilles runs. By the time he reaches the place where the tortoise began, the tortoise has crept a little further on. So Achilles must now reach that new spot. By the time he does, the tortoise has crept on again, only a tiny bit. And again. Each time Achilles arrives where the tortoise was, the tortoise has moved on. There is always a new spot to reach, and there are endlessly many of them. How can anyone finish an endless list of tasks? So, I said, Achilles never catches the tortoise.\n\nThere is a quieter version, which I like better. Before you cross a room you must cross half of it. Before you cross that half, you must cross half of the half. And before that, half again. You can never take your first step, because there is no first piece to take. The journey is hidden behind a staircase of smaller and smaller journeys that never reaches the bottom.\n\nOf course I knew that runners overtake tortoises. That was never my point. My point was that our ordinary idea of space, as something that can be cut and cut again without end, quarrels with our ordinary idea of motion. One of them must give way.\n\nHere is a story you may hear about me, and I should flag that it is a late and doubtful one. They say that when someone claimed that motion was impossible, the philosopher Diogenes simply stood up and walked about. It is a charming answer, and it is probably a later invention. It also misses the point. Nobody doubted that he could walk. The question was how, given what we say about space.\n\nNow let me say what I think went right with my puzzles, with the help of what came later. The pieces of the journey do get smaller. Half a room, then a quarter, then an eighth. They also take less and less time, if you move steadily. Add the pieces of the room together, a half and a quarter and an eighth and so on, and the total settles down to exactly one whole room. Endlessly many pieces, yet a finite total. That discovery was made by later thinkers, and by the end of the nineteenth century it was made rigorous. It did not exist in my day. We had no way to say that an endless list could add up to something definite.\n\nI do not think this answer ends the matter, and I will leave a worry with you. The sum tells you that the journey adds up. It does not quite tell you how a runner performs endlessly many tasks one after another. Other teachers will take that up.\n\nFor now, rest on this. A tortoise and a runner, a room and its halves, and the first hint that infinity is not a place you travel to, but a way of cutting things up."
+ },
+ {
+  "id": "i002",
+  "teacher": "zeno",
+  "title": "Zeno waits for a bus to Dewsbury",
+  "mood": "wry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "philosophy",
+   "history",
+   "mathematics",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "economics",
+  "bridgeIn": "A gentle word of warning: this next piece is a joke, and the bus company is entirely imaginary.",
+  "bridgeOut": "Nobody has ever proved that infinity delays a bus, but nobody has proved that it does not.",
+  "source": "Original satire. Facts: Zeno's dichotomy argument as reported by Aristotle; the sum of a half, a quarter, an eighth and so on is one. Joke only; the bus and the timetable are invented.",
+  "body": "I have been standing at this stop for some time. In my day we walked everywhere, and you, my friends, have invented a machine that arrives when it feels like it.\n\nThe timetable says the bus is due at ten past. The driver, I assume, must first travel half the distance to this stop. Then half of what is left. Then half of that. I have done the sums, and the bus has endlessly many half-journeys to complete before it reaches me. By my reckoning it will arrive some time after the end of the universe.\n\nA lady in a red coat stands beside me. She says it is simply late. I say that lateness is a most superficial explanation. She says it is the roadworks. I say roadworks are only another half-journey.\n\nThen the bus pulls up with a sigh. The doors open. I am told that all the little half-journeys are quick, and that they add up to a perfectly ordinary few minutes. I am told that the sum of a half and a quarter and an eighth and so on is exactly one, and that this has been known for a very long time.\n\nI step back. I decline to board. Because if that is true, then I have been wrong for two and a half thousand years, and I would like to be wrong somewhere with a seat."
+ },
+ {
+  "id": "i003",
+  "teacher": "aristotle",
+  "title": "Aristotle's two infinities: the one that never ends, and the one that is never finished",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "mathematics",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "There are two ways something can be endless, and a single sentence of Aristotle's kept the mathematicians calm for two thousand years.",
+  "bridgeOut": "For twenty-two centuries mathematics lived comfortably inside that careful rule.",
+  "source": "Original paraphrase. Facts: Aristotle, Physics, book three, chapters four to eight, distinguishes the potential infinite from the actual infinite; his examples include a day and the Olympic Games, which exist by always coming to be; division of a line and counting upward as potential infinities; Gauss in an 1831 letter protested against using an infinite quantity as a completed whole.",
+  "body": "I am Aristotle, and I shall speak slowly, because the matter is slippery. What follows is a paraphrase of my views, retold in my spirit, and not my own words.\n\nWhen people say that something is infinite, they usually mean two different things at once, and half of the confusion in the world comes from that.\n\nThe first is a thing that never runs out. Take counting. You may count one, two, three, and whatever number you reach, you may add another. There is no last number. But notice what kind of thing this is. It is a process, and it is always unfinished. At any moment, you have counted only some finite number. The endlessness lies in the fact that you could always go on. I call this the potential infinite. It is infinite in the way a day is long, or a festival lasts. The Olympic Games are never all there at once. Each day they are happening, and then they are gone, and another day takes its place. They keep coming into being. They do not stand there finished.\n\nThe second kind is a completed endless thing: a whole infinite collection, sitting there all at once, with every member present together. Imagine every number gathered into one bag. I call this the actual infinite, and I deny that it exists.\n\nLet me give you my reasons, in the gentlest way I can. Take a line. You may cut it in half, and again, and again, without a last cut. That is a true thing. But it does not follow that the line is already made of infinitely many pieces, waiting. It has the possibility of being cut. Each cut is a finite act. At any moment you have a finite number of pieces. The unending part is the cutting.\n\nI think this answer solves the trouble with my friend Zeno. When he says that a runner must cross infinitely many halves, I reply that the runner does not cross infinitely many halves, because the halves are not there until someone marks them. The runner simply crosses one distance. We may divide that distance as we wish, as often as we wish, but we are never forced to have divided it all.\n\nI will admit that this was a cautious view, and I held it for good reasons. An actual infinity seemed to me to bring contradictions: a whole that is no larger than its part, a thing with nothing beyond it, yet which is never complete.\n\nAnd my caution lasted. It was the usual teaching for something like two thousand years. Even in the age of calculus, mathematicians who used endless processes usually said that they were only a manner of speaking. In 1831 the great Gauss wrote in a letter that he protested against using an infinite quantity as something complete, which in mathematics, he said, is never allowed. I give you that in paraphrase, from a letter I of course never saw.\n\nThink of it this way tonight. You may always add one more. But you have never added them all. That difference is the whole of my teaching, and it is a very comfortable place to rest."
+ },
+ {
+  "id": "i004",
+  "teacher": "euclid",
+  "title": "Euclid and the primes that never run out",
+  "mood": "elegant",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "A good proof about endlessness never mentions the infinite at all, and Euclid wrote the most famous example.",
+  "bridgeOut": "Everyone since has been able to say that you can always find another prime, and nobody has ever found the last.",
+  "source": "Original paraphrase. Facts: Euclid, Elements, book nine, proposition twenty, says that prime numbers are more than any assigned multitude of primes, avoiding the word infinite; the multiply-and-add-one construction does not always give a prime, for example two times three times five times seven times eleven times thirteen plus one is thirty thousand and thirty-one, which is fifty-nine times five hundred and nine.",
+  "body": "I am Euclid, a teacher of geometry in Alexandria. This is an original paraphrase, in my spirit, and not my own words.\n\nA prime number is a number greater than one that can only be shared out evenly by itself and by one. Two, three, five, seven, eleven, thirteen. Others, like six or twelve, are built by multiplying primes together, and they are called composite. Every whole number is either a prime or a unique product of primes, which makes primes the atoms of arithmetic.\n\nHere is a question a child might ask. Do the primes ever stop? Does the list of atoms end somewhere, with a last prime, after which everything is built from the same old pieces?\n\nNow listen carefully to how I answer, because I never use the word infinite. I say this instead: given any list of primes, however long, there is another prime not on your list. That is the whole of it. I make no claim about a completed endless collection. I only say that no finite list can claim to be complete.\n\nThe idea is simple, and you can follow it in your head. Suppose someone hands you a list of primes, and says it is all of them. Multiply every number on the list together, and then add one. Call the result the new number.\n\nNow ask whether any prime on the list divides the new number. Take any of them, say seven. The big product is a multiple of seven, because seven is one of the factors. Adding one pushes it just past a multiple of seven, so there is always one left over. This holds for every prime on the list. None of them divides the new number.\n\nBut every number greater than one is either prime or built from primes. So the new number is itself a prime that was missing from the list, or it has a prime factor that was missing from the list. In both cases the list was not complete.\n\nA word of caution, because this is often misremembered. The new number is not always a prime. Take the first six primes, two, three, five, seven, eleven and thirteen. Multiply them and add one, and you get thirty thousand and thirty-one. That is not prime. It is fifty-nine times five hundred and nine. But the fifty-nine and the five hundred and nine are not on the list, and that is all the argument needs.\n\nI find this beautiful because it respects the old caution of my friend Aristotle. There is no gathering of endless things into a bag. There is only a promise: whatever you bring me, I can find something you have missed. The infinite is a promise, never a possession.\n\nIt is a comfortable thought for the end of a day. However many you have gathered, there is another. Nothing needs to be finished."
+ },
+ {
+  "id": "i005",
+  "teacher": "galileo",
+  "title": "Galileo's puzzle: are there more numbers than squares?",
+  "mood": "playful",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "mathematics",
+   "philosophy",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "mathematics",
+  "bridgeIn": "Here is a puzzle that an old man under house arrest set down in sixteen thirty-eight, and which broke open the idea of counting.",
+  "bridgeOut": "Counting, it seems, behaves differently when the numbers never stop.",
+  "source": "Original paraphrase. Facts: Galileo's Discourses on Two New Sciences, first day, printed at Leiden in 1638 after his condemnation of 1633; he lived under house arrest at Arcetri and was blind by 1637; the speakers Salviati, Sagredo and Simplicio; Bolzano's Paradoxes of the Infinite, 1851, later held that matching a whole with its part is a property of infinite collections; Dedekind used it as a definition in 1888.",
+  "body": "I am Galileo, an old man in a villa near Florence, forbidden to leave it and now unable to see. This is a paraphrase in my spirit, not my own words. I wrote the book in question as a conversation between three friends: Salviati, who speaks for me, Sagredo, who is curious, and Simplicio, who is cautious.\n\nHere is the puzzle, as Salviati tells it.\n\nThink about the whole numbers: one, two, three, and so on. Some of them are perfect squares: one, four, nine, sixteen, twenty-five. Obviously there are more whole numbers than squares, for the squares are only some of the numbers, and most numbers are not squares. Is that not plain?\n\nNow watch. Make a list. Next to one, write its square, which is one. Next to two, write four. Next to three, nine. Next to four, sixteen. Every number has a square, and every square belongs to exactly one number. No number is left without a partner. No square is left out.\n\nSo there are exactly as many squares as numbers. And yet the squares were only some of the numbers. How can a part be as large as the whole?\n\nSimplicio is troubled. He says that this is a contradiction, and so one of the premises must be false. Sagredo agrees with him. And here Salviati gives the answer which I still think is wise. He says that the difficulty comes from our habit of treating an endless collection as if it were an ordinary one. In a small bag of sweets, the whole is bigger than the part. We have learned this by experience. But we are using words, equal, greater and less, that belong to finite things. When the collection has no end, the words fail. We cannot say that the numbers are more than the squares. We cannot say that they are fewer, or that they are equal. These words, he says, do not apply to the infinite.\n\nI want to be honest about this. I stopped there. I saw the puzzle and I refused to make it a theory. I thought it showed that our comparing words have limits. It took more than two centuries before a priest in Prague, Bernard Bolzano, suggested that being matchable with a part of itself may simply be what an infinite collection is like. And then a man called Dedekind went further and used it as a definition. But that is another evening.\n\nI have a small thing to say about being blind. My eyes failed as I finished this book, and I was in the dark when it went to the printer. The puzzle was no worse for being thought through in the dark. Some ideas live happily in the ear.\n\nSo tonight, put each number beside its square, and let them walk down the road together, hand in hand, forever. Nobody is left behind."
+ }
+]
