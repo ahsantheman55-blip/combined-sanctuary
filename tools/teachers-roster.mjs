@@ -43,7 +43,18 @@ export const TEACHERS = {
   heisenberg: { name: 'Werner Heisenberg', short: 'Heisenberg', era: '1901 to 1976', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
   schrodinger: { name: 'Erwin Schr\u00f6dinger', short: 'Schr\u00f6dinger', era: '1887 to 1961', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
   everett:     { name: 'Hugh Everett the Third', short: 'Everett', era: '1930 to 1982', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
-  bell:        { name: 'John Stewart Bell of CERN', short: 'Bell', era: '1928 to 1990', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' }
+  bell:        { name: 'John Stewart Bell of CERN', short: 'Bell', era: '1928 to 1990', modernOnly: true, pron: 'his', added: true, why: 'His writing is in copyright, so every piece is an original paraphrase.' },
+  ashurbanipal: { name: "Ashurbanipal, king of Assyria and builder of the library at Nineveh", short: "Ashurbanipal", era: "reigned from about 669 BC", modernOnly: true, pron: 'his', added: true, why: "An imagined voice for a king who left no speeches of this kind, so every piece is an original paraphrase, never his words." },
+  callimachus: { name: "Callimachus of Cyrene, poet and cataloguer at Alexandria", short: "Callimachus", era: "about 310 to 240 BC", modernOnly: true, pron: 'his', added: true, why: "His work survives in fragments, so every piece is an original paraphrase." },
+  eratosthenes: { name: "Eratosthenes of Cyrene, librarian at Alexandria", short: "Eratosthenes", era: "about 276 to 194 BC", modernOnly: true, pron: 'his', added: true, why: "His own writings are lost, so every piece is an original paraphrase." },
+  hypatia: { name: "Hypatia of Alexandria", short: "Hypatia", era: "about 355 to 415", modernOnly: true, pron: 'her', added: true, why: "Her own writings are lost, so every piece is an original paraphrase, never her words." },
+  alkindi: { name: "al-Kindi of Baghdad", short: "al-Kindi", era: "about 801 to 873", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
+  ahmadbaba: { name: "Ahmad Baba, a scholar of Timbuktu", short: "Ahmad Baba", era: "1556 to 1627", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in the spirit of a Timbuktu scholar, never his words." },
+  xuanzang: { name: "Xuanzang, Chinese Buddhist monk and traveller", short: "Xuanzang", era: "about 602 to 664", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase, never his words." },
+  cassiodorus: { name: "Cassiodorus of Vivarium", short: "Cassiodorus", era: "about 485 to about 585", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase, never his words." },
+  aristotle: { name: "Aristotle of Stagira", short: "Aristotle", era: "384 to 322 BC", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
+  archimedes: { name: "Archimedes of Syracuse", short: "Archimedes", era: "about 287 to 212 BC", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." },
+  pliny: { name: "Pliny the Elder, Roman naturalist", short: "Pliny", era: "AD 23 or 24 to 79", modernOnly: true, pron: 'his', added: true, why: "Every piece is an original paraphrase in his spirit, never his words." }
 };
 export const THREADS = ['core', 'wise-things', 'cross-commentary'];
 export const SUBJECTS = LINK.SUBJECTS;

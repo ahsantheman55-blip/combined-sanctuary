@@ -1,0 +1,32 @@
+{
+ "id": "libraries",
+ "name": "The Lost Libraries, from Nineveh to Herculaneum: what was lost, what was saved, and why",
+ "date": "2026-12-09",
+ "description": "The Lost Libraries: intuition and story, from Ashurbanipal's clay library at Nineveh, Alexandria and the myths of its burning (Caesar, Aurelian, the Serapeum, Caliph Omar, Hypatia), Pergamon and parchment, the House of Wisdom in Baghdad, Nalanda, the manuscripts of Timbuktu and their rescue, monastery libraries, the lost books of Aristotle, the Archimedes Palimpsest and the Herculaneum scrolls being read today, and what survives and why. Legendary or doubtful claims are flagged inside the pieces. With a wise-things thread on parchment and paper, cross-commentary, a Philosophers versus Historians round, and three gentle satires.",
+ "teachers": [
+  "ashurbanipal",
+  "herodotus",
+  "callimachus",
+  "eratosthenes",
+  "euclid",
+  "hypatia",
+  "alkindi",
+  "johnson",
+  "socrates",
+  "vitruvius",
+  "pliny",
+  "alkhwarizmi",
+  "xuanzang",
+  "ahmadbaba",
+  "cassiodorus",
+  "aristotle",
+  "archimedes"
+ ],
+ "threads": [
+  "core",
+  "wise-things",
+  "cross-commentary",
+  "contest"
+ ],
+ "targetMinutes": 90
+}

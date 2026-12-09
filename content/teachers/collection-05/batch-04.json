@@ -1,0 +1,182 @@
+[
+ {
+  "id": "l23",
+  "teacher": "cassiodorus",
+  "title": "Cassiodorus, and the monks who copied by candlelight",
+  "mood": "calm, kindly",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "education",
+   "literature"
+  ],
+  "source": "Original paraphrase. Facts: Cassiodorus (about 485 to about 585) served the Gothic king Theodoric and his successors as a senior official, then, around 540, retired to his family estate at Squillace in Calabria, where he founded the monastery of Vivarium, named for its fishponds; he wrote the Institutiones as a guide to reading and copying, and urged monks to copy with care and to correct texts; he is reported to have said, in words like these, that every word written by a scribe is a blow against the devil; Vivarium did not last long after his death; the Codex Amiatinus, a giant Bible made in Northumbria about 700, is thought to be based on a Bible from Cassiodorus's collection, though the link is argued; some of his books may have reached Rome and elsewhere, which is uncertain.",
+  "body": "I had a long career in government. I served kings of the Goths, who ruled Italy after the fall of the western empire, and I wrote their letters in good Latin and tried to keep a bridge open between the old Roman civilisation and the new rulers. It was a worthy job and it was a hopeless one. War came, and the cities suffered, and the schools of Rome faded.\n\nWhen I was about fifty-five, I went home. My family had an estate in the toe of Italy, by the sea, with a hillside and a river and a set of fishponds. The Latin for fishponds is vivaria, and so I called the monastery Vivarium. I did not build a place for the quiet of the soul alone. I built a place for books.\n\nI gave my monks a plan. They were to collect the Bible, and the Fathers of the Church, and also, and this I insist upon, the old pagan authors in grammar, rhetoric and the sciences, because a monk who cannot read well cannot read Scripture well. I wrote a long guide for them, which I called the Institutions, telling them what to read and how to copy. Take care with spelling, I said. Compare your copy with the original. Mark the corrections. And do not alter a word because you think you know better.\n\nI am reported to have said that for every word of the Lord that a scribe writes, a wound is dealt to the devil. I think I said something like that, and I certainly believed it. But I would also say that the same scribe who writes out a psalm and a Latin grammar in the same winter is saving more than he knows.\n\nNow I must tell you the truth about what became of my monastery. It did not last long after my death. The estate was far from any great centre, and the times were violent. My books were scattered. Some may have gone to Rome, and some elsewhere, but I cannot trace them.\n\nYet there is a wonderful echo. About a hundred and fifty years later, in the north of England, at the twin monasteries of Wearmouth and Jarrow, the monks made three enormous Bibles, each a monster of a book. One of them, the Codex Amiatinus, still survives, and scholars believe that it was copied from a Bible that had belonged to my library, brought north from Italy. People still argue about the details, but I love the idea. A book in my fish farm in Calabria, copied in a cold English winter, and still readable today.\n\nThat is how a library lives when it is no longer a place. It lives as a habit of care.",
+  "opens": "history",
+  "bridgeIn": "When the old Roman world was coming apart, I retired to a fish farm in the far south of Italy, and made it into a place to copy books.",
+  "closes": "literature",
+  "bridgeOut": "If the ancient books survived the dark centuries, it was because quiet people kept copying while loud ones fought."
+ },
+ {
+  "id": "l24",
+  "teacher": "aristotle",
+  "title": "The books of Aristotle that are not there",
+  "mood": "genial, wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Aristotle (384 to 322 BC) wrote, in the ancient lists, a very large number of works; the books that survive are mostly treatises that read like lecture notes, while his published dialogues, praised by later writers such as Cicero for a style like a golden river, survive only in fragments; the second book of the Poetics, on comedy, is lost; Strabo and Plutarch tell that the library passed from Aristotle to Theophrastus to Neleus, whose heirs at Skepsis hid it in a cellar to protect it from the kings of Pergamon, that damp and worms damaged it, that Apellicon of Teos bought it around 100 BC, that Sulla took it to Rome in 86 BC, and that it was then edited by Andronicus of Rhodes; modern historians doubt much of this, since Aristotle's works appear to have been known in other places before that.",
+  "body": "I have a confession to make. The books you call mine are not quite what I would have shown the public. They are, for the most part, my lecture notes: dense, dry, argumentative and compressed. I wrote other things, which my contemporaries admired more. Dialogues, in the Platonic manner, polished and graceful, with speakers who disagreed beautifully. A Roman orator, Cicero, long after, described my style in those works as like a river of flowing gold. I cannot say if I deserved it. We cannot check, because those dialogues are lost. Only fragments survive, quoted by other writers.\n\nAnd there is more that is gone. In my Poetics, I wrote about tragedy, and promised a second part on comedy. The second part has vanished. Whole libraries of speculation have been spent on what it said. One novelist built a murder mystery around it. But the book itself is not on a shelf anywhere that we can find.\n\nThen there is the story of my library, which comes from a geographer called Strabo and a biographer called Plutarch. Let me tell it as they told it. I left my books to my pupil Theophrastus, and he left them to a man named Neleus, who took them to his home town of Skepsis, in what is now Turkey. Neleus's heirs, who were not scholars, heard that the kings of Pergamon were scouring the region for books for their library, and so they hid my scrolls in a cellar. There they lay for about a century, in the damp, with the worms. Then a rich book-collector from Athens, Apellicon, bought them, and tried to repair the holes by guessing at the missing words, and guessed badly. When the Roman general Sulla took Athens in the year eighty-six before Christ, he carried the library to Rome. Scholars there began to tidy and edit it, and that, in the end, is the source of the books you have.\n\nIt is a wonderful story. It is also doubtful. Historians point out that my works seem to have been read in other places, before and after the cellar, and that the story may have been told to explain why the texts were in such a mess, and perhaps to make a good tale of it. I think the truth is probably some mixture.\n\nThe lesson is not in the cellar. It is in the fact that what survives is not selected for quality alone. It is selected by whoever happened to carry the books through bad years, and by what they thought the next generation would want. If I could ask for a favour from the future, I would not ask that they find the golden river again. I would ask them to copy more of what they have, for the sake of the next reader.",
+  "opens": "philosophy",
+  "bridgeIn": "If you pick up a book by me today, you hold what is left of a much larger shelf, and the story of how it was left is half a mystery.",
+  "closes": "history",
+  "bridgeOut": "Most of what we have lost was lost quietly, and what we have kept was kept by luck and by hands we shall never meet."
+ },
+ {
+  "id": "l25",
+  "teacher": "archimedes",
+  "title": "The prayer book that hid a mathematician",
+  "mood": "excited, gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "archaeology",
+   "science"
+  ],
+  "source": "Original paraphrase. Facts: Archimedes of Syracuse (about 287 to 212 BC); the Archimedes Palimpsest is a tenth-century copy made in Constantinople of works including The Method, On Floating Bodies and the Stomachion; on 14 April 1229 the scribe Johannes Myronas finished a Christian prayer book written over its washed pages; the volume later lay in the monastery of Mar Saba and then in Constantinople; the Danish scholar Johan Ludvig Heiberg saw and photographed it there in 1906; the book disappeared in the early twentieth century, forgeries of religious images were painted over four pages in the 1920s, and it was sold at Christie's in New York in 1998 for two million dollars to an anonymous buyer; conservation and imaging at the Walters Art Museum in Baltimore, with multispectral imaging and X-ray fluorescence work at Stanford, recovered more of the text between 1999 and 2008; the story that Archimedes was killed by a Roman soldier who he told not to disturb his circles is a legend; The Method describes a mechanical way of finding results by balancing slices of shapes, which he used to discover things that he then proved by stricter methods.",
+  "body": "I am Archimedes, of Syracuse, and I must begin by admitting that I am dead, and the most interesting thing about me happened in a prayer book.\n\nLet me tell you about the book. In Constantinople in the tenth century, a scribe copied several of my works onto parchment, including a short work called The Method, that I wrote as a letter to Eratosthenes, the librarian of Alexandria. For two hundred years, the book was read, or at least kept. Then, in the year twelve twenty-nine, on a day in April, a monk named Johannes Myronas needed a prayer book. Parchment was expensive. He took apart my book, washed and scraped the pages with a knife and a little milk and a pumice stone, turned the leaves sideways, and wrote out a service of prayers on top. At the end he signed his name and the date.\n\nThink about that. A man was kind and careful enough to write a beautiful prayer book, and in doing so he nearly erased the only copy of some of the best mathematics of the ancient world.\n\nBut the old ink did not wholly vanish. It faded, and it lay under the new writing like a shadow. The book went to a monastery near Jerusalem, and later back to Constantinople. In nineteen hundred and six, a Danish scholar named Heiberg saw faint traces of mathematics under the prayers, and photographed the pages with great patience and a magnifying glass. He read much of my Method, and the world learned that my mind was cleverer and more playful than anyone knew.\n\nThen the book vanished. Somewhere in the troubles of the early twentieth century, it left the monastery, was damaged by mould, and had four of its pages decorated with forged paintings of saints, to make it more valuable. In nineteen ninety-eight it was sold at an auction in New York to a buyer who wished to remain unnamed, for two million dollars. The buyer lent it to a museum in Baltimore, where conservators spent years taking it apart. They then imaged it with different colours of light, and finally, with a beam of X-rays that made the old iron in my ink glow, so that the hidden words could be read through the paint.\n\nAnd what did my Method say? It says: here is how I find an answer. Imagine a shape cut into very thin slices, and imagine hanging the slices on one end of a lever, and weighing them against slices of a shape whose size I already know. If they balance, the unknown shape has the same size as a known one. That is not a rigorous proof, and I say so in the letter. But it was how I thought. I used it to find a result, and then I proved it more strictly in another way.\n\nI should say something about the other story, the one in which a Roman soldier finds me drawing circles in the sand during the siege of my city and kills me when I tell him not to disturb them. That is a story. I would not rest my reputation on it.\n\nThe point is that the best surviving copy of my thinking was under a prayer book. What was lost was kept because somebody did not entirely rub it out.",
+  "opens": "mathematics",
+  "bridgeIn": "In the year twelve twenty-nine, a monk in Jerusalem took a very old book of mathematics, scraped the writing off it, and wrote prayers on top.",
+  "closes": "science",
+  "bridgeOut": "A book can be lost twice, once by being scraped and once by being forgotten, and found twice, by being kept and by being looked at hard."
+ },
+ {
+  "id": "l26",
+  "teacher": "pliny",
+  "title": "The scrolls that were cooked, and the ones now being read",
+  "mood": "gentle, wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "archaeology",
+   "science",
+   "computing"
+  ],
+  "source": "Original paraphrase. Facts: Pliny the Elder died in AD 79 near Stabiae during the eruption of Vesuvius, according to his nephew's letters; Herculaneum was buried by hot volcanic flows; the Villa of the Papyri was found in 1750 by tunnellers, and roughly eighteen hundred carbonised scrolls were recovered, mostly in Greek and many by the Epicurean philosopher Philodemus; the villa is thought to have belonged to Lucius Calpurnius Piso, Julius Caesar's father-in-law, though that is a hypothesis; early attempts to unroll the scrolls destroyed many; in the twenty-first century Brent Seales and colleagues developed virtual unwrapping from X-ray scans, including scans at the Diamond Light Source near Oxford; the Vesuvius Challenge was launched in 2023, in October 2023 Luke Farritor read the first word, which is the Greek for purple, and in 2024 a team of Youssef Nader, Luke Farritor and Julian Schilliger won the grand prize for reading passages from a scroll, a text on pleasure by Philodemus; much of the villa remains unexcavated; this is as understood in the mid twenty-twenties and the work continues.",
+  "body": "I was a naval commander and a collector of facts. In the summer of the year seventy-nine, I was at the bay of Naples when a great cloud rose over the mountain, shaped like an umbrella pine. My nephew, who wrote about it later in letters, says I ordered ships to cross the bay and rescue people, and that I died on the shore, probably from the fumes. That is how I come to be here, as a ghost among the scrolls.\n\nLet me tell you about my neighbours. At the town of Herculaneum, under the mountain, there was a splendid villa by the sea, with gardens and statues. Today it is called the Villa of the Papyri. It was owned, we think, by a very rich Roman, perhaps Caesar's father-in-law, though that is a guess. And it had a library.\n\nThe eruption sent a flow of burning gas and ash over Herculaneum, and then buried it in hardened volcanic mud, many metres deep. The scrolls in the villa were cooked in the dark, so that they did not burn away. They turned into black lumps like pieces of charcoal, fused into tubes, but still holding their shapes.\n\nIn seventeen fifty, well-diggers and tunnellers broke into the villa and found about eighteen hundred of these black rolls. At first, they thought they were lumps of coal, and some were thrown away. Later, scholars tried to open them with machines, and with knives, and with chemicals. The scrolls cracked and crumbled, and many were ruined. For two and a half centuries most of them remained shut. Many were rolls by a philosopher named Philodemus, who followed Epicurus, the teacher who said that the good life is calm and simple.\n\nNow here is the marvel. In the twenty-first century, a scholar named Brent Seales realised that instead of opening the scroll, you could scan it with X-rays, like a medical scan, and then use a computer to unroll it, virtually, layer by layer, and then try to find ink. The ink is carbon, and so is the scroll, which makes it terribly hard to see. In two thousand and twenty-three, a competition called the Vesuvius Challenge was set up with large prizes. Over that autumn, a young student named Luke Farritor spotted traces of ink in the scan and made out a Greek word, porphyras, which means purple. It was the first word read from an unopened Herculaneum scroll.\n\nIn early two thousand and twenty-four, a team of three, Youssef Nader, Luke Farritor and Julian Schilliger, won the grand prize for reading whole passages. They read about five per cent of a scroll, in many columns. It turned out to be a work by Philodemus on pleasure, and one passage, as I understand it, makes a quiet point about food: that we should not rate a rare thing above a common thing merely because it is rare. It is not a lost masterpiece. It is something better, a reminder that the first thing a recovered library gives us is ordinary thought.\n\nI should be honest. I know only what has been reported up to the middle of this decade, and the work goes on. And most of the villa has not been dug. Somewhere in the lower floors, there may be a whole Latin library.\n\nI used to say that nothing is wasted in nature. I never expected to see it proved by a computer reading the ash.",
+  "opens": "history",
+  "bridgeIn": "I died in the eruption of Vesuvius, and in my own way I have been given the chance to watch my neighbours' library being read again.",
+  "closes": "science",
+  "bridgeOut": "The scrolls of Herculaneum were lost to heat and ash, and they are now being found again by light and patience."
+ },
+ {
+  "id": "l27",
+  "teacher": "socrates",
+  "title": "What survives, and why",
+  "mood": "teasing, curious",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "history",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Sophocles is said to have written well over a hundred plays, of which seven survive complete; Aeschylus is credited with about eighty, with seven surviving; Euripides about ninety, with eighteen or nineteen surviving; the numbers are approximate; the survivors were largely a school selection made in late antiquity, and ten plays of Euripides were widely read; the poems of Catullus survived through a single manuscript found in Verona, around 1300, and Lucretius's On the Nature of Things through a copy rediscovered by Poggio Bracciolini in 1417; the ancient and medieval history of these texts is complex.",
+  "body": "Let us count. Sophocles, the tragic poet, is said to have written well over a hundred plays. How many do we have? Seven. Aeschylus, who wrote about eighty, is represented by seven. Euripides, who wrote about ninety, by eighteen or nineteen. The numbers are rough, but the picture is plain. For each play we have, many more are gone.\n\nNow, did the missing plays fail? Were they worse? It would be comforting to think so, and I am afraid it is not so simple. What seems to have happened is that, in the later ancient world, teachers made a selection for the schools. They picked a handful of plays by each of the great tragedians, perhaps the ones that were easiest to teach, or the ones that were best known, or the ones with the most exciting plots. Those plays were copied again and again, because every pupil needed one. The others sat on shelves. And when the money for copying ran out, the unpopular ones were not copied at all.\n\nSo, to be among the survivors, a play had to be good, but it also had to be useful in a classroom, and that is a very particular kind of goodness.\n\nHere are two further stories, which I tell you as I have them. A Roman poet named Catullus wrote sharp and tender poems. Everything we have of him seems to descend from a single manuscript, found in Verona, around the year thirteen hundred. And a Roman poem on the nature of things, by Lucretius, which suggests that the world is made of atoms, survived through copies kept in monastic libraries, until a book-hunting Italian named Poggio Bracciolini found one in the year fourteen seventeen and had it copied. One cold monastery cupboard, one lucky visitor.\n\nWhat do you conclude? I conclude that survival is something like a long conversation. The author speaks, the teacher chooses, the scribe copies, and the weather gets a vote. And I conclude that the best insurance a work can have is not praise, but numbers. Copies in many hands, in many places, in different kinds of hands.\n\nIf you want a thing to outlast you, do not hide it in the safest vault. Give it away.",
+  "opens": "philosophy",
+  "bridgeIn": "Friend, I have a question that sounds easy and is not: why do we still have the plays we have?",
+  "closes": "history",
+  "bridgeOut": "So the survival of a book is a long conversation between the writer, the schoolmaster, the scribe and the accident."
+ },
+ {
+  "id": "l28",
+  "teacher": "ahmadbaba",
+  "with": [
+   "cassiodorus"
+  ],
+  "title": "Two keepers compare their hiding places",
+  "mood": "companionable, wry",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "religion",
+   "education",
+   "archaeology"
+  ],
+  "source": "Original paraphrase. Facts: Original imagined conversation. Facts: Cassiodorus's Vivarium, the Codex Amiatinus, Timbuktu's family libraries, the 1591 Moroccan invasion, the 2012 to 2013 removal of manuscripts to Bamako; claims about numbers are estimates as in the pieces on Timbuktu and Cassiodorus.",
+  "body": "Cassiodorus, my friend, you have a gentle face for a man who has seen the end of a world. Tell me where you kept your books.\n\nHe says: in a stone room, behind a door that locked. And near the fishponds, so that the monks could walk out and think. Where did you keep yours?\n\nI say: in our houses. In satchels, in chests, in the room where the family eats. If a house was searched, the searchers found only a family's books. They did not find a library.\n\nHe says that this is wise, because a library in a single building has a single door, and a single door can be battered.\n\nI say: and yet your building did a thing mine could not. It held the books in one place, so that the monks could compare copies and correct each other. We in Timbuktu had to lend our books from house to house, and sometimes a lent book never came home.\n\nHe laughs, and says that he never lent a book to anyone he did not trust with his life, and that on the whole it did not help, because the best-kept book in my monastery is gone, and the poorest-looking Bible in England, copied from one of mine, is still on a shelf.\n\nI tell him about the trunks on the river, and the night drives to the south. He says that in his day, the monks buried some of their treasures, and carried others over mountains, and some were never found again.\n\nWe agree on three things. First, that spreading books across many hands is better than guarding them in one. Second, that a book which is copied is already half rescued. Third, that when the soldiers are at the gate, the most useful man in the library is the one who knows which trunk to pick up first.\n\nAnd then, because neither of us can resist, we agree that if any scholar tells you that his library is perfectly safe, he is probably the next to lose it.",
+  "opens": "history",
+  "bridgeIn": "Imagine a monk from Calabria and a scholar from Timbuktu sitting down to compare how they hid books from trouble.",
+  "closes": "history",
+  "bridgeOut": "The two of us agreed that the best hiding place for a book is the hands of someone who loves it."
+ },
+ {
+  "id": "l29",
+  "teacher": "callimachus",
+  "with": [
+   "ashurbanipal"
+  ],
+  "title": "Callimachus visits Nineveh, a gentle comedy of catalogues",
+  "mood": "dry, mock-grave",
+  "thread": "cross-commentary",
+  "subjects": [
+   "literature",
+   "history",
+   "education",
+   "logic"
+  ],
+  "satire": true,
+  "source": "Original paraphrase. Facts: Original comedy, an imagined meeting. Facts: Mesopotamian scribes often added a colophon to a tablet naming the scribe and the owner and sometimes warning against theft or damage; many tablets had catch-lines, repeating the first line of the next tablet at the end of the one before; Ashurbanipal's library had tablets in numbered series; Callimachus compiled the Pinakes and is credited with the saying about big books; the two men lived centuries apart and never met.",
+  "body": "Callimachus arrives early, with a stylus behind each ear, and a scroll under his arm. Ashurbanipal is already there, with a basket of clay.\n\nAshurbanipal says: welcome to my library. Everything you see is catalogued. Callimachus says: I should like to see the catalogue. Ashurbanipal says: you are standing in it. It is a room.\n\nCallimachus asks how readers find anything. Ashurbanipal explains that at the bottom of each tablet the scribe presses the first line of the next one, so that you can tell you have the right sequence. Callimachus says that is the first sensible thing he has heard all week, and writes it down. It is a catch-line, says Ashurbanipal. It is a footnote, says Callimachus. They agree it is a catch-line and a footnote.\n\nAshurbanipal shows him a tablet with a curse on it. Whoever steals this tablet, it says, may the gods of heaven and earth curse him. Callimachus asks if the curse is effective. Ashurbanipal says: I have never lost a tablet to a man who could read it. Callimachus says: that is the finest overdue notice in history, and he would like to borrow it, but not literally.\n\nThen the quarrel begins. Callimachus says that a library with thirty thousand tablets is a library with thirty thousand opportunities to lose one. Ashurbanipal replies that a library with one scroll the length of the Nile is a library you cannot carry. Callimachus says that a big book is a big evil. Ashurbanipal says that this is exactly what a man says when he has not read his own long poems. Callimachus pretends he did not hear that.\n\nAt closing time, they put their catalogues side by side. Ashurbanipal's has the names of the gods in the margins. Callimachus's has the names of the poets and a note on their fathers. They agree that it is the same job, only they have been doing it to different sorts of people.\n\nOn the way out, Callimachus whispers that he is leaving his stylus behind, because he suspects it is under a curse. Ashurbanipal whispers that he has just added a line to the tablet saying so.",
+  "opens": "literature",
+  "bridgeIn": "Imagine that the great librarian of Alexandria and the scholar king of Nineveh were made to share one reading room for an afternoon.",
+  "closes": "history",
+  "bridgeOut": "The two librarians agreed to differ and to share a very long shelf."
+ },
+ {
+  "id": "l30",
+  "teacher": "johnson",
+  "title": "Doctor Johnson defines the library, and a few of its inhabitants",
+  "mood": "mock-solemn, kindly",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "history",
+   "linguistics",
+   "education"
+  ],
+  "satire": true,
+  "source": "Original paraphrase. Facts: Original comedy in the spirit of Samuel Johnson, with no direct quotations. Facts: Johnson's Dictionary of 1755 is famous for witty definitions; his entry on lexicographer, a writer of dictionaries, a harmless drudge, is real; the other definitions in this piece are invented in his manner and are not from his Dictionary.",
+  "body": "Library, n. A building in which many books agree to disagree, and the readers do likewise, quietly.\n\nLibrarian, n. A person who knows where everything is, and is therefore never thanked, except when it is not there.\n\nCatalogue, n. A promise that a thing exists, made by a person who has seen it, to a person who has not.\n\nOverdue, adj. Of a book: more beloved than it was.\n\nScroll, n. A book that has to be read by one who is willing to be rolled with it.\n\nPapyrus, n. A reed which resolved to be of use, and was, for a time.\n\nParchment, n. The skin of an animal that has had its revenge on the author by outlasting him.\n\nPalimpsest, n. A book that has been persuaded to say something different, and has been unable to forget what it said before.\n\nFire, n. A sudden enthusiasm for the contents of a library; to be distinguished from neglect, which is a slow indifference to the same.\n\nCopy, v. To make a second book that is, in the opinion of every scribe, nearly as good as the first and, in the opinion of every reader, exactly as good as it needs to be.\n\nLost, adj. Said of a book that someone will find in a cellar, an attic or a prayer book, and then claim to have always known where it was.\n\nLexicographer, n. A writer of dictionaries, a harmless drudge, who has now been called upon to produce all of the above, and trusts that nobody will remember.",
+  "opens": "literature",
+  "bridgeIn": "I have been asked to supply a few definitions for a dictionary of libraries, and I shall be as unreliable as ever.",
+  "closes": "history",
+  "bridgeOut": "Such, sir, are my definitions, and I give you leave to improve them with a better temper."
+ },
+ {
+  "id": "l31",
+  "teacher": "cassiodorus",
+  "title": "A scribe writes a note at the end of the day",
+  "mood": "tender, tired, funny",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "religion",
+   "education"
+  ],
+  "satire": true,
+  "source": "Original paraphrase. Facts: Original comedy. Facts: medieval scribes often added a short note called a colophon at the end of a copied book, naming themselves and sometimes complaining; well-known examples from many monasteries include that writing is hard on the back and eyes, that three fingers write but the whole body labours, and that it will soon be dark; these are typical scribal notes from various places and are not attributed to Cassiodorus himself.",
+  "body": "Here ends the book. Thanks be to God.\n\nI have copied it from beginning to end, and I wish to say a few words, as scribes have always said at the end of a long task, in the margin where nobody much looks.\n\nWriting is a heavy task. It crooks the back. It dims the eyes. It twists the stomach and the sides. Three fingers hold the pen, but the whole body labours. Please remember this when you notice a small mistake in the fifth chapter.\n\nThe parchment is hairy. The ink is thin. The candle is going out. The day is dark, and the brother who was to bring soup has forgotten me.\n\nIf I have left out a line, I did so out of tiredness, and not out of any spite against the author, who I am sure was a good man and would have written more shortly had he been the one holding the pen.\n\nIf I have copied a word twice, the second one is for luck.\n\nI beg the reader, whoever you may be, to turn the pages gently, and not to eat while reading, and not to leave the book open on its face, and not to use my pages to press flowers, and to remember the poor monk whose hand made it.\n\nAnd, a word to my successor: when the day comes that you copy this book again, and you will, be kinder than I was, and use a better light.\n\nHere ends the book. The scribe is going to bed.",
+  "opens": "literature",
+  "bridgeIn": "Let me read you the sort of note that a tired scribe might leave at the end of a book, for these notes are the tenderest things in the library.",
+  "closes": "history",
+  "bridgeOut": "Every book you can read was once finished by a tired person who wanted their dinner."
+ }
+]

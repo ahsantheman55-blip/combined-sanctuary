@@ -1,0 +1,135 @@
+[
+ {
+  "id": "l16",
+  "teacher": "alkhwarizmi",
+  "title": "The House of Wisdom, as it really was",
+  "mood": "warm, precise",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "education",
+   "mathematics",
+   "literature"
+  ],
+  "source": "Original paraphrase. Facts: Baghdad was founded in 762 by the caliph al-Mansur; the Bayt al-Hikma, House of Wisdom, grew out of a caliphal library, with the main period of patronage under al-Ma'mun (reigned 813 to 833); historians now debate how formal an institution it was and prefer to speak of a library and a wider movement of translation and study; the dream in which al-Ma'mun saw Aristotle is told by Ibn al-Nadim in the tenth century and is a legend; Hunayn ibn Ishaq, a Christian physician (about 809 to 873), led translation work from Greek and Syriac, and the tale that he was paid the weight of each book in gold comes from a later source and may be exaggerated; Greek manuscripts were sought from the Byzantine lands; al-Khwarizmi wrote his book on al-jabr around 820, and the word algorithm comes from his name.",
+  "body": "I am al-Khwarizmi, and I worked in Baghdad, in the years when it was the biggest and busiest city west of China. I will tell you what I know, and I will flag what I have only heard.\n\nFirst, the facts of the city. Baghdad was a round city, founded by the caliph al-Mansur in seven hundred and sixty-two, and it soon had everything a clever young person could want: a river, a market, rich patrons, and a caliph with a library. That library, which people called the House of Wisdom, grew over time. The caliph al-Ma'mun, who ruled when I was in my prime, loved arguments and loved books, and he put a great deal of money into collecting Greek works and having them put into Arabic.\n\nNow, what exactly was the House of Wisdom? Here is where I must be careful. Modern historians are no longer sure that it was a single grand academy with lecture halls and scholars in robes. It may be better to think of a royal library, with a workshop of translators and copyists around it, and a loose crowd of scholars who came and went. I can only say that something important happened there, and that the name has come to stand for all of it.\n\nThere is a famous story about al-Ma'mun and a dream. In his dream he saw a man with a fair, ruddy face and a broad forehead, sitting on his couch, and the man was Aristotle, who told him that the best of all things is what reason shows to be good. The caliph woke up and, the story says, decided to have the Greek books translated. It is a lovely tale, and it was written down well over a century afterward. I would call it a legend, even if it carries a true thing: the caliph wanted Greek reasoning.\n\nAnother tale is about Hunayn, a Christian physician who was one of the greatest of the translators. It is said that the caliph paid him the weight of each translated book in gold. That might be a boast, told long afterwards. But translators were certainly paid well, and some were rich.\n\nAnd what did I do? I wrote a short book on how to solve problems by balancing and restoring, a method that came to be called al-jabr. A farmer wants to divide an inheritance, a merchant wants to find an unknown quantity, and the book gives them a method that works every time. People say that the word algebra comes from that title, and that the word algorithm comes from my name, which makes me smile.\n\nWhat I take from it is simple. A great centre of learning is not a building. It is a decision, repeated for years, to pay people to take other people's thoughts seriously.",
+  "opens": "history",
+  "bridgeIn": "When people speak of the House of Wisdom in Baghdad, they often speak as though it were a single great palace of learning, and I must tell you what I can and cannot say about it.",
+  "closes": "mathematics",
+  "bridgeOut": "A house of wisdom is built from patrons, translators and patient arguers, and none of them needs a miracle."
+ },
+ {
+  "id": "l17",
+  "teacher": "alkindi",
+  "title": "How Aristotle came back through Arabic",
+  "mood": "thoughtful, hopeful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Al-Kindi (about 801 to 873) worked in Baghdad and is regarded as the first major philosopher writing in Arabic; he supported and edited translations of Greek works; several Greek works are known to survive only in Arabic, including books five to seven of Apollonius's Conics; Toledo was taken by Castile in 1085 and became a centre where Arabic works were translated into Latin; Gerard of Cremona (about 1114 to 1187) is credited with translating dozens of works, including Ptolemy's Almagest in 1175; Latin Europe received much of Aristotle and Greek science through Arabic and later also directly from Greek.",
+  "body": "When a book is copied only once, it survives by a thread. But when it is copied into a new language, it has two lives. That is what happened in my century.\n\nIn Baghdad I worked with translators who brought Greek into Arabic, often by way of Syriac, the language of the Christian scholars of the region. I had a small hand in it. I helped to arrange the work, I edited, I corrected mistakes in terms. I also wrote on my own, on light, on medicine, on music and on how a mind works. I was called a philosopher of the Arabs, and I did not mind.\n\nWhat mattered was that Greek science did not die with the Greek schools. Aristotle's logic was translated. Euclid and Archimedes were translated. Galen on medicine was translated. And some Greek books, over time, were lost in Greek and kept only in Arabic. A famous example is the three last of the eight books of Apollonius on conic sections. The Greek text of those is gone. The Arabic remains.\n\nNow follow the books north. In the year ten eighty-five, the Christian kingdom of Castile took the city of Toledo, in Spain, and found itself the owner of a city full of Arabic books. Over the next century, scholars from across Europe came to Toledo, some to learn Arabic, some to hire Jewish and Mozarabic translators who knew both languages, and they turned the books into Latin. One of the busiest was an Italian called Gerard of Cremona, who came for Ptolemy's astronomy and stayed, it is said, for the rest of his life, translating dozens of works.\n\nThink of what that did. A reader in Paris or Oxford, in the twelfth century, who wanted to know what Aristotle taught could, for the first time in many centuries, read much of him in a new Latin dress that came from Greek by way of Arabic.\n\nI do not say that Arabic was the only road. Greek books also came directly through Byzantium. But the journey of a book from Athens to Baghdad to Toledo to Paris is among the most beautiful chains of copying that history has. It shows the secret of survival: a text lives when the next generation decides that it is worth the effort of translation.",
+  "opens": "philosophy",
+  "bridgeIn": "Some of the Greek books that Europe lost, Europe got back through me, and through the people who followed me.",
+  "closes": "history",
+  "bridgeOut": "The books that survived were the ones somebody, somewhere, thought worth translating."
+ },
+ {
+  "id": "l18",
+  "teacher": "alkindi",
+  "title": "Paper, and the bookshops of Baghdad",
+  "mood": "bright, modest",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Paper was invented in China and spread west; a traditional story says Chinese prisoners taken at the battle of Talas in 751 taught papermaking in Samarkand, but papermaking probably reached Central Asia somewhat before and by several routes; a paper mill is reported in Baghdad about 794 or 795 under Harun al-Rashid; paper was far cheaper than parchment and took ink in a way that was hard to scrape off; the writer al-Ya'qubi, in the ninth century, describes bookshops in a Baghdad market district, and by later centuries there were many stationers called warraqin; the numbers given are reported and may be rounded.",
+  "body": "Parchment was precious. To make a codex of a long book, a monastery or a rich man's household needed a whole flock of sheep. So the books that existed were few and costly, and they were kept in locked cupboards.\n\nThen came paper. It came from China, where it had been made for centuries from rags, bark and old fishing nets. There is a well-known story about how the secret travelled west. It says that Chinese prisoners were captured in a battle near the river Talas, in the year seven hundred and fifty-one, and that they were set to making paper in Samarkand. I would call it a traditional tale. It is probably too neat. Paper-making seems to have crept west by several roads, over some decades.\n\nWhat I can say is that paper was being made in Baghdad by about the year seven ninety-four, in the days of Harun al-Rashid, and that within a generation or two, it was everywhere. How does it work? The rags are soaked and beaten to a pulp in water. A sieve is dipped in the pulp, and lifted out, and the fibres are left in a thin sheet. The sheet is pressed and dried. It is cheaper than skin by a very great margin.\n\nPaper had another useful trick. Ink soaks into it, and does not sit on the surface the way ink sits on parchment. If a dishonest person wanted to rub out a word and write another, the paper would show the damage. So paper was good for contracts, letters and accounts, and from there it was a short step to books.\n\nNow think about what cheap books did to a city. Soon Baghdad had a whole market of copyists, binders and booksellers. A writer of my century speaks of a district with more than a hundred bookshops, and later writers say there were many such streets. I would take the numbers as round ones, but the picture is clear. A person who wanted a book could walk into a shop and buy it.\n\nThat is a different safety from a locked royal library. When many people own a book, no single fire, and no single king, can take it away.",
+  "opens": "engineering",
+  "bridgeIn": "I spent my life with parchment, and I watched paper arrive, and I can tell you it changed the price of a thought.",
+  "closes": "economics",
+  "bridgeOut": "Cheap paper meant that a thought could be copied in an afternoon, and a copied thought is very hard to kill."
+ },
+ {
+  "id": "l19",
+  "teacher": "xuanzang",
+  "title": "Nalanda, the monastery university, and a monk with twenty horses",
+  "mood": "serene, measured",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "education",
+   "archaeology"
+  ],
+  "source": "Original paraphrase. Facts: Xuanzang, a Chinese Buddhist monk (about 602 to 664), travelled to India from 629 and studied at Nalanda from about 637 for about five years under the teacher Silabhadra; he returned to China in 645 with 657 Buddhist texts, carried on twenty horses according to his biography, and spent the rest of his life translating; Nalanda was founded around the fifth century and flourished into the twelfth; numbers of ten thousand students and monks are reported; the nine-storey library called Dharmaganja, with three buildings named the Sea of Jewels, the Ocean of Jewels and the Jewel Adorner, comes from later Tibetan tradition and cannot be verified; Nalanda was ruined around 1200, traditionally by the forces of Bakhtiyar Khilji, but the evidence is thin and historians argue about the date and the cause, and the claim that books burned for months is a late report.",
+  "body": "I was a monk from China, and I walked a very long way. I left in the year six twenty-nine, at a time when the emperor had forbidden travel abroad, and I crossed deserts and mountains. I wanted to find out what the true teachings of the Buddha were, because the texts we had in China seemed to contradict one another.\n\nAt the end of my road I came to Nalanda, in the part of India that is now Bihar. It was a vast monastery, with brick halls, courtyards, ponds and shrines. Monks and students came from different countries, and they lived together, studied together and argued together. They tell me there were ten thousand of us. I would call that a round figure from a proud memory, but the place was undoubtedly very large. We had classes all through the day, and in the evening there were debates, and a visitor who could not hold his ground in a debate did not stay long.\n\nI studied for about five years under the old teacher Silabhadra, who was very frail and very wise. I read the great treatises, and I learned Sanskrit to a higher polish than I had managed on the road.\n\nThe library of Nalanda is the part that gives me the most pleasure to describe, and also the most caution. Later Tibetan writers, many centuries afterward, say there was a nine-storey library called the Dharmaganja, the Treasury of the Law, and that it had three great buildings with beautiful names: the Sea of Jewels, the Ocean of Jewels, and the Jewel Adorner. I cannot confirm those details. I can tell you only that we had a great many books, and that we were allowed to read them.\n\nWhen I left, I took back with me six hundred and fifty-seven Buddhist works, packed in boxes, on twenty horses. That is what my biography says, and I am happy to stand by it. For the rest of my life, in China, I translated them with a team of helpers. Some of the texts that I translated were later lost in India, and in some cases the Chinese version is all that is left.\n\nAs for the ending of Nalanda, the usual story is that around the year twelve hundred, an army under a Turkish commander named Bakhtiyar Khilji sacked the place and burned its books, so that the smoke hung over it for days or months. The evidence for that is thin, and the words from the old chronicle describe a college fortress without naming Nalanda. Historians still argue about it. What is certain is that the monastery faded out, as these places do, when its patrons and its monks were gone.\n\nWhat I learned is that a library of the heart travels better than a library of brick. I carried Nalanda to China on twenty horses, and in a way it is still there.",
+  "opens": "history",
+  "bridgeIn": "Let me take you east, to a monastery in northern India, where students came from across Asia to study and argue, and where I spent some of the happiest years of my life.",
+  "closes": "philosophy",
+  "bridgeOut": "Nalanda reminds us that a library is a community that chooses to remember, and a community can carry what a building cannot."
+ },
+ {
+  "id": "l20",
+  "teacher": "ahmadbaba",
+  "title": "Timbuktu, where the books were family treasures",
+  "mood": "warm, dignified",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "economics",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Timbuktu, on the edge of the Sahara near the Niger, grew rich from trade in gold, salt and books from the fourteenth century; Mansa Musa's pilgrimage of 1324 is linked to the arrival of scholars and builders; the mosque of Sankore became a centre of teaching; Ahmad Baba (1556 to 1627) was a leading scholar who wrote dozens of works; after the Moroccan invasion of 1591 he was taken to Marrakesh in about 1593 and stayed there until about 1608, and he reported that his own library of around sixteen hundred books was looted, and that this was one of the smaller libraries among his colleagues; the saying about salt, gold and books is a traditional report and is of uncertain origin; estimates of the number of manuscripts in the Timbuktu region vary widely, from tens of thousands to several hundred thousand.",
+  "body": "There is a saying in my country about Timbuktu. It says that salt comes from the north, and gold comes from the south, but the word of God and the treasures of wisdom are found only in Timbuktu. I cannot tell you who first said it, and I would treat it as a proud proverb and not a record. But the pride was earned.\n\nMy city stood on the edge of the desert, near the great bend of the river Niger, where camel caravans met river boats. Merchants came from the north with salt and cloth. Others came from the south with gold. And the merchants who stayed bought books, because a rich house in Timbuktu held it a matter of honour to have a library.\n\nThe books were not locked away in a royal hall. They were in family houses, kept in leather satchels and wooden chests. A scholar's library was passed from father to son, and as the son grew up he learned to copy, to correct and to bind. Some books were copied from other lands. The scholars wrote on the law, on grammar and on medicine, and a surprising number wrote on astronomy and mathematics, on accounts and on poetry. Many books were annotated in the margins, so that a reader a century later could see an old scholar arguing with his predecessor.\n\nI was one of those scholars, born in fifteen fifty-six. I wrote on law and on belief, and I taught students at the mosque of Sankore. In fifteen ninety-one a Moroccan army crossed the desert with guns and took the city, and a few years later they arrested a number of our scholars, myself among them, and marched us to Marrakesh.\n\nWhen I was taken, my house was plundered. I have said, and I say it as a report in my own name, that I lost about sixteen hundred books, and that I was sorry to see how small my library was beside those of my friends. A scholar's grief is often a polite comparison.\n\nTake what I say of numbers lightly, because people today argue about how many manuscripts survive in the region, and the guesses run from tens of thousands to many hundreds of thousands. I can tell you something more reliable. A culture that keeps its books in a thousand private houses has no single door to batter down. That is why so many of them lasted, and why, one day long after me, a few brave people were able to carry them to safety.",
+  "opens": "history",
+  "bridgeIn": "I was a scholar of Timbuktu, and in my city a book was not a luxury for the king, it was part of the furniture of a good family.",
+  "closes": "economics",
+  "bridgeOut": "In my city the library was a hundred family trunks, and that was a sort of strength."
+ },
+ {
+  "id": "l21",
+  "teacher": "ahmadbaba",
+  "title": "The ink and the blood",
+  "mood": "quiet, steady",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "literature",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: A saying, in several forms, that the ink of scholars is weighed against the blood of martyrs and is found heavier, is attributed in many Islamic traditions to the Prophet Muhammad or to other early figures; its authenticity as a saying of the Prophet is disputed by hadith scholars and it is best treated as a traditional maxim of uncertain origin; it is widely quoted in manuscript cultures, including in Timbuktu.",
+  "body": "It says, in one form, that on the day of judgement the ink of the scholars will be weighed against the blood of the martyrs, and the ink will be heavier.\n\nI do not know who first said it. Some say it was a very great person indeed, and some of my colleagues say that the chain of reporters is weak, so it is better to call it a saying that people have loved. I will not argue.\n\nBut I can tell you why it was loved among us. A martyr's courage is a single act, and it is over. A scholar's ink is a long patience, line after line, copying a page that will be read by a stranger who is not yet born. To weigh the one against the other is a way of saying that we owe the future a debt, and that we pay it with a reed pen.",
+  "opens": "history",
+  "bridgeIn": "There is a saying in my part of the world that scholars love to repeat, and I will tell you it, and tell you what I think it means.",
+  "closes": "philosophy",
+  "bridgeOut": "Whoever first said it, it has been kept alive by readers, which is the oldest kind of proof."
+ },
+ {
+  "id": "l22",
+  "teacher": "ahmadbaba",
+  "title": "The trunks on the river",
+  "mood": "steady, hopeful, grave",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "archaeology",
+   "religion",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: In 2012 armed groups took control of Timbuktu and the north of Mali; the manuscript owners and librarians, among them Abdel Kader Haidara, organised a quiet removal of manuscripts to the capital Bamako by road and river, mostly in footlockers and metal trunks, through 2012 and into 2013; as the armed groups left in January 2013 some set fire to the Ahmed Baba Institute; reports say several thousand manuscripts were burned there, but most of the institute's collection had already been moved; commonly quoted figures of around 350,000 manuscripts saved are estimates and are disputed; this account reflects reports available in the mid twenty-twenties.",
+  "body": "I have been told that a modern institute in Timbuktu carries my name, which I find touching, and strange.\n\nLet me tell you about the winter of two thousand and twelve, as it has been told to me. Armed groups, who held a hard and narrow view of religion, took control of the city and the lands around it. They destroyed some tombs of the saints. And the keepers of the manuscripts, who knew what they might do next, understood that the old books were in danger.\n\nThe families who held the libraries had never thought of themselves as heroes. They were teachers, merchants and imams. A librarian named Abdel Kader Haidara, who came from a family of collectors, took charge. He and his friends began a quiet plan. At night, or in the cover of ordinary days, the manuscripts were taken from the family houses and from the new institute, and packed into footlockers and metal trunks. The trunks went out by car, by boat on the river, and by lorry, past checkpoints, in the care of drivers and of young people who knew every road. They were taken south to the capital, Bamako, where they were stored in houses, in the dry rooms of trusted friends.\n\nThis went on for months. Hundreds of people took part, and I would be proud to meet any one of them.\n\nIn January of two thousand and thirteen, as the armed men were driven out, some of them set fire to the library of the institute. The reports say that several thousand manuscripts were burned that day. It is a real loss, and I will not hide it. But the reports also say that most of the institute's holdings had already gone to safety.\n\nI have heard the figure of three hundred and fifty thousand manuscripts saved. That number is quoted everywhere, and I would call it an estimate, since there was never a full count. It is probably the right order of size, and it is more than enough to be amazed.\n\nWhat does it show? That the old system, where books were kept in many hands, was also the system that was able to move in the dark. A single great library can be seized in one morning. A thousand small ones, run by people who love them, take much longer to find.",
+  "opens": "history",
+  "bridgeIn": "In my own century, long after my time, the manuscripts of Timbuktu were in danger again, and this time they were saved by ordinary people with trunks.",
+  "closes": "history",
+  "bridgeOut": "The books of Timbuktu were saved by many hands each carrying a little, and I count that as the proudest thing a library has ever done."
+ }
+]

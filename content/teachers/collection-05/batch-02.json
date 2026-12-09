@@ -1,0 +1,183 @@
+[
+ {
+  "id": "l07",
+  "teacher": "herodotus",
+  "title": "Caesar, the harbour fire, and what was in the warehouse",
+  "mood": "measured, amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "politics",
+   "archaeology"
+  ],
+  "source": "Original paraphrase. Facts: In 48 BC, during the Alexandrian war, Caesar set fire to ships in the harbour and the fire spread to part of the city; Plutarch says the fire destroyed the great library, Cassius Dio says warehouses holding books near the docks burned, and Seneca, quoting Livy, gives a figure of forty thousand scrolls, a number that is not secure; the Library and the Mouseion were still in use afterwards, and Strabo describes the Mouseion as part of the royal quarter around 20 BC; Plutarch also says Antony gave Cleopatra two hundred thousand scrolls from Pergamon, which is doubtful.",
+  "body": "Let me set down what the sources say, and then what I think, and I will keep them apart.\n\nIn the year forty-eight before Christ, Caesar was in Alexandria, caught up in a quarrel between Cleopatra and her brother. The Egyptian forces cut him off in the royal quarter near the harbour. In the fighting, Caesar ordered the ships in the harbour to be set on fire, so that they would not be used against him. A fire in a harbour does not stay in a harbour. It crossed the dockside and caught buildings near the water.\n\nNow comes the question of what was there. Plutarch, who wrote about a hundred and fifty years later, says the fire destroyed the great library. Another writer, Cassius Dio, is more careful: he says that warehouses near the docks, which held grain and books, were burned. Seneca, quoting the historian Livy, speaks of forty thousand scrolls lost, and I would treat that figure as an echo, not a count.\n\nSo here is the puzzle. If the main library was lost in forty-eight, how is it that the geographer Strabo, writing some thirty years later, describes visiting the Mouseion as part of the royal buildings and meeting its scholars? He mentions no ruin. And why did scholars carry on working in Alexandria for centuries?\n\nThe likeliest answer is that the fire burned a store of books, perhaps scrolls waiting for shelving, perhaps part of the collection, and not everything. The library was hurt, not killed.\n\nThere is a second tale, which is more fun and less likely. Plutarch says that Mark Antony, to please Cleopatra, gave her two hundred thousand scrolls from the library at Pergamon, to make good what Caesar's fire had cost. It is a lovely romantic present. I would not rest any weight on it.\n\nWhat I believe is this. Caesar did start a fire in Alexandria, and it is true that books burned in it. It is false, or at least unproved, that he destroyed the library. When someone gives you one man and one night and one cause for the loss of a whole civilisation's memory, ask what the story is for. It usually helps someone feel that the past was ended by a villain and not by a thousand small neglects.",
+  "opens": "history",
+  "bridgeIn": "Everybody knows that Julius Caesar burned the great library of Alexandria, and I would like to ask, gently, how everybody knows.",
+  "closes": "literature",
+  "bridgeOut": "A story can be built from one true fire and a great many convenient additions."
+ },
+ {
+  "id": "l08",
+  "teacher": "hypatia",
+  "title": "The temple on the hill, and the other fires",
+  "mood": "grave, gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "archaeology",
+   "politics"
+  ],
+  "source": "Original paraphrase. Facts: Around AD 272 the emperor Aurelian's campaign against Palmyra damaged the Alexandrian palace quarter, probably including the Mouseion; the Serapeum, a temple of Serapis which held a collection of books, was destroyed in AD 391 under the bishop Theophilus after an imperial order against pagan worship; whether many books remained in the Serapeum by then is unclear, since the writer Orosius reported empty bookcases there some years later; whether any of this counts as the end of the great library is argued.",
+  "body": "I was a child, or a young woman, depending on which scholars you believe about my birth date, in the year three hundred and ninety-one. The empire had a Christian emperor, and the emperor had issued orders against the old public worship. In Alexandria, a quarrel over a temple broke out into a street fight.\n\nThe temple was the Serapeum, a great white building on a hill, dedicated to the god Serapis. It had colonnades and courtyards, and it also held a collection of books. Some people called it a daughter of the main library. When the order came, the bishop, Theophilus, took the temple and destroyed it. The statue of the god was broken, and the building was pulled down.\n\nNow I must be careful, because people today want this to be the end of the great library. Perhaps a historian a generation later reported that when he visited the temples, he found the bookcases empty. That suggests that whatever books the Serapeum held had already been taken, or sold, or lost. So I cannot tell you that thousands of volumes burned that day. I can only tell you that a place where scholars had gathered was ruined.\n\nAnd there were other wounds before it. About a hundred and twenty years earlier, the emperor Aurelian fought a war against the queen of Palmyra, and his soldiers fought in Alexandria's royal quarter, where the old Mouseion stood. The quarter was left in ruins. It is entirely possible that this was the greater blow. But no one wrote it down with a clear date and a clear book count, so it has slipped out of the popular story.\n\nWhat I learned from living through this is that a library is not only a building. It is a building plus a budget, plus a staff of scholars, plus a habit of copying the old scrolls before they rot. When the money goes, and the scholars go, and the copying stops, a library can die without a single fire. A fire then only writes the date on the gravestone.",
+  "opens": "history",
+  "bridgeIn": "When I was a girl, the Serapeum on the hill was still the finest temple in Alexandria, and then one day it was not.",
+  "closes": "history",
+  "bridgeOut": "Walls fall in an afternoon, but a library's real life ends in the years when people stop copying."
+ },
+ {
+  "id": "l09",
+  "teacher": "alkindi",
+  "title": "The caliph who is said to have burned the books",
+  "mood": "careful, calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "religion",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: The story that the caliph Omar, who reigned 634 to 644, ordered the books of Alexandria burned after the Muslim conquest of Egypt in about 641 is first recorded by Abd al-Latif al-Baghdadi around 1200 and Ibn al-Qifti in the early thirteenth century, almost six hundred years later; the saying that if the books agree with the Qur'an they are unnecessary and if they disagree they are harmful, and the detail of the books heating the city's baths for six months, appear in those late accounts; most modern historians regard the story as legend, partly because the main library had probably long since gone; some scholars note that the tale was later told by both admirers and enemies of Islam for their own reasons.",
+  "body": "I lived in Baghdad, in the ninth century, and I helped to gather Greek books and have them put into Arabic. So I take it a little personally when somebody says that my religion was born with a torch in its hand. Let me tell you what the story is, and how old it is, and what I make of it.\n\nThe tale goes like this. After the Muslim armies took Egypt, in about the year six hundred and forty-one, a general wrote to the caliph Omar and asked what should be done with the great library in Alexandria. The caliph is said to have replied: if the books agree with the book of God, they are not needed, and if they disagree, they are harmful, so destroy them. And the books, we are told, were then used as fuel for the public baths of the city, which took six months to burn through them.\n\nNow ask the first question a careful reader asks. Who tells it, and when? The answer is that it appears first in writers around the year twelve hundred, more than five and a half centuries after the events. Nobody who was in Egypt in the year six forty-one, no Christian chronicler, no Muslim historian of the conquest, mentions anything of the kind. Silence of that sort is loud.\n\nThe second question is: what was there to burn? By then, as you have heard, the royal quarter had been ruined, the temple on the hill had been pulled down, and the scholars had long been fewer. The bookshelves of the great library may well have been empty or nearly so.\n\nAnd the third question is: who gains from the tale? In later centuries, European writers who disliked Islam were happy to tell it, and some defenders of Islam told it too, to say that a bad caliph had been invented. A story that is useful to both sides is a story to be suspicious of.\n\nI do not say it is impossible that books were burned somewhere in that war. Books have been burned in every war. I say that the great, single, dramatic act is not supported by the record, and that the same people who built the House of Wisdom would have found it a very odd thing to do.",
+  "opens": "history",
+  "bridgeIn": "There is a famous story that a caliph named Omar ordered the books of Alexandria burned, and as a man who spent his life among books, I want to weigh it with you slowly.",
+  "closes": "philosophy",
+  "bridgeOut": "When a story is too useful to too many people, that is a good reason to ask who first wrote it down."
+ },
+ {
+  "id": "l10",
+  "teacher": "johnson",
+  "title": "The truest fire is neglect",
+  "mood": "sober, humane",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Papyrus scrolls last well only if kept dry and are recopied as they wear; Ptolemy VIII is reported to have expelled many scholars from Alexandria around 145 BC, and the scholar Aristarchus of Samothrace is among those said to have left; royal support for the library varied with the rulers; later periods of civil war, plague and money trouble reduced the number of scholars; the account is a general reconstruction by historians, with no single fatal date.",
+  "body": "Sir, I have spent my life among books, and I can tell you that they are in more danger from the heedless than from the wicked. A zealot must be organised to burn a library. A neglectful man need only be himself.\n\nConsider the usual book of the ancient world. It was a scroll of papyrus, which is made from a reed, and is a pleasant, supple, cheap and short-lived thing. In a dry cellar it may last for a long time. In a damp room it will rot. Even in good conditions the roll cracks where it is unrolled, and the ends wear. A library of scrolls is therefore a library of copies about to be needed. To keep a work alive it must be recopied by hand every few generations, and every recopying needs a scribe who is paid and a scholar who checks.\n\nNow, what happens to such a library when the money tightens? It does not blaze. It dwindles. The buyers of new scrolls retire. The scribes are sent away. The old rolls stay on their shelves and flake.\n\nThe scholars of Alexandria were fed and housed by the king. And kings are moody. It is reported that one of the later Ptolemies, about a hundred and forty-five years before Christ, drove out many scholars from the city after a political quarrel, and some of them are said to have gone to teach elsewhere. I give you that as a report, not a certainty. But think of its effect. When the learned men leave a library, it is a warehouse.\n\nIf you wish to blame a person for losing the books of Alexandria, I advise you not to look for a man with a torch. Look for the ordinary steward who decided that the roof could wait, and the clerk who decided the copying could wait, and the thousand reasonable and tired decisions that follow.\n\nThat is the truest fire, and it is slow, and it does not make a good story. But it is the one that has destroyed most of what has been lost.",
+  "opens": "economics",
+  "bridgeIn": "I once defined a fire as the effect of combustion, and a library fire is the one kind of fire that is always, in the end, a failure of attention.",
+  "closes": "literature",
+  "bridgeOut": "A library does not need an enemy, only a few years of nobody caring."
+ },
+ {
+  "id": "l11",
+  "teacher": "hypatia",
+  "title": "Hypatia, and the legend that grew over her",
+  "mood": "warm, steady, grave",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "astronomy"
+  ],
+  "source": "Original paraphrase. Facts: Hypatia of Alexandria, born between about AD 350 and 370 (dates are argued), daughter of the mathematician Theon, taught philosophy and mathematics and is reported to have written commentaries on Diophantus and Apollonius; the letters of her pupil Synesius ask her advice about making a hydroscope and an astrolabe; she was killed by a Christian mob in March AD 415 amid a dispute between the bishop Cyril and the prefect Orestes; the church historian Socrates Scholasticus says she was dragged from her carriage into a church and killed with ostraka, which can mean roof tiles or oyster shells; the stories that she died in or because of the library, that she was a lone scientist against religion, or that her death ended ancient science are modern legend; the surviving accounts differ on Cyril's personal role.",
+  "body": "I was my father's pupil. Theon, my father, was a mathematician and a teacher, and he taught me to love a clear problem. I grew up to teach in Alexandria, and it was a quiet, hard-working life, mostly spent explaining things to the sons of the well-to-do.\n\nLet me tell you what I think is true. I taught mathematics and a gentle sort of Platonic philosophy. I am said to have written commentaries on the great works of Diophantus on numbers and Apollonius on curves, and I helped my father with his work on Ptolemy's astronomy. My students came from different faiths, and some of them became Christian bishops. One of them, Synesius, wrote me warm letters, and in them he asks me to help him build a hydroscope for testing water, and to explain how to make an astrolabe, an instrument that models the sky. Those letters are my best evidence, and they show a woman at her bench with a pupil's request on the table.\n\nThen, in the year four hundred and fifteen, the city was torn by a quarrel between the bishop Cyril and the governor, Orestes, who was my friend. Rumours ran that I stood in the way of a settlement between them. A mob led by a church official called Peter caught me on my way home, dragged me from my carriage, and killed me. The historian Socrates tells it plainly, and says they used ostraka. That word can mean roof tiles, or it can mean oyster shells, and scholars still argue. He says that the deed brought no small disgrace on the city.\n\nNow hear the legends, and set them aside. It is said that I was killed in the great library, or that the library was burned that day. It is not so. By then the library had faded, and nothing in the old accounts joins my death to any fire. It is said that I was a lone champion of science against religion. But I had Christian students and friends, and my death was a political murder in a city divided by factions. It is said that with me the ancient world's learning ended. It did not. Scholars went on teaching in Alexandria for two hundred years.\n\nI would ask you to remember me smaller and truer. A teacher who loved geometry, who was asked for advice by a friend about a water instrument, and who was killed because she was a prominent person in a dangerous moment. That is sad enough. It does not need a bonfire.",
+  "opens": "mathematics",
+  "bridgeIn": "Let me tell you about a teacher who was killed in the street, and then about the legends that have been piled on her grave.",
+  "closes": "history",
+  "bridgeOut": "She deserves to be remembered as a teacher who was killed by politics, and not as a banner for stories she did not live."
+ },
+ {
+  "id": "l12",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: who burned the library of Alexandria? The philosopher's case",
+  "mood": "teasing, patient",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "logic",
+   "literature"
+  ],
+  "source": "Original paraphrase. Facts: Original writing in the spirit of Plato's Socrates. Facts: the Library of Alexandria was part of the Mouseion and declined over several centuries; several events are blamed, including the fire of 48 BC, the damage under Aurelian in about AD 272, the destruction of the Serapeum in AD 391 and the legend of Omar; historians generally think there was no single destruction.",
+  "body": "Friend, may I ask what we mean by the question? You say, who burned the library. But what is it that burned? Is a library its shelves, or its scrolls, or its readers, or its habits? If the shelves burn but the scrolls were moved, is the library burned? If the scrolls burn but a hundred copies sit in other cities, has anything been lost? And if the scholars are sent away, and the roof stands, is the library not already dead?\n\nNotice how the question assumes an answer. It supposes that the library was a single thing, which was alive one day and dead the next, and that there must therefore be a murderer. But perhaps a library is more like a river than a statue. You cannot say who stopped a river if the springs dried up and a hundred farmers drew off a little each.\n\nLook at the suspects we are offered. A conqueror, in a harbour fire. An emperor, in a war. A bishop, in a temple. A caliph, in a story. Each tale gives us the satisfaction of one name. Each one lets the rest of us off. And I notice that the tales are told by different people to blame different enemies: one man blames the Romans, another the Christians, another the Muslims. Whenever I find that a story points a different finger depending on who tells it, I ask whether the story is about the library at all.\n\nI am not saying nothing was burned. I am saying that the question is a bad one. It is like asking who killed the old man, when the old man died of a long life. A better question is: what keeps a library alive, and what happens when each of those things fails?\n\nI leave the historians to find out whether I am right, since they love dates. But I shall be surprised if their dates agree with the story.",
+  "opens": "philosophy",
+  "bridgeIn": "The question for this round is who burned the great library of Alexandria, and philosophy speaks first, and begins by being rude to the question.",
+  "closes": "history",
+  "bridgeOut": "Let the historians now bring their evidence, and we shall see whether it finds a culprit or only a cause."
+ },
+ {
+  "id": "l13",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: who burned the library of Alexandria? The historian's case",
+  "mood": "robust, kindly",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "archaeology",
+   "politics"
+  ],
+  "source": "Original paraphrase. Facts: Original writing. Facts: Caesar's harbour fire of 48 BC (Plutarch, Cassius Dio); Aurelian's campaign in Alexandria around AD 272; the destruction of the Serapeum in AD 391; the Omar story first recorded about six centuries after the conquest; Strabo describes the Mouseion around 20 BC; the decline of funding and scholars over centuries; historians generally reject a single destruction.",
+  "body": "Socrates is quite right that nobody burned the library in the way the story says. But he is wrong if he thinks that a historian has nothing to offer. Let me do my business and list the suspects, with the evidence beside each, and let the court decide.\n\nSuspect one is Caesar, in the year forty-eight before Christ. There was a fire. The sources say it reached warehouses with books, and perhaps part of the collection. The case for the prosecution is real but small, since the Mouseion is still described as working afterwards. Verdict: a wound, not a death.\n\nSuspect two is the emperor Aurelian, around the year two hundred and seventy-two, whose army fought in the royal quarter. The quarter was damaged, and the Mouseion stood in it. The evidence is thin, but the location is exactly right. Verdict: perhaps the heaviest blow, and almost forgotten.\n\nSuspect three is the bishop Theophilus, in three hundred and ninety-one, who destroyed the temple of Serapis. We know the temple fell. We do not know how many books it still held. Verdict: a real destruction, but of uncertain contents.\n\nSuspect four is the caliph Omar. The charge first appears nearly six hundred years after the supposed crime, in no contemporary record. Verdict: not proven, and probably a legend.\n\nNow add the accused that is not a person: the long failure of funds, the exile of scholars, and the rotting of papyrus that nobody recopied. It has no name and no date, and it did the most damage.\n\nSo I side with the philosopher on one thing and part from him on another. He is right that there is no single culprit. But I say that we should still do the work, one fire at a time, because a historian who gives up on dates gives up on the truth.\n\nTake care to hold two thoughts together. The great library was not burned in one night, and some of its books really were burned, on several nights, by several hands.",
+  "opens": "history",
+  "bridgeIn": "The historians answer from the record, and I must begin by agreeing with a philosopher, which I do not enjoy.",
+  "closes": "philosophy",
+  "bridgeOut": "So the historian's answer is that there was no single fire, but there were real fires, and each deserves its own careful date."
+ },
+ {
+  "id": "l14",
+  "teacher": "vitruvius",
+  "title": "Pergamon, the rival on the hill",
+  "mood": "brisk, practical",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "architecture",
+   "education",
+   "politics"
+  ],
+  "source": "Original paraphrase. Facts: The Attalid kings of Pergamon in Asia Minor, especially Eumenes II (reigned 197 to 159 BC), built a large library attached to the sanctuary of Athena; its ruins survive; ancient writers place its size at about two hundred thousand scrolls, a number that is uncertain; Vitruvius mentions the rivalry between Ptolemaic and Attalid libraries in the preface to Book 7; the story that the Ptolemies stopped exporting papyrus to hinder Pergamon is told by Pliny the Elder, citing Varro, and is doubtful; the Pergamon Altar is now in Berlin.",
+  "body": "I am an architect, and architects tend to remember buildings before books. But a library is a building that has to hold up under the weight of its own contents, and Pergamon's was a fine one.\n\nPergamon was a city in the west of what is now Turkey, built on a steep hill above a river valley. Its kings, the Attalids, were rich from silver and trade, and they wanted to be seen as the new Athens. On the top of the hill they built a sanctuary to Athena, with colonnades along the edge, and in the rooms behind one of the colonnades they placed their library. You can still see the foundations. Beyond the rooms, the hill drops away to the plain. A reader could walk out of the reading room into the sun and look at the whole valley.\n\nWhy did the Attalids build it? Competition. Alexandria already had the best library in the world, and the king Eumenes the Second decided to build a second best that was worth visiting. The two courts competed for scholars and for scrolls. Writers of the time say that Pergamon held about two hundred thousand volumes, but that is a round number that probably grew in the telling.\n\nHere is the part you should hold loosely. Pliny the Elder, who is citing an earlier writer, Varro, says that the king of Egypt, jealous of Pergamon, stopped exporting papyrus, so that the Attalids had to find another material. And that, says the story, is how parchment came to be. It is a charming explanation, and I would be wary of it. Parchment was already used in other places for centuries, and Pergamon more likely developed and made it famous.\n\nNotice one more thing about the building itself. Wooden shelves in a stone room, close to the sun, were a risk, and the room needed to be kept dry. Architects have always had to think about how to keep a book alive, as well as how to make a roof.\n\nWhen Pergamon was later absorbed into the Roman world, its books were scattered, and what became of them nobody can say.",
+  "opens": "history",
+  "bridgeIn": "Let me tell you about a library built on a mountain top, by a king who did not want Egypt to have all the glory.",
+  "closes": "engineering",
+  "bridgeOut": "A rivalry between two kings built two libraries, and that is still a fair way to get a library built."
+ },
+ {
+  "id": "l15",
+  "teacher": "pliny",
+  "title": "The skin that outlasted the reed",
+  "mood": "curious, gentle",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "science",
+   "engineering",
+   "agriculture"
+  ],
+  "source": "Original paraphrase. Facts: Pliny the Elder (AD 23 or 24 to 79) describes the making of papyrus in his Natural History; parchment is prepared from the skin of sheep, goats or calves, by soaking in lime, scraping, stretching and drying; the finer calfskin is called vellum; parchment can be written on both sides, folds into a codex, resists damp better than papyrus, and can be scraped and reused; the name comes from Pergamon, though skin was used for writing long before; the shift from the roll to the codex took place mainly between about the first and fourth centuries AD.",
+  "body": "In my time the book was a roll. You held it in two hands, with the right hand winding and the left unwinding, and you read a column at a time. I have described how it was made, from the pith of a reed that grows along the Nile, sliced in thin strips, laid in crossed layers, pressed, dried and polished with a shell. It was a lovely thing to write on, but it had faults.\n\nPapyrus is brittle when dry and mouldy when damp. It is best on one side only. A long work needs many rolls, and to find a passage in the middle of a roll you must unwind half of it.\n\nNow think about the skin of an animal. A sheep, a goat, or best of all a calf, is flayed, and the skin is soaked in a bath of lime for days to loosen the hair. Then it is scraped, stretched on a frame, and scraped again as it dries until it is thin and smooth and almost white. That is parchment, and the finest calf kind is called vellum. The name comes from Pergamon, where it was made famous.\n\nHere is what skin does that reed does not. You can write on both sides. You can fold the sheets and sew them in a stack, and so you get a codex, the shape of the modern book, where you can open the page you want in a moment. A skin shrugs off damp far better than papyrus. And, most surprising of all, you can scrape it. A writer who has finished with a page can rub away the ink with pumice and a knife, and write something else on top.\n\nThat last gift is the one that makes me thoughtful. It meant that books could be saved by being made of something precious, and also lost by being reused. In the years after my time, the codex slowly took over from the roll. By the end of the fourth century most new books were being made as codices, usually of parchment.\n\nSomething that is rare and valuable lasts, and gets handed down. And something that can be reused, will be.",
+  "opens": "engineering",
+  "bridgeIn": "I wrote a great many pages on papyrus, and I must admit that the humble skin of a calf eventually won the argument.",
+  "closes": "history",
+  "bridgeOut": "The best invention in a library is often the one that makes the old book easy to keep and easy to reuse."
+ }
+]

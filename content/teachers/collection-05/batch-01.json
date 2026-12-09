@@ -1,0 +1,116 @@
+[
+ {
+  "id": "l01",
+  "teacher": "ashurbanipal",
+  "title": "Ashurbanipal, the king who wanted to read everything",
+  "mood": "warm, proud",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "archaeology",
+   "literature",
+   "education"
+  ],
+  "source": "Original paraphrase. Facts: Ashurbanipal ruled Assyria from about 669 BC; his palace library at Nineveh held tens of thousands of clay tablets and fragments; he boasted, in his own inscriptions, of being able to read tablets from before the flood; Nineveh fell to a Babylonian and Median alliance in 612 BC; the tablets were excavated by Layard and Rassam from 1849 into the 1850s; George Smith read a flood story among them in 1872; roughly thirty thousand tablets and fragments are in the British Museum. The boast about the flood is the king's own and is reported, not independently checked. The Smith undressing anecdote is a famous story and is not secure.",
+  "body": "Come and sit down. I am not a gentle king by reputation. My armies were fierce, and I will not pretend otherwise tonight. But I want to tell you about the other side of me, the side that carried a reed pen.\n\nMost kings of my time could not read. I could. I say so on my own monuments, in my own name, and I admit that kings are not famous for modesty, so weigh that claim as you would any boast. I said that I learned the scribal art, that I studied the signs of the heavens, and that I could read tablets written before the great flood. That last claim is the king's own word, reported to you by me, and I cannot prove it. But the hunger behind it was real.\n\nSo I gathered. My scribes copied tablets from the old temples of Babylon, and where they could not copy, they carried the originals home. In my palace at Nineveh there were hymns and omens, medical recipes, lists of stars, spells against bad dreams, letters, and the poem of Gilgamesh, whose king walked the walls of Uruk long before I was born. Everything was kept in rooms, in baskets and on shelves, with labels pressed into the clay. A scholar who wanted the tablets about the moon could be sent to the right room.\n\nWhy did I do it? Partly for the gods, because omens told a king what to do, and a king with a better library of omens was a king who worried less. Partly for pride. And partly, I think, because a person who reads all the old sayings of the world begins to feel that he has met everyone.\n\nNow listen to what happened next, because it is the strangest part. After my death my empire fell fast. In the year six hundred and twelve, Nineveh was sacked and burned. The roofs came down, and the library fell with them into a heap. And the fire, which would have destroyed a shelf of papyrus in an hour, did something kind to clay. It baked it. Tablets that had dried in the sun were fired hard in the burning, and they lay under the rubble for more than two thousand years.\n\nIn the eighteen-forties and fifties, English diggers, among them Austen Henry Layard and Hormuzd Rassam, dug into the mounds across the river from Mosul, and the tablets came out by the crate. At first nobody could read them. Then, in eighteen seventy-two, a man named George Smith, working in the British Museum, found one that told a story of a great flood, and a man who built a boat, and a dove sent out to look for land. Smith is said to have been so excited that he began to undress in the Museum. I would not swear to that anecdote, but I love it.\n\nSo the book-hungry king of a burned city became the reason the oldest great story in the world was found again. I did not plan that. No librarian can plan the survival of a collection. All you can do is gather well, and hope that the fire is kind.",
+  "opens": "history",
+  "bridgeIn": "In the seventh century before Christ, a king of Assyria decided that the best way to rule the world was to read it.",
+  "closes": "literature",
+  "bridgeOut": "A library begins as one person's hunger, and that hunger can outlast the city that fed it."
+ },
+ {
+  "id": "l02",
+  "teacher": "ashurbanipal",
+  "title": "The fire that bakes clay",
+  "mood": "quiet, wondering",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "archaeology",
+   "science",
+   "engineering"
+  ],
+  "source": "Original paraphrase. Facts: Clay tablets dried in the sun are fragile; when Nineveh burned in 612 BC the heat baked many of them hard; papyrus and parchment burn or rot; this is a general archaeological observation, not a claim about every tablet.",
+  "body": "Fire is the great enemy of books. Every librarian fears it. A shelf of papyrus scrolls will go up in the time it takes to tell you so, and a leather book chars into a lump.\n\nBut clay is different. A tablet pressed fresh and left to dry in the sun is hard, but it is brittle, and water would soften it. Put that same tablet in a burning building and the heat does what a potter's kiln does. It fires the clay. It turns a sun-dried tablet into something close to a brick.\n\nSo when my city burned, a good part of my library was made tougher by the very disaster that ended it. Many tablets broke when the roof fell, and that is why a scholar today spends years fitting fragments together like a jigsaw. But what remained was hardened for the long wait in the dark.\n\nI do not say this to praise fire. I say it because the story of lost libraries has a twist in it. What was kept safe was not always what was loved most. It was what happened to be made of the right material, in the right place, on the right day.",
+  "opens": "science",
+  "bridgeIn": "Here is a small oddity that I have never stopped enjoying.",
+  "closes": "history",
+  "bridgeOut": "Remember that when you worry about what survives, because the answer is sometimes the opposite of what you would guess."
+ },
+ {
+  "id": "l03",
+  "teacher": "herodotus",
+  "title": "The ships that were searched for books",
+  "mood": "amused, dry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "education",
+   "economics"
+  ],
+  "source": "Original paraphrase. Facts: Galen, writing in the second century AD, reports that Ptolemy III borrowed the official Athenian copies of Aeschylus, Sophocles and Euripides, put down a large deposit of fifteen talents, and kept the originals, returning copies; Galen also reports that books found on ships arriving at Alexandria were seized and copied; these are stories reported long after the event and may be exaggerated; the Library of Alexandria was part of the Mouseion founded under the first Ptolemies in the early third century BC.",
+  "body": "I have always said that a historian should report what he is told, and should say plainly when he does not believe it all. So let me report what is told about Alexandria, and you may keep your own counsel.\n\nThe kings of Egypt who followed Alexander, the Ptolemies, wanted the finest library in the world. A king cannot simply write all the books, and so he must find them. The doctor Galen, who lived centuries later, tells two stories about how they did it.\n\nIn the first, every ship that came into the harbour was searched for books. The books were taken to the library and copied, and then, says Galen, the owners were given the copies and the library kept the originals. Imagine arriving in the greatest port in the world with a favourite scroll in your luggage, and being handed a neat duplicate, and a smile.\n\nIn the second story, the king asked Athens for the official copies of the great tragedies, those of Aeschylus, Sophocles and Euripides. The Athenians, who guarded those texts as civic treasures, lent them against a deposit of fifteen talents of silver, a vast sum. The king had fine copies made, sent the copies back, and told them to keep the money. The originals stayed in Egypt.\n\nNow, am I sure of these stories? I am not. Galen tells them at a distance of four hundred years, and a good tale about a clever king improves with every retelling. But even if they are exaggerated, notice what they agree about. Everyone who told them believed that a great library is gathered, not discovered, and that the gathering is a mixture of money, cunning and a little shamelessness.\n\nIt is a useful thing to remember when anyone tells you that learning is a purely noble business.",
+  "opens": "history",
+  "bridgeIn": "The Ptolemies of Egypt had a plan for filling a library, and the plan was to treat every visitor as a possible supplier.",
+  "closes": "economics",
+  "bridgeOut": "A collection built by confiscation is still a collection, but it teaches us to ask how any library got its books."
+ },
+ {
+  "id": "l04",
+  "teacher": "callimachus",
+  "title": "Callimachus makes a list of everything",
+  "mood": "dry, affectionate",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "education",
+   "logic"
+  ],
+  "source": "Original paraphrase. Facts: Callimachus of Cyrene worked in Alexandria in the third century BC, was a poet and scholar, and compiled the Pinakes, a catalogue of authors and their works in Greek literature, sorted by kind of writing and then by author, with short biographical notes and line counts; the Pinakes is lost and survives only in quotations; the saying that a big book is a big evil is widely attributed to him and is reported in later sources; whether he was ever head of the library is uncertain.",
+  "body": "I was a poet, you see, and a fussy one. I liked short poems, neat poems, poems in which every word had been rubbed smooth like a pebble. There is a saying that is credited to me, and I will tell you it is credited, not proven: a big book is a big evil. If I did say it, I said it with a smile, and I had a long beard of scrolls to answer for.\n\nNow let me describe my difficulty. The library at Alexandria was growing every year. Scrolls came in by the boatload. Some were labelled, some were not. Some had been copied badly, so that three scrolls with different titles held the same speech. Some authors shared a name. A scholar who asked for a work on medicine might be handed a poem.\n\nSo I sat down, and I began to write a catalogue. I called it the Pinakes, which means tablets, or tables, and I set out to list every author whose work was in the library and everything that author had written. I sorted the writers into groups: poets, dramatists, historians, philosophers, orators, doctors, and a drawer of miscellaneous. Within a group I put the names in order. After each name I gave a few lines of life: where he came from, who his father was, who taught him, and how many lines each book contained.\n\nWhy the count of lines? Because a scribe is paid by the line, and because a scroll with half its lines missing is a damaged scroll, and the count lets you know it.\n\nI must be honest about one thing. The Pinakes is lost. My catalogue of the books is itself a lost book. What we know of it is scraps, quoted by later scholars who wanted to settle some point about an author's works. That is a joke the universe plays on librarians.\n\nBut the idea did not die. When you open a library catalogue today, you are using a distant descendant of mine. It sorts by kind, it sorts by name, it tells you who wrote what. It says that a book is not truly kept until somebody knows where to look.",
+  "opens": "literature",
+  "bridgeIn": "Imagine a library so large that nobody can find anything in it, and then imagine me, the person given the job.",
+  "closes": "history",
+  "bridgeOut": "Every library is a promise that a thing can be found again, and I kept that promise on a great many scrolls."
+ },
+ {
+  "id": "l05",
+  "teacher": "eratosthenes",
+  "title": "The librarian who measured the Earth",
+  "mood": "bright, clear",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "astronomy",
+   "mathematics"
+  ],
+  "source": "Original paraphrase. Facts: Eratosthenes of Cyrene, a head of the Library of Alexandria in the later third century BC, is reported by Cleomedes to have compared the noon shadow at Alexandria with the report that at Syene, at the summer solstice, the sun lit the bottom of a deep well; the shadow angle at Alexandria was about one fiftieth of a circle; the distance was about five thousand stadia; this gives about 250,000 stadia round; the length of the stadion he used is uncertain, so how close his result was to the true figure cannot be known exactly; the story of the well is reported by later writers.",
+  "body": "I like to begin with a rumour. Someone returned to Alexandria from the south and mentioned that in a town called Syene, at noon on the longest day of the year, the sun shines straight to the bottom of a deep well. No shadow at all. The sun is directly overhead.\n\nNow, in Alexandria, on the same day at the same noon, a vertical stick does cast a shadow. A small one, but a real one. That nagged at me, as small things do.\n\nThink about what it means. If the Earth were flat, the sun's rays would hit both places at the same angle, and the shadows would match. But they do not. So the Earth must curve, and the sun is so far away that its rays arrive almost parallel. Then the little difference in the shadows tells me how far round the curve I have walked between the two towns.\n\nI measured the shadow of my stick. It came out at roughly one fiftieth of a full circle. So the distance between Alexandria and Syene is one fiftieth of the way round the Earth. And travellers, and royal surveyors whose steps were counted, told me that the distance was about five thousand stadia. So the whole way round must be fifty times that.\n\nIt is a clean and simple argument, and what I love about it is that it needs no instrument more advanced than a stick, a rumour, and the patience to think.\n\nI should be careful about how well I did. The stadion, the unit I used, was not the same everywhere, and we do not know exactly which length I meant. So you may hear people say that I was right to within a percent or two. That may be so, or it may be an accident. What is certain is the method, and the method is a gift.\n\nA library is not only a place that keeps what people already know. It can be a place where a person puts two facts side by side and sees a new one.",
+  "opens": "science",
+  "bridgeIn": "Here is how a librarian once measured the whole world with a stick and a rumour about a well.",
+  "closes": "mathematics",
+  "bridgeOut": "The size of the Earth was found by a person who sat in a library and believed a traveller's story."
+ },
+ {
+  "id": "l06",
+  "teacher": "euclid",
+  "title": "No royal road",
+  "mood": "short, wry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "education",
+   "philosophy"
+  ],
+  "source": "Original paraphrase. Facts: Proclus, writing in the fifth century AD, tells that Ptolemy asked Euclid whether there was a shorter way to geometry than the Elements, and Euclid replied that there is no royal road to geometry; the same story is told of Menaechmus and Alexander; it is a traditional anecdote, not secure history.",
+  "body": "The story goes like this. The king, who was a busy man, asked whether there was an easier way to learn geometry than going through all my Elements, line by line. I am said to have replied that there is no royal road to geometry.\n\nI should say that the same reply is told about another teacher and another king, so the story is probably a travelling one, told wherever a clever person has to be polite to a powerful one. Take it as a story.\n\nStill, it was told in Alexandria for good reason. The library there held an enormous quantity of writing, and the king might have supposed that to own the scrolls was to own the understanding in them. But a scroll is only a note left by a mind. To receive what it says, another mind has to do the work.",
+  "opens": "history",
+  "bridgeIn": "There is a story that the king of Egypt once asked me for a shortcut.",
+  "closes": "mathematics",
+  "bridgeOut": "Some things in a great library can be copied, but the understanding has to be walked."
+ }
+]
