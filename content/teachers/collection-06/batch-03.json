@@ -1,0 +1,162 @@
+[
+ {
+  "id": "t017",
+  "teacher": "vonguericke",
+  "title": "Von Guericke and the horses that could not pull two bowls apart",
+  "mood": "jovial",
+  "thread": "core",
+  "subjects": [
+   "engineering",
+   "history",
+   "natural philosophy",
+   "politics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "In the town of Magdeburg, in the middle of the seventeenth century, a burgomaster did something that sounds like a circus act and is really a lesson in the weight of the sky.",
+  "bridgeOut": "Sixteen horses pulling, and the only thing holding the two halves together was an invisible, patient, everyday weight of air.",
+  "source": "Original writing in the spirit of Otto von Guericke. Basis: Guericke (1602 to 1686), mayor of Magdeburg, survived the sack of the city in 1631, built air pumps from about 1650, and described the hemisphere demonstrations in his book of 1672 and in Kaspar Schott's book of 1657; a public demonstration before the Emperor at Regensburg in 1654 is reported; the number of horses varies between accounts; the hemispheres were roughly half a metre across, and copies vary.",
+  "body": "I am Otto von Guericke, and for thirty years I was a mayor, which is a job that leaves little time for physics. I was a diplomat and an engineer, and I had a stubborn belief, which I had held since the horrors of my young manhood, that empty space was real.\n\nLet me tell you about my youth. In sixteen thirty-one, the city of Magdeburg was stormed, burned, and nearly destroyed, and most of its people died. I lived, and I rebuilt, and I began to ask large questions about the world, like what lies between the stars. Is it a solid? Is it nothing? Aristotle said nothing could not be. I was not so sure.\n\nI made a pump. My first attempt was a wooden barrel, which I filled with water, sealed, and began to pump out from the bottom. The air rushed in through the wood with a loud whistle, and the barrel creaked. I tried a copper sphere, and it crumpled like paper. Eventually I made a sphere strong enough, with a valve and a close-fitting pump, and I drew out the air.\n\nThe famous experiment is the one with two bowls. I had two hemispheres of copper, each about the size of a very large mixing bowl, with a ring of greased leather between them to seal the join. I pumped the air out of the globe they made. Nothing held them but the pressure of the outside air, pressing on all sides. And then I invited horses. Eight on one side, eight on the other. They pulled, and pulled, and nothing moved. At last, with a crack like a gun, the halves came apart. Then I opened the valve, and let the air back in, and a child could have lifted them with one hand.\n\nYou will read that I first did this before the Emperor at Regensburg in sixteen fifty-four. I believe that one. The number of horses is another matter, and varies from sixteen to a good many more in different accounts, so take any exact number with a smile.\n\nWhy could they not pull it apart? Because the outside air was pressing on every part of the surface, with about fifteen pounds of weight on every square inch. Over the whole sphere, it added up to more than a tonne. Remove the air inside, and nothing pushed back.\n\nThere is a small point I like to tell, which is that the hemispheres themselves did not matter. They were only handy. What mattered was that a crowd could see it. Ordinary people had no idea that the air weighed anything. They moved through it all day, like fish through water. A pair of copper bowls and sixteen horses taught them in an afternoon, and nobody forgot it. I came to think that a good demonstration is as important as a good theory, because a theory can only change the minds of the people who read it, and a horse cannot be argued with.\n\nI think I enjoyed the show a little too much. But a lecture that people remember is not a bad thing."
+ },
+ {
+  "id": "t018",
+  "teacher": "vonguericke",
+  "title": "The weather-glass that foretold a storm",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "geography"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "I made a second discovery, almost by accident, with a tall tube of water fixed to the wall of my house.",
+  "bridgeOut": "Even now, a sailor who taps his glass is doing what I did, with a smaller tube.",
+  "source": "Original writing in the spirit of Otto von Guericke. Basis: Guericke built a tall water barometer on his house in Magdeburg and noted that its level changed with the weather; the story that he forecast a storm in 1660 is a traditional one and is not well documented.",
+  "body": "I fixed a long tube of water to the side of my house in Magdeburg, with its lower end in a barrel. On top of the water I floated a little wooden man, who stood up above the roof where passers-by could see him.\n\nOver the days, my little man rose and fell. He sank before rain and rose when the sky cleared. The weight of the air was changing from day to day, and the weather was tied to it. It is the fact that Torricelli had found in mercury, but made big enough for a whole street to see.\n\nThere is a story that in sixteen sixty my man dropped lower than anyone had ever seen him, and I warned the neighbours of a great storm, and it came. I cannot find a good record of this, and it has the shape of a story people like, so take it with a pinch of salt."
+ },
+ {
+  "id": "t019",
+  "teacher": "boyle",
+  "title": "Boyle and the bell that would not ring in the jar",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "music",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "literature",
+  "bridgeIn": "For anyone who lives by listening, there is no experiment about the void more pleasing than the one with a bell in a glass jar.",
+  "bridgeOut": "Silence in the jar is a small rehearsal of the silence in the sky.",
+  "source": "Original writing in the spirit of Robert Boyle. Basis: Boyle and Robert Hooke built an improved air pump in 1658 to 1659, prompted by Guericke's work as described by Kaspar Schott; Boyle's New Experiments Physico-Mechanicall (1660) report a flame going out, animals failing, and a ticking watch growing faint as the air was removed; Francis Hauksbee refined the bell experiment in 1705; the law linking pressure and volume of a gas was published in 1662.",
+  "body": "My name is Robert Boyle. I was an Irishman who lived most of his life in England, and I was lucky enough to be rich, which allowed me to spend my money on glass. In sixteen fifty-nine, with the help of a quick-handed young assistant named Robert Hooke, I built a very good air pump, based on the one that Otto von Guericke had made, and a large glass globe to put things in.\n\nWhat can you do in a jar with the air taken out? We tried everything. A lit candle goes out, which shows that a flame needs air. A coal glows and then fades. A small bird begins to gasp and droop, and when we let in the air, it revives. I did not enjoy the experiment on the bird, and I record it only because it is the truth.\n\nBut my favourite experiment was about sound. We hung a watch, a ticking one, inside the jar on a thread, and began pumping out the air. As the air thinned, the ticking grew fainter. It did not stop entirely, and that puzzled us. I suspected that the thread and the pump were carrying some sound, as a table carries a knock. Later in the century, another man, Hauksbee, improved the experiment with a bell on a silk cord. The sound faded almost to nothing. I like to think of it as a very polite silence.\n\nNow that is a lesson for the ears. Sound is not a thing that crosses empty space. It is a pushing, a ripple, passed from one bit of air to the next, like a nudge passed along a line of people. With no air to pass it along, the ripple cannot travel. That is why, far above the sky, where there is almost no air at all, a person could shout and not be heard even from a metre away.\n\nThere was another discovery in the jar. If you squeeze a quantity of air into half the room, it pushes back twice as hard. I called this the spring of the air, because air behaves like a coiled spring. A friend and I worked it out with a bent glass tube and a lot of mercury, and in sixteen sixty-two I published it. The pattern has been called by my name ever since, and I will allow that, though I am quite sure Hooke helped.\n\nWhat I wish most for you to keep is this: a vacuum is not a mystery that must be feared. It is a room we can build, and visit, and learn from."
+ },
+ {
+  "id": "t020",
+  "teacher": "huygens",
+  "title": "Huygens and the sea that light needs",
+  "mood": "thoughtful",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "A wave needs something to wave in, or so thought every sensible person of my time.",
+  "bridgeOut": "So the empty room, so lately made, was at once filled again by an idea.",
+  "source": "Original writing in the spirit of Christiaan Huygens. Basis: Huygens, Treatise on Light (written 1678, published 1690), proposed that light is a wave travelling through an ether that fills even the apparently empty space of a vacuum pump or a Torricellian tube; light was known to pass through the space above mercury in a barometer.",
+  "body": "I am Christiaan Huygens, and I spent much of my life thinking about two things that look rather different: pendulum clocks and the nature of light.\n\nI was one of those who believed that light is a wave, a kind of ripple, as sound is a ripple. This was not obvious. Newton, whom I respected, thought light was a stream of tiny particles. But consider: when two beams of light cross, they pass through each other without a collision. Particles would jostle. Waves can pass through one another. That was one of my reasons.\n\nBut a wave raises a question. A ripple on a pond is made of water. A sound is made of air. What is light made of? What is it a ripple in?\n\nHere the experiments of my friends in the vacuum got in the way. Boyle's jar and Guericke's globe could be emptied of air until a bell could not be heard. Yet you could still see through the jar. The candle on the table still shone through the glass, which was empty. And the light of the Sun reached us, across space that, by all accounts, had nothing in it.\n\nIf light is a wave, and a wave needs a medium, then something must remain in the jar when the air has gone. I proposed that it was a very fine, very elastic substance, which I called ether, an old word from the Greeks, that fills the jar, and the space between the stars, and passes through the glass. It is what the light ripples in.\n\nI did not invent this idea out of thin air, if you will pardon the phrase. I took it from a long tradition that went back to Aristotle's fifth element, and Descartes' subtle matter. But I gave it a job: to carry light, as air carries sound.\n\nI will tell you honestly that I could not prove it. I could only say that if light is a wave, then such a thing must exist. The idea would last for two hundred years, and then, in a laboratory in Ohio, an experiment would look for it, and fail to find it."
+ },
+ {
+  "id": "t021",
+  "teacher": "blackstone",
+  "title": "Blackstone and the complaint of sixteen horses",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "law",
+   "history",
+   "economics",
+   "English literature"
+  ],
+  "opens": "law",
+  "closes": "science",
+  "bridgeIn": "A petition was once brought before me, in a manner of speaking, by a team of sixteen horses.",
+  "bridgeOut": "The court accordingly found for the horses, awarded them oats, and reserved judgment on the air.",
+  "source": "Original satire. Blackstone never heard any such petition, and the scene is invented. Basis: Guericke's hemisphere demonstration with teams of horses; the legal maxim quoted in Blackstone's Commentaries, that whoever owns the soil owns it up to the heavens, and the common-law idea that air is common to all.",
+  "body": "The petition was presented to me, in a court that exists only in this lecture, in the autumn of sixteen fifty-four. A spokes-horse stood on four legs at the bar and, after a short, dignified whinny, indicated by the position of his ears that he wished to complain.\n\n\"Sir William,\" said the clerk, reading from a document written in a very large hand, \"the petitioners are sixteen horses, employed by the Burgomaster of Magdeburg, who allege that they were required to pull apart two copper bowls, which they could not separate, although nobody was holding them.\"\n\n\"Nobody?\"\n\n\"The bowls were held together, the horses say, by nothing.\"\n\nI called for the Burgomaster. He came, in a large hat, and explained that the bowls were held by the pressure of the air.\n\n\"The air,\" I said, \"is not a party to the proceedings. I observe that it is not named in the writ. Is the air a person at law?\"\n\n\"It is not, my lord. It is a substance.\"\n\n\"Then in what capacity is it pressing? There is a maxim in our law, Mr Burgomaster, that he who owns the soil owns it up to the heavens. Does the owner of the soil of Magdeburg also own the air above it, and is he therefore responsible for its weight?\"\n\nThe Burgomaster said that he was only the mayor, and the air was the property of nobody. I confirmed that this was the law. The air, I said, is common to all, like the highway, and its burdens lie where they fall.\n\n\"Then,\" said the spokes-horse, through the clerk, \"we are claiming damages from nobody, for being pulled in two directions at once by something that cannot be sued.\"\n\n\"Madam, sir,\" I said, for it was not clear, \"I find that your complaint is well founded in nature and badly founded in law. I note, moreover, that you have been pulling against yourselves. Eight on one side and eight on the other. That is not an injury. That is a dispute within the firm.\"\n\nI must tell you again what is true. The scene is mine. The horses were real, in some tellings, and the Burgomaster was real, and the pressure of the air was real. The petition was my own invention, and the oats."
+ },
+ {
+  "id": "t022",
+  "teacher": "vitruvius",
+  "title": "Ctesibius and the pump that proved the air was something",
+  "mood": "practical",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "architecture",
+   "history",
+   "natural philosophy"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "Long before anybody argued about the void, an engineer in Alexandria was quietly using the air as a tool.",
+  "bridgeOut": "A thing you can push, compress and make sing is a very odd sort of nothing.",
+  "source": "Original writing in the spirit of Vitruvius. Basis: Vitruvius, On Architecture, book 10, which credits Ctesibius of Alexandria (third century BC) with a force pump and a water organ, in which air is pressed into pipes; Vitruvius's text is known in several public domain translations, but no quotation is used here.",
+  "body": "I am Vitruvius, an architect and engineer, and in the tenth book of my work I wrote about machines. Let me introduce you to my favourite, because it belongs to the story of nothing.\n\nCtesibius of Alexandria was a barber's son, or so the tale goes, who lived about two hundred years before me. According to the story, he discovered a lot about air from a mirror in his father's shop. A lead weight on a cord, hidden in a tube, dropped as the mirror was raised, and it made a squeaking noise. He noticed that the sound was made by the air being pushed out, and that air could be pressed and made to do work. That is a tale told many times, and I would not swear to it.\n\nWhat is certain is that he built things with air. One was a force pump: two bronze cylinders, with pistons that go down and up, and little valves that open one way only. The pistons push water through a pipe, and the valves stop it running back. A fire engine, in effect. Another was a water organ. The water presses air into a chest, the player presses a key, and the air runs into a pipe, and a note sounds. It was loud, and it was played at public shows.\n\nDo you see what is interesting about this? The organ is a machine for making a sound out of air. You can push on air, and it pushes back. You can squeeze it into a smaller room, and it springs open again. That is quite a lot of behaviour for a nothing.\n\nI did not suppose, any more than my masters did, that air was a mere thing like a stone. But I could feel it, and put it to work. And when later philosophers argued whether air was a body, I think a person who had played a water organ would have said: of course it is."
+ },
+ {
+  "id": "t023",
+  "teacher": "faraday",
+  "title": "Faraday and the glow in the glass",
+  "mood": "bright",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "chemistry",
+   "history",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "If you take the air out of a glass tube, and put electricity in, something remarkable happens.",
+  "bridgeOut": "Every neon sign and every old radio valve is a descendant of that small purple glow.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday studied electric discharge through rarefied gases in the 1830s and noticed a dark gap near the negative electrode, now called the Faraday dark space; later glass tubes of this kind were made by Heinrich Geissler; J. J. Thomson identified the electron in 1897; Georges Claude introduced neon lighting in 1910.",
+  "body": "My name is Michael Faraday. I was a bookbinder's apprentice, and I became a lecturer at the Royal Institution in London, where my main job was to make science glow, sometimes literally.\n\nIn my laboratory, I took glass tubes, with a metal plate sealed into each end, and pumped out most of the air. Then I connected a source of electricity to the plates. In ordinary air, the electricity jumps across in a short, noisy spark. But in a tube from which most of the air has been removed, something gentler happens. A soft glow fills the tube, purple or pink, stretching along it like a ribbon.\n\nAnd I saw a strange thing. Near the negative plate, there was a dark gap, where nothing glowed. People call it the Faraday dark space now, which is a bit generous, because I only noticed it. But what a thing to notice. Take away almost all the air, and you do not find nothing. You find a new kind of light, and a new kind of dark.\n\nAfter my time, a skilled glassblower named Geissler made beautiful sealed tubes, filled with different gases that glowed in different colours. People bought them as ornaments. A physicist named Crookes pumped the tubes down further, until the glow vanished and the glass itself began to shine green. And in eighteen ninety-seven, J. J. Thomson found that the invisible rays in the emptier tubes were made of tiny particles, which we call electrons.\n\nThat is the thread that ran from a glass tube in my laboratory to the television set and the radio valve, and even to the bright sign outside a late-night shop. A good many of the wonders of the modern world began as an attempt to make a space emptier, and to see what was left.\n\nIf you ever get discouraged by how small and quiet an experiment is, remember the glow in the glass. It was only a faint purple smear, and it lit up the century."
+ },
+ {
+  "id": "t024",
+  "teacher": "newton",
+  "title": "Newton and the absurdity of gravity across nothing",
+  "mood": "severe",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "philosophy",
+   "history",
+   "religion"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "People who love Newton's law of gravity sometimes forget that Newton himself thought it left a hole in the middle of the explanation.",
+  "bridgeOut": "A great thinker leaving a question open is a kind of hospitality to the one who comes next.",
+  "quotes": [
+   {
+    "text": "That Gravity should be innate, inherent and essential to Matter, so that one Body may act upon another at a Distance thro’ a Vacuum, without the Mediation of any thing else, by and through which their Action and Force may be conveyed from one to another, is to me so great an Absurdity, that I believe no Man who has in philosophical Matters a competent Faculty of thinking, can ever fall into it.",
+    "source": "Isaac Newton, third letter to Richard Bentley, 25 February 1692 to 1693, as printed in Four Letters from Sir Isaac Newton to Doctor Bentley (London, 1756; Newton died 1727, so the text is in the public domain)",
+    "of": "newton"
+   }
+  ],
+  "source": "Newton, third letter to Richard Bentley, 25 February 1692 to 1693, in Four Letters from Sir Isaac Newton to Doctor Bentley (1756); Newton's Principia (1687) and Opticks (1704), which ends with open Queries about an ether. The quotation is from Newton's own English text, which is in the public domain.",
+  "body": "I am Isaac Newton, and I owe you some honesty about gravity.\n\nI found a rule that tells you how every lump of matter pulls on every other lump. The rule explains why an apple falls, and why the Moon goes round the Earth, and why the tides rise and fall. It works, and I am glad of it. But a rule is not the same thing as an explanation. And one question has troubled me all my life: how does the Earth pull the Moon, across all that empty space?\n\nA young clergyman, Richard Bentley, wrote to me in sixteen ninety-two, asking how my theory could be used to argue for the existence of God. In my third letter to him I wrote a sentence that people have been quoting ever since, because it is one of the clearest statements of my doubt. I said that the idea \"That Gravity should be innate, inherent and essential to Matter, so that one Body may act upon another at a Distance thro’ a Vacuum, without the Mediation of any thing else, by and through which their Action and Force may be conveyed from one to another, is to me so great an Absurdity, that I believe no Man who has in philosophical Matters a competent Faculty of thinking, can ever fall into it.\"\n\nI will put that in plain words. A thing cannot reach across nothing and grab another thing. There has to be something between them. Gravity, I wrote on, must be caused by an agent acting constantly according to certain laws. Whether that agent was material or immaterial, I left to my readers.\n\nAt the end of my book on light I suggested that there might be a thin ether, whose varying density could explain gravity and many other things. I did not claim to know. When pressed, I said that I did not frame hypotheses. I described what the world did, and let others look for why.\n\nWhat came next was a surprise, and it belongs to another lecture. Years after my death, someone found a different way to think about the gap, by saying that space itself is not nothing, and that it bends. But in my time, the best I could give you was a rule that worked, and a worry that did not go away."
+ }
+]

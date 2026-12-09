@@ -1,0 +1,158 @@
+[
+ {
+  "id": "t025",
+  "teacher": "faraday",
+  "title": "Faraday and the space that is never quite empty",
+  "mood": "wondering",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Between a magnet and a piece of iron there is a gap, and I have never been able to look at it as an empty one.",
+  "bridgeOut": "If the gap can carry a force, then perhaps the gap is where the physics lives.",
+  "source": "Original writing in the spirit of Michael Faraday. Basis: Faraday's idea of lines of force and fields in the 1830s and 1840s; his 1846 lecture Thoughts on Ray-Vibrations suggested that light might be a disturbance of such lines; James Clerk Maxwell turned his ideas into equations in the 1860s and found that electric and magnetic disturbances travel at the speed of light.",
+  "body": "Take a bar magnet and scatter iron filings on a sheet of paper above it. Tap the paper, and the filings arrange themselves in curved lines, running from one end of the magnet to the other. That is a picture I have loved all my life. For most of my contemporaries, those lines were only a convenient way to draw a pattern. For me, they were real.\n\nLet me explain what I thought. The usual way of describing a magnet was to say that it pulls on iron from a distance, like a stranger shouting across a field. I could not accept that. I thought: if the magnet changes anything at all in the space around it, then that space has been altered. It is like a stretched rubber sheet, or a bundle of tense threads, filling the region around the magnet. I called these lines of force, and later people called the whole thing a field.\n\nNow see what that does to the void. The space around a magnet does not seem to be empty any more. It carries tension. It can pass a push from one place to another, as a rope can. If you move the magnet, the lines move, and the effect travels outwards from the magnet to the iron, and it takes time.\n\nI had no mathematics to speak of. I am a self-taught man and I never learned the higher parts. But a young Scotsman called Maxwell read my published papers and turned my lines into mathematics. And he found something I had half guessed. A disturbance in the electric and magnetic field travels through space as a wave. And its speed turned out to be the speed of light.\n\nI had suggested, some years before his work, in a short and rather shy talk, that light itself might be a vibration of the lines of force. It was a guess, and I presented it as a speculation, and some friends advised me not to publish it. I did, and I am glad.\n\nSo the old argument about empty space had changed. It was no longer a question of whether there are tiny bits of matter with nothing between them. It was a question of whether space, even where there is no matter, can have properties of its own. That is a question that physicists have not stopped asking."
+ },
+ {
+  "id": "t026",
+  "teacher": "michelson",
+  "title": "Michelson, Morley and the wind that was not there",
+  "mood": "exact",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Imagine two swimmers racing in a river, one going across and back, and the other going up and down, and you will see how the greatest failed experiment in physics worked.",
+  "bridgeOut": "A search for an invisible wind found nothing, and the nothing turned out to be the most important result of the age.",
+  "source": "Original writing in the spirit of Albert A. Michelson. Basis: Michelson and Edward Morley, American Journal of Science, 1887, Case School of Applied Science, Cleveland; the apparatus floated on mercury and was turned slowly; the Earth moves round the Sun at about 30 kilometres a second; the expected shift was about 0.4 of a fringe and the observed shift was far smaller; the exact figures are best checked in the original paper; Michelson won the Nobel Prize in Physics in 1907.",
+  "body": "I am Albert Michelson. I was born in Prussia, grew up in a Nevada mining town, and joined the United States Navy, which taught me to measure things carefully. My great passion was the speed of light, and I spent my life making that measurement better and better.\n\nIn eighteen eighty-seven I was a professor in Cleveland, Ohio. My friend Edward Morley and I set out to answer a question that had come out of the old argument about the void: is there really a sea of ether through which the Earth moves? If so, the Earth, travelling round the Sun at about thirty kilometres a second, should feel an ether wind, rather as you feel a breeze on your face when you ride a bicycle on a still day.\n\nHere is the picture to keep in mind. A river flows steadily. Two swimmers, equally fast, race the same distance. One swims straight across and back. The other swims the same distance upstream and then back downstream. Which wins? The one who goes across and back. The upstream swimmer loses more time against the current than he gains coming back. It is a small difference, but a certain one.\n\nNow replace the swimmers with two beams of light and the river with the ether wind. We split a beam of light into two, and sent one beam out and back along the direction of the Earth's motion, and the other out and back at right angles. If the ether wind existed, one beam should be slightly late. We could see the lateness by putting the beams together again, where they should make a pattern of light and dark stripes that shifted when the delay changed.\n\nTo make the test sensitive, we built the whole apparatus on a heavy slab of stone, and floated the stone on a trough of mercury so that it could be turned slowly and smoothly. We walked around it in a circle, taking readings. We worked at noon and again in the evening, since the Earth's motion points in different directions at different times.\n\nWe expected to see a shift of about four tenths of a stripe. We saw very much less, far smaller than the experiment could really tell from noise. No wind. Not in any direction, not at any hour.\n\nI should say a word about what the experiment was like to do. The slightest vibration spoiled it. A footstep in the corridor, a cart in the street, would shift the pattern, and so we worked in a basement room built on a thick stone foundation, and the observer walked round the apparatus slowly and looked through the little telescope at the pattern of stripes. You must imagine it: a quiet cellar, a great slab turning on a bath of silver liquid, and two men holding their breath, watching for the stripes to move. They did not move. I went on measuring light for another forty years, and it never moved them either.\n\nI will tell you that I regarded it as a failure. I had wanted to find the ether, and I did not find it. Later, I won a Nobel Prize, for work on instruments of this kind, and not for my failure. But history changed its mind about it. A result that says \"there is nothing here\" can be a great discovery, if enough people were sure there was something."
+ },
+ {
+  "id": "t027",
+  "teacher": "einstein",
+  "title": "The luminiferous aether is made redundant",
+  "mood": "wry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "law",
+   "economics"
+  ],
+  "opens": "economics",
+  "closes": "science",
+  "bridgeIn": "There was once a substance called the luminiferous aether, which held a long and distinguished post in physics, and the following is a record of its final interview.",
+  "bridgeOut": "The aether left the building with a modest pension, and a good reference as a stimulus to thought.",
+  "source": "Original satire in the spirit of Einstein, an original paraphrase and not his words. The scene is invented. Basis: nineteenth-century physicists expected an ether that was thin enough for planets to pass through without friction and yet stiff enough to carry light waves, which vibrate across the direction of travel; Einstein's 1905 paper on relativity described the ether as superfluous, and in a lecture of 1920 he allowed that space has physical properties.",
+  "body": "The interview was held in a small office in Bern, in nineteen oh five. On one side of the desk sat a young patent clerk, with untidy hair and a pipe, who had been asked to conduct it. On the other side, rather hard to see, sat the Aether.\n\n\"Please sit down,\" said the clerk. \"I have your job description here. You are required, I see, to fill the whole of space.\"\n\n\"Without exception,\" said the Aether.\n\n\"And you must be so thin that planets can move through you at any speed without feeling the least friction.\"\n\n\"That is correct. I am thinner than anything.\"\n\n\"And yet,\" said the clerk, looking at the paper, \"you are also required to carry light waves, which wobble from side to side. For that, I am told, you would have to be stiffer than steel.\"\n\n\"Stiffer than steel, yes. And thinner than air.\"\n\n\"Both at once.\"\n\n\"It was the best I could do,\" said the Aether, with some dignity.\n\n\"There is also the matter of Mr Michelson's experiment. He and Mr Morley went to a lot of trouble to detect you, and they found no sign that the Earth was moving through you at all.\"\n\n\"I was very hard to find.\"\n\n\"So I see. But the position, as I understand it, is this. Everything we know about light can be explained without you, if we agree that the speed of light is the same for everybody, however fast they travel. I am sorry to say that on those terms you do not do anything. In my paper, which I have taken the liberty of writing, I call your position superfluous.\"\n\nThere was a pause. The Aether looked, if it is possible to say this of something invisible, a little wounded.\n\n\"I suppose a reference would be out of the question.\"\n\n\"By no means. You gave physics a great deal to think about for two hundred years. I will gladly write that you were a stimulus to thought.\"\n\nI should say what is true underneath the joke. Fifteen years later, in a lecture at Leiden, I said that empty space is not simply nothing, and that in a sense it has properties, though they are not those of the old ether. The scene, and the clerk's kindness, are my invention."
+ },
+ {
+  "id": "t028",
+  "teacher": "michelson",
+  "with": [
+   "einstein"
+  ],
+  "title": "Michelson answers Einstein: a failure grows up",
+  "mood": "gracious",
+  "thread": "cross-commentary",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Dr Einstein, we met late in my life, and I should like to say a few things that I did not say then.",
+  "bridgeOut": "It is not often that the man who found a nothing and the man who explained it sit at the same table.",
+  "source": "Original writing in the spirit of Michelson, answering Einstein. Basis: Einstein is reported to have said at different times that he was hardly aware of the Michelson-Morley result when he developed relativity, and at other times that it had helped; Michelson is reported to have felt uneasy about the revolution his experiment had helped to start; the remark that he regretted creating a monster is attributed to him but is not firmly documented; Einstein was at the California Institute of Technology in the winter of 1931, and Michelson died in Pasadena in May 1931.",
+  "body": "Dr Einstein, in the winter of nineteen thirty-one you came to California, and I was an old man in Pasadena. We were both honoured at dinners, and I am told that you said kind things about me, and that you called my experiment a step toward the new idea. I should like to answer, though what I am about to say is an old man's reflection, and I hope you will allow for the age.\n\nYou have said, at different times, different things about my experiment. Sometimes that you hardly knew of it when you worked out your theory. Sometimes that it was a great help. I will not press the point. A theory has many ancestors, and a young man may not know all of them.\n\nBut I want to say what it was like on my side. For many years I had been the man who measured the speed of light with ever greater care. I loved the ether, in a way. It was a clear, simple, beautiful idea, and my whole life's work was built on measuring light that travelled through it. When Morley and I found nothing, I felt like a man who has dug for treasure in his own garden and found a stone.\n\nI have heard it said that I later called relativity a kind of monster that my experiment had helped to create. It is a good story. Whether I said it, I cannot swear, and those who repeat it are not agreed. I was uneasy about the revolution, and that much I will own. I belonged to the old physics, in which things are as they seem.\n\nAnd yet. I will admit that every careful measurement I made of the speed of light agreed with what your idea needs. I never managed to make my instruments give it any trouble. A scientist cannot argue forever against his own instrument.\n\nSo here is what I say to you, in the end. A failure, if honestly made, is a gift to the one who knows how to open it. You opened mine. I am proud of that, and a little surprised."
+ },
+ {
+  "id": "t029",
+  "teacher": "planck",
+  "title": "Planck and the trembling that never stops",
+  "mood": "patient",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "chemistry"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Cool anything as far as you like, and you might expect it to come to a complete rest, like a pendulum that has stopped swinging.",
+  "bridgeOut": "Even at the bottom of the cold, something is still moving, and the emptiest room in the world is never perfectly still.",
+  "source": "Original writing in the spirit of Max Planck, an original paraphrase and not his words. Basis: Planck's 1911 and 1912 revisions of his radiation law introduced a residual energy that remains at absolute zero, now called zero-point energy; helium stays liquid at ordinary pressure even at the lowest temperatures and freezes only under pressure of some 25 times atmospheric pressure.",
+  "body": "Imagine a very cold room, colder than any winter, and a small weight hanging on a spring. In the everyday world, if you take away all the heat, the weight should stop bobbing. It should hang quite still, and quite at rest.\n\nThat is what everyone expected from physics before my own work. The coldest possible temperature, which we call absolute zero, should mean the end of all motion. Atoms would simply stop. The picture is neat, and it is wrong.\n\nI came to my idea by an odd route, trying to understand the glow of hot objects. In nineteen hundred I suggested that energy comes in small packets, and that surprised everyone, including me. Some years later I looked again at the mathematics of an oscillator, a little thing that swings back and forth, and I found that if you ask the question carefully, you do not get an oscillator that stops at the end of cooling. There remains a small amount of motion, even at absolute zero. We call it zero-point energy.\n\nHere is the intuition. If an oscillator were perfectly at rest in the middle, we would know exactly where it was, and exactly that it was not moving. The new physics, which came after my work, says that you cannot know both so exactly. So it cannot sit perfectly still in a perfectly known place. There must always be a little tremble.\n\nThat is not just a manner of speaking. There is a plain, physical effect. Take the gas helium and cool it. Almost every other substance freezes solid long before it reaches absolute zero. Helium does not. At ordinary pressure it stays liquid, however cold you make it, because its atoms are light and their trembling is enough to keep them from settling into a solid. You must squeeze it hard, with a pressure about twenty-five times that of the air, to make it freeze at all.\n\nNow apply this to the light itself. The electromagnetic field, which fills space, can be thought of as a collection of little oscillators, one for every possible wave. If each of them has a tremble at its lowest, then even a space with no light in it, no matter in it, still has some energy. I did not realise how large a question I was opening. I only knew that the number would not go away."
+ },
+ {
+  "id": "t030",
+  "teacher": "heisenberg",
+  "title": "Heisenberg and the quietest room that is not silent",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "philosophy",
+   "history",
+   "music"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Everyone knows that you can have a quiet room, and a quieter one, and a quietest one, but the quietest one is not silent.",
+  "bridgeOut": "In the quantum world the vacuum is not the absence of everything, but the lowest note the world can play.",
+  "source": "Original writing in the spirit of Werner Heisenberg, an original paraphrase and not his words. Basis: Heisenberg's uncertainty principle (1927); in quantum field theory the vacuum is the lowest-energy state of the fields; popular talk of particles borrowing energy and flickering in and out of existence is a loose picture of calculations, and physicists disagree about how literally to take it.",
+  "body": "My name is Werner Heisenberg, and I am known for a principle of uncertainty that is often explained badly. I would like to explain it with a violin.\n\nPicture a violin string. When it is plucked, it vibrates and makes a sound. When it is perfectly still, it makes no sound at all, and it has a definite place and no motion. Both things at once: here, and not moving. That is a very exact condition.\n\nIn the small world, the world of atoms and light, I found that nature does not allow it. The more exactly you pin down where a thing is, the less you can say about how fast it is going. And the more exactly you know its speed, the less you can say about where it is. It is not a matter of clumsy instruments. It is a property of the world, like the fact that a note cannot be both very short and very pure. A short click contains many pitches. A pure tone lasts a long time.\n\nNow think of the vacuum, in the way that physicists do now. They picture the world as made of fields, spread through all of space, like invisible stretched skins. A particle, such as a particle of light, is a ripple in a field. The vacuum is the field with no ripples.\n\nBut my principle says that a field cannot be exactly zero, and exactly still, at every point. If it were, we would know both its value and its rate of change perfectly. So even in the lowest state the field has a small, restless unevenness. The quietest state is not silent. It is a murmur, a hum below the level of any note.\n\nPeople often say that in the vacuum, particles flicker into existence and out again, borrowing energy from nowhere. It is a vivid picture, and I have to warn you that it is a rough one. It is a way of talking about calculations, and a careful physicist will not take it too literally.\n\nWhat is safe to say is more modest, and I think more beautiful. The empty room of physics has a lowest possible state, and it is not nothing. It is the ground note of the world, and everything that happens, happens as a variation upon it."
+ },
+ {
+  "id": "t031",
+  "teacher": "feynman",
+  "title": "Feynman and the electron that jiggles in an empty room",
+  "mood": "jolly",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "education",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "In June of nineteen forty-seven, a small group of physicists gathered on Long Island to argue about a very small number.",
+  "bridgeOut": "The humble result was that an electron in empty space is never quite alone.",
+  "source": "Original writing in the spirit of Richard Feynman, an original paraphrase and not his words. Basis: the Shelter Island conference of June 1947; Willis Lamb and Robert Retherford measured a small difference between two energy levels of hydrogen that the simplest theory said should be equal; Hans Bethe made an approximate calculation on the train journey home; Lamb received the 1955 Nobel Prize in Physics; Feynman, Schwinger and Tomonaga shared the 1965 prize for the theory; the picture of virtual particles is a way of describing calculations, and care is needed in taking it literally.",
+  "body": "Let me tell you a story about an electron, a hydrogen atom, and a small number that would not go away.\n\nIn the simplest theory of the hydrogen atom, there are two energy levels that ought to be exactly equal. It is as if two rungs of a ladder were the same height. For years, people believed so. Then Willis Lamb and a student, Robert Retherford, built a clever instrument using microwaves, and measured the two rungs very carefully. They were not the same. One was a hair higher than the other. The difference was about a thousand million wiggles of a microwave every second, which sounds big and is very small, about a millionth of the energy of the atom.\n\nIn June of nineteen forty-seven, a group of the leading physicists of the day met on Shelter Island, at the end of Long Island, to talk about what to do about the surprises coming out of the war years. Lamb described his result. Everyone realised that this was the thing they had been waiting for. And a physicist named Hans Bethe, travelling home on the train to Schenectady, worked out a rough estimate on the back of an envelope, and it came out close.\n\nWhat did his estimate use? An idea about the vacuum. Imagine the electron in the hydrogen atom, circling the nucleus. It is not alone in empty space. It is sitting in the electromagnetic field, the field that has its small unavoidable tremble, which is the lowest state. That tremble gives the electron a tiny continual jostling. It smears out the electron's position very slightly, like a person trying to stand still on a bus. The shift in the energy is the effect of that jostling. This is called the Lamb shift.\n\nIt was the first real evidence that the empty space of physics has an effect on the things within it. The years that followed were years of making this idea exact. Several of us, working in different ways, found a way to calculate the effect, and the answer agreed with the experiment to an astonishing number of places.\n\nThere is a way of drawing these things as little pictures, with lines for the particles and wiggly lines for light. It is called a diagram, and it is handy, but I must warn you that the picture of \"virtual particles\" that pop up out of nothing is only a notebook, a way to keep your sums straight. The actual claim is the number, and the number is right.\n\nThe vacuum, then, is not a stage on which things happen. It is something that touches them, and you can measure its touch."
+ },
+ {
+  "id": "t032",
+  "teacher": "casimir",
+  "title": "Casimir and the two plates that attract each other",
+  "mood": "modest",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "engineering",
+   "history",
+   "music"
+  ],
+  "opens": "science",
+  "closes": "engineering",
+  "bridgeIn": "If you hold two small metal plates close together in an empty space, they will be pulled towards each other, though nothing seems to push them.",
+  "bridgeOut": "Nothing is hardly the right word for a thing that can press with the strength of the air.",
+  "source": "Original writing in the spirit of Hendrik Casimir, an original paraphrase and not his words. Basis: Casimir, working at the Philips laboratory in Eindhoven, predicted in 1948 an attractive force between two uncharged parallel conducting plates in a vacuum; he recalled that Niels Bohr remarked that this suggested zero-point energy; early measurements by Sparnaay (1958) were rough, Steve Lamoreaux measured it to about 5 per cent in 1997, and Umar Mohideen and Anushree Roy to about 1 per cent in 1998; at a separation of about 10 nanometres the pressure is about that of one atmosphere; Robert Jaffe argued in 2005 that the force can also be understood without zero-point energy.",
+  "body": "My name is Hendrik Casimir, and I worked in an industrial laboratory in Eindhoven, in the Netherlands, among people who made light bulbs and radio valves. In nineteen forty-eight, I was working out a problem about the glue-like forces that act between tiny particles in a liquid, and I found something that surprised me.\n\nHere is the picture. Take two flat metal plates, with no electric charge on them, and put them very close together, with nothing between them, in a vacuum. Common sense says that nothing happens. In fact, I calculated, they should be pulled gently together.\n\nWhy? Think of a guitar string, which can only play certain notes: its length decides which waves fit. The electromagnetic field in the vacuum is like a great collection of strings, one for each wave. Now put two metal plates in the vacuum. The plates act like the fixed ends of a string. Only waves that fit neatly between them are allowed in the gap. Outside the plates, waves of every size are free to exist. So there are more waves, and so more of the tremble, pressing from outside than from inside. The plates are pushed together by the difference.\n\nWhen I told my idea to Niels Bohr, on a walk, I remember that he mumbled something about zero-point energy. I think he was pleased. That, at least, is how I remember it, and a recollection after many years is not a record.\n\nHow strong is the force? Very weak at ordinary distances, and then it grows steeply as the plates come closer. At a gap of about a hundred-thousandth of a millimetre, it presses with about the strength of the air around you.\n\nFor a long time nobody could be sure of it. The first attempts, ten years later, were rough. In nineteen ninety-seven, an American, Steve Lamoreaux, measured it to within five per cent, and a year later another team within one per cent. It was real.\n\nThere is an argument about what it means. In two thousand five, a physicist named Robert Jaffe showed that the same force can be understood as a quantum force between the particles in the plates, without speaking of the energy of empty space at all. The sums agree. So whether the Casimir force proves that the vacuum has energy is a matter of debate, and I am content to leave it so.\n\nWhat nobody disputes is that tiny machines, made with chips, can stick together because of it. The empty gap between them has a grip."
+ }
+]

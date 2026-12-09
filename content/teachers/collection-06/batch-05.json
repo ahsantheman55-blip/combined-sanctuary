@@ -1,0 +1,168 @@
+[
+ {
+  "id": "t033",
+  "teacher": "feynman",
+  "title": "The accountant who was out by a hundred and twenty noughts",
+  "mood": "deadpan",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "natural philosophy",
+   "economics",
+   "history",
+   "mathematics"
+  ],
+  "opens": "economics",
+  "closes": "science",
+  "bridgeIn": "An accountant was once sent to audit the vacuum, and the report he filed is a landmark in the history of embarrassment.",
+  "bridgeOut": "The audit is still open, and nobody has yet found the missing noughts.",
+  "source": "Original satire in the spirit of Richard Feynman, an original paraphrase and not his words. The accountant and the scene are invented. Basis: adding up the zero-point energy of every possible wave in empty space, up to the smallest scales physics can describe, gives a figure for the energy of the vacuum that is larger than the observed dark energy by as many as about 120 powers of ten; the size of the mismatch depends on where one stops adding, and it is often quoted as the worst prediction in physics.",
+  "body": "The accountant arrived at the vacuum with a ledger, a sharp pencil, and a firm belief that every account must balance.\n\n\"I am here,\" he said, \"to total the energy in empty space.\"\n\n\"Please go ahead,\" said a nearby physicist. \"It is very quiet.\"\n\nThe accountant began. He knew from the textbooks that every possible wave in the field has a little tremble that cannot be removed. Each tremble has a small energy. He started with the longest waves, and wrote the figures down, and moved on to shorter ones, and shorter, and shorter, because nothing in the rules told him to stop. The waves got smaller and the energies got larger. By the end of the first page he was in difficulties. By the end of the second he had run out of paper.\n\n\"Perhaps,\" said the physicist, \"there is a smallest wave that makes sense. Below a certain size, we do not trust the physics at all.\"\n\n\"And where is that?\"\n\n\"Somewhere very small, maybe where gravity becomes a quantum matter. We call it the Planck scale.\"\n\nSo the accountant stopped his sum there, and wrote down his answer, which was a very large number. Then the physicist showed him the other figure, the one that astronomers had measured, from watching distant exploding stars. It was the amount of energy that empty space actually seems to have. It was tiny. It was smaller than the accountant's total by a figure with about a hundred and twenty noughts.\n\n\"I have made a mistake,\" said the accountant.\n\n\"Perhaps,\" said the physicist. \"Or perhaps there is something in the vacuum that cancels most of it, and we have not found it. Or perhaps we have added the wrong things. Nobody knows.\"\n\n\"How wrong is a hundred and twenty noughts, in practice?\"\n\n\"If you were out by that much in the width of the galaxy, you would have missed by more than the size of the whole visible universe.\"\n\nThe accountant closed the ledger, and was heard to say that he would take up something simpler, such as taxes.\n\nIn plain truth: the size of the mismatch depends on where you decide to stop adding. If you stop earlier, it is smaller, though still enormous. But it is real, and it has a reputation as the worst guess in physics. The accountant is my invention. The noughts are not."
+ },
+ {
+  "id": "t034",
+  "teacher": "einstein",
+  "title": "Einstein, the blunder that was not, and the dark energy of empty space",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "philosophy",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "In nineteen seventeen I did something that I was later said to regret, and it turns out that the regret was probably wrong.",
+  "bridgeOut": "Empty space, it seems, is not only something, but the biggest part of the whole story.",
+  "source": "Original writing in the spirit of Einstein, an original paraphrase and not his words. Basis: in 1917 Einstein added a cosmological constant to his equations to allow a static universe; Edwin Hubble's results of 1929 showed the universe expanding; the remark that it was his biggest blunder is reported by George Gamow in 1970 and is not firmly documented; in 1998 two teams, led by Saul Perlmutter, and by Brian Schmidt and Adam Riess, found that distant supernovae show the expansion speeding up, a result that won the 2011 Nobel Prize; the energy density associated with it is equivalent to roughly the mass of three or four hydrogen atoms per cubic metre; recent surveys hint that it may vary slightly, which is not settled.",
+  "body": "In nineteen seventeen I tried to describe the whole universe with my new theory of gravity. I made one assumption that I now think was a mistake, which was that the universe was unchanging. Everyone, at that time, believed that the stars were more or less fixed in place. But my equations would not allow it. They wanted the universe to collapse under its own weight.\n\nSo I added a small term to my equations, a kind of gentle push that is built into space itself, to balance the pull of gravity. I called it the cosmological constant. It meant that empty space had a kind of energy of its own, which pushed outward everywhere.\n\nTwelve years later, an astronomer named Hubble looked at distant galaxies and found that nearly all of them are moving away from us, and that the farther they are, the faster they go. The universe was not static. It was growing. I was told that I could have predicted this from my own equations if I had trusted them. I dropped my constant.\n\nNow there is a famous story, that I called this the biggest blunder of my life. It was told by a physicist named Gamow, in a book published after my death, and I would advise you to hold it lightly. We have no good record of my saying it.\n\nAnd here is the twist that I could not have foreseen. In nineteen ninety-eight, two teams of astronomers, measuring the light of exploding stars in far-off galaxies, found that the stars were dimmer than expected. The universe was not slowing down because of gravity, as everyone supposed. The expansion was speeding up. Something was pushing, and it looked remarkably like a constant energy of empty space, which is just what I had put in my equations and thrown out.\n\nThey call it dark energy. It seems to make up about two-thirds of everything, in terms of energy. And yet it is thin. In each cubic metre of space, it comes to about the mass of three or four hydrogen atoms. The whole of that tiny amount, in every cubic metre of the cosmos, has been enough to drive the universe apart.\n\nThere is something gently strange about this energy that I want to point out. Ordinary things get thinner as space grows. A cloud of gas spreads out, and a beam of light weakens. But this energy, if it is a constant, does not thin out. As space expands, new space appears, and the new space comes with its own energy, exactly as much as the old. A room that keeps its warmth however many new rooms you build onto it. It means that as the universe grows, this energy becomes the largest part of the whole, and in the far future it may be nearly all that matters. Galaxies will drift beyond our sight, and the sky will grow dark and quiet. It is a peaceful picture, and I will admit that I am not sure I like it.\n\nI must be honest that this is not settled. We do not know that dark energy is truly a constant, or whether it is the energy of the quantum vacuum, which, as you have heard, gives a number that is wildly wrong. Recent surveys hint that it may change a little over time. Perhaps I was right, or half right. A physicist should be pleased to leave a question that open."
+ },
+ {
+  "id": "t035",
+  "teacher": "gates",
+  "title": "The flask that held the cold",
+  "mood": "practical",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "economics",
+   "chemistry"
+  ],
+  "opens": "engineering",
+  "closes": "economics",
+  "bridgeIn": "If you have ever kept soup hot in a flask, you have borrowed a little piece of the void.",
+  "bridgeOut": "A good use for nothing is to put it between two things that you wish to keep apart.",
+  "source": "Original writing in the spirit of Bill Gates, an original paraphrase and not his words. Basis: James Dewar invented the vacuum flask at the Royal Institution in London in 1892 to hold liquefied gases and did not patent it; the German glassblower Reinhold Burger turned it into the commercial Thermos in 1904; Dewar later lost a legal action over the name.",
+  "body": "I am fond of inventions that do a great deal with one simple idea, and the vacuum flask is one of the best.\n\nHeat moves in three ways. It creeps through solids. It rides on moving air or water. And it shines across a gap as invisible light. That is why your tea goes cold.\n\nThe Scottish chemist James Dewar, working in London in the eighteen nineties, wanted to keep liquefied gases from boiling away. He made a bottle with two glass walls, one inside the other, and took the air out of the narrow space between them. A vacuum cannot pass heat along, because there is nothing in it to do the passing. He silvered the glass like a mirror to turn back the shining heat. That is all a flask is: a bottle inside a bottle, with nothing in between.\n\nDewar never patented it. A German glassblower, Reinhold Burger, saw that people would like it for picnics, and in nineteen oh four he sold it as the Thermos. Dewar went to law over the name, and lost."
+ },
+ {
+  "id": "t036",
+  "teacher": "leibniz",
+  "title": "Leibniz asks the largest question",
+  "mood": "earnest",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "religion",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "There is a question so simple that a child can ask it, and so large that nobody has finished answering it.",
+  "bridgeOut": "It is a question that has outlived its first answer, and perhaps it will outlive us all.",
+  "source": "Original writing in the spirit of Leibniz. Basis: Leibniz, Principles of Nature and Grace (1714), section 7, which asks why there is something rather than nothing and answers that the sufficient reason must lie in a necessary being; Parmenides argued that what is not cannot be thought; Martin Heidegger closed his 1929 lecture What Is Metaphysics with a version of the question; Edward Tryon proposed in 1973 that the universe might be a vacuum fluctuation, which critics say assumes a vacuum with laws, and so something.",
+  "body": "My name is Gottfried Leibniz. I was a mathematician, a diplomat, a librarian, and an inventor of a calculating machine, and in the last years of my life, when I was tired and unwell, I wrote down what I thought was the first question of all philosophy. It is this: why is there something rather than nothing?\n\nI put it that way because I believed that nothing would be simpler and easier than something. If there were nothing, there would be nothing to explain, and no one to explain it. And yet here we are, with stars, and tides, and tea.\n\nI had a rule that I trusted. I called it the principle of sufficient reason, and it says that for everything that is, there is a reason why it is so, and not otherwise. When you ask why a book is on the table, someone put it there. When you ask why that person was there, there is a chain of reasons. But the chain cannot go on for ever without an end, because then the whole chain would be unexplained. Somewhere, I argued, there must be something that holds its reason within itself. A thing that exists necessarily. I took this to be God.\n\nYou do not have to agree with me. Many have not. The question itself is older than my answer. A Greek thinker named Parmenides argued, long ago, that you cannot even think about what is not, since to think of it, you must think of something. A very different philosopher, in the twentieth century, Martin Heidegger, ended a famous lecture with the question in nearly my words.\n\nAnd now some scientists have taken it up. In the nineteen seventies, a physicist named Edward Tryon suggested that the whole universe might be a fluctuation of the vacuum, a small event that costs nothing in total, because the energy of matter is balanced by the energy of gravity. It is a lovely thought. But philosophers have replied that a quantum vacuum, with fields and laws, is not nothing at all. It is a very definite something. If so, the physicist has not answered my question but moved it back one step, from the universe to the vacuum, and from the vacuum to the laws.\n\nI should mention one further thing, which is the answer that does not require any god at all. You might say that the universe simply is, with no reason, a brute fact. Some of my successors preferred that. It is a perfectly respectable position, and I do not think it can be proved wrong. But I notice that those who hold it still ask the question first. The question seems to be built into us, in the way the shape of a bell is built to ring. Whatever one answers, the asking is the interesting part.\n\nI find this friendly. It means that there will always be something to wonder about. And I notice one more thing. The question does not seem to be frightening. When I ask it, in the quiet of the evening, it feels more like a gift: that the world is here at all, and that you can hear this lecture in it, is something worth being astonished by."
+ },
+ {
+  "id": "t037",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r01",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round one: where did nothing come from? The philosopher's case",
+  "mood": "probing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "logic",
+   "history",
+   "mathematics"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Here is a contest, and the philosophers speak first.",
+  "bridgeOut": "Let the historians answer from the record.",
+  "source": "Original writing in the spirit of Socrates, as Plato portrays him. Basis: Parmenides argued that what is not cannot be spoken of or thought; Plato's Parmenides and Sophist discuss not-being; Greek mathematicians did not adopt a zero; the case argued is a deliberately one-sided debating position.",
+  "body": "The question for this round is where the idea of nothing came from. I shall argue, as I always do, that it came from thinking. And I will begin with a puzzle that I am not able to solve.\n\nWhen I say \"nothing\", what am I talking about? If I say \"there is nothing in this jar\", I am speaking of the jar. But if I say \"nothing exists\", then I am speaking of nothing, and about that I seem to be saying something. How can I speak of what is not? An old teacher named Parmenides held that I cannot. What is, is. What is not, is not, and it cannot be thought or said. If I try, I am only talking about something, and calling it by the wrong name.\n\nNow you may think this is a quibble. But see what it does to counting. To write a zero, you must first be able to hold an absence in your mind and treat it as a thing you can mark and put in a line. You must be able to say that this place has nothing in it, and that this nothing is as definite as a three. That is a very bold step for a mind that has been taught that nothing cannot be.\n\nI suggest that this is why the cleverest people of my own time, the Greeks, who were wonderful at geometry and logic, did not make zero a number. It was not that they were slow. It was that they had been taught to think hard about nothing, and had concluded that it was not a proper object of thought.\n\nAnd the people who did make it a number had to think hard in a different way. Someone, somewhere, had to ask: what does it mean to say a place is empty? And is an empty place a thing? That question is philosophy, however it is dressed. Without it, the shell, the circle and the dot would be marks and nothing more.\n\nSo I will say that the idea of nothing was a discovery of thought. The scribes and merchants used it, but someone first had to see that it could be used, and that seeing is the philosopher's work.\n\nI look forward to hearing from my friend the historian, who will no doubt tell us about tablets. I am happy to be corrected by a tablet."
+ },
+ {
+  "id": "t038",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r01",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round one: where did nothing come from? The historian's case",
+  "mood": "amused",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "economics",
+   "philosophy",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The historian replies, and the first thing he does is to open the books of account.",
+  "bridgeOut": "If that is the work of philosophers, then they ought to thank the bookkeepers.",
+  "source": "Original writing in the spirit of Herodotus. Basis: Babylonian scribes' placeholder, Maya Long Count dates, Indian rules for debts and fortunes, and Fibonacci's merchant's arithmetic; the Greek mathematical tradition did not develop a zero for arithmetic, though astronomers used a mark in sixty-based tables; the case argued is a deliberately one-sided debating position.",
+  "body": "I have listened to my colleague with pleasure, and I will now do what my trade requires, which is to say: let us look at what people actually did.\n\nThe Babylonian scribes who first marked an empty place were not asking whether nothing exists. They had tables of stars and of barley to keep, and a gap in a number was causing mistakes. So they made a mark. The Maya priests wished to carve a date on a stone that a stranger could read a hundred miles off, and they needed a shell to say that a place was empty. In India, the mathematician who wrote the first surviving rules for nothing wrote them as rules for debts and fortunes, which is to say, the language of the market. And the man who brought it to Europe, young Leonardo of Pisa, made his case to merchants, by showing them how to divide a profit.\n\nAt every point where zero arrives, you will find somebody with a sum to do. I do not say that they did not think. I say that they thought about their problem, and the idea came to them as a tool.\n\nNow, my friend has made a clever claim: that the Greeks did not take up zero because they had thought too hard about nothing. It is a pleasing idea, and I believe there is something in it. I would add only a small thing. The Greeks of whom he speaks had a fine system of counting, with letters for numbers, and they did their sums on boards with pebbles. A board has an empty column built in, and nobody needs to write a zero for an empty column. The tool they had already made it unnecessary.\n\nSo I offer a different history of nothing. It was not made by a philosopher in a quiet room. It was made by people in noisy places, with debts, and calendars, and boats to load, who found that a gap in a number caused trouble, and decided to mark it.\n\nI will end with a small, friendly point. If the philosophers had needed to be convinced that nothing was real, they could have asked a tax collector. Nothing has been due on the first of the month since time began."
+ },
+ {
+  "id": "t039",
+  "teacher": "alkhwarizmi",
+  "with": [
+   "fibonacci"
+  ],
+  "title": "Al-Khwarizmi and Fibonacci: two ends of a road",
+  "mood": "affectionate",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "mathematics",
+   "economics",
+   "linguistics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Leonardo of Pisa, I should like to talk to you, though four hundred years and a sea separate us.",
+  "bridgeOut": "We carried the circle between us, you and I, and neither of us would have been much use alone.",
+  "source": "Original writing in the spirit of al-Khwarizmi, addressing Fibonacci. Basis: al-Khwarizmi's book on Indian reckoning survives only in Latin versions of the twelfth century; Fibonacci's Liber Abaci (1202); the words cipher, zero and algorithm all trace back through Arabic, Italian and Latin; the supposed fear of Arabic numerals in medieval Italy is partly documented and partly overstated.",
+  "body": "Leonardo of Pisa, I have read your book, or rather, I have read what scholars say about it, since I am dead and you are, too. We stand at two ends of a long road. I stood at the eastern end, in Baghdad, and you at the western end, on the shores of the Mediterranean, and the road ran between us for four hundred years.\n\nWhat did we each do? I wrote a short book on the Indian method of reckoning, in the days when a book of arithmetic was hardly a book at all. It was clear, I hope, and its authority came from the House of Wisdom. But the Arabic text is lost, and what survives is a Latin version, made in your century, that begins \"Dixit Algorizmi\". It is strange to think that I live on in a translation of a translation.\n\nYou, on the other hand, wrote a very large book, full of problems about merchants and ships and loaves of bread, and you wrote it with a purpose. You wanted the people of Italy to use the nine figures and the empty circle. And you did it by being practical.\n\nI have a question. In Italy, did people trust the figures? I have heard that in Florence, the guild of money-changers once ordered its members not to use them. I am told it is true, though not everywhere obeyed, and that the reason given was a fear of forgery. I find it hard to believe that a sensible banker would be afraid of a circle.\n\nAnd I have a second remark, of a more cheerful kind. When our words came together, they were changed. My circle was sifr, empty, and became in your language zephirum, and then zero, and also cipher. My name became the word for any step-by-step method, algorithm. And the word algebra, from my other book, al-jabr, means a restoring. It is a pleasing thing to consider that the whole business of modern computing runs on the name of a clerk in Baghdad.\n\nNeither of us invented the circle. It was Indian, as we both knew, and we both said so. I think that is the most honourable thing about our trade. We carried good ideas, we labelled them honestly, and we left them in better order than we found them."
+ },
+ {
+  "id": "t040",
+  "teacher": "cage",
+  "title": "Cage in the silent room",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "music",
+   "history",
+   "philosophy",
+   "science"
+  ],
+  "opens": "literature",
+  "closes": "philosophy",
+  "bridgeIn": "In nineteen fifty-one a composer walked into a room that was built to have no sound at all.",
+  "bridgeOut": "So even the quietest room has a sound in it, and it is yours, and it keeps you company.",
+  "source": "Original writing in the spirit of John Cage, an original paraphrase and not his words. Basis: Cage visited an anechoic chamber at Harvard in 1951 and, by his own later account, heard a high sound and a low sound, which he was told were his nervous system and his blood circulation; his piece 4'33\" was first performed by David Tudor in Woodstock, New York, on 29 August 1952; the story is told from Cage's own recollection.",
+  "body": "The room had walls covered in thick wedges of foam, pointing inwards like the teeth of some kind and soft animal. It was called an anechoic chamber, which means a room without echo. Nothing in it would bounce a sound back to you. A composer named John Cage went into one at Harvard University, in nineteen fifty-one, and expected to hear silence.\n\nHe heard two sounds instead. One was high, and one was low. He asked the engineer what they were. The engineer told him that the high one was his nervous system at work, and the low one was his blood moving round his body. I tell the story as Cage told it, which is the only way we have it, and I would say that you should treat the details with care. But the point of it is plain.\n\nHe decided that there was no such thing as silence, as long as a person was alive to hear. There is always something. The hum of the body, the building, the weather, a stray breath. And if that were so, then silence was not the opposite of music. It was a doorway into it.\n\nA year later, in a concert hall in the countryside of New York, a pianist named David Tudor walked onto a stage, sat at the piano, and closed the lid. He sat in quiet for four minutes and thirty-three seconds, opening and closing the lid to mark the three parts. The audience heard the wind in the trees outside, then the first drops of rain on the roof, and finally their own whispers. The piece was called four minutes thirty-three seconds, and it had no notes in it at all. It has been argued about ever since.\n\nI think of it as a gentle lesson about nothing. We began this series with a gap in a number, a shell on a stone. We have followed empty space from the first doubts about it, through the pumps and the tubes, to a vacuum that hums. And here, at the end, is the smallest vacuum of all, the silence in a room, which turns out to be full of life.\n\nIf you are lying in the dark, listening to this, then the quiet between my words is not empty. It holds the sound of your own breathing. I hope it is a good, slow sound. Rest well."
+ }
+]

@@ -1,0 +1,201 @@
+[
+ {
+  "id": "t001",
+  "teacher": "hipparchus",
+  "title": "Two small wedges: how Babylon marked an empty place",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "archaeology",
+   "mathematics",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Nothing is a surprisingly late arrival in the story of numbers.",
+  "bridgeOut": "A gap that is marked is almost a number, and almost is where the story really begins.",
+  "source": "Original writing in the spirit of Hipparchus. Basis: Babylonian base-sixty place value on clay tablets; scribes used a gap and later a mark of two small slanted wedges for an empty place, from about the last centuries BC; Hipparchus (about 190 to 120 BC) used Babylonian astronomical records; later Greek astronomical tables used a small circle, whose origin is debated.",
+  "body": "I am Hipparchus, and I watched the sky from the island of Rhodes. I am here to tell you about a kind of nothing that is not a number at all. It is only a gap, and it was a trouble to people for centuries.\n\nStart with a thing you do every day without noticing. You write two hundred and five. The nought in the middle says that there are no tens. Take it away and you have twenty-five, a very different amount. The nought is holding the other two digits in their proper places, like a pair of bookends with no book between them.\n\nNow imagine you have no nought. You have only the digits, two and five, and a little extra space between them. Is that space a deliberate gap, or did the writer simply hold the pen a moment too long? That was the problem of the scribes of Babylon. They counted in sixties, not tens, and they used place value cleverly: the same wedge could mean one, or sixty, or three thousand six hundred, depending on where it stood. It is a lovely system, and it is the reason we still have sixty minutes in an hour and three hundred and sixty degrees in a circle.\n\nFor a long time the Babylonian scribes managed with context. A reader who knew the subject, say the price of barley, could tell from common sense whether a number was big or small. But a gap in a table of star positions is not so forgiving. So, some time in the last few centuries before our era, the scribes began to put a mark in the empty place: two small slanted wedges, side by side. It meant only this: nothing in this place, move on.\n\nHere is the delicate point. They never used it at the end of a number, where the reader could not be helped. And they never treated it as a number you could add or subtract. It was punctuation. A full stop in the middle of a sum. It was a mark for an absence, not yet an idea of nothing.\n\nI used Babylonian records of eclipses and planets to catch the slow wobble of the Earth's axis, and I borrowed their sixties for my own tables. Later Greek astronomers wrote a small circle for an empty place in their sixty-based fractions. Some people say the circle was the first letter of a Greek word for nothing. Treat that as a guess, and a pretty one. Nobody has proved it.\n\nSo: a mark for a gap, used by astronomers, with no feeling yet that it was a number of its own."
+ },
+ {
+  "id": "t002",
+  "teacher": "mayascribe",
+  "title": "The shell on the stone: how the Maya wrote zero",
+  "mood": "gentle",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "anthropology",
+   "mathematics",
+   "astronomy"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Far across the ocean, another people found nothing by themselves.",
+  "bridgeOut": "Two peoples, with no contact that anyone has ever found, both decided that nothing deserved a symbol.",
+  "source": "Original writing, an imagined Maya scribe of the Classic period speaking in a labelled paraphrase. Basis: the Maya counted in twenties and kept a Long Count of days; zero was written with a shell-like glyph and other forms; the earliest carved Long Count dates come from the first century BC in the region around the Maya (their cultural attribution is debated); a handful of Maya books survive, usually counted as four, because many were burned in 1562.",
+  "body": "I am a scribe, one of the people who painted books of folded bark paper and carved dates into stone for our kings. You will not find my name. I am an imagined voice, standing in for a whole profession, so take my words as a lesson in our spirit and not as something written long ago.\n\nWe counted in twenties. Perhaps it began with fingers and toes, since a person has twenty of them. We wrote a dot for one and a bar for five. Three bars and four dots made nineteen. And then we came to twenty, which needed a new place, and a new place needs something to say that the old place is empty.\n\nFor that we used a shell. Often it is drawn like a half-open shell, sometimes a face, sometimes a flower. It meant completion, a thing finished, a cycle come round and ready to begin again. And I want you to notice that this is a more generous idea of zero than a mere gap. For us nothing was also the end of a thing, and a doorway to the next.\n\nWe needed it because we were counting days. Our kings were obsessed with the count of days since the beginning of the world, and the count had places: single days, twenties, then three hundred and sixty, which is eighteen twenties, then seven thousand two hundred, and so on. A date might have a shell in two of its places. Without a true zero, a date carved on a monument could be misread by a thousand years' worth of days. With it, a priest a hundred miles away could read the same date and agree.\n\nWe could also add with it. A shell was a number you could count with, and not only a gap, which already puts us a step beyond the Babylonians' wedges. But I will be careful here. Scholars do not agree exactly where the earliest dates come from, and the very earliest carved dates sit in a region near ours, among neighbours whom we may have learned from or taught. Nobody should say that the Maya alone invented the idea. I can only say that it was in use among us, and very well used.\n\nAs for our books: when the Spanish came, a bishop burned most of them, in the year fifteen sixty-two. Only a handful survive, usually counted as four. In one of them, a book of the planet Venus, you can still see the shell, painted by someone like me, waiting patiently for the next count to begin."
+ },
+ {
+  "id": "t003",
+  "teacher": "brahmagupta",
+  "title": "Brahmagupta writes the rules for nothing",
+  "mood": "precise",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "economics",
+   "education"
+  ],
+  "opens": "mathematics",
+  "closes": "history",
+  "bridgeIn": "I will tell you what happens when a debt meets a fortune, and what happens when either meets nothing.",
+  "bridgeOut": "We were not the first to write a dot for nothing, but we may have been the first whose book of rules for it has survived.",
+  "quotes": [
+   {
+    "text": "Negative, taken from cipher, becomes positive; and affirmative, becomes negative.",
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, translated by H. T. Colebrooke in Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bhascara (London, 1817; Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "brahmagupta"
+   },
+   {
+    "text": "The product of a negative quantity and an affirmative is negative; of two negative, is positive; of two affirmative, is affirmative.",
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, translated by H. T. Colebrooke in Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bhascara (London, 1817; Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "brahmagupta"
+   },
+   {
+    "text": "The product of cipher and negative, or of cipher and affirmative, is nought; of two ciphers, is cipher.",
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, translated by H. T. Colebrooke in Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bhascara (London, 1817; Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "brahmagupta"
+   }
+  ],
+  "source": "Brahmagupta, Brahmasphutasiddhanta (628), chapter 18, in Colebrooke's 1817 translation. Brahmagupta worked in Rajasthan; he treats positive numbers as fortunes and negative numbers as debts; the Bakhshali manuscript has dots for nothing that may be older, and its dating is debated.",
+  "body": "My name is Brahmagupta. I wrote a book of astronomy in the year six hundred and twenty-eight, when I was about thirty, and in its eighteenth chapter I did something that I am quite proud of. I wrote down how to calculate with fortunes, with debts, and with nothing.\n\nThink of a fortune as a number you own, and a debt as a number you owe. Now, adding is easy to picture. Two fortunes together make a fortune. Two debts together make a bigger debt. A fortune and a debt of the same size cancel, and leave nothing. The odd ones come later, with multiplication.\n\nFirst, subtraction, which has a lovely meaning. If someone takes away your debt, you are richer. In Colebrooke's English: \"Negative, taken from cipher, becomes positive; and affirmative, becomes negative.\" You owe three, and a kind friend removes the debt: you have gone from minus three to nothing, a gain of three. And if I take a fortune away from nothing, I am left in debt. It is a fair and familiar sense of things, and nobody needs an equation to feel it.\n\nNow multiplication. Here is what I wrote, in Colebrooke's words: \"The product of a negative quantity and an affirmative is negative; of two negative, is positive; of two affirmative, is affirmative.\" A debt, counted three times, is a bigger debt, so a debt times a fortune is a debt. But a debt of five, taken away twice, is a gain of ten, so removing debts is a way of getting richer. That is why two negatives make a positive. It has always seemed mysterious to schoolchildren, and it is only a friend cancelling your debts.\n\nAnd then the rule for nothing itself. \"The product of cipher and negative, or of cipher and affirmative, is nought; of two ciphers, is cipher.\" Anything times nothing is nothing. Colebrooke says cipher for my word shunya, which also means empty, like the sky.\n\nColebrooke wrote cipher where I wrote shunya, a word that also means the sky, or an empty place. His own note says it was a synonym for vacuum, or ethereal space. I think we were comfortable with a number that carried that meaning. For us emptiness was not a threat. It was a kind of room, a place in which something could be put.\n\nI did not invent the dot or the circle. Older manuscripts, such as the one found at Bakhshali, use dots for an empty place, though scholars still argue over exactly how old they are. But I believe I wrote the first surviving book that treats nothing as a number, with rules of its own."
+ },
+ {
+  "id": "t004",
+  "teacher": "brahmagupta",
+  "title": "The rule I got wrong, and the rule that waited",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "mathematics",
+   "history",
+   "logic",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "philosophy",
+  "bridgeIn": "I must confess something about my own rules, because honesty is a teacher's first duty.",
+  "bridgeOut": "A good rule can be a little wrong and still be the door to a much larger room.",
+  "quotes": [
+   {
+    "text": "Cipher, divided by cipher, is nought.",
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, translated by H. T. Colebrooke in Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bhascara (London, 1817; Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "brahmagupta"
+   },
+   {
+    "text": "Positive, or negative, divided by cipher, is a fraction with that for denominator",
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, translated by H. T. Colebrooke in Algebra, with Arithmetic and Mensuration, from the Sanscrit of Brahmegupta and Bhascara (London, 1817; Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "brahmagupta"
+   },
+   {
+    "text": "This fraction, of which the denominator is cipher, is termed an infinite quantity.",
+    "source": "Bhaskara, Bijaganita, in H. T. Colebrooke's 1817 translation (Colebrooke died 1837, so the translation is in the public domain); Internet Archive item algebrawitharith00brahuoft",
+    "of": "bhaskara"
+   }
+  ],
+  "source": "Brahmagupta, chapter 18, in Colebrooke's 1817 translation; Bhaskara, Bijaganita (about 1150), also in Colebrooke's 1817 translation. Modern mathematics leaves division by zero undefined, and treats zero divided by zero as having no single answer.",
+  "body": "I wrote that nothing divided by nothing is nothing. In Colebrooke's English: \"Cipher, divided by cipher, is nought.\" Modern mathematicians will tell you I was wrong, and I will not argue. Nothing divided by nothing is not one particular number. It could be anything, so it is called undefined.\n\nOn dividing a number by nothing I was more careful. I wrote: \"Positive, or negative, divided by cipher, is a fraction with that for denominator\". I did not claim to know the answer. I set the question down as a fraction with nothing underneath, like a sentence that had not yet found its verb.\n\nFive centuries later, Bhaskara wrote: \"This fraction, of which the denominator is cipher, is termed an infinite quantity.\" That belongs to another series of lectures, so I will not wander into it. Take from this how a good rule can be a little wrong and still be a starting point."
+ },
+ {
+  "id": "t005",
+  "teacher": "alkhwarizmi",
+  "title": "The empty circle crosses the desert: from sifr to cipher",
+  "mood": "warm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "education",
+   "linguistics"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "Come with me to Baghdad, in the days when the city was a library with a river running through it.",
+  "bridgeOut": "So a word that meant simply empty went round the world, and came home as zero.",
+  "source": "Original writing in the spirit of al-Khwarizmi. Basis: al-Khwarizmi worked at the House of Wisdom in Baghdad in the early ninth century; his book on Indian reckoning survives only in Latin versions, beginning Dixit Algorizmi; Arabic sifr, empty, gave English cipher and, through Italian, zero; algorithm comes from the Latinised form of his name; the Syrian bishop Severus Sebokht praised Indian calculation with nine signs in 662; a temple inscription at Gwalior from 876 is among the oldest dated examples of a written zero in India.",
+  "body": "My name is al-Khwarizmi, and I worked in Baghdad in the house that people call the House of Wisdom, under a caliph who loved books so much that he is said to have paid translators the weight of their manuscripts in gold. Take that story as a flourish, not a receipt. But the love was real, and the work was real.\n\nAmong my duties was to understand a method of calculation that had come from India. Traders and scholars had brought it west: nine figures, and a tenth, a small circle, for an empty place. Before that, the Greek and Roman worlds had calculated on counting boards and abaci, with pebbles and beads, and written the answers down in letters. That works well until you want to preserve a long sum for someone else to check.\n\nThe Indian way was different. You could write the whole calculation on a board spread with fine dust, rub out a figure, and put another in its place, and at the end you had a short, clean answer. And the tenth sign made it possible. Without it, \"two hundred and five\" and \"twenty-five\" would look nearly the same. With it, they were never confused again.\n\nWe Arabic speakers called that circle sifr, which simply means empty. Here is what happened to the word. When my book was translated into Latin, three centuries later, the translators let it stand as cifra. It became \"cipher\" in English, and because people found the new numerals puzzling, even a little suspicious, \"cipher\" came to mean a secret code, a thing that could be solved only by someone who knew the trick. Italian traders shortened a form of the same word into zero, which is the word you use. That story of the code word is a popular one, and plausible, but I would not swear to it.\n\nMy own name had an odder adventure. The Latin translators began my book with the words \"Dixit Algorizmi,\" \"Al-Khwarizmi said.\" Over time people forgot that it was a man, and thought it was a method, and any step-by-step recipe for calculating came to be called an algorithm. If you have ever followed instructions to bake bread, you have performed one.\n\nOf the Indian methods themselves, I can claim no credit. A Syrian bishop, Severus Sebokht, had already praised them in six hundred and sixty-two, and a temple wall at Gwalior has a dated zero from the year eight hundred and seventy-six. I only wrote them down clearly, for people who needed to use them."
+ },
+ {
+  "id": "t006",
+  "teacher": "fibonacci",
+  "title": "Leonardo of Pisa: nine figures and a sign called zephirum",
+  "mood": "cheerful",
+  "thread": "core",
+  "subjects": [
+   "economics",
+   "history",
+   "mathematics",
+   "education"
+  ],
+  "opens": "economics",
+  "closes": "mathematics",
+  "bridgeIn": "I was a merchant's son, and I learned my numbers where numbers earn their keep, on a quayside.",
+  "bridgeOut": "A number system, like a ship, has to be loaded before it can sail.",
+  "source": "Original writing in the spirit of Fibonacci. Basis: Leonardo of Pisa, Liber Abaci (1202), whose opening chapter presents the nine Indian figures and the sign 0, called zephirum; his father worked for Pisan merchants at Bugia in North Africa; the nickname Fibonacci was applied centuries later; the number pattern now named after him was known earlier in India.",
+  "body": "They call me Fibonacci, but that is a nickname that people gave me centuries after I died. In life I was Leonardo of Pisa, son of a man who managed the business of Pisan merchants in Bugia, on the coast of North Africa. As a boy I was taught to reckon there, using the nine Indian figures. I thought them wonderful, and then I travelled to Egypt, Syria, Sicily and Provence, and found that the merchants of the Mediterranean were using a clumsy mixture of Roman numerals and finger counting. I came home and wrote a book.\n\nI called it the Liber Abaci, the Book of Calculation, and it was finished in twelve hundred and two. Despite the title, it is not mainly about the abacus. It says, in the first chapter, that there are nine Indian figures, and that with those nine and with a sign called zephirum, as the Arabs call it, any number you like can be written. That small circle, there on the first page, was the whole revolution.\n\nNotice how I sold it. I did not tell merchants that this was a lovely idea. I showed them how it solved their problems. If you are exchanging coins from Pisa and Genoa and Byzantium, you need to convert prices, and divide profits among partners, and work out interest on a loan. My book is full of these questions, and of the answers worked out in the new figures, one tidy line at a time.\n\nThere is also a famous puzzle about rabbits in my book. It is a charming one, and the pattern of numbers it makes has my name on it now. But I should say plainly that the pattern was already known to Indian scholars centuries before, and I put it into the book as an exercise. I would rather you remembered the circle.\n\nWords travelled again. Zephirum, from the Arabic sifr, became zefiro in Italian, then zero. The learned Latin cifra gave you cipher. One empty place, three names, because three kinds of people were using it.\n\nIt took a long time for the new figures to win. Roman numerals sat comfortably in official accounts for another two or three hundred years. But the merchants who tried the new method rarely went back."
+ },
+ {
+  "id": "t007",
+  "teacher": "johnson",
+  "title": "Doctor Johnson advises the Florentine bankers on a ban",
+  "mood": "dry",
+  "thread": "core",
+  "satire": true,
+  "subjects": [
+   "economics",
+   "law",
+   "English literature",
+   "history"
+  ],
+  "opens": "economics",
+  "closes": "law",
+  "bridgeIn": "A story is told of a guild of bankers who tried to forbid a number.",
+  "bridgeOut": "It is a difficult thing to prohibit nothing, though many governments have been tempted to tax it.",
+  "source": "Original satire. Doctor Johnson never attended any such meeting, and the scene is invented. Basis: the statutes of the Florentine money-changers' guild in 1299 are reported to have forbidden Arabic numerals in the guild's books, in favour of Roman numerals or words; the common explanation, that a nought could be altered into a six or a nine, is plausible but not certain, and the ban was probably often ignored.",
+  "body": "Doctor Johnson was invited, by a method that need not detain us, to attend a meeting of the guild of money-changers of Florence in the year twelve hundred and ninety-nine. He agreed, on condition that dinner was provided and no one sang.\n\nThe chairman rose. \"Doctor, we are troubled by the new figures from the East. They are easier to forge than our honest Roman letters. A small stroke of the pen and the nought in a bill for ten can be made into a six or a nine.\"\n\n\"Sir,\" said the Doctor, \"I observe that your difficulty is not with the numeral but with the pen. I should be sorry to see the pen banned, as I have lately made some use of it.\"\n\n\"We propose to ban the circle altogether. It means nothing.\"\n\n\"Precisely,\" said the Doctor. \"That is its merit. Gentlemen, you propose to prohibit nothing. I congratulate you. It is the only statute in Christendom that can never be broken.\"\n\nThe chairman, who had hoped for support, consulted his notes. \"The point is that a clerk can add a nought to a number and increase the debt tenfold.\"\n\n\"A clerk who can add a nought,\" said the Doctor, \"can also add a letter to your Roman numeral, and turn a V into a VI, or write another stroke and make three into four. I do not observe that you have prohibited the alphabet. Forgery is a vice of men, sir, not of figures. A forger who can turn nothing into six has talent that ought to be taxed, and not banned.\"\n\nThere was a short silence, in which a notary was seen writing the word \"taxed\" and underlining it.\n\n\"Furthermore,\" continued the Doctor, \"if you forbid a thing that your own clerks must otherwise use to keep the books tidy, they will use it in secret. And secret figures, gentlemen, will need a name. I suggest you call them ciphers, and prepare for a great many of them.\"\n\nI must stop and tell you what is true. The statute was real, according to historians, and it did tell bankers to use letters or words in their books. How strictly it was kept, nobody knows, and the claim that the word cipher began as a secret is only a likely tale. The Doctor, I am afraid, was never there.\n\nThe motion was carried, with one abstention. The abstainer was the notary. He had already begun to write the numerals in the margin, for convenience."
+ },
+ {
+  "id": "t008",
+  "teacher": "lucretius",
+  "title": "The wool and the lead: why there must be empty room",
+  "mood": "musing",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "literature",
+   "history"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Look at a feather, and then at a lump of lead exactly the same size.",
+  "bridgeOut": "Nothing, said the old atomists, was not the opposite of everything; it was the room that everything needs.",
+  "quotes": [
+   {
+    "text": "twain of things: of bodies and of void",
+    "source": "Lucretius, On the Nature of Things, translated by William Ellery Leonard (Leonard died 1944, so the translation is in the public domain); Project Gutenberg ebook 785",
+    "of": "lucretius"
+   },
+   {
+    "text": "nature knows no wholly full nor void",
+    "source": "Lucretius, On the Nature of Things, translated by William Ellery Leonard (Leonard died 1944, so the translation is in the public domain); Project Gutenberg ebook 785",
+    "of": "lucretius"
+   }
+  ],
+  "source": "Original writing in the spirit of Lucretius. Basis: Lucretius, De Rerum Natura (about 55 BC), book 1, which follows Epicurus and, before him, Leucippus and Democritus in teaching that there are only atoms and void; the quotations are from William Ellery Leonard's verse translation (1916; Leonard died 1944).",
+  "body": "I am Lucretius, a Roman who wrote a long poem to persuade his friends that nothing in the universe needs frightening them. In that poem I argue for a very old idea, older than me by three or four centuries, and credited to two Greeks, Leucippus and Democritus: that the world is made of two things only, little pieces of matter too small to see, and empty room.\n\nIn the verse of Leonard's English translation, all nature is made of \"twain of things: of bodies and of void.\" Bodies, which we call atoms, and the void, in which they are set, and where they are moved around. Without the void they would have nowhere to go.\n\nMy argument is a simple one, and you can test it with your hands. If there were no empty space anywhere, then everything would be packed tight like stones in a full jar, and nothing could move, because there would be nowhere for it to move into. Yet things do move. A fish swims through water, and the water slips round it, and fills the space behind. If a thing must give way to another, there has to be somewhere to give.\n\nHere is a second argument. Take a lump of wool and a lump of lead of the same size. The lead is heavier. Why? If both are made of the same stuff, then the wool must have more empty space in it, like a sponge compared with a stone. So emptiness is not just outside things, it is inside them, in tiny pockets. Leonard has me say that \"nature knows no wholly full nor void\", which is the sense of it: every body has some room in it, and every room has some bodies in it.\n\nA third. Water seeps through rock. Sound goes through a wall. Cold goes through a cup. These are not magic. They are the little gaps, the invisible passages in things, that let something through.\n\nBut I should be careful not to say more than I know. I was not a measurer. I had no pump and no scale. I argued from what I could see and feel, and I was a poet, so I enjoyed it. My own picture of \"nothing\" in space was a peaceful one. It is, in my verse, the quiet back garden of the world, where atoms wander.\n\nThe people who came after me did not always agree with the poem. It nearly vanished, and survived through copies kept in medieval monasteries. A copy was found again in fourteen seventeen by a book hunter named Poggio Bracciolini, probably in a German monastery, and then people argued about empty space all over again."
+ }
+]

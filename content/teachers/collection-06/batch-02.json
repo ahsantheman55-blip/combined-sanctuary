@@ -1,0 +1,186 @@
+[
+ {
+  "id": "t009",
+  "teacher": "aristotle",
+  "title": "Why Aristotle said there could be no void",
+  "mood": "reasoned",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Aristotle's problem with the void was not fear, and it was not mere prejudice, because he had arguments.",
+  "bridgeOut": "A wrong answer, honestly argued, is still a gift to the people who come next.",
+  "source": "Original writing in the spirit of Aristotle. Basis: Aristotle, Physics, book 4 (about 350 BC), against the void; Empedocles' water-clock experiment, which Aristotle cites to show that air is a body; the Latin maxim that nature abhors a vacuum is a later summary, not Aristotle's own wording; on the Moon in 1971 David Scott dropped a hammer and a feather together and they landed together.",
+  "body": "I am Aristotle, and I am usually remembered as the man who said that nature abhors a vacuum. I should begin by correcting that. I never said it in those words. It is a later slogan, a summary by the teachers who came after me, and I think it makes me sound more superstitious than I was. I did not believe that matter had feelings about empty space. I believed there were good reasons why empty space could not exist, and I wrote them down in my book on nature.\n\nFirst, I looked at the evidence of the senses. People thought that an empty jar was empty. But Empedocles, a thinker before me, had shown that the jar was not empty at all. He used a water clock, a bowl with a small hole at the bottom and a narrow neck at the top. If you close the neck with your thumb and lower the bowl into water, the water does not rush in, because the air inside has nowhere to go. Lift your thumb and it gurgles in. The air was there all along, a body, though you could not see it.\n\nSecond, I looked at motion. A stone falls faster through air than through water. Why? Because water resists it more. Now take the resistance away entirely, as you must in a perfect void, and the stone would have nothing to slow it. Its speed would be without limit. And that is absurd. A thing cannot be everywhere at once.\n\nThird, in my picture of the world, every kind of thing has its natural place. Earth goes down, fire goes up. But in an endless emptiness there is no up and no down, no here that is different from there. Why would a stone, at rest in a void, ever begin to move? And if it began, why would it ever stop?\n\nThese were fair arguments, and they held for nearly two thousand years. But I got one important thing wrong. I thought that speed depends on the medium, and that without the medium, speed would be infinite. In fact, without air, a feather and a hammer fall together. When an astronaut dropped them side by side on the Moon, in nineteen seventy-one, they touched the ground at the same instant. I like to think I would have laughed, and then said: very well, that is more interesting than what I thought.\n\nThere is one more thing I would like to say in my own defence. When I said there was no void, I did not mean that space was crowded. I meant that a place is always the place of a body, the inner edge of whatever surrounds a thing, as the inside of a jar surrounds the water in it. A place with no body in it is a place that is not a place. You can disagree with that. Many did, and many still do. But if you take away my word and look at the picture, I think you will find that it is the picture of a world with no gaps in it, as seamless as a piece of cloth.\n\nWhat I would ask of you is to notice the method. I took the idea of the void seriously enough to try to refute it."
+ },
+ {
+  "id": "t010",
+  "teacher": "augustine",
+  "title": "Out of nothing: Augustine on creation and the nearly-nothing",
+  "mood": "contemplative",
+  "thread": "core",
+  "subjects": [
+   "religion",
+   "philosophy",
+   "history",
+   "literature"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "There is a question that every believing person of my time had to face, which is what God made the world from.",
+  "bridgeOut": "So even in a world that feared the empty, the idea of nothing was already at the heart of the greatest questions.",
+  "quotes": [
+   {
+    "text": "out of nothing didst Thou create heaven and earth",
+    "source": "Augustine, Confessions, Book 12, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   },
+   {
+    "text": "near Thee",
+    "source": "Augustine, Confessions, Book 12, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   },
+   {
+    "text": "near to nothing",
+    "source": "Augustine, Confessions, Book 12, translated by E. B. Pusey (Pusey died 1882, so the translation is in the public domain); Project Gutenberg ebook 3296",
+    "of": "augustine"
+   }
+  ],
+  "source": "Original writing in the spirit of Augustine of Hippo. Basis: Confessions, Book 12; the quotations are from E. B. Pusey's translation (Pusey died 1882).",
+  "body": "I am Augustine, a bishop in North Africa, and I wrote a book of confessions that is partly a prayer and partly a puzzle. In its twelfth book I spend a long time on the question of what it means to make something out of nothing.\n\nThink of any human maker. A potter uses clay. A carpenter uses wood. A poet uses words that already exist. Every human work starts with something. But God, I argued, is not a potter. If God had made the world out of some pre-existing stuff, that stuff would be a second thing, equal to God in being unmade. So I wrote, in Pusey's English, that \"out of nothing didst Thou create heaven and earth\". Nothing, in that sentence, is not a stuff at all. It is the absence of any stuff.\n\nAnd then I did something unusual. I tried to imagine what the first made thing was like, before it had any shape. I called it a kind of formless matter, hardly anything at all. I spoke of two kinds of things in the world: those \"near Thee\", and others \"near to nothing\". Things differ, in my picture, by how far they stand from nothing. The angels are far from it. A shapeless cloud of matter is almost on its border.\n\nI find that helpful to think about, in the middle of the night, when a person feels small. To be a creature is to be a little distance from nothing, held out of it by something stronger than yourself. It is both a humbling and a comforting thought.\n\nNow, a word about what the Church later did with this. Because I and others taught that God is everywhere, and that creation came from nothing, some later teachers concluded that a true void, a place where God was not, was impossible. That is one root of the fear of empty space. But this is a later conclusion and not something I argued myself. I was asking about the beginning of the world, not about the pumps and tubes of future centuries.\n\nI shall be honest about one more thing. When I tried to understand \"nothing\" I got dizzy. I could say it, but I could not picture it. Nearly every thinker who follows this road has the same experience, and I take comfort from it."
+ },
+ {
+  "id": "t011",
+  "teacher": "rogerbacon",
+  "title": "Paris, 1277: can God make a void?",
+  "mood": "careful",
+  "thread": "core",
+  "subjects": [
+   "religion",
+   "history",
+   "natural philosophy",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "In the spring of twelve seventy-seven the Bishop of Paris published a long list of ideas that students were forbidden to teach.",
+  "bridgeOut": "A ban on saying something is possible has a way of making people wonder about it, and the wondering is how science grows.",
+  "source": "Original writing in the spirit of Roger Bacon. Basis: on 7 March 1277 Bishop Etienne Tempier of Paris condemned 219 propositions, among them the view that God could not move the heavens in a straight line because a void would be left; the effect was to allow scholars to ask what God could do, including making a void. The old tale that Bacon was imprisoned by his Franciscan order around this time is uncertain.",
+  "body": "My name is Roger Bacon. I am a friar who wrote in praise of experiment, and who, according to a tale I will not insist on, spent some years confined by my own order for being too curious. Historians are not sure of the dates or the reasons. Let me tell you instead about something certain, that happened in a city I knew well.\n\nOn the seventh of March, in twelve seventy-seven, Bishop Tempier of Paris published a list of two hundred and nineteen propositions that nobody in the university was to teach. Most were bold claims from the newly arrived works of Aristotle and his Arab commentators. And the bishop's argument went: if you say that God cannot do such and such a thing, you are putting limits on God.\n\nOne of the condemned ideas concerned the void. A teacher might say, following Aristotle, that God could not move the whole heavens in a straight line, because a vacuum would then be left behind, and a vacuum is impossible. The bishop replied: who are you to say what God cannot do? If God wished, He could move the whole world, and leave an emptiness behind it.\n\nDo notice what this does. It does not say there is a void. It says that the void is possible, in the sense that nothing forbids God from making one. Scholars after me began to ask delicious questions. If God moved the universe, what would be left behind? Nothing? Then what is nothing, and does it have a size? Later thinkers like Nicole Oresme wrote about an imaginary space beyond the stars, where God was present, but no matter.\n\nI would not say that the bishop was a friend of science. His ban was meant to protect the Church from arguments that seemed to overrule God. But a ban that says \"do not claim God cannot\" opens a window, and clever students climbed through it.\n\nAnd there is a lesson for anyone who loves quiet: the fear of the void was never one thing. There was the fear of the natural philosopher, who thought a void was against nature. There was the fear of the theologian, who thought it limited God. And the bishop's answer was to say that God was not afraid of anything."
+ },
+ {
+  "id": "t012",
+  "teacher": "galileo",
+  "title": "The well-makers of Florence and the limit of nature's horror",
+  "mood": "amused",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "natural philosophy",
+   "history",
+   "economics"
+  ],
+  "opens": "engineering",
+  "closes": "science",
+  "bridgeIn": "If you want to see a good idea fail honestly, watch a pump that will not lift water any higher.",
+  "bridgeOut": "A limit that nobody can explain is the beginning of every good experiment.",
+  "source": "Original writing in the spirit of Galileo. Basis: Galileo, Discourses and Mathematical Demonstrations Concerning Two New Sciences (1638), first day, which reports that suction pumps will not raise water higher than about eighteen braccia, roughly ten metres; the anecdote is told in the book as reported by a speaker, and Galileo did not solve it; Torricelli joined him briefly in 1641 and 1642.",
+  "body": "I am Galileo, and in the last book I wrote, in my old age and nearly blind, I included a puzzle that I could not solve. It came from the well-makers of Florence.\n\nThe gardeners of the Grand Duke had built a great suction pump to lift water from a deep well. A suction pump works by pulling the water up behind a piston. The air is pulled out of the pipe, and the water follows, like a thick drink going up a straw. They set it up, and it worked beautifully up to a certain height. And then it would not lift any more. However hard the men pumped, the water would not rise above about eighteen braccia, which is a measure of arm lengths, and comes to about ten metres.\n\nThe gardeners asked the Duke's philosopher, which was me, why. I did not know. Everyone had been taught that water rises in the pipe because nature abhors a vacuum. But in that case, I said to myself, nature's horror must have a measure, and eighteen braccia must be the size of it. It is a joke, but a useful one. If a fear has a size, you can ask where it comes from.\n\nIn my book I put the story into the mouth of one of the speakers in my dialogue, as an anecdote he had from the workmen. I did not claim to have an explanation. I suggested that the vacuum had a force, a kind of thread that held the water up, and that the thread was strong enough to hold eighteen braccia and no more. I tried to measure the strength of the void by hanging weights from a plug in a tube. It was a clever experiment, and it was beside the point.\n\nThe truth was much simpler, and I missed it. The water was not being pulled up at all. It was being pushed, by the weight of the whole sky of air resting on the open surface of the well. Ten metres of water weighs the same as that whole column of air, and so the push can go no higher.\n\nA young man named Torricelli came to live with me in the last months of my life. He took my puzzle away, and gave it an answer. I will not take the credit, but I am happy that it was my own failure that led him to it."
+ },
+ {
+  "id": "t013",
+  "teacher": "torricelli",
+  "title": "Torricelli: living at the bottom of an ocean of air",
+  "mood": "excited",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "education"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Take a glass tube, a bowl of quicksilver, and a steady thumb, and you can make a piece of the empty.",
+  "bridgeOut": "Nobody before him had held a measure of the weight of the sky, and nobody afterwards doubted that it had one.",
+  "source": "Original writing in the spirit of Evangelista Torricelli. Basis: in 1643, in Florence, Torricelli, working with his young colleague Vincenzo Viviani, filled a glass tube about a metre long with mercury, inverted it in a dish, and saw the column stop at about 76 centimetres; in a letter of 1644 to Michelangelo Ricci he described living at the bottom of an ocean of air; he died in 1647 aged 39; the unit called the torr is named for him; mercury is about 13.6 times denser than water.",
+  "body": "My name is Evangelista Torricelli. I was a student of mathematics, and for a few months in sixteen forty-one and forty-two I was Galileo's assistant, until he died. After that I took up the puzzle of the well-makers, the one that Galileo could not solve.\n\nHere is what I thought. Suppose the water does not rise because of any pull at all. Suppose instead that it is pushed up by something outside, the weight of the air itself. If so, then the height of the water column should depend on how heavy the air is, and a heavier liquid should stand at a lower height. Water is not the best liquid for a test. A tube more than ten metres tall is nobody's idea of a laboratory. But mercury, quicksilver, is about thirteen and a half times heavier. A column of mercury, if my idea was right, would stand thirteen and a half times lower than water. About three-quarters of a metre.\n\nIn sixteen forty-three, in Florence, my friend Viviani and I made the test. We took a glass tube, about a metre long, closed at one end, and filled it to the brim with mercury. We put a thumb over the open end, turned the tube upside down, and lowered the open end into a dish of mercury. We took away the thumb.\n\nThe mercury slid down a little way and stopped, standing at about seventy-six centimetres above the surface of the dish. And above it, at the top of the sealed glass, was a space with nothing in it. We had made, in the glass, an empty space that could be held steady on a table, which nobody had managed before, as far as I know.\n\nI wrote to my friend Ricci about it, and I put it as plainly as I could: we live submerged at the bottom of an ocean of air, which is known by experiment to have weight. That is a paraphrase of my letter, not an exact translation. The idea was the point. The air above us presses on the dish, and that pressure holds the mercury up in the tube, exactly as it holds up the water in a well.\n\nThen I noticed something even more curious. The height of the mercury was not always the same. On some days it was a little higher, and on some a little lower. The weight of the air was changing from day to day. I had made, without meaning to, a way to weigh the weather.\n\nI should say how it felt to be there. The tube is long and thin, and you cannot help but hold your breath. When the thumb comes away, there is a little hush, and a dull sliding noise as the quicksilver drops. Then it stops, and the whole thing is very still. A clear, bright line of metal inside the glass, and above it, nothing, and you know that nobody has quite seen this before. Viviani looked at me, and I looked at him, and neither of us spoke for a long time. Then we tilted the tube, and heard a small sharp click as the mercury struck the sealed end, the sound of a liquid with nothing between it and the glass.\n\nI did not live long to enjoy it. I died of a fever four years later, at thirty-nine. But my name is now a unit of pressure, the torr, which is nearly the same as the height of a millimetre of mercury."
+ },
+ {
+  "id": "t014",
+  "teacher": "descartes",
+  "title": "Descartes and the sea that is never empty",
+  "mood": "firm",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "logic"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "Descartes thought the whole idea of empty space was a mistake in the way we use words.",
+  "bridgeOut": "His picture was wrong, but it taught everyone to demand a cause that could be pictured and tested.",
+  "source": "Original writing in the spirit of Rene Descartes, every piece an original paraphrase. Basis: Descartes, Principles of Philosophy (1644), part 2, which identifies matter with extension and so denies any void, and explains the vacuum in a barometer tube by a fine invisible matter; the mechanical philosophy replaced talk of nature's horror with matter pushing matter.",
+  "body": "I am Descartes, and I am usually remembered for the sentence \"I think, therefore I am.\" But if you want to understand how I felt about empty space, you must start with a different idea, a much quieter one: what is a body?\n\nI said that the whole nature of a body is to take up room. That is all it is, extension, in length, breadth and depth. Colour, taste and warmth belong to our senses, not to the thing. Now if the whole nature of a body is extension, and a space is also extension, then there is no difference between a space and the body that fills it. A space with nothing in it would be a body with no body in it. That is a contradiction, and so, I argued, a void cannot exist. It is like speaking of a mountain without a valley, or a quantity without any amount.\n\nThen what about the jar that you empty with a pump? My answer was that it is not empty. It is full of a very fine kind of matter, so subtle that it slips through the pores of the glass. And what about the space above the mercury in the tube? The same fine matter, I said. I imagined the whole universe as a great sea of such matter, swirling in vast whirlpools, and carrying the planets round like leaves in a stream.\n\nYou may smile. I was wrong about the plenum, as we call it, the universe full to the brim. But I want you to see what I was after. For centuries people had said that objects fear the void, or love their natural place, as if bodies had feelings. I thought that was nonsense. I wanted nature to run like a clock: matter pushing matter, nothing mysterious. A thing moves because something touches it. That demand, for causes you can picture, became the heart of modern science.\n\nAnd the demand worked, in a curious way. When my young friend Pascal suggested that the air's weight, not a fear of the void, held up the mercury, I found it a sensible idea, though I thought he had no need of a real void to explain it. We disagreed, and it made both of us think harder.\n\nI may have been wrong about the full world, but I was right to say that a good explanation should have no feelings in it."
+ },
+ {
+  "id": "t015",
+  "teacher": "pascal",
+  "title": "Pascal and the mountain: weighing the air on the Puy de Dôme",
+  "mood": "earnest",
+  "thread": "core",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "religion",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "If air has weight, then there should be less of it on top of a mountain, and a thought like that deserves a test.",
+  "bridgeOut": "The same mind that weighed the air could look up at the stars and feel the cold of a real silence.",
+  "quotes": [
+   {
+    "text": "What is there in the void that could make them afraid?",
+    "source": "Pascal, Pensees, translated by W. F. Trotter (Trotter died 1939, so the translation is in the public domain); Project Gutenberg ebook 18269",
+    "of": "pascal"
+   },
+   {
+    "text": "The eternal silence of these infinite spaces frightens me.",
+    "source": "Pascal, Pensees, translated by W. F. Trotter (Trotter died 1939, so the translation is in the public domain); Project Gutenberg ebook 18269",
+    "of": "pascal"
+   }
+  ],
+  "source": "Original writing in the spirit of Blaise Pascal. Basis: Pascal heard of Torricelli's experiment in 1646; his letter to his brother-in-law Florin Perier is dated 15 November 1647; Perier carried out the experiment on the Puy de Dome in central France (about 1,465 metres) on 19 September 1648 with a second tube kept at the foot as a control; the mercury stood roughly three inches lower at the top; the quotations are from W. F. Trotter's translation of the Pensees (Trotter died 1939). Some scholars think the line about eternal silence may voice an unbeliever rather than Pascal himself.",
+  "body": "My name is Blaise Pascal. I was a sickly man, and I spent my short life, which ended at thirty-nine, in three occupations that do not seem to belong together: mathematics, religion, and the weighing of the air.\n\nWhen I heard of Torricelli's tube in sixteen forty-six, I repeated it. I did it in Rouen with tubes of every shape, with mercury, and then with water, and even with red wine. And I came to believe, as Torricelli did, that the weight of the air was what held the liquid up. But many serious people in Paris did not accept it. They held that nature abhors a vacuum, and that the space above the mercury was full of some vapour.\n\nI needed an experiment that could not be explained away. So I thought: if the air presses on the dish because there is a tall sea of air above it, then at the top of a mountain, where there is less air overhead, the pressure should be lower, and the mercury should stand lower. If the old doctrine were true, the horror of the void would be the same on a mountain as at the foot, and the mercury would not change.\n\nI was ill, and I lived in Paris. So I wrote to my brother-in-law, Florin Périer, who lived near the Puy de Dôme, a high volcanic hill in the middle of France. I asked him to carry the experiment out for me. On the nineteenth of September, sixteen forty-eight, he did. He and his friends set up two tubes at the foot of the hill. One was left standing there, to be watched. The other was carried to the top, about fourteen hundred and sixty-five metres up. At the summit, the mercury stood about three inches lower than it had at the bottom. And when they came back down, it returned.\n\nI was not there. I think that detail is important. A good experiment does not depend on the person who thought of it.\n\nIn my notes for a book I never finished, I wrote scornfully of the learned who attributed fears to dead matter. In Trotter's English, I asked: \"What is there in the void that could make them afraid?\" Nothing, was my answer, and the idea was ridiculous.\n\nI want to be careful about what the experiment proved. It showed that the height of the mercury changes with the height above the sea, which fits a weight of air and does not fit a fixed horror of the void. But a determined opponent could still say that the void's horror is weaker at altitude. So I devised more tests. I carried a tube up the tower of Saint-Jacques in Paris, and I put a half-filled bladder in a vacuum, and watched it swell. Each test closed one escape. That, I think, is how real knowledge is made: a hundred small closings of a hundred small doors, until the only way out is the true one.\n\nBut I will confess something. Once I had emptied the tube, I could not stop looking at the sky. In the same papers I wrote a line that people have quoted ever since: \"The eternal silence of these infinite spaces frightens me.\" Scholars still debate whether that sentence speaks for me, or for an unbeliever whom I was imagining. Whichever it is, it is the sound of a man who has weighed the air and found, above it, nothing at all."
+ },
+ {
+  "id": "t016",
+  "teacher": "pascal",
+  "with": [
+   "descartes"
+  ],
+  "title": "Pascal answers Descartes: who thought of the mountain?",
+  "mood": "courteous",
+  "thread": "cross-commentary",
+  "subjects": [
+   "philosophy",
+   "natural philosophy",
+   "history",
+   "education"
+  ],
+  "opens": "philosophy",
+  "closes": "science",
+  "bridgeIn": "There is a small quarrel between two great men that has been told in many ways, and I should like to tell it fairly.",
+  "bridgeOut": "What matters is not who thought of it first but that the mercury was allowed to speak.",
+  "source": "Original writing in the spirit of Pascal, answering Descartes. Basis: Descartes visited Pascal in Paris in September 1647; Descartes later claimed to have suggested the mountain test; Pascal's own letter makes no such acknowledgement; the remark that Pascal had too much vacuum in his head is attributed to Descartes but is probably apocryphal; Pascal argued against the Jesuit Etienne Noel in 1647 that experiment should decide questions of nature, not authority.",
+  "body": "Monsieur Descartes, you came to see me in Paris in the autumn of sixteen forty-seven. I was twenty-four and unwell, and you were fifty-one and famous. I remember that we talked of the tube, and the vacuum, and of my plan to test it on a mountain.\n\nLater you wrote that it was you who had suggested the mountain. You said that you had told me the mercury ought to stand lower on the heights. I cannot find that in my records, and my own letter to my brother-in-law, written a few weeks after your visit, does not mention you. That may have been ungracious of me. But I am a believer in giving people the benefit of the doubt. A good idea can occur to two people at once. I will not dispute it. What I will dispute is the idea that a mountain is not needed.\n\nYou thought the space above the mercury could not be empty. You said a fine matter filled it. I asked you where that matter came from, and what weighed on the mercury, and what it was made of. You had answers, and I found each one unprovable. You can never show a thing you cannot detect, and you invented a thing in order not to detect it. That is a comfortable arrangement, but it is not a method.\n\nThere is a story that you called me a man with too much vacuum in my head. A friend repeated it to me, and I think it is too neat to be true. If you said it, I would take it as a compliment. A mind with some room in it is what we need.\n\nIn my letter to Father Noël, a Jesuit who argued from the old authorities, I said something that I hold to still. In matters of the senses and of experiment, we must not decide by the authority of ancient books. We decide by trying, and we tell the result as it came. In matters of faith, the opposite is true. We must not decide by experiment. It is a fine thing to know which is which.\n\nMonsieur Descartes, you did not agree with my result. But you gave me a better opponent than most, and you made me prove my case."
+ }
+]
