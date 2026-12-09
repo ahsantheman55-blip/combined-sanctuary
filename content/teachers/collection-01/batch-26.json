@@ -1,0 +1,164 @@
+[
+ {
+  "id": "t229",
+  "teacher": "alkhwarizmi",
+  "title": "A map drawn from a table of numbers",
+  "mood": "absorbed",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "science",
+   "mathematics",
+   "geography"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History remembers my algebra, but I also wrote a book that described the whole known world as a list of numbers.",
+  "bridgeOut": "And the idea that a place is a pair of numbers, which anyone can check and correct, is the quiet foundation of scientific geography.",
+  "source": "Original writing in the voice of al-Khwarizmi as a character. Facts: his Kitab Surat al-Ard (Book of the Image of the Earth), completed in Baghdad in the early ninth century, listing longitudes and latitudes of over two thousand places, revising Ptolemy's Geography; the commonly cited correction of Ptolemy's overlong Mediterranean (about 62 degrees in Ptolemy, about 52 in al-Khwarizmi, about 42 in reality); a single surviving manuscript, now in Strasbourg. Not quoted.",
+  "body": "People remember me for algebra and for the numerals that carry my name. Fewer know that I also wrote a book called the Image of the Earth. It contains almost no pictures. It is mostly tables: the names of more than two thousand places, cities, mountains, seas, islands, rivers, each with two numbers beside it, its longitude and its latitude.\n\nWhy describe the world as numbers instead of drawing it? Because a drawing is copied by hand, and every copyist distorts it a little. A coastline drawn by a careless scribe drifts and bulges until it no longer resembles the land. But a number can be copied exactly, or checked if it is not. With my tables, any careful person could draw the map again, on any scale, as accurately as the numbers allowed.\n\nThe idea was not mine alone. Ptolemy of Alexandria, seven centuries earlier, wrote a Geography that did the same: a list of places with coordinates, and instructions for drawing them. His book was the starting point for scholars in Baghdad, where the caliph al-Mamun gathered translators and astronomers. But I did not simply copy Ptolemy. I corrected him where better information had arrived, from merchants, pilgrims, soldiers and officials of a great empire that stretched from Spain to Central Asia.\n\nThe most famous correction concerns the Mediterranean Sea. Ptolemy made it far too long. Measured from west to east, he gave it about sixty-two degrees of longitude. My tables shortened it to about fifty-two. The true figure is close to forty-two. So I was still wrong, but less wrong, and in the right direction. That is what progress in a science usually looks like: not a leap from error to truth, but a steady shrinking of error.\n\nWhy was longitude so hard? Latitude is easy, at least in principle. You measure how high the Pole Star, or the noon sun, stands above the horizon, and you know how far north you are. Longitude has no such marker in the sky. To know how far east you are, you must know the time difference between two places at the same instant. My colleagues tried to do it by timing an eclipse of the moon from two cities at once, since everyone sees the eclipse at the same moment, but at different local hours. Few such observations existed, so most longitudes were estimates from travellers' reports of distances.\n\nHere is my tangent. Only one manuscript of my geography survives, copied long after my death, and it now lies in a library in Strasbourg. A whole branch of learning hung on a single book, which might easily have burned. Yet because it was written as tables, scholars today can still plot its numbers and see the world as Baghdad saw it, with its rivers and errors, more than a thousand years ago.\n\nAnd the longitude problem waited eight hundred years more. It was finally solved at sea by a clock accurate enough to carry the time of the home port across the ocean.\n\nSo the idea I leave you with: a place on the earth can be turned into a pair of numbers, and once it is, anyone can test it, correct it and draw it again. That turning of the world into checkable numbers is the foundation of scientific geography."
+ },
+ {
+  "id": "t230",
+  "teacher": "hammurabi",
+  "title": "When two boats collide on the river",
+  "mood": "practical",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "economics",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "law",
+  "bridgeIn": "History in my kingdom moved by river, and boats, like carts today, had accidents.",
+  "bridgeOut": "And the question of who must give way, and who pays when they do not, became one of the oldest problems in law.",
+  "source": "Original writing in the voice of Hammurabi as a character. The Code of Hammurabi, laws 234 to 240 on boatbuilders, boatmen and collisions; law 235 quoted in the translation of L. W. King (1910), public domain; law 240 summarised, with the modern reading of upstream and downstream boats. The modern International Regulations for Preventing Collisions at Sea (1972) mentioned as background.",
+  "body": "In my land, the roads were rivers and canals. Grain, wool, bricks, oil and dates moved on boats, rowed, poled, towed from the bank, or carried by the current. So my laws had to deal with boats, as yours deal with lorries.\n\nSome of my laws concern the people who built them. If a boatbuilder built a boat, I set his fee by its size. And I made him guarantee his work. In the translation of a scholar named King, made more than a century ago, the law reads: If a shipbuilder build a boat for some one, and do not make it tight, if during that same year that boat is sent away and suffers injury, the shipbuilder shall take the boat apart and put it together tight at his own expense.\n\nDo you notice what that is? It is a warranty, for one year, against faulty workmanship. The builder pays to make good, not with a fine to the palace, but with his own labour, putting right the thing he did badly.\n\nOther laws concern boatmen who were hired. If a boatman was careless and sank the boat he had hired, or lost its cargo, he had to replace boat and cargo. If he refloated it, he paid half its value. Responsibility followed carelessness, and the amount followed the harm.\n\nThen there is collision. One of my laws considers two boats meeting on the river. Scholars today read it as a boat going upstream striking a boat going downstream and sinking it. The owner of the sunken boat was to declare before the god what he had lost, and the master of the boat that struck it had to replace the boat and everything lost with it.\n\nWhy should the boat travelling upstream bear the blame? Think about the river. A boat coming downstream rides the current and can hardly stop or turn quickly. A boat going upstream is moving slowly, under oars or towed from the towpath, and can steer more easily. So the law placed the duty of care on the one better able to avoid the accident. That is a principle your judges still recognise: responsibility should rest where prevention is cheapest.\n\nHere is the tangent. Your ships follow international rules to prevent collisions at sea, agreed among nations in nineteen seventy-two. They say, among other things, which vessel must give way when two meet: generally, the one that can manoeuvre more easily gives way to the one that cannot. A ship under power gives way to one under sail. Almost everyone gives way to a vessel that is fishing with nets, or restricted by its draught, or not under command. My law and yours share the same logic, nearly four thousand years apart.\n\nBut there is a difference. My law spoke only after the wreck: it said who pays. Your rules speak before it: they tell each master what to do as the boats approach, so that no wreck happens. You call them the rules of the road, and they are taught to every sailor.\n\nSo the idea I leave you with: there are two kinds of law about danger. One assigns blame after harm is done; the other choreographs behaviour so that harm never comes. Both are law, and a wise realm needs both."
+ },
+ {
+  "id": "t231",
+  "teacher": "faraday",
+  "title": "Everything is magnetic, even water",
+  "mood": "delighted",
+  "thread": "core",
+  "subjects": [
+   "science",
+   "history",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "science",
+  "closes": "history",
+  "bridgeIn": "Science thought only a few metals felt a magnet, until I tested everything I could lay my hands on.",
+  "bridgeOut": "And a hundred and fifty years later, my weak little effect floated a living frog, which is a story for history to enjoy.",
+  "source": "Original writing in the voice of Michael Faraday as a character. Facts: Faraday's 1845 discovery of diamagnetism using a powerful electromagnet and heavy glass, then bismuth and many other substances, including water and organic materials, which were weakly repelled; the 1997 levitation of a live frog in a strong magnetic field at Nijmegen by Andre Geim and Michael Berry, which won an Ig Nobel prize in 2000, Geim later sharing the 2010 Nobel Prize in Physics for graphene.",
+  "body": "In my day, everyone knew that iron was attracted by a magnet, and so were nickel and cobalt. Everything else, wood, water, glass, copper, was thought to be simply indifferent. Magnetism was a peculiarity of a few metals.\n\nIn eighteen forty-five, I had built a very powerful electromagnet, with pointed iron poles that concentrated the force into a small space. I had just used it, with a piece of heavy glass I had made years before, to show that magnetism could affect a beam of light. And the glass gave me a new surprise. When I hung a bar of that heavy glass on a thread between the poles, it did not point along the line from pole to pole, as iron would. It swung round to lie across that line, as if pushed away from both poles.\n\nI could hardly believe it, so I did what I always did. I tried everything. Bismuth, a brittle metal, was pushed away most strongly. Then antimony, then copper, gold, silver, lead. Then I tried things no one expected. Water, in a thin glass tube. Alcohol. Sugar. Bread. Wood. Leather. Apple. Raw beef. Even dried blood. All of them, very weakly, were repelled. Only a few substances were attracted.\n\nI named this new behaviour diamagnetism, from a Greek word meaning across, because the bar lay across the lines of force. And I realised something that changed my picture of nature. Magnetism was not a curiosity of iron. Every substance responded to it, one way or the other. It was a universal property of matter, usually too weak to notice.\n\nHere is a lesson I have found useful. When something is said to have no effect, ask whether anyone has looked with a strong enough instrument. Indifferent often means unmeasured.\n\nNow the tangent, which I would have loved. In nineteen ninety-seven, in a laboratory in the Netherlands, a physicist named Andre Geim placed a small living frog inside a very powerful magnet, one many times stronger than mine. Since a frog is mostly water, and water is diamagnetic, the frog was gently pushed upward, enough to balance its weight. It floated in mid-air, apparently unbothered, and then went back to its pond. Geim and a colleague, Michael Berry, explained the physics, and in two thousand they received a prize awarded each year for research that makes people laugh and then think.\n\nTen years later, Geim shared a Nobel Prize in physics for a quite different discovery, a sheet of carbon only one atom thick. As far as I know, he is the only person to have won both prizes. I find that encouraging. The playful experiment and the serious one come from the same curiosity.\n\nAnd I notice something else. My weak repulsion, which I could see only as a slight twist in a bar of glass, became strong enough to lift a living creature once magnets grew powerful enough. An effect is not small in itself; it is small compared with the tools of its time.\n\nSo the idea I leave you with: the history of science is full of effects that waited for a stronger instrument, and a floating frog is one of history's happiest reminders of it."
+ },
+ {
+  "id": "t232",
+  "teacher": "enheduanna",
+  "title": "The disk with my face scratched away",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "archaeology",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History found my portrait in pieces, deliberately broken long after I died.",
+  "bridgeOut": "And the question of what it means to erase someone, and whether it ever works, belongs to philosophy.",
+  "source": "Original writing in the voice of Enheduanna as a character. Facts: a calcite disk excavated at Ur by Leonard Woolley in the 1920s, showing a procession with a priestess identified as Enheduanna, with an inscription on the reverse naming her as daughter of Sargon; it had been broken and defaced in antiquity and has been restored; now in the Penn Museum, Philadelphia. The practice of damnatio memoriae in Rome mentioned as background. Not quoted.",
+  "body": "About a hundred years ago, an archaeologist named Leonard Woolley was digging in the ruins of my city, Ur, near the temple of the moon god whom I served. Among the rubble, his workers found pieces of a round disk of white stone, a little larger than a dinner plate.\n\nWhen the pieces were put together, they showed a carved scene. A procession of four figures. A man at the front pours a liquid offering before an altar, or perhaps a stepped temple. Behind him stands a woman, taller than the others, wearing a flounced robe and a rolled headdress, her hand raised in a gesture of reverence. Behind her, two attendants. On the back of the disk, an inscription identifies her: Enheduanna, priestess of the moon god, wife of the god, daughter of Sargon, king of the world.\n\nThat woman is me. It is the only portrait of me known to survive.\n\nBut here is what moved me when I learned of it. The disk had not simply fallen and cracked. It had been broken deliberately, in ancient times, and the faces had been damaged. Someone, after my death, perhaps when the dynasty of my father fell, wanted my image gone from the temple. Yet scribes of a later age copied its inscription onto a clay tablet, and that copy has helped scholars restore the broken words. My image was attacked and my name kept.\n\nErasing images was a common act of politics in the ancient world. New rulers chiselled away the names of old ones. The Egyptians hacked the name of a female pharaoh, Hatshepsut, from many of her monuments. The Romans had a practice that scholars now call the condemnation of memory: the senate could order that a disgraced emperor's statues be pulled down, his name scratched from inscriptions, his face removed from coins.\n\nDid it work? Here is the strange thing. Very often, the scars make the erased person easier to find. A gap in an inscription, a chiselled-out cartouche, a statue with its head knocked off, all shout that someone once mattered enough to be destroyed. Historians search for exactly such scars. And the cruelty of erasure often becomes part of the story that is remembered.\n\nIn my case, the destroyers did not reach my words. My hymns were copied by students for hundreds of years after my death, in many schools, which is why you can hear them now. To erase a person, it is not enough to break their face in one temple. You would have to find every copy of every song in every school. A person who exists in many minds and many copies is very hard to erase.\n\nThat suggests something about memory that was true in my time and is true in yours. A single monument is fragile, however grand. A thing copied many times, by many hands, is hard to kill. Your world copies everything endlessly, so perhaps erasure is harder than ever, or perhaps forgetting simply takes a new form, drowning rather than destroying.\n\nSo here is the philosophical question I leave you with. When people try to erase someone and fail, the failed attempt becomes part of that person's memory. Does an attempt to forget ever truly make us forget, or does it only teach us what to look for? That belongs to philosophy."
+ },
+ {
+  "id": "t233",
+  "teacher": "vitruvius",
+  "title": "The barber's son and the squeaking mirror",
+  "mood": "cheerful",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "science",
+   "music"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History gave Alexandria a great inventor, and his career began with a mirror in his father's shop.",
+  "bridgeOut": "And from that squeak came pumps, water clocks and the first keyboard instrument, a whole family of engineering.",
+  "source": "Original writing in the voice of Vitruvius as a character, summarising De Architectura, Book 9, chapter 8 (Ctesibius, son of a barber in Alexandria, the counterweighted mirror, and the discovery of the force of air) and Book 10, chapters 7 and 8 (Ctesibius's force pump and water organ), as in the translation of Morris Hicky Morgan (1914), public domain; paraphrased.",
+  "body": "Let me tell you about the cleverest man I ever wrote about, and how a small annoyance made him famous.\n\nHis name was Ctesibius, and he lived in Alexandria, about two hundred years before my time. His father was a barber. In the barber's shop there was a mirror, and the son wanted to hang it so that it could be raised or lowered easily, to suit each customer. So he fixed it to a cord that ran over a pulley and down into a narrow wooden channel, where a lead weight hung as a counterweight. Pull the mirror down, and the weight rose; let it go, and the weight sank and lifted the mirror.\n\nBut as the lead weight slid down the narrow channel, it pushed the air ahead of it, and the air, squeezed out through the gap, made a clear, loud note. A lesser boy would have been irritated. Ctesibius was curious. He realised that air, which seems to be nothing, is in fact a body. It can be pushed, compressed, made to resist, made to sing. And from that thought, I wrote, came all his inventions.\n\nHe built pumps. Two bronze cylinders, each with a piston, worked by a rocking lever, with valves that let water in and pushed it out, so that a jet could be forced upward into a fountain, or onto a fire. Your fire engines worked on the same principle for centuries.\n\nHe built water clocks better than any before. A steady trickle of water filled a vessel, and a float rose with it, carrying a little figure that pointed at the hours. He used gems or gold for the opening, so that it would not wear wider or clog, and the flow would stay true.\n\nAnd he built the water organ. Air was pumped into a chamber standing in water, so that the weight of the water kept the air pressure steady. From there the air was let into pipes of different lengths by keys, a row of them, played by the fingers. It was, as far as anyone knows, the first instrument with a keyboard. It was loud enough to be played in arenas, and the emperor Nero, later, was very fond of it.\n\nI confess I found it hard to describe the water organ in my book. I wrote that only those who had handled such things would understand my description fully. Some ideas live in the hands more than in the words.\n\nHere is the wise thing. Ctesibius did not set out to discover the nature of air. He set out to hang a mirror. The discovery came because he noticed something unwanted, a squeak, and asked why, instead of greasing it into silence. Many inventions begin as nuisances that someone refused to ignore.\n\nAnd here is my tangent. Every pipe organ in your churches and concert halls, and through them the whole idea of the keyboard, the piano, the harpsichord, the keys of the very machine on which these words may have been typed, descends in some way from that barber's shop. An idea about air, born from a mirror, became an idea about fingers pressing keys.\n\nSo the idea I leave you with: listen to the noises your work makes, because a squeak may be the sound of a new branch of engineering being born."
+ },
+ {
+  "id": "t234",
+  "teacher": "blackstone",
+  "title": "Flotsam, jetsam, and the dog that saved a cargo",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "history",
+   "economics",
+   "literature"
+  ],
+  "opens": "law",
+  "closes": "history",
+  "bridgeIn": "Law along the English coast had a curious rule about shipwrecks, which turned on whether any living creature reached the shore.",
+  "bridgeOut": "And the long struggle against wrecking and plunder on those coasts is a chapter of social history in its own right.",
+  "source": "Original writing in the voice of William Blackstone as a character, summarising Commentaries on the Laws of England, Book 1, chapter 8 (wreck as a royal revenue; the Statute of Westminster the First, 1275, that goods are not wreck if a man, a dog or a cat escape alive; the owner's right to reclaim within a year and a day), and quoting his definitions of flotsam, jetsam and ligan (Commentaries, 1765 to 1769, public domain).",
+  "body": "Among the ancient revenues of the Crown that I described in my Commentaries is one with a romantic sound: wreck. Goods cast ashore from a ship lost at sea belonged, by old law, to the king, or to a lord to whom the king had granted the right. The unfortunate owner, it seems, lost not only his ship but his cargo too.\n\nThat harsh rule was softened in the reign of Edward the First, by a statute of twelve seventy-five. It declared that if any man, or a dog, or a cat, escaped alive from the ship, the goods were not to be counted as wreck. They should be kept, and if the owner came within a year and a day and proved they were his, they must be returned to him.\n\nYou may smile at the dog and the cat. So did lawyers of my day. Why should a cat swimming ashore change the ownership of a cargo of wine? The answer, I explained, is that the animal was evidence. If any creature from the ship survived, it might lead to the owner being found; the goods were not truly abandoned. Later judges, sensibly, decided that the dog and the cat were only examples. What mattered was whether the owner could be traced, by any proof at all, such as marks on the goods.\n\nI also set down the old words for goods lost at sea that never reached the shore, which belonged to the Crown only if no owner appeared. In my own words: flotsam is where goods continue swimming on the surface of the waves; jetsam is where they are sunk in the sea; and ligan is where they are sunk in the sea, but tied to a cork or buoy, in order to be found again.\n\nJetsam, strictly, comes from jettison: goods deliberately thrown overboard to lighten a ship in a storm. Ligan, sometimes spelled lagan, is the most interesting, because a sailor who ties a buoy to his sinking cargo is plainly declaring that he means to come back for it.\n\nHere is where the law met human nature. Along some coasts, a wreck was seen not as a tragedy but as a harvest. Crowds rushed to the shore to carry off whatever floated in, and sometimes, I regret to say, they stripped the drowned and ill-treated survivors to keep their claim. Parliament passed statute after statute to punish plundering wrecks, and to oblige local officers to protect stranded ships and their goods. The legends of wreckers luring ships onto rocks with false lights are mostly unproved, but the plundering was real enough.\n\nSo the law of wreck was a contest between three parties: the owner, who wanted his goods back; the Crown or the lord, who wanted the revenue; and the coastal poor, who thought the sea's gifts belonged to whoever reached them first. Each had a story of what was fair.\n\nAnd here is my tangent. Your modern law still has a Receiver of Wreck in Britain, to whom anyone who finds wreck material, even an old anchor or a cannon on the seabed, must report it. The words flotsam and jetsam have escaped from the law books altogether, into everyday speech, meaning odds and ends drifting through life.\n\nSo the idea I leave you with: the history of a coast can be read in its law of wreck, a record of who believed the sea's leavings belonged to whom."
+ },
+ {
+  "id": "t235",
+  "teacher": "socrates",
+  "with": [
+   "herodotus"
+  ],
+  "round": "r14",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round fourteen: would you be good if no one could see? The philosopher's case",
+  "mood": "probing",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "history",
+   "literature",
+   "law"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "The contest returns with a ring that makes its wearer invisible.",
+  "bridgeOut": "So, says the philosopher, the ring tests the soul, and now let the historian tell us what the real Gyges did.",
+  "source": "Original writing in the spirit of Socrates as portrayed by Plato; Republic, Book 2, 359c to 360d (Glaucon's story of the ring of Gyges) and the rest of the Republic as Socrates's long reply, summarised; Jowett translation public domain, paraphrased.",
+  "body": "The question for this round is whether you would be good if no one could see you. It was put to me, not by an enemy, but by a friend, Plato's brother Glaucon, and it was the hardest challenge I ever faced.\n\nGlaucon told a story. A shepherd named Gyges, serving the king of Lydia, was out with his flock when an earthquake split the ground. He climbed down into the chasm and found a bronze horse, hollow, with doors, and inside a corpse, larger than a man, wearing a gold ring. Gyges took the ring. Later, sitting with the other shepherds, he happened to turn the setting of the ring towards the inside of his hand, and at once he became invisible. The others spoke of him as if he had gone. He turned it back, and reappeared.\n\nWhat did he do with this power? He got himself sent as a messenger to the palace, seduced the queen, with her help killed the king, and took the kingdom.\n\nThen Glaucon asked me: suppose there were two such rings, one given to a just man and one to an unjust man. Would there be any difference in what they did? He thought not. No one, he said, is just willingly; people are just because they are afraid of being caught. Give a man the ring, and he will take what he likes from the market, enter any house, kill or free whom he wishes, and act like a god among mortals. And if any man had such a ring and did no wrong, people would call him a fool, though in public they would praise him, out of fear of being wronged themselves.\n\nI will be honest. My answer took the rest of a very long conversation, the whole of what you call the Republic. But its heart is this. Justice is not a set of rules obeyed out of fear. It is a kind of health of the soul, in which reason guides, courage supports, and appetite is kept in its place. The unjust man with the ring is not free, though he can do anything. He is ruled by his appetites, like a city ruled by a mob or a tyrant. He has everything and is at peace with nothing.\n\nSo I asked my friends to look not at what the ring lets you do, but at what doing it would make you. Would you rather be a well-ordered soul, invisible and honest, or a disordered one, invisible and powerful? Ask whether a sick man is better off if he can eat whatever he likes without anyone stopping him.\n\nHere is my tangent. Your world has made something rather like the ring. People speak to each other through screens, often under false names, and many behave in ways they never would face to face. So Glaucon's question is no longer a thought experiment. You can watch the answer every day.\n\nMy case, then: what a person does when no one can see is the truest test of what they are. But Herodotus tells me Glaucon's story was borrowed from an older one. Historian, tell us what the real Gyges did, and whether he needed a ring at all."
+ },
+ {
+  "id": "t236",
+  "teacher": "herodotus",
+  "with": [
+   "socrates"
+  ],
+  "round": "r14",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round fourteen: would you be good if no one could see? The historian's case",
+  "mood": "wry",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "philosophy",
+   "literature",
+   "politics"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "The historians answer with the older Gyges, who had no ring and was not invisible, but was seen.",
+  "bridgeOut": "So, says the historian, the real story turns on being watched, not hidden, and which matters more for goodness is a question for philosophy.",
+  "source": "Original writing in the voice of Herodotus as a character, summarising Histories 1.8 to 1.13 (Candaules, king of Lydia, insisting that his bodyguard Gyges see the queen unclothed; the queen seeing Gyges and offering him the choice of killing the king or dying; Gyges becoming king, confirmed by the Delphic oracle, which foretold vengeance in the fifth generation); paraphrased, not quoted.",
+  "body": "Socrates, your friend Glaucon tells a fine tale, but the Gyges I wrote about had no magic ring. His story is stranger, because it is not about being invisible. It is about being seen.\n\nThe king of Lydia, Candaules, was in love with his own wife, and so proud of her beauty that he could not stop praising it to his favourite bodyguard, Gyges. One day, he insisted that Gyges should see her unclothed, so that he would believe him. Gyges begged to be excused. He said that a woman who takes off her clothes takes off her modesty with them, and that a man should look only at what is his own. But the king would not be refused. He told Gyges to hide behind the open door of the royal bedchamber, watch the queen undress, and slip out while her back was turned.\n\nGyges obeyed. But as he slipped out, the queen saw him. She said nothing. She understood at once what her husband had done. Among the Lydians, and indeed most foreign peoples, I noted, it is a great shame even for a man to be seen naked, still more a queen.\n\nThe next day she sent for Gyges. She gave him two roads. Either he must kill Candaules and take her and the kingdom, or he must die at once, so that he would never again see what he had no right to see. One of the two men, she said, must perish: either the one who planned the deed, or the one who looked. Gyges begged her not to force the choice on him, but she would not relent. So he chose to live. She hid him behind that same door, and when the king was asleep, Gyges killed him, and became king of Lydia.\n\nThe Lydians were angry and took up arms, but agreed that if the oracle at Delphi confirmed Gyges, he should rule. The oracle did. But the priestess added that vengeance would come on his house in the fifth generation. No one paid attention to that, I wrote, until it came true, in the time of Croesus, the fifth of his line, who lost his kingdom to the Persians.\n\nNow, Socrates, notice the difference. In your version, the ring makes Gyges invisible, and that is what tempts him to crime. In mine, it is the opposite. Gyges is made to see what he should not, and is seen seeing, and the crime follows from that. The queen's honour, the king's vanity, the bodyguard's obedience: these are all about watching and being watched.\n\nMy case, then, is that history shows a different danger from the one your ring describes. Most people do wrong not when they are invisible but when they are seen and pressed: by a king's command, by a queen's ultimatum, by shame. Gyges did not want to look, and did not want to kill. He did both because others gave him no good road.\n\nAnd here is my tangent. Plato's ring may have grown from my story, or both may have grown from older Lydian tales. Somewhere, a story about a king who showed too much became a story about a ring that hides everything.\n\nSo the question I hand back: is goodness tested more when no one watches, or when everyone watches and demands the wrong thing? That is philosophy's business."
+ }
+]
