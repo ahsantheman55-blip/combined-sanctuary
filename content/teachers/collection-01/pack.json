@@ -1,0 +1,30 @@
+{
+ "id": "c01",
+ "name": "Imaginative Teachers, collection 1: from Uruk to the internet",
+ "date": "2026-12-09",
+ "description": "The first collection: fifteen imagined teachers from Gilgamesh to Bill Gates, with a wise-things thread on inventions, cross-commentary between teachers, and Philosophers versus Historians contest rounds.",
+ "teachers": [
+  "gilgamesh",
+  "enheduanna",
+  "hammurabi",
+  "herodotus",
+  "socrates",
+  "euclid",
+  "vitruvius",
+  "alkhwarizmi",
+  "rogerbacon",
+  "ibnkhaldun",
+  "blackstone",
+  "johnson",
+  "faraday",
+  "feynman",
+  "gates"
+ ],
+ "threads": [
+  "core",
+  "wise-things",
+  "cross-commentary",
+  "contest"
+ ],
+ "targetMinutes": 900
+}

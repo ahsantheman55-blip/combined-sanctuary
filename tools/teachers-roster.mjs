@@ -1,10 +1,15 @@
-// Shared roster for the Imaginative Teachers library. Used by build-teachers.mjs and validate-teachers.mjs.
+// Shared roster and subject rules for the Imaginative Teachers library. Used by build-teachers.mjs and validate-teachers.mjs.
+import { createRequire } from 'module';
+const require = createRequire(import.meta.url);
+export const LINK = require('../shared/teachers-link.js');
 export const TEACHERS = {
   gilgamesh:   { name: 'Gilgamesh, the legendary king of Uruk', short: 'Gilgamesh', era: 'about 2700 BC, legendary', modernOnly: false, pron: 'his' },
   enheduanna:  { name: 'Enheduanna, high priestess of Ur', short: 'Enheduanna', era: 'about 2300 BC', modernOnly: true, pron: 'her',
                  why: 'Her hymns survive mainly in modern translations still in copyright, so every piece is an original paraphrase.' },
   hammurabi:   { name: 'Hammurabi, king of Babylon', short: 'Hammurabi', era: 'reigned about 1792 to 1750 BC', modernOnly: false, pron: 'his' },
   herodotus:   { name: 'Herodotus of Halicarnassus', short: 'Herodotus', era: 'about 484 to 425 BC', modernOnly: false, pron: 'his' },
+  socrates:    { name: 'Socrates of Athens, as Plato portrays him', short: 'Socrates', era: '469 to 399 BC', modernOnly: false, pron: 'his', added: true,
+                 why: 'Added for philosophy. Quotations only from Benjamin Jowett\'s translations of Plato (Jowett died 1893, public domain).' },
   euclid:      { name: 'Euclid of Alexandria', short: 'Euclid', era: 'about 300 BC', modernOnly: false, pron: 'his' },
   vitruvius:   { name: 'Vitruvius, Roman architect and engineer', short: 'Vitruvius', era: 'first century BC', modernOnly: false, pron: 'his', added: true },
   alkhwarizmi: { name: 'al-Khwarizmi of the House of Wisdom in Baghdad', short: 'al-Khwarizmi', era: 'about 780 to 850', modernOnly: false, pron: 'his' },
@@ -20,8 +25,30 @@ export const TEACHERS = {
                  why: 'A living author, so every piece is an original paraphrase, never his words.' }
 };
 export const THREADS = ['core', 'wise-things', 'cross-commentary'];
+export const SUBJECTS = LINK.SUBJECTS;
+/* Fine-grained subjects in each piece map onto the eight linking disciplines. */
+export const CANON = {
+  'history': 'history', 'archaeology': 'history', 'geography': 'history', 'religion': 'history', 'education': 'history', 'anthropology': 'history', 'politics': 'history', 'sociology': 'history',
+  'philosophy': 'philosophy', 'ethics': 'philosophy', 'logic': 'philosophy',
+  'law': 'law',
+  'mathematics': 'mathematics', 'music': 'mathematics',
+  'English literature': 'literature', 'literature': 'literature', 'linguistics': 'literature',
+  'natural philosophy': 'science', 'science': 'science', 'chemistry': 'science', 'biology': 'science', 'medicine': 'science', 'astronomy': 'science',
+  'engineering': 'engineering', 'architecture': 'engineering', 'computing': 'engineering',
+  'economics': 'economics', 'agriculture': 'economics'
+};
+/* How abstract each discipline leans, 1 abstract to 0 empirical. */
+export const ABSTRACTNESS = { philosophy: 1, mathematics: 0.9, literature: 0.85, law: 0.75, history: 0.45, economics: 0.3, science: 0.15, engineering: 0.1 };
 export const WPM = 150;
 export function wordsOf(s) { return (String(s).match(/\S+/g) || []).length; }
+export function disciplinesOf(subjects) { const out = []; for (const s of subjects) { const c = CANON[s]; if (c && !out.includes(c)) out.push(c); } return out; }
+export function abstractOf(p, disc) {
+  if (typeof p.abstract === 'number') return p.abstract;
+  let t = 0, n = 0; disc.forEach((d, i) => { const k = 1 / (i + 1); t += k * ABSTRACTNESS[d]; n += k; });
+  let a = n ? t / n : 0.5;
+  if (p.thread === 'wise-things') a = Math.min(a, 0.35);
+  return Math.round(a * 100) / 100;
+}
 export function introFor(key) {
   const T = TEACHERS[key];
   return T.modernOnly ? 'In the spirit of ' + T.name + '. An original piece, not ' + T.pron + ' own words' : 'In the spirit of ' + T.name;

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "t049",
+  "teacher": "faraday",
+  "title": "The ring of iron, the twenty-ninth of August",
+  "mood": "vivid",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing in the spirit of Michael Faraday. Facts: Faraday's induction ring experiment, 29 August 1831, recorded in his laboratory diary; the disc dynamo later that autumn; Hans Christian Oersted's discovery of 1820.",
+  "body": "Let me take you into the basement laboratory of the Royal Institution in Albemarle Street, London, on the twenty-ninth of August, eighteen thirty-one. It was a Monday. I had in front of me a ring of soft iron, about six inches across, which I had had made specially. Round one half of it I had wound a long coil of copper wire, insulated with calico and twine, because nobody sold insulated wire in those days. Round the other half, separately, a second coil.\n\nThe idea behind it was eleven years old. In eighteen twenty, a Danish professor, Hans Christian Oersted, had noticed during a lecture that a wire carrying an electric current deflected a compass needle placed nearby. Electricity could make magnetism. The question that obsessed many of us was the reverse: could magnetism make electricity? I had tried and failed several times over the years. One hears that I carried a small magnet and a coil about in my pocket, to remind myself of the problem, though I would not swear to the pocket.\n\nThat Monday, I connected the first coil to a battery, and connected the second coil to a galvanometer, an instrument whose needle swings when a current flows. If magnetism made electricity, I expected a steady current in the second coil while the first was connected. That is not what I saw. When I made the connection, the needle jumped, then settled back to zero. When I broke the connection, it jumped again, the other way. Nothing at all while the current flowed steadily.\n\nThe change was the thing. Not the magnetism, but the changing of the magnetism. A steady magnet does nothing; a magnet that is growing or dying, or moving, drives a current. Within weeks I was plunging a bar magnet in and out of a coil and watching the needle dance with every thrust. In the autumn I spun a copper disc between the poles of a great magnet and drew a continuous current from it, a sort of primitive dynamo.\n\nNow let me wander. When I demonstrated such things, I am told that a politician once asked me what use they were. The story has several versions, and I cannot vouch for any of them; in one, I answered that one day he might be able to tax it. Whether or not I said it, the joke came true. Within fifty years, Edison was opening a power station in Pearl Street, New York, and another at Holborn Viaduct in London, both in eighteen eighty-two. Within a hundred, every nation measured its prosperity partly in kilowatt-hours.\n\nAnd here is the turn I want you to take home. The whole of that industry rests on a single word in my diary: change. Your power stations do not generate electricity by possessing magnets. They generate it by spinning them, endlessly, so that the magnetism through their coils is always changing. Steam spins them, falling water spins them, wind spins them. Every generator on earth is a machine for refusing to let a magnetic field stay still.\n\nThere is something of a moral in that, though I distrust morals. It is not what you have that produces the current. It is how fast what you have is changing.",
+  "opens": "history",
+  "bridgeIn": "Step into a particular basement, on a particular Monday in history.",
+  "closes": "engineering",
+  "bridgeOut": "Every generator is a machine for refusing to let a field stay still."
+ },
+ {
+  "id": "t050",
+  "teacher": "gilgamesh",
+  "with": [
+   "ibnkhaldun"
+  ],
+  "title": "A king and a sociologist argue about walls",
+  "mood": "combative",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "sociology",
+   "architecture",
+   "law"
+  ],
+  "source": "Original writing. Gilgamesh material from the epic (ancient text, free to use); Ibn Khaldun's ideas paraphrased, not quoted.",
+  "body": "Gilgamesh speaks first, because kings always do. I built the walls of Uruk, and the poem that bears my name ends by praising them. Walls are civilisation. Inside, the temple, the granary, the scribes, the law. Outside, the steppe, the raiders, the beasts. A city without a wall is a field waiting to be harvested by someone else.\n\nIbn Khaldun answers, politely, as a judge should. Majesty, I have studied many cities, and I have noticed something about walls. They protect, yes. But they also soften. Behind them, people grow comfortable. They hire others to fight for them. The fierce solidarity of the hill clans, the group feeling I call asabiyya, decays in the shelter of the ramparts. And one day a band of hardy men comes out of the desert, and the wall that took three generations to build is opened in a night, often by someone inside who has stopped caring who rules.\n\nGilgamesh: So you would have us live in tents?\n\nIbn Khaldun: Not at all. I lived in cities, and I loved them. The arts, the sciences, the crafts, scholarship itself, all flourish only where many people live close together and produce more than they need. My whole argument was that civilisation, in its fullest sense, is urban. But it carries the seed of its own weakness. The wall protects the craftsmen, and the craftsmen forget how to defend the wall.\n\nNow let me step out of the argument and take you somewhere unexpected. Archaeologists working at Uruk have found that, in its very earliest phases, the great city seems to have had no wall at all. For centuries, it grew without one. The wall attributed to me came later, in the early dynastic period, around the time when rival cities of Sumer were fighting each other over water and fields. Walls, in other words, were not the beginning of the city. They were the sign that there were now other cities to fear.\n\nThat suggests a thought that neither king nor judge quite reached. The first city was an open experiment in living together. The wall was the moment that experiment became competitive. A single city needs neighbours. Many cities need ramparts.\n\nAnd so, Ibn Khaldun concludes, perhaps we are both right, Majesty, at different hours of the same day. Your wall is the proud noon of the city, and my warning is its evening. But neither of us built its dawn, which was a crowd of farmers and potters, discovering that strangers could live together long before anyone thought to keep strangers out.",
+  "opens": "history",
+  "bridgeIn": "History's oldest cities invite an argument.",
+  "closes": "history",
+  "bridgeOut": "And the history of the city begins before its walls."
+ },
+ {
+  "id": "t051",
+  "teacher": "rogerbacon",
+  "title": "The clock that rang the hours",
+  "mood": "exact",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "economics",
+   "law"
+  ],
+  "source": "Original writing in the spirit of Roger Bacon. Facts: mechanical escapement clocks appear in Europe around the late thirteenth century; Salisbury Cathedral clock (about 1386) and Wells clock; Richard of Wallingford's astronomical clock at St Albans (1330s).",
+  "body": "In the last years of my life, or shortly after my death, the craftsmen of Europe made a machine that changed the world more quietly than any cannon. They made the mechanical clock.\n\nBefore it, people measured time with the sun, with water dripping from a vessel, with candles marked in bands, with the bells of a monastery rung by a brother who watched the stars. The water clock froze in a northern winter. The sundial sulked under clouds. And all of them divided the day into hours of unequal length: twelve hours of daylight, so a summer hour was long and a winter hour short.\n\nThe new clock did something cleverer. A heavy weight hangs on a rope wound round a drum. Left alone, it would fall in a moment and spin the drum wildly. So the craftsmen added what you call an escapement: a toothed wheel that is stopped, released, stopped, released, by a rocking bar. Tick, the bar catches a tooth. Tock, it lets it go. The falling weight is chopped into tiny equal pieces of motion. It is the same trick as the water mill, harnessing a natural fall, but instead of grinding corn, it grinds time into equal portions.\n\nThe oldest clocks surviving in England, at Salisbury and Wells cathedrals, are from the late thirteen hundreds. They have no faces; they only strike the hours on a bell. A clock, at first, was something you listened to.\n\nNow here is the wise thing, and I mean a thing that matters. The clock made the hour equal, winter and summer alike. Once hours were equal, they could be bought and sold. Wages could be paid by the hour. Town councils installed clocks in towers and set rules for when work began and ended. Some historians argue that the clock did as much to create the modern economy as the steam engine. Time, which had been the property of God and the sun, became a measured commodity.\n\nAnd mechanically, consider the consequence for science. Galileo, in the sixteen hundreds, wanted to time a falling body, and had no good clock; he used his pulse, and a vessel of water, weighed. When Christiaan Huygens built the pendulum clock in sixteen fifty-six, accuracy leapt from perhaps a quarter of an hour a day to under a minute. Better clocks gave better physics, and better physics gave better clocks.\n\nSo listen, next time a church bell strikes. It is the sound of the first machine that measured something invisible, and in measuring it, turned it into money and into science at the same time.",
+  "opens": "engineering",
+  "bridgeIn": "Some machines change the world without making much noise.",
+  "closes": "economics",
+  "bridgeOut": "And so time itself becomes money."
+ },
+ {
+  "id": "t052",
+  "teacher": "enheduanna",
+  "title": "Short: the moon and the calendar",
+  "mood": "calm",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "astronomy",
+   "law"
+  ],
+  "source": "Original paraphrase in the spirit of Enheduanna; not her words.",
+  "body": "I served the moon god, and the moon was a clock before any clock. A new crescent marked a month. Debts, rents and festivals across Sumer were reckoned by the moon. But twelve lunar months fall about eleven days short of a solar year, so the priests periodically added an extra month to stop the harvest drifting through the calendar. The first calendar reform was a legal fix, so that the rent did not fall due before the barley ripened.",
+  "opens": "history",
+  "bridgeIn": "The past kept time by the moon.",
+  "closes": "law",
+  "bridgeOut": "And the first calendar reform was, at heart, a legal one."
+ },
+ {
+  "id": "t053",
+  "teacher": "herodotus",
+  "with": [
+   "euclid"
+  ],
+  "title": "Herodotus asks Euclid for a proof of a story",
+  "mood": "good-humoured",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "mathematics",
+   "philosophy",
+   "law"
+  ],
+  "source": "Original writing. Herodotus's practice of reporting rival versions (for example, Book 1, chapter 1 to 5, on the causes of the war) is paraphrased, not quoted.",
+  "body": "Herodotus begins, as usual, with a story. Euclid, my friend, I have a problem you may help with. When I wrote about the war between Greeks and Persians, I began with the causes. The Persians told me that the Phoenicians started it, by kidnapping Io from Argos. Then Greeks carried off Europa from Phoenicia. Then Medea from Colchis. Then Paris took Helen. And the Phoenicians, for their part, told me a different version about Io, in which she went willingly. I reported both, and said I would not decide between them, but would point instead to the man I myself knew had first wronged the Greeks: Croesus of Lydia. How would you have proved which version is true?\n\nEuclid answers. I would not. A proof works only inside a system whose axioms everyone accepts. In geometry, I ask you to grant that a straight line can be drawn between any two points. If you grant me that and a few other things, I can force you, step by step, to grant everything else. But your Persians and Phoenicians grant each other nothing. They do not share axioms. They share only grievances.\n\nHerodotus: Then history cannot be proved?\n\nEuclid: Not in my sense. But you did something rather clever. You set the rival versions side by side, without forcing them into one. In geometry, if two propositions contradict each other, I know I have made an error. In history, two contradictory accounts can both be honest, each true to what its teller believed. The contradiction is itself a piece of evidence: about the tellers.\n\nNow here is where I want to lead you, because this conversation goes somewhere neither of them could have expected. Twentieth-century logicians studied what happens when a system contains contradictions. In classical logic, a single contradiction lets you prove anything at all; the whole edifice explodes. Some logicians built alternative systems, called paraconsistent logics, where a contradiction stays contained, like a fire in a stone room, and does not burn down the house. They were thinking of databases with conflicting entries, of legal codes with clashing clauses, of witnesses who disagree.\n\nIn a way, Herodotus had built a paraconsistent history. He let the Persian and Phoenician versions sit in the same book without allowing them to destroy his whole account. And courts do something similar every day: they hear contradictory witnesses and still reach a judgement, without pretending the contradiction never existed.\n\nSo Euclid concedes, graciously. Your book is not a failed geometry, my friend. It is a different kind of rigour: the rigour of holding disagreement steady long enough to look at it.",
+  "opens": "history",
+  "bridgeIn": "History and geometry sometimes meet for a quarrel.",
+  "closes": "history",
+  "bridgeOut": "Holding disagreement steady is history's own rigour."
+ },
+ {
+  "id": "t054",
+  "teacher": "blackstone",
+  "title": "The cow that wandered onto the common",
+  "mood": "pastoral",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "economics",
+   "mathematics"
+  ],
+  "source": "Original writing in the spirit of Blackstone. Facts: common rights and enclosure in England; William Forster Lloyd's 1833 lecture on overgrazing; Garrett Hardin, The Tragedy of the Commons, 1968; Elinor Ostrom, Nobel Prize in economics, 2009.",
+  "body": "In my second volume I dealt with the rights of things, and among the oddest of English rights were the rights of common. A man might own no land at all, and yet have the right to graze his cattle on the lord's waste, to gather firewood, to cut turf for his fire, to take fish from a stream. The common was not owned by everyone. It was owned by the lord, but burdened with other men's rights to use it, each right defined by custom and old usage.\n\nIn my own time, these commons were disappearing. Acts of Parliament for enclosure divided open fields and commons into private parcels, fenced and hedged. The improvers said this made farming more efficient, and in many places it did. The commoners said it robbed them of their living, and in many places it did that too. A popular rhyme of the period complained that the law locks up the man who steals the goose from off the common, but lets the greater villain loose who steals the common from the goose.\n\nNow let me take a turn towards a lecture given at Oxford in eighteen thirty-three, half a century after me, by a mathematician named William Forster Lloyd. He asked why common pastures were so often overgrazed, while private fields were kept in better condition. His answer: each herdsman who adds one more cow to the common gains the whole benefit of that cow, but shares the cost of the damaged grass with everyone else. So each has a reason to add another cow, and another, until the pasture is ruined for all.\n\nIn nineteen sixty-eight an ecologist, Garrett Hardin, made the argument famous under the title the tragedy of the commons. Many readers concluded that shared resources must always be either privatised or controlled by the state.\n\nBut here is the twist, and it would have pleased me greatly as a student of ancient custom. In two thousand and nine, Elinor Ostrom became the first woman to win the Nobel prize in economics, largely for showing that the tragedy is not inevitable. She studied Swiss alpine pastures, Japanese forests, Spanish irrigation systems, many managed in common for centuries without collapse. The secret was exactly the sort of thing I had catalogued: detailed local rules, about how many beasts each household might graze, enforced by neighbours who could see one another, with officers to settle disputes.\n\nIn other words, the English common, at its best, was not a free-for-all. It was a carefully regulated commons, with customary limits called stints. The tragedy arrives when the customs fail, or when outsiders who do not share them arrive. The law of things, it turns out, is also the law of trust.",
+  "opens": "law",
+  "bridgeIn": "Old laws can hold surprisingly modern ideas.",
+  "closes": "economics",
+  "bridgeOut": "The law of things, in the end, is an economics of trust."
+ },
+ {
+  "id": "t055",
+  "teacher": "feynman",
+  "title": "The ant on the bathtub, and how to do an experiment",
+  "mood": "amused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "biology",
+   "education"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman, recalling his widely retold anecdote of studying ants' trails in his home; not his words. Biology: pheromone trail-laying in ants.",
+  "body": "Here, in the spirit of a physicist who had a habit of experimenting on whatever was nearby, is an approach to science you can practise in a kitchen.\n\nAnts invade your house. Where do they go, and how do they decide? The physicist in question told a story of how, when ants raided his larder, he set out to study them rather than kill them. He put sugar at places and watched how long it took them to find it. He carried ants on scraps of paper to see whether they could find their way home. He marked the trails they laid, using a crayon on the side of a bathtub, numbering each ant's path, and noticed something curious: the first ant wanders, the trail it lays home is wiggly, and each ant that follows tends to straighten it a little, so that over many journeys the line grows smoother and more direct.\n\nWhatever the exact details of his anecdote, the biology behind it is well established. Many ant species lay down chemical trails, pheromones, and other ants tend to follow stronger trails. A shorter path gets walked more often in a given time, so its scent builds up faster, so more ants choose it. No single ant knows the shortest route. The colony computes it, by an accumulation of small, imperfect walks.\n\nNow here is the unexpected holiday. In the nineteen nineties, computer scientists borrowed exactly this behaviour to solve problems such as finding efficient routes for delivery vans or data through networks. They called the methods ant colony optimisation. Virtual ants wander through a problem, leaving virtual scent on good solutions, and the scent evaporates over time so that poor old trails fade. The answer emerges from the crowd.\n\nWhat I find most beautiful is the order of events. Someone curious about the ants in a bathtub, with no practical purpose whatever, learns how a colony thinks. Decades later, that same principle routes parcels across a continent. You cannot plan that. You can only stay curious about the ants.\n\nAnd notice the method. Ask a small question. Change one thing at a time. Write things down where you can see them, even in crayon on a bath. Science, at its best, is not a temple but a kitchen, and everybody already owns the equipment.",
+  "opens": "science",
+  "bridgeIn": "Science, at its best, needs only curiosity and a kitchen.",
+  "closes": "science",
+  "bridgeOut": "Everybody already owns the equipment."
+ },
+ {
+  "id": "t056",
+  "teacher": "gates",
+  "title": "The water closet that changed the city",
+  "mood": "serious",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "medicine",
+   "economics"
+  ],
+  "source": "Original paraphrase in the spirit of Bill Gates, drawing on the publicly known Gates Foundation Reinvent the Toilet Challenge (launched 2011); historical facts on John Snow (1854), Joseph Bazalgette's London sewers (1858 to 1875) and the Great Stink (1858). Not his words.",
+  "body": "The man whose spirit this piece borrows once stood on a stage beside a jar of human waste, to make a point that most people prefer not to think about. His foundation launched a challenge in twenty eleven to reinvent the toilet for places with no sewers. Let me take that thought on a journey, because the humble flush is one of the great wise things in the history of invention.\n\nIn eighteen fifty-four, during a cholera outbreak in Soho, London, a doctor named John Snow mapped the deaths house by house, and found them clustered around a water pump in Broad Street. He persuaded the local authorities to remove the pump's handle. The outbreak, which was already declining, ended. Snow had argued that cholera spread through contaminated water, not through bad air, which was the common belief.\n\nFour years later came the summer of the Great Stink, when the Thames, full of sewage, smelled so foul in the heat that Parliament, sitting beside it, could barely work. Within weeks, legislation passed to fund a new system of sewers. The engineer Joseph Bazalgette built more than a thousand miles of street sewers and around eighty miles of great intercepting sewers, carrying waste east, away from the city. He famously sized the pipes generously, reasoning that you only get one chance to dig up London, so build bigger than you think you need.\n\nHere is the wise thing, and it is mechanical, not mystical. The sewer did not cure cholera. It removed the route by which cholera travelled. Sanitation works by breaking a chain, and you do not need to understand the microbe, or even believe in it, to break the chain. Snow did not have the germ theory proven. Bazalgette built for smell. Both saved hundreds of thousands of lives.\n\nAnd here is the turn: billions of people today still lack safely managed sanitation, and building a Bazalgette sewer system in every growing city on earth would cost a fortune. That is why engineers are now trying to shrink the sewer into the toilet itself: units that treat waste on the spot, killing pathogens with heat or chemistry, needing no pipes at all. It is the same journey that computers made, from the room-filling mainframe to the device in your pocket.\n\nSo the next time you press a flush lever, think of it as a small Victorian miracle. It is a public health intervention, a civil engineering masterpiece, and a political victory over a stench in Westminster, all in one press of the thumb.",
+  "opens": "engineering",
+  "bridgeIn": "Some of the greatest engineering lies under our feet.",
+  "closes": "history",
+  "bridgeOut": "All in one press of the thumb, a whole chapter of history."
+ }
+]

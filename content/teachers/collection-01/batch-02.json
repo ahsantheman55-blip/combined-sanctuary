@@ -1,0 +1,318 @@
+[
+ {
+  "id": "t016",
+  "teacher": "hammurabi",
+  "title": "Hammurabi reviews a modern tenancy agreement",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "economics",
+   "English literature"
+  ],
+  "body": "They have brought me a document. A tenancy agreement, from a city called London, for a flat above a launderette. Forty-one pages. I have read it twice, which is twice more than the tenant did.\n\nLet me tell you how I wrote laws. I carved them on a stone taller than a man and set it up in public, so that, as my epilogue says, any wronged person could come before it and have the words read out and understand his case. The whole point was that the law should be visible, short enough to be read aloud, and final.\n\nNow this agreement. Clause seventeen, subsection four, part b. The tenant shall not affix anything to any wall by any means, including adhesive putty, without prior written consent, such consent not to be unreasonably withheld. I have studied this sentence the way my astrologers study the liver of a sheep. It permits and forbids in the same breath. It is a law that has been taught to apologise for itself.\n\nIn Babylon, if a man rented a field and failed to grow corn on it through his own neglect, he paid the owner as much corn as his neighbours had harvested. One line. Measurable. Everyone could see his neighbours' fields. The rent was tied to the landscape itself.\n\nAnd here is my lesson, because I am a king and not merely a critic. Long documents are not a sign of more law. They are a sign of less trust. Every extra clause is a fossil of some earlier quarrel, a moment when somebody, somewhere, nailed a picture to a wall and a landlord swore that it would never happen again. Read a contract in that light and it stops being dull. It becomes an archaeological dig through a thousand small betrayals, each one buried in its own subsection.",
+  "opens": "law",
+  "bridgeIn": "Laws, read carefully, are fossils of old quarrels.",
+  "closes": "history",
+  "bridgeOut": "Every contract, read this way, is a small history of mistrust."
+ },
+ {
+  "id": "t017",
+  "teacher": "gilgamesh",
+  "title": "The flood tablet and the man in the British Museum",
+  "mood": "marvelling",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "archaeology",
+   "religion"
+  ],
+  "body": "In eighteen seventy-two, a young man named George Smith, who had left school at fourteen to be apprenticed to a banknote engraver, sat in the British Museum deciphering broken clay tablets from the library of the Assyrian king Ashurbanipal at Nineveh. On one of them he read the story of a man warned by a god to build a boat, to load it with living things, to ride out a great flood, and then to send out birds to find dry land.\n\nHe recognised it at once. It was a story very like Noah's, in a text far older than any surviving manuscript of Genesis. The story goes that he became so excited that he jumped up and began to undress, to the astonishment of everyone in the room. I am told the scholars still argue about exactly how many clothes came off.\n\nThat flood story lives inside my epic. In it, after my friend Enkidu dies, I travel to the end of the world to find Utnapishtim, the one man who survived the deluge and was granted eternal life. I want his secret. He tells me the flood story, and then tells me, in effect, that his immortality was a one-time gift, never to be repeated.\n\nHere is the wandering thought. Smith's discovery did more than thrill the public. It changed how Europeans read their own scriptures, as texts with ancestors and relatives, part of a family of stories told across the ancient Near East. A banknote engraver, trained to notice the tiniest marks on a plate, was exactly the right eye for wedge-shaped scratches in clay. The skills of forgery-prevention found the oldest flood on earth.",
+  "opens": "history",
+  "bridgeIn": "Some of history's greatest finds happen in quiet reading rooms.",
+  "closes": "history",
+  "bridgeOut": "And the clay, after three thousand years, finally found the right reader."
+ },
+ {
+  "id": "t018",
+  "teacher": "herodotus",
+  "title": "The gift of the river",
+  "mood": "curious",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "geography",
+   "law",
+   "mathematics"
+  ],
+  "quotes": [
+   {
+    "text": "a gift of the river",
+    "source": "Herodotus, Histories, Book 2, chapter 5, translated by G. C. Macaulay, 1890 (Macaulay died 1915; public domain); Project Gutenberg ebook 2707",
+    "of": "herodotus"
+   }
+  ],
+  "body": "When I travelled in Egypt, the priests showed me a country that should not exist. Desert on either side, and through the middle a ribbon of black soil, renewed every summer when the Nile flooded and laid down fresh mud. I wrote that the Egypt the Greeks sail to is land won by the Egyptians as an addition, and, in Macaulay's words, \"a gift of the river.\" I even noted that a day's sail out to sea, a sounding line still brought up mud. The river was building the country out into the water.\n\nNow come with me to the tax office, because this is where it gets good. Every year the flood washed away the boundary markers between fields. So every year somebody had to measure the land again, to know who owned what and who owed what. I reported that the Egyptian king had divided the land into equal plots and taxed them, and that if the river carried away part of a man's plot, surveyors came to measure how much smaller it had become, so that his tax could be reduced in proportion. And I added a thought of my own: that this, it seems to me, is how geometry, the measuring of land, was first discovered, and passed from Egypt to Greece.\n\nWhether I was right about the origin is debated. But I love the chain: a river makes the land, the land makes the tax, the tax makes the surveyor, and the surveyor makes geometry. Mathematics, if I am right, was born as a fairness claim from a farmer whose field the river had eaten.",
+  "opens": "history",
+  "bridgeIn": "Rivers write history too, in mud.",
+  "closes": "mathematics",
+  "bridgeOut": "And so geometry arrives, wet-footed, out of the flood."
+ },
+ {
+  "id": "t019",
+  "teacher": "faraday",
+  "title": "Sparks and wires: the thousand-year delay",
+  "mood": "wondering",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "engineering",
+   "economics"
+  ],
+  "source": "Original writing. Facts: Faraday's discovery of electromagnetic induction, 29 August 1831; Thales associated with amber and lodestone in ancient tradition; wire-drawing known in antiquity; the Romans used water power widely.",
+  "body": "Let me put a question to you that has troubled me pleasantly for years. Could the ancients have had electric power? Not by magic. By tinkering.\n\nConsider what they possessed. Lodestone, the natural magnet, was known to the Greeks; tradition says that Thales of Miletus spoke of it, and of amber, which when rubbed attracts light things. The Greek for amber is elektron, which is where you get your word electricity. They had copper, and they could draw metal into wire; jewellers did so. And they had water wheels, which Vitruvius describes, turning steadily all day in the rivers.\n\nNow, what did I do in eighteen thirty-one? I wound two coils of wire on an iron ring, and found that when I switched the current in one coil on or off, a brief current appeared in the other. Shortly after, I found that simply moving a magnet in and out of a coil of wire produced a current. Motion plus magnet plus wire equals electricity. That is the whole principle of every generator in every power station today, including the hydroelectric dams.\n\nEvery ingredient lay within reach of a Roman engineer: a lodestone, a coil of insulated wire, wound round with waxed thread perhaps, and a water wheel to spin the magnet. What was missing? Not materials. A question. Nobody thought to ask whether magnetism and motion might together make something new, and nobody had an instrument sensitive enough to notice a feeble current if they did.\n\nAnd that is my wise thing. The great inventions are often not waiting on a material. They are waiting on a question and an instrument. The river was turning, and the magnet was lying in the jeweller's drawer, for over a thousand years.",
+  "opens": "science",
+  "bridgeIn": "Science sometimes waits a very long time for the right question.",
+  "closes": "engineering",
+  "bridgeOut": "The machinery was ready long before the idea was."
+ },
+ {
+  "id": "t020",
+  "teacher": "enheduanna",
+  "title": "Hymns to temples, and the first map of a faith",
+  "mood": "reverent",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "geography",
+   "law"
+  ],
+  "source": "Original paraphrase in the spirit of Enheduanna; the Temple Hymns are attributed to her in the ancient tradition. No modern translation is quoted.",
+  "body": "Among the works your scholars attribute to me is a collection of hymns, one for each of some forty temples across the land of Sumer and Akkad. Each hymn addresses a single house of a god in a single city: Eridu by the marshes, Nippur at the centre, Ur where I served.\n\nConsider what that collection is. My father Sargon had conquered the cities by force. They had been independent, rivals, each with its own god. A sequence of hymns that travels from temple to temple, honouring each in turn, binds them into one sacred geography. It is a map made of praise. A conquered people is more easily ruled if its gods have been invited into the empire rather than defeated by it.\n\nHere is my turn. Your nations do this still. Anthologies of national poetry, the songs every schoolchild learns, the anthem that names the rivers and hills: all are temple hymns in another key. When a country collects the voices of its regions into one book, it is doing politics with verse, and doing it very gently, so that nobody notices the conquest has become a curriculum.",
+  "opens": "history",
+  "bridgeIn": "Empires are held together by more than soldiers.",
+  "closes": "literature",
+  "bridgeOut": "And every national anthology is, quietly, a temple hymn."
+ },
+ {
+  "id": "t021",
+  "teacher": "alkhwarizmi",
+  "title": "Nothing, written down",
+  "mood": "quietly thrilled",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "economics",
+   "law"
+  ],
+  "body": "I wrote a second book, about reckoning with the numerals of India. The Arabic original is lost; it survives in Latin versions that begin with the words Dixit Algorizmi, thus spake al-Khwarizmi. In it I taught how to write any number at all with just ten signs, the value of each sign depending on its place.\n\nThe secret of the system is a small circle, a sign for nothing, what your language eventually called zero, through the Arabic sifr, meaning empty, which also gave you the word cipher. Without a sign for nothing, how would you tell two hundred and five from twenty-five? You need something to hold the empty place open, like a chair kept for a guest who has not arrived.\n\nThe Roman numerals your Europeans used until the late Middle Ages could write numbers, but they could not easily calculate with them. Try multiplying CXLVII by XXIX in your head. Merchants did their sums on counting boards and wrote only the answers in Roman figures.\n\nNow the tangent that amazes me. When the new numerals spread in Italy, some cities resisted them. A statute of the moneychangers' guild in Florence, in twelve ninety-nine, forbade using them in account books, because a nought could easily be altered into a six or a nine, and a one could become a seven. Fraud. So the first legal objection to my numerals was security: they were too easy to forge. The cure, eventually, was to write sums out in words on cheques, as you still do. A legal defence, invented to protect a mathematical nothing.",
+  "opens": "mathematics",
+  "bridgeIn": "Numbers have a history, and so does nothing at all.",
+  "closes": "law",
+  "bridgeOut": "So the cheque you write in words is a legal fossil of that fear."
+ },
+ {
+  "id": "t022",
+  "teacher": "blackstone",
+  "title": "Better that ten guilty persons escape",
+  "mood": "grave",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "mathematics",
+   "philosophy"
+  ],
+  "quotes": [
+   {
+    "text": "It is better that ten guilty persons escape, than that one innocent suffer.",
+    "source": "William Blackstone, Commentaries on the Laws of England, Book 4, chapter 27, 1769 (Blackstone died 1780; public domain)",
+    "of": "blackstone"
+   }
+  ],
+  "body": "I wrote one sentence that has outlived the rest of my four volumes in the public memory. It reads: \"It is better that ten guilty persons escape, than that one innocent suffer.\"\n\nPeople call it Blackstone's ratio. I want to show you that it is, in truth, a piece of mathematics disguised as mercy. Every system of justice makes two kinds of error. It can convict the innocent, or acquit the guilty. You cannot drive both to zero at once: make conviction harder, and more guilty people walk free; make it easier, and more innocent people hang. A ratio tells you where to set the dial.\n\nYour statisticians, in the twentieth century, gave these two errors dull names, type one and type two, and they face exactly my dilemma when they test a new medicine. Declare the drug works when it does not, and patients are harmed. Declare it useless when it works, and patients are denied it. They choose a threshold, just as a jury does when told to convict only beyond reasonable doubt.\n\nAnd here is the curious ending. Others had put the number elsewhere. Some said it was better that five guilty escape, others a hundred. The number is not discovered; it is chosen. That is what makes it law rather than science. Science measures the error. Law decides which error a decent society can bear to live with.",
+  "opens": "law",
+  "bridgeIn": "Every system of justice must choose which mistakes it can live with.",
+  "closes": "law",
+  "bridgeOut": "That choice, made and remade, is what we call the law."
+ },
+ {
+  "id": "t023",
+  "teacher": "johnson",
+  "title": "Oats, and a Scot who answered back",
+  "mood": "mischievous",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "agriculture",
+   "economics"
+  ],
+  "quotes": [
+   {
+    "text": "A grain, which in England is generally given to horses, but in Scotland supports the people.",
+    "source": "Samuel Johnson, A Dictionary of the English Language, 1755, entry Oats (Johnson died 1784; public domain)",
+    "of": "johnson"
+   }
+  ],
+  "body": "I confess I was not always fair to the Scots. In my Dictionary I defined oats as \"A grain, which in England is generally given to horses, but in Scotland supports the people.\"\n\nIt is a joke about poverty, and like all good jokes it carries evidence. Oats grow where wheat will not, in cold, wet, thin-soiled country. So a joke about Scottish diet is secretly a lecture on climate and geology: the north of Britain sits on harder rock, under more rain, at shorter summers. A people eat what their weather allows.\n\nThe best answer to my jest is said to have been given by a Scottish lord, who replied that this was why England was famous for its horses and Scotland for its men. I cannot vouch that he ever said it, but I wish I had thought of it. And I note, without bitterness, that James Boswell, my biographer, was a Scot. The Scots have had the last word on me for two and a half centuries.",
+  "opens": "literature",
+  "bridgeIn": "A good joke, in literature, is usually carrying evidence.",
+  "closes": "history",
+  "bridgeOut": "And the history of a nation can sometimes be read in its breakfast."
+ },
+ {
+  "id": "t024",
+  "teacher": "feynman",
+  "title": "Why the rubber band gets warm",
+  "mood": "gleeful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "chemistry",
+   "mathematics"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman, who enjoyed simple kitchen-table demonstrations; not his words. Physics: rubber elasticity is largely entropic (Gough-Joule effect, John Gough 1805, James Joule 1859).",
+  "body": "Try this, in the spirit of a physicist who loved experiments you can do with things in a drawer. Take a fat rubber band, hold it against your lips, which are wonderfully sensitive thermometers, and stretch it quickly. It gets warm. Let it relax quickly, and it cools.\n\nThe first person to write this down was John Gough, a blind philosopher in Kendal, in the north of England, around eighteen hundred and five. Blind, so he noticed with his lips what sighted people looked straight past. Half a century later James Joule studied it carefully.\n\nWhat is happening? Rubber is a tangle of enormously long chain molecules, like a bowl of cooked spaghetti that is constantly jiggling. Left alone, the chains are crumpled every which way, because there are vastly more crumpled arrangements than straight ones. Stretch the band and you force the chains into line, into far fewer arrangements. That is a decrease in what physicists call entropy, roughly the number of ways things can be shuffled. The energy you put in has to go somewhere, and it comes out as heat.\n\nSo the snap of a rubber band is not like a steel spring at all. A steel spring pulls back because its atoms are stretched apart. A rubber band pulls back mainly because the universe prefers a mess. You can feel a law of statistics on your lip.\n\nAnd the tangent: a stretched rubber band pulls harder when you heat it, which is the opposite of what almost everything else does. Heat a weighted band with a hairdryer and the weight rises. The hotter the spaghetti jiggles, the more fiercely it insists on being crumpled.",
+  "opens": "science",
+  "bridgeIn": "Science is happy to start in a kitchen drawer.",
+  "closes": "science",
+  "bridgeOut": "And the laws of chance, it turns out, can be felt on your lip."
+ },
+ {
+  "id": "t025",
+  "teacher": "gates",
+  "title": "Traf-O-Data and the virtue of a failed company",
+  "mood": "candid",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "education"
+  ],
+  "source": "Original paraphrase in the spirit of Bill Gates; facts from widely reported history of Traf-O-Data (Gates, Paul Allen and Paul Gilbert, early 1970s, Seattle) and Microsoft's founding in 1975; not his words.",
+  "body": "Before Microsoft there was a company called Traf-O-Data. As teenagers in Seattle, Bill Gates and Paul Allen, with a friend called Paul Gilbert, built a machine to read the paper tapes from roadside traffic counters, those rubber hoses laid across a road that punch a hole each time a car crosses. Cities paid people to count the holes by hand. The boys built a system, around one of Intel's early microprocessors, to do it automatically.\n\nIt was not a great business. But it taught them something that mattered more than revenue: that a cheap chip could do work previously done by expensive people or expensive computers. When Allen saw the Altair microcomputer on the cover of Popular Electronics in January nineteen seventy-five, they understood at once what it meant, and wrote a version of the BASIC programming language for it. Microsoft followed that year.\n\nThe tangent I find irresistible is the rubber hose. A strip of rubber, a puff of air, a punched hole. The data revolution began with a farm-gate technology for counting carts. Most new industries, looked at closely, start by automating some humble act of counting.",
+  "opens": "history",
+  "bridgeIn": "Look back at the small, odd beginnings of big things.",
+  "closes": "economics",
+  "bridgeOut": "Most of economics, looked at closely, is counting something humbler."
+ },
+ {
+  "id": "t026",
+  "teacher": "vitruvius",
+  "title": "The water mill, in my own words",
+  "mood": "precise",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "mathematics",
+   "economics"
+  ],
+  "quotes": [
+   {
+    "text": "Water mills are turned on the same principle. Everything is the same in them, except that a drum with teeth is fixed into one end of the axle.",
+    "source": "Vitruvius, The Ten Books on Architecture, Book 10, chapter 5, translated by Morris Hicky Morgan, 1914 (Morgan died 1910; public domain); Project Gutenberg ebook 20239",
+    "of": "vitruvius"
+   }
+  ],
+  "body": "I described the water mill in my tenth book, and I did it in a few plain sentences, because to me it was not a marvel but a fitting. Morgan translates me thus: \"Water mills are turned on the same principle. Everything is the same in them, except that a drum with teeth is fixed into one end of the axle.\" That toothed drum, standing on its edge, meshes with a second drum laid flat, and that one turns the millstone. A hopper above feeds the grain.\n\nListen to the ratio hidden there. If the upright drum has many teeth and the flat one few, each turn of the slow wheel spins the stone several times. Gearing is multiplication made of wood. Your bicycle uses it, your clock uses it, and so did I.\n\nAnd here is the strange part, the part I wish I could tell my own generation. In the very same book I wrote that machines such as mills were so ordinary, so constantly at hand, that I would hardly trouble to describe them. The most powerful technology of my age bored me. The thing that changes the world is very often the thing that nobody bothers to write about.",
+  "opens": "engineering",
+  "bridgeIn": "Engineers rarely boast about the machine that matters most.",
+  "closes": "history",
+  "bridgeOut": "And so the most important thing in history goes unrecorded."
+ },
+ {
+  "id": "t027",
+  "teacher": "ibnkhaldun",
+  "with": [
+   "herodotus"
+  ],
+  "title": "Ibn Khaldun grades Herodotus",
+  "mood": "judicious",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "philosophy",
+   "law",
+   "natural philosophy"
+  ],
+  "source": "Original paraphrase in the spirit of Ibn Khaldun. The Muqaddimah's argument that historians must test reports against what is possible in nature and society is summarised, not quoted.",
+  "body": "My distinguished colleague from Halicarnassus asked travellers, priests and boatmen what they had seen, and wrote it all down, often with the careful phrase, they say. I respect that care. But I had a complaint about historians, and I set it out at the beginning of my introduction.\n\nHistorians, I argued, tend to accept reports because they trust the person who passed them on. They check the chain of transmitters, as our scholars of law and tradition do. That is necessary but not enough. You must also ask: is the reported event possible, given what we know about the nature of human society? If a chronicler tells you an army numbered six hundred thousand men, do not ask first whether the chronicler was honest. Ask how such an army would be fed, where it would camp, how long it would take to march past a single point.\n\nNow, in fairness to Herodotus, he sometimes did exactly this. He reports stories and then tells you he does not believe them. But he loved a marvel, and he often let the marvel stand.\n\nHere is where my argument went further than I expected. To judge what is possible, the historian needs a science of society: how cities grow, how wealth accumulates, how solidarity rises and decays. History, in my view, could not be done properly without what we would now call sociology and economics underneath it. A claim about the past is a hypothesis about how human beings behave, and it can be tested like one.\n\nSo my grade for Herodotus is excellent in collection, uneven in criticism. And yet, the irony does not escape me: much of what he dismissed as tall tales has since been confirmed, and some of what I thought impossible has happened. Even a science of the possible must keep a door open for the improbable.",
+  "opens": "history",
+  "bridgeIn": "Historians, like witnesses, can be cross-examined.",
+  "closes": "history",
+  "bridgeOut": "And the past keeps surprising those who think they have tested it."
+ },
+ {
+  "id": "t028",
+  "teacher": "rogerbacon",
+  "title": "Lenses and the old man's book",
+  "mood": "practical",
+  "thread": "wise-things",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "medicine",
+   "engineering"
+  ],
+  "source": "Original paraphrase in the spirit of Roger Bacon. Facts: Bacon's Opus Majus (1267) discusses the magnifying power of segments of glass spheres for those with weak sight; spectacles appear in Italy around 1286 (sermon of Giordano da Pisa, 1306, says the art is less than twenty years old).",
+  "body": "In the great work I sent to Pope Clement in twelve sixty-seven, I wrote about optics, the science of sight. I noted that if a piece of glass, shaped like part of a sphere, is laid upon letters, it makes them appear larger, and that this would be useful for old people and for those whose eyes are weak.\n\nI did not invent spectacles. Within about twenty years of my writing, someone in Italy, we do not know who, mounted two such lenses in a frame to sit before the eyes. A friar preaching in Florence in thirteen hundred and six said the art had been discovered less than twenty years before, and that he had met the man who first made them.\n\nConsider what this did. A scribe, a lawyer, a craftsman doing fine work, used to lose his near sight in his forties and be finished. Now he could work twenty years longer. Double the careers of your most skilled people, and you have increased a civilisation's wisdom as surely as if you had built a new university. That is a wise thing: sometimes the most important invention is the one that extends the use of the minds you already have.",
+  "opens": "science",
+  "bridgeIn": "Science sometimes changes the world simply by helping people see.",
+  "closes": "economics",
+  "bridgeOut": "A civilisation's wealth, in the end, is the working life of its minds."
+ },
+ {
+  "id": "t029",
+  "teacher": "euclid",
+  "title": "Things which are equal to the same thing",
+  "mood": "crystalline",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "law",
+   "English literature"
+  ],
+  "quotes": [
+   {
+    "text": "Things which are equal to the same thing are also equal to one another.",
+    "source": "Euclid, Elements, Book 1, Common Notion 1, translated by Sir Thomas L. Heath, 1908 (Heath died 1940; public domain)",
+    "of": "euclid"
+   }
+  ],
+  "body": "My first common notion, in Heath's version, reads: \"Things which are equal to the same thing are also equal to one another.\"\n\nIt sounds too obvious to say. But your Abraham Lincoln, as a young lawyer, is said to have studied the first six books of my Elements so that he would learn what it means to demonstrate something, to prove it beyond reply. And there is a further twist. Every measuring stick in history depends on this notion. Two lengths are never laid side by side; each is compared to the same yard, the same metre, the same standard bar kept under glass. Trade across a continent rests on my dullest sentence.",
+  "opens": "mathematics",
+  "bridgeIn": "Mathematics can be powerful precisely when it sounds obvious.",
+  "closes": "economics",
+  "bridgeOut": "And on that dull sentence, every honest market rests."
+ },
+ {
+  "id": "t030",
+  "teacher": "gilgamesh",
+  "title": "Enkidu, and the first argument about civilisation",
+  "mood": "tender",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "anthropology",
+   "law"
+  ],
+  "source": "Original retelling from the Epic of Gilgamesh (ancient text, free to use); no modern translation quoted.",
+  "body": "The gods, tired of my arrogance, made me a rival: Enkidu, a wild man of the steppe, who ran with the gazelles and drank at the water holes with the beasts, and freed animals from hunters' traps. The hunters complained. And so, in my story, a woman named Shamhat is sent out to him, and after seven days with her, Enkidu returns to the animals and they flee from him. He has become human, and he cannot go back.\n\nThen he is taught to eat bread and drink beer, he is washed and anointed and clothed, and he comes to the city. We wrestle in the street. Neither wins, and we become friends.\n\nNotice what the oldest epic on earth has done. It has staged an argument about civilisation itself, four thousand years before your philosophers argued about the noble savage. Civilisation, in this story, is a gain and a loss in the same breath. Enkidu gains friendship, bread, language, love. He loses the gazelles.\n\nLater, dying, he curses the hunter and the woman for leading him from the wild. And then the sun god reproaches him: did they not give you bread, and fine clothes, and me, Gilgamesh, for a friend? And Enkidu relents and blesses her instead.\n\nThat is the turn I want you to keep. The poem refuses to choose. It holds the complaint and the gratitude side by side, and leaves them there, unreconciled. Every argument you will ever hear about progress, about whether the plough, the city or the machine made us happier, is a footnote to a dying man who cursed and then blessed the people who made him human.",
+  "opens": "history",
+  "bridgeIn": "History's oldest story is an argument about progress.",
+  "closes": "history",
+  "bridgeOut": "And that argument, cursed and blessed, runs through all history since."
+ }
+]
