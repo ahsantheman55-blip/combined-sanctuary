@@ -91,7 +91,7 @@ async function run(kind){
  await p.click('#btn-brainwave'); await p.click('#bwIso'); await sleep(1000); r=await p.evaluate(()=>window.__us.layerInfo().brainwave); ok(r.iso>0.005,'isochronic backing switch',r);
 
  // ---- version 2: the six worlds, the carrier drift tick box, and the controls ported from Sound Sanctuary ----
- const six=['clockfire','london','country','ocean','river','primordial']; ok(six.every(w=>worlds.includes(w))&&worlds.length===6,'v2: all six worlds are still in the manifest',worlds);
+ const six=['clockfire','london','country','ocean','river','primordial']; ok(six.every(w=>worlds.includes(w))&&worlds.length===7&&worlds.includes('anchorage'),'v2: all six worlds are still in the manifest, plus the Anchorage (added 9 December 2026)',worlds);
  const wl=await p.evaluate(()=>window.__us.MAN.worlds.map(w=>({id:w.id,n:window.__us.MAN.layers.filter(l=>l.world===w.id).length,btn:!!document.getElementById('btn-w-'+w.id)})));
  ok(wl.every(w=>w.n>0&&w.btn),'v2: every world has doctors and its own section button',wl);
  await p.click('#btn-brainwave'); if(await p.getAttribute('#btn-brainwave','aria-expanded')!=='true') await p.click('#btn-brainwave');

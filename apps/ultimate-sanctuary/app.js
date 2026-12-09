@@ -27,7 +27,7 @@ const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
   layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,balance:0,imp:{},impOpts:{autoTrim:false,scanMin:20},extras:JSON.parse(JSON.stringify(EXT_DEF)),nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
  if(MAN) for(const l of MAN.layers) s.layers[l.key]=layerDefault(l); return s; }
-function layerDefault(l){ const o={on:!!l.on&&l.world==='clockfire',vol:l.vol==null?40:l.vol}; if(l.type==='event') o.interval=l.interval||600; return o; }
+function layerDefault(l){ const o={on:!!l.on&&l.world==='clockfire',vol:l.vol==null?40:l.vol}; if(l.type==='event') o.interval=l.interval||600; if(l.type==='sequence') o.xfade=l.xfade||15; return o; }
 function merge(base,o){ if(!o||typeof o!=='object') return base; for(const k in base){ if(!(k in o)) continue; const b=base[k], v=o[k];
   if(b&&typeof b==='object'&&!Array.isArray(b)) base[k]=merge(b,v); else if(typeof v===typeof b||b==null) base[k]=v; } return base; }
 function normS(o){ const s=defaults(); merge(s,o||{}); if(o&&o.layers) for(const k in s.layers) if(o.layers[k]) merge(s.layers[k],o.layers[k]); s.ens=normEns(o&&o.ens||{}); if(o&&o.imp&&typeof o.imp==='object') s.imp=JSON.parse(JSON.stringify(o.imp)); if(o&&Array.isArray(o.presets)) s.presets=o.presets.slice(0,30); s.doctors.cap=clamp(+s.doctors.cap||6,1,12); return s; }
@@ -204,6 +204,27 @@ class BedPlayer{ // random sections of the layer's files, joined with long equal
  stop(at){ this.alive=false; this.srcs.forEach(s=>{ try{ s.stop(at); }catch(e){} }); setTimeout(()=>{ try{ this.out.disconnect(); }catch(e){} this.bufs.clear(); },Math.max(0,(at-this.c.currentTime)*1000)+300); }
  info(){ return {decoded:this.bufs.size,chunks:this.chunks,sources:this.srcs.length}; }
 }
+class SequencePlayer{ // The Anchorage: the files play in their fixed order, each joined to the next by a long equal-power crossfade, round and round
+ constructor(eng,L,strip){ this.c=eng.ctx; this.L=L; this.bufs=new Map(); this.decoding=new Set(); this.bad=new Set(); this.idx=0; this.nextT=0; this.prevXf=0; this.srcs=[]; this.alive=true; this.segs=0; this.out=this.c.createGain(); this.out.connect(strip.in); }
+ url(i){ return fileUrl(this.L.world,this.L.files[i].f); }
+ xf(){ const s=S.layers[this.L.key]; return clamp((s&&s.xfade)||this.L.xfade||15,3,40); }
+ async load(){ const n=this.L.files.length; const r=await Promise.all([0,1%n].map(i=>fetchRaw(this.url(i)).catch(()=>null))); if(!r.some(x=>x)) throw new Error('no audio'); this.prep(); }
+ prep(){ if(!this.alive) return; const n=this.L.files.length, i=this.idx;
+  if(!this.bad.has(i)&&!this.bufs.has(i)&&!this.decoding.has(i)){ const u=this.url(i);
+   if(RAW[u]){ this.decoding.add(i); decode(this.c,RAW[u]).then(b=>{ this.decoding.delete(i); if(b&&this.alive) this.bufs.set(i,b); else this.bad.add(i); }); }
+   else if(!RAWP[u]) fetchRaw(u).then(()=>this.prep(),()=>{ this.bad.add(i); }); }
+  const j=(i+1)%n; if(!RAW[this.url(j)]&&!RAWP[this.url(j)]) fetchRaw(this.url(j)).catch(()=>{}); }
+ schedule(until){ if(!this.alive) return; const now=this.c.currentTime, n=this.L.files.length; if(this.nextT<now+0.05) this.nextT=now+0.1;
+  let guard=0; while(guard++<4){ if(this.nextT-now>90) return; if(this.bad.has(this.idx)){ if(this.bad.size>=n) return; this.idx=(this.idx+1)%n; continue; } this.prep();
+   if(this.nextT-now>60) return; const i=this.idx, b=this.bufs.get(i); if(!b) return;
+   const f=this.L.files[i], xo=Math.min(this.xf(),b.duration/3), xi=Math.min(this.segs?this.prevXf:xo,b.duration/3), t=this.nextT, s=this.c.createBufferSource(); s.buffer=b; s._i=i;
+   const g=this.c.createGain(), ng=normGain(f)*Math.pow(10,(f.lvl||0)/20); g.gain.value=0; s.connect(g); g.connect(this.out);
+   try{ g.gain.setValueCurveAtTime(EQUAL_IN.map(x=>x*ng),t,xi); g.gain.setValueAtTime(ng,t+b.duration-xo); g.gain.setValueCurveAtTime(EQUAL_OUT.map(x=>x*ng),t+b.duration-xo+0.001,xo); }catch(e){ g.gain.setValueAtTime(ng,t); }
+   s.start(t); s.stop(t+b.duration+0.05); this.srcs.push(s); s.onended=()=>{ const q=this.srcs.indexOf(s); if(q>=0) this.srcs.splice(q,1); try{ g.disconnect(); }catch(e){} };
+   this.bufs.delete(i); this.nextT=t+b.duration-xo; this.prevXf=xo; this.idx=(i+1)%n; this.segs++; this.prep(); } }
+ stop(at){ this.alive=false; this.srcs.forEach(s=>{ try{ s.stop(at); }catch(e){} }); setTimeout(()=>{ try{ this.out.disconnect(); }catch(e){} this.bufs.clear(); },Math.max(0,(at-this.c.currentTime)*1000)+300); }
+ info(){ return {segs:this.segs,next:this.idx,decoded:this.bufs.size,sources:this.srcs.length}; }
+}
 class EventPlayer{ // one recording now and then, somewhere in the stereo field; the next is decoded just before it is needed
  constructor(eng,L,strip){ this.c=eng.ctx; this.L=L; this.alive=true; this.count=0; this.srcs=[]; this.buf=null; this.bi=-1; this.last=-1; this.decoding=false; this.out=this.c.createGain(); this.out.connect(strip.in);
   this.due=this.c.currentTime+Math.min(this.interval()*rnd(0.08,0.4),240); }
@@ -289,7 +310,7 @@ function lay(key){ return key==='brainwave'?BW_LAYER:LAY[key]; }
 function invitedKeys(){ const k=MAN.layers.filter(l=>S.layers[l.key].on).map(l=>l.key); if(S.bw.on) k.push('brainwave'); return k; }
 function layerVol(key){ const v=key==='brainwave'?S.bw.vol:S.layers[key].vol; return v*(window.IMP?IMP.mult(key):1); }
 function admit(key,fade){ if(room.present.has(key)) return; const L=lay(key); const strip=new Strip(engine); strip.setVol(layerVol(key),true);
- const P=L.type==='import'?ImportPlayer:L.type==='bed'?BedPlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
+ const P=L.type==='import'?ImportPlayer:L.type==='bed'?BedPlayer:L.type==='sequence'?SequencePlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
  strip.drift=key==='brainwave'?'none':L.type==='ensemble'?'gain':'full'; const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
  pl.load().then(()=>{ d.loaded=true; renderRoomSoon(); }).catch(()=>{ d.failed=true; renderRoomSoon(); if(room.present.get(key)===d) say(L.name+' could not be downloaded. If you are offline, save '+(WORLD[L.world]?WORLD[L.world].name:'this world')+' for offline the next time you have internet.'); });
  strip.fadeIn(fade==null?6:fade); room.log.push(['in',key,Math.round(ctx.currentTime)]); if(room.log.length>60) room.log.shift(); }
@@ -424,6 +445,7 @@ function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',i
   checkbox('inv-'+id,'Invite '+L.name,()=>S.layers[k].on,v=>invite(k,v)),
   slider('vol-'+id,L.name+' volume',0,100,1,()=>S.layers[k].vol,v=>{ S.layers[k].vol=v; const d=room.present.get(k); if(d) d.strip.setVol(layerVol(k)); },volTxt)];
  if(L.type==='event') kids.push(slider('iv-'+id,'How often '+L.name+' comes',30,3600,30,()=>S.layers[k].interval,v=>{ S.layers[k].interval=v; const d=room.present.get(k); if(d) d.player.reschedule(); },ivTxt));
+ if(L.type==='sequence') kids.push(slider('xf-'+id,'Crossfade between sections of '+L.name,4,40,1,()=>S.layers[k].xfade,v=>{ S.layers[k].xfade=v; },v=>secsWords(v)));
  if(L.type==='ensemble'){ const ensUp=(re)=>{ const d=room.present.get(k); if(d){ d.player.ens.update(); if(re) d.player.ens.replanSoon(); } };
   kids.push(select('ensPreset','Clock conversation style',[['','Natural, as the clocks like it']].concat(ENS_PRESETS.map(p=>[p.id,p.name])),()=>S.ensPreset,v=>{ S.ensPreset=v; const p=ENS_PRESETS.find(x=>x.id===v); const keep={chimes:S.ens.chimes,chimeVol:S.ens.chimeVol};
     S.ens=normEns(p?Object.assign(JSON.parse(JSON.stringify(p.ens)),keep):keep); ensUp(true); if(p) say(p.name+'. '+p.desc); }),
@@ -431,7 +453,7 @@ function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',i
    slider('ensChimeVol','Chime volume',0,100,1,()=>S.ens.chimeVol,v=>{ S.ens.chimeVol=v; ensUp(); },volTxt),
    slider('ensRoom','Room echo around the clocks',0,100,5,()=>S.ens.room,v=>{ S.ens.room=v; ensUp(); },v=>v==0?'dry':pct(v))); }
  kids.push(st,ask); return el('div',{class:'layer',id:'layer-'+id},kids); }
-function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(k==='brainwave'){ CTL.bwOn&&CTL.bwOn.refresh(); CTL.bwVol&&CTL.bwVol.refresh(); CTL.bwCarrierDrift&&CTL.bwCarrierDrift.refresh(); } stateText(k); }
+function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-','xf-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(k==='brainwave'){ CTL.bwOn&&CTL.bwOn.refresh(); CTL.bwVol&&CTL.bwVol.refresh(); CTL.bwCarrierDrift&&CTL.bwCarrierDrift.refresh(); } stateText(k); }
 function refreshAllLayers(){ MAN.layers.forEach(l=>refreshLayer(l.key)); refreshLayer('brainwave'); }
 function stateText(k){ const id=sid(k), st=$('st-'+id), ask=$('ask-'+id); if(!st) return; const on=k==='brainwave'?S.bw.on:S.layers[k].on, d=room.present.get(k);
  st.textContent=!on?'Not invited.':!playing?'Invited. Comes in when you press Start.':d?(d.failed?'In the room, but its sound could not be downloaded.':d.loaded?'In the room.':'Coming in, downloading.'):'Invited, waiting outside for a turn.'; if(ask) ask.hidden=!on; }

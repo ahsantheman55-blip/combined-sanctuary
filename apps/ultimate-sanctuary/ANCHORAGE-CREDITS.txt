@@ -1,0 +1,94 @@
+THE ANCHORAGE: credits and licences
+A sound world in Combined Sanctuary (apps/ultimate-sanctuary). All recordings are from Freesound, high-quality previews, used under the licences below.
+Changes made to every recording: sections cut out, a low-cut and a gentle high-cut filter, light compression, loudness matched, crossfades, MP3 at 96 kilobits per second.
+
+ambience boat docked in vancouver with water sloshing at night
+  Author: jerry.berumen
+  Sound page: https://freesound.org/people/jerry.berumen/sounds/762311/
+  Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  What it is: A boat docked in Vancouver at night with water sloshing.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (0:05 to 2:15, 2:20 to 4:30) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Calm wind at a marina, rattling at masts and rigging of the yachts.
+  Author: Pfannkuchn
+  Sound page: https://freesound.org/people/Pfannkuchn/sounds/360632/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: Calm wind at a marina, the metal masts and rigging of sailing boats rattling as they sway. Neumann KM183 pair.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (0:00 to 1:40) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Moored sailboat interior in strong breeze
+  Author: AugustSandberg
+  Sound page: https://freesound.org/people/AugustSandberg/sounds/265553/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: Recorded inside a moored sailboat on a windy morning: straining ropes, choppy waves, a complaining boat and wind in the rigging. Sony PCM-M10.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (0:03 to 2:13, 3:48 to 5:58) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+wind in a dutch harbour - TB
+  Author: studio-nowhere
+  Sound page: https://freesound.org/people/studio-nowhere/sounds/747493/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: Sailboat rigging in the wind in the harbour of Hoorn, the Netherlands, recorded with a Zoom H1n. The recordist notes occasional wind noise on the microphone.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (3:50 to 6:00, 2:15 to 4:05, 6:30 to 8:30) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+R4_00191_FR_WindyMarina.wav
+  Author: kevp888 / Kevin Luce, www.freesound.org
+  Sound page: https://freesound.org/people/kevp888/sounds/573776/
+  Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  What it is: Rattling rigging of sailboats in a windy marina in Morgat, Brittany, recorded in May 2021 (Centrance MixerFace R4R, PivoMic PM1). Credit as the author asks: kevp888 or Kevin Luce, and www.freesound.org.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (0:02 to 2:12) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Stronger wind at a marina, rattling at masts and rigging of the yachts.
+  Author: Pfannkuchn
+  Sound page: https://freesound.org/people/Pfannkuchn/sounds/360633/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: Stronger wind at the same marina, with the rigging rattling and the wind whistling through it.
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (0:00 to 1:56) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+windy marina 02.flac
+  Author: klankbeeld (sound from http://www.freesound.org/people/klankbeeld/)
+  Sound page: https://freesound.org/people/klankbeeld/sounds/170550/
+  Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  Credit link asked for by the author: http://www.freesound.org/people/klankbeeld/
+  What it is: Rattling rigging of sailing boats in a windy marina, recorded with a Sony PCM-D50, internal microphones in XY 90. Credit as the author asks: sound from http://www.freesound.org/people/klankbeeld/ (klankbeeld and freesound.org).
+  Used in: The Anchorage overnight sequence; The Anchorage, shuffled
+  Sections of the high-quality preview (9:50 to 12:00) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Ambience_Sea_Boat_Night_Ropes_1.wav
+  Author: Falcet
+  Sound page: https://freesound.org/people/Falcet/sounds/439368/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: Rope squeaks on a boat at night. A very quiet recording.
+  Used in: Night ropes on a boat
+  Sections of the high-quality preview (0:00 to 1:58) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Anchored boat rolling_Below deck recording.wav
+  Author: KaleidacousticsAudio
+  Sound page: https://freesound.org/people/KaleidacousticsAudio/sounds/627067/
+  Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/)
+  What it is: A sail boat rolling in long waves while anchored off a Croatian island, recorded from a stern cabin: squeaking wood, waves against the stern and cicadas in the background. Zoom H5.
+  Used in: Anchored off a Croatian island, with cicadas
+  Sections of the high-quality preview (0:02 to 2:12) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Sailing Ambience - Low Wind
+  Author: iainmccurdy
+  Sound page: https://freesound.org/people/iainmccurdy/sounds/645974/
+  Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  What it is: A sailing trip on the west coast of Scotland in low wind, with the sail flopping lazily, waves, creaks and clanks. Recorded in 2007 with a Rode NT4 and Sony PCM-D50. The boat is under way, not at anchor.
+  Used in: Under way in low wind
+  Sections of the high-quality preview (1:40 to 3:50) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Harbor Part 3 - high pitched squeaky metal, spooky water, crackling rope
+  Author: FrédéricDubois
+  Sound page: https://freesound.org/people/Fr%C3%A9d%C3%A9ricDubois/sounds/804687/
+  Licence: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  What it is: A sailing harbour in Corsica at night: distant waves, water under the dock, squeaking metal shock-absorber springs and ropes. The microphones were very close to the squeaks. Zoom F3, EM272 pair.
+  Used in: A night harbour, squeaking metal and rope
+  Sections of the high-quality preview (0:04 to 2:14) joined by long crossfades in the app; a low-cut filter, a gentle high-cut filter to soften whistling, light compression to take the edge off gusts and loudness matched; MP3 at 96 kilobits per second, stereo.
+
+Not used: Pixabay "Wooden Ship Interior Ambience 3min Loop" by JoelFazhari (Pixabay Content Licence). The audio could not be fetched without passing a bot check, so it is not in the app.
