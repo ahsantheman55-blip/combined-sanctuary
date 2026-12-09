@@ -1,0 +1,136 @@
+[
+ {
+  "id": "t041",
+  "teacher": "euclid",
+  "title": "Euclid is annoyed at how you round your numbers",
+  "mood": "satirical",
+  "satire": true,
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "economics",
+   "English literature"
+  ],
+  "body": "I have been observing your shops. I wish I had not.\n\nA garment is offered at nine pounds and ninety-nine pence. Not ten pounds. Nine pounds and ninety-nine pence. The shopkeeper and the customer both know perfectly well that this is ten pounds, give or take a penny that nobody will ever pick up from the pavement. And yet the sign insists, with the solemnity of a temple inscription, on the nine.\n\nIn Alexandria we took numbers seriously. A magnitude was what it was. If I said two lines were equal, I proved it, and the proof did not depend on which end of the line the customer looked at first. Your merchants, by contrast, have discovered that the human eye reads a number from the left, and stops caring somewhere around the second digit. So they have built an entire commerce around the precise point at which their customers lose interest in the truth.\n\nYour economists, I am told, have studied this. They call it left-digit bias. People judge nine ninety-nine as closer to nine than to ten, though the difference from ten is a single penny. There is even a popular story that the practice began so that a shop assistant would have to open the till to make change, and so could not quietly pocket a round note. I cannot confirm the story; it is the kind of tale that sounds true precisely because it flatters our cynicism about shop assistants. Let us treat it as a hypothesis, not a theorem.\n\nAnd then there is the rounding of your averages. I hear that the typical family has two point four children. I have searched all of Alexandria for the point four of a child, and I have not found it. An average is a legitimate object, like my point with no parts: a useful fiction that tells you about the whole while describing no single member of it. But your newspapers report it as though it were a census of actual infants.\n\nLet me be fair, for I am a geometer and fairness is my trade. Rounding is a noble art. My successor Archimedes bounded the ratio of a circle's circumference to its diameter between three and ten seventy-firsts and three and one seventh. He did not pretend to know it exactly; he trapped it between two fractions, like a lion between two walls, and told you how close the walls were. That is honest rounding. It says: the truth is in here, and here is my margin of error.\n\nWhat offends me in your shops is not the approximation but the pretence that there is none. Nine ninety-nine is a margin of error disguised as a bargain.\n\nSo here is my proposal, offered with the deepest respect for commerce. Every price should be printed with its own error bars. Ten pounds, less one penny, offered in the hope that you will think it is nine. I suspect your sales would fall. But your customers would become, overnight, the best mathematicians in the Mediterranean, and I would at last be able to buy a cloak without blushing."
+ },
+ {
+  "id": "t042",
+  "teacher": "vitruvius",
+  "title": "Why Roman concrete outlives yours",
+  "mood": "proud",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "engineering",
+   "chemistry",
+   "law"
+  ],
+  "source": "Original writing in the spirit of Vitruvius. Facts: Vitruvius, Book 2, chapter 6, on pozzolana from the district of Baiae and Vesuvius; Pantheon dome, about AD 125; studies of Roman marine concrete and lime clasts (for example Jackson et al., 2017; Seymour et al., 2023).",
+  "body": "In my second book I wrote about a kind of powder found in the region of Baiae and around Mount Vesuvius, a volcanic ash that your builders call pozzolana, after the town of Pozzuoli. I noted that when it is mixed with lime and rubble, it hardens not only in buildings but even under the sea. I could not explain why. I suggested, in the fashion of my age, that the fire beneath those hills had burned out the moisture from the stone, leaving it thirsty, so that it seized water and set hard.\n\nMy explanation was wrong, but my observation was right, and your scientists have spent a good deal of effort in recent years explaining it properly. When lime and volcanic ash react with water, they form minerals that bind the mass together. And in Roman harbour structures, sea water seeping through the concrete over centuries actually grows new crystals within the cracks and pores, so that the material becomes, in places, stronger with age rather than weaker. Your steel-reinforced concrete, by contrast, cracks, lets in water, and the steel rusts and swells and bursts the concrete from inside.\n\nResearchers looking at Roman concrete have also noticed small white lumps of lime scattered through it. For a long time these were taken as a sign of careless mixing. Now some argue they are deliberate, or at least fortunate: when a crack forms and water gets in, these lumps dissolve and recrystallise, sealing the crack. Self-healing concrete, two thousand years before your laboratories announced it.\n\nLook at the dome of the Pantheon in Rome, built about a century and a half after my death. It is still, after nearly two thousand years, the largest unreinforced concrete dome in the world. And notice how the builders did it: they graded the material, using heavy stone in the aggregate near the base and lighter pumice towards the top, so the dome becomes lighter as it rises. Engineering is often a matter of putting the heavy thing where the weight can be carried, and the light thing where it cannot.\n\nNow a turn into law, because I cannot help myself. Why do your buildings not last? Partly chemistry, yes. But partly contracts. A Roman emperor building a temple wished to be remembered for ever. A modern developer building an office block is financed over twenty-five years, and the building need only outlast the loan. Durability, one of the three virtues I demanded of every building along with convenience and beauty, has quietly become a matter of accountancy.\n\nSo when you admire a Roman harbour wall still standing in the surf, remember that it represents not only better chemistry, but a longer horizon. The sea rewards patience. Your bankers, I fear, do not."
+ },
+ {
+  "id": "t043",
+  "teacher": "ibnkhaldun",
+  "title": "The tax curve that bears another man's name",
+  "mood": "dry",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "law",
+   "mathematics"
+  ],
+  "source": "Original paraphrase in the spirit of Ibn Khaldun, summarising the Muqaddimah's argument on taxation; Laffer curve history from public sources (Arthur Laffer, 1974, who himself credited Ibn Khaldun). Not his words.",
+  "body": "In my introduction to history I described a pattern in the finances of dynasties. At the beginning, when a dynasty is young and its people still live simply, taxes are low, the rates are light, and yet the total revenue is large. Why? Because people, keeping most of what they earn, work hard, cultivate more land, trade more vigorously. The many small payments add up.\n\nLater, as the dynasty grows luxurious, its expenses swell: palaces, soldiers, salaries, ceremonies. The rulers raise the rates and invent new duties, on markets, on goods passing city gates. For a while the revenue rises. But then something turns. Merchants and farmers, finding that the fruit of their labour is taken away, lose the incentive to produce. Cultivation shrinks, trade dwindles. The higher rates bring in less money than the lower ones did. And the ruler, alarmed, raises the rates again, and the decline accelerates.\n\nI wrote that the strongest cause of revenue falling is exactly this: that injustice and excessive taxation destroy the motive for civilisation's work. I meant civilisation in my particular sense, the busy life of cities and agriculture.\n\nSix centuries later, an American economist named Arthur Laffer is said to have drawn a curve on a napkin at a restaurant in Washington in nineteen seventy-four, showing that tax revenue is zero both at a tax rate of zero and at a rate of one hundred percent, since at a hundred nobody bothers to work, and must peak somewhere in between. The curve now bears his name. Laffer himself, to his credit, pointed out that the idea was old, and named me among its ancestors.\n\nHere is my tangent, and it is a mathematical one. Any quantity that is zero at both ends of a range and positive in between must have a maximum somewhere. That is not economics; it is geometry. The economics lies entirely in the question of where the peak is. And on that, I must tell you, economists still quarrel as fiercely as viziers in a falling dynasty. The shape is a theorem. The location is a war.\n\nSo I would offer this caution to your treasuries. Knowing that the curve exists tells you very little about which side of the hill you are standing on. Every ruler who raised taxes into the decline believed himself on the rising slope. The history of states, in part, is the history of misreading one's position on a curve."
+ },
+ {
+  "id": "t044",
+  "teacher": "rogerbacon",
+  "title": "Gunpowder, written in a riddle",
+  "mood": "cautious",
+  "thread": "wise-things",
+  "subjects": [
+   "chemistry",
+   "history",
+   "law",
+   "ethics"
+  ],
+  "source": "Original paraphrase in the spirit of Roger Bacon. Facts: Bacon's Opus Majus and Opus Tertium mention a child's toy of saltpetre producing a loud noise and flash; the claim that his Epistola contains an anagram of a gunpowder recipe is disputed by historians. Chinese gunpowder formulas appear in the Wujing Zongyao, 1044.",
+  "body": "In my writings I mentioned a children's toy, made in many parts of the world, a small packet of parchment no bigger than a finger, filled with a powder whose chief part is saltpetre. When lit, I said, it makes a noise like thunder and a flash brighter than lightning, so violent that it terrifies. I wrote of it as a curiosity, and as a hint of what might be done with greater quantities.\n\nYou should know that the Chinese had already written down recipes for such powders, saltpetre, sulphur and charcoal, in a military compendium of ten forty-four, two centuries before me. I was not the inventor. At most, I was among the first in Latin Europe to describe the thing in writing.\n\nThere is a story, much repeated, that in one of my letters I hid the recipe in a scrambled anagram, so that only the wise could read it. Some later scholars claimed to decode it. Others doubt the letter is wholly mine, and doubt the decoding. I would ask you to hold the story loosely; a good mystery is not the same thing as good evidence.\n\nBut let me tell you what the powder means, mechanically, because that is the thing I care about. Saltpetre carries its own oxygen locked inside it. An ordinary fire must draw air from outside, and burns only as fast as the air can reach it. A fuel mixed with saltpetre burns from the inside, all at once, and the gas it produces, expanding in a fraction of a moment, pushes. Confine that push in a tube, and you have a gun. Confine it in a cylinder with a piston, and you have, in principle, an engine.\n\nAnd here is the wise thing that frightens me a little. The same principle that would make cannons would, five centuries later, help inspire engines that burn their fuel in a confined space. Christiaan Huygens, in the sixteen seventies, actually tried to build an engine driven by gunpowder exploding under a piston. It did not work well, but the idea of internal combustion was there.\n\nSo every powerful discovery has two descendants, and they are twins. The knowledge that throws a ball through a city wall is the same knowledge that might one day drive a carriage without horses. Secrecy did not keep the powder out of war. Understanding is the only thing that might steer it towards the carriage instead."
+ },
+ {
+  "id": "t045",
+  "teacher": "hammurabi",
+  "with": [
+   "blackstone"
+  ],
+  "title": "Two lawgivers compare their penalties",
+  "mood": "spirited",
+  "thread": "cross-commentary",
+  "subjects": [
+   "law",
+   "history",
+   "economics",
+   "ethics"
+  ],
+  "quotes": [
+   {
+    "text": "If he put out the eye of a freed man, or break the bone of a freed man, he shall pay one gold mina.",
+    "source": "Code of Hammurabi, law 198, translated by L. W. King, 1910 (King died 1919; public domain); Avalon Project",
+    "of": "hammurabi"
+   }
+  ],
+  "body": "Sir William, you wrote four volumes, and I wrote one stone. Let us compare how we punished.\n\nYou will say that I was savage: an eye for an eye. And yes, my law one hundred and ninety-six says that if a man put out the eye of another man, his eye shall be put out. But read on two lines. In King's translation, law one ninety-eight: \"If he put out the eye of a freed man, or break the bone of a freed man, he shall pay one gold mina.\" And for a slave's eye, half the slave's value, paid to the owner.\n\nSo the eye for an eye was not my universal rule. It applied between equals of the upper class. Below them, injury had a price in silver. My law was a ladder, with different rungs for different ranks, and most of the ladder was paid in money.\n\nBlackstone, I imagine, would reply with a smile that English law in his own day hanged men for stealing goods worth more than a few shillings from a shop, and that Parliament kept adding capital offences through the eighteenth century, until there were over two hundred of them in the statute book. He would not pretend his England was gentle. Historians later called it the Bloody Code.\n\nAnd he would point out a curious thing: those English juries often refused to convict, or deliberately valued stolen goods at thirty-nine shillings instead of forty, to keep the accused below the hanging line. Jurors invented their own rounding to save necks. Law on paper was savage. Law in the jury room was arithmetic of mercy.\n\nWhere do we agree, the king and the jurist? On this: that penalties are signals. A penalty tells a society what it values and whom it fears. My penalties tell you that Babylon cared about status and property and wished disputes settled with silver. Blackstone's England tells you that it cared desperately about property, and feared the poor who might take it.\n\nAnd here is the tangent. Today, economists who study crime argue that the certainty of being caught deters more than the severity of the punishment. If that is right, then both of us wasted a great deal of cruelty. A thief who is certain to be caught and fined is more deterred than one who might, just possibly, be hanged. My stone and Sir William's books were loud. Perhaps what really mattered was the quiet watchman at the gate."
+ },
+ {
+  "id": "t046",
+  "teacher": "feynman",
+  "title": "Short: the pleasure of finding out",
+  "mood": "bright",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "natural philosophy",
+   "education"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman; not his words.",
+  "body": "A thought, in the spirit of a physicist who said the prize was the pleasure of finding things out. The Nobel medal sits in a drawer. The moment you understand why something works, on the other hand, goes with you everywhere. Michael Faraday, a century earlier, turned down a knighthood, preferring to remain plain Mr Faraday. Perhaps both knew that the reward for curiosity is paid on the spot, in a coin nobody else can see."
+ },
+ {
+  "id": "t047",
+  "teacher": "johnson",
+  "with": [
+   "euclid"
+  ],
+  "title": "Johnson tries to define a point",
+  "mood": "exasperated",
+  "thread": "cross-commentary",
+  "subjects": [
+   "English literature",
+   "mathematics",
+   "philosophy",
+   "history"
+  ],
+  "source": "Original writing in the spirit of Samuel Johnson. His Dictionary does define point and line; this piece paraphrases rather than quotes those entries.",
+  "body": "Euclid tells me that a point is that which has no part. I am a lexicographer; I deal in definitions; and I must tell you that, as a definition, this is a magnificent evasion.\n\nObserve. He has not told us what a point is. He has told us only what it lacks. It is as though I defined a bachelor as that which has no wife, and left the reader to imagine everything else about him. Negative definitions are the lazy refuge of a man who cannot find the positive.\n\nAnd yet. When I set out to define words myself, I found the geometer's difficulty everywhere. Try to define a simple word: time, or to be, or good. Every definition must use other words, and those words must be defined by yet others, and eventually you go round in a circle. In a dictionary, the simplest words are always the hardest, because there is nothing simpler to explain them with. A dictionary is a city in which every street leads, sooner or later, back to the square you started from.\n\nEuclid, I now see, was in the same trap and chose a cleverer escape. He picked a few words he would not truly define, point, line, straight, and let their meaning be fixed instead by how they behave in his postulates. Later mathematicians made this explicit. David Hilbert, at the end of the nineteenth century, is reported to have said that one ought to be able to replace points, lines and planes with tables, chairs and beer mugs, and the geometry would still hold, so long as they obeyed the axioms. The meaning lies in the rules, not the names.\n\nThat remark, I confess, would have scandalised me. And yet it is how children learn words. No child learns the word chair from a definition. They learn it from watching what is done with chairs: sat upon, pushed under tables, stood upon by naughty boys to reach the jam. Meaning is use.\n\nSo I withdraw my complaint, with the ill grace proper to a man of letters. The geometer did what the lexicographer cannot avoid: he admitted that some words must be learned by their company rather than by their definition. I spent nine years writing definitions. Euclid saved himself the trouble with one honest sentence about nothing."
+ },
+ {
+  "id": "t048",
+  "teacher": "gates",
+  "with": [
+   "alkhwarizmi"
+  ],
+  "title": "A programmer reads al-Khwarizmi",
+  "mood": "admiring",
+  "thread": "cross-commentary",
+  "subjects": [
+   "computing",
+   "mathematics",
+   "history",
+   "law"
+  ],
+  "source": "Original paraphrase in the spirit of Bill Gates, imagining a programmer's response to al-Khwarizmi's algebra; not his words. Facts: al-Khwarizmi's Latinised name gives the word algorithm.",
+  "body": "Imagine someone who wrote software in the nineteen seventies, when every byte of memory was precious, reading the algebra book of al-Khwarizmi for the first time. In the spirit of the man this piece borrows, here is what might strike such a reader.\n\nFirst, there is no symbolism at all. Al-Khwarizmi wrote everything in words. A square and ten roots equal thirty-nine units: that is his famous example, what you would write as x squared plus ten x equals thirty-nine. He then gives a procedure in words: halve the number of roots, giving five; multiply it by itself, giving twenty-five; add the thirty-nine, giving sixty-four; take its root, eight; subtract the half of the roots, five; and the answer is three.\n\nTo a programmer, that is not an old-fashioned way of doing maths. That is a program. A fixed sequence of steps, operating on inputs, guaranteed to produce the output. And then, wonderfully, he does what a good engineer does: he proves the procedure is correct, with a geometric picture of a square with rectangles attached to its sides, completing the square literally, with a small corner piece of twenty-five.\n\nSecond, he sorts problems into types, six standard forms, each with its own routine. That is what programmers call handling cases. Every input is classified, and each class has its own tested subroutine. Then he applies the routines to messy real-world inputs: wills, land, trade. A library of functions, and then applications.\n\nThird, and this is the part that would make a software person smile, he is obsessed with users. The book, he says in effect, is for people's daily needs. It is not a showcase of cleverness; it is a product.\n\nSo when people say that al-Khwarizmi gave his name to the algorithm, it is not merely an accident of translation. The method in his book has the shape of computation: step by step, case by case, with a proof that the steps work. The difference between his Baghdad and a modern data centre is mostly speed. The thinking was already there, in words, on a page, waiting for machines fast enough to follow it."
+ }
+]

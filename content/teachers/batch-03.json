@@ -1,0 +1,166 @@
+[
+ {
+  "id": "t031",
+  "teacher": "herodotus",
+  "title": "The children who said bekos",
+  "mood": "sly",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "linguistics",
+   "law",
+   "natural philosophy"
+  ],
+  "quotes": [
+   {
+    "text": "both the children fell before him in entreaty and uttered the word bekos, stretching forth their hands",
+    "source": "Herodotus, Histories, Book 2, chapter 2, translated by G. C. Macaulay, 1890 (Macaulay died 1915; public domain); Project Gutenberg ebook 2707",
+    "of": "herodotus"
+   }
+  ],
+  "body": "Let me tell you about the first controlled experiment in history, or at least the first one anyone wrote down, and it was a cruel one. The Egyptians, I was told by the priests of Hephaestus at Memphis, had long believed themselves the oldest people on earth. Then a king named Psammetichos wished to test it.\n\nHe took two newborn children of ordinary parents and gave them to a shepherd to raise among his flocks. No one was to speak a single word in their presence. They were kept in a lonely hut, and goats were brought in to feed them with milk. The king wanted to know what word they would utter first, when no human language had reached them. That word, he reasoned, would reveal the original language of mankind.\n\nAfter two years, the shepherd opened the door one day, and, in Macaulay's rendering, \"both the children fell before him in entreaty and uttered the word bekos, stretching forth their hands.\" The king inquired what people used the word bekos, and found that it was the Phrygian word for bread. And so, the priests said, the Egyptians conceded that the Phrygians were older than they.\n\nNow, I told this story with a straight face, and I want you to enjoy it with a raised eyebrow. Every modern linguist will tell you what went wrong. Children raised by goats hear goats, and a goat says something rather like beh. The infants were imitating the only voices they knew. The experiment did not find the first language; it found the shepherd's livestock.\n\nBut look at what Psammetichos did right. He had a question, he isolated a variable, he controlled the environment, and he accepted the result even though it humiliated his own people. That last part is the rarest of all. Most kings run experiments only when they already know the answer.\n\nAnd here is the tangent that takes me somewhere I did not plan to go. Legal systems have the same weakness as that hut. A court can only hear the evidence that reaches it, and if every witness has been raised among the same goats, so to speak, the verdict will bleat. That is why your judges prize independent witnesses, people who heard the event in their own way, from their own position. One child saying bekos is an anecdote. Two children saying it, raised together, is still one anecdote. You need a child from another hut.\n\nI suspect Psammetichos would have hated to learn that the oldest language on earth was goat. But he was, in his way, a scientist, and he deserves our gratitude for showing that even a wrong answer, honestly obtained, teaches you how to ask the next question better."
+ },
+ {
+  "id": "t032",
+  "teacher": "feynman",
+  "with": [
+   "euclid"
+  ],
+  "title": "Feynman on why physicists stopped building like Euclid",
+  "mood": "impish",
+  "thread": "cross-commentary",
+  "subjects": [
+   "mathematics",
+   "natural philosophy",
+   "history",
+   "philosophy"
+  ],
+  "source": "Original paraphrase in the spirit of Richard Feynman, who often contrasted the Greek axiomatic style with the way physicists work; not his words.",
+  "body": "Here is an argument, in the spirit of a physicist who liked picking fights with tidy systems, about why physics never became a copy of Euclid's Elements.\n\nEuclid's way is beautiful. Start with a few axioms, deduce everything else, and the whole edifice hangs from the top like a chandelier. Mathematicians love this. And for centuries natural philosophers tried to do physics the same way. Newton's Principia, published in sixteen eighty-seven, is laid out like Euclid: definitions, axioms or laws of motion, then propositions, each with its proof. Newton even proved many results with geometric diagrams rather than with his own calculus, because geometry was what his readers trusted.\n\nBut the physicist's experience is different. In physics, you often find that the same result can be reached from completely different starting points. Take the path of a light ray. You can derive it by thinking of light as bouncing off mirrors according to a rule of equal angles. Or you can derive it from the idea that light takes the path of least time between two points, which a Frenchman called Fermat proposed in the seventeenth century. Or you can derive it from waves spreading out and interfering. Three foundations, one building.\n\nSo which foundation is the true axiom? The physicist shrugs. Nature has not told us which way of describing it is the fundamental one. What we have is a web, rather than a chandelier: many ideas linked to many others, so that if you forget one, you can rebuild it from its neighbours. That is a much safer way to hold knowledge when you are not sure which pieces will turn out to be wrong.\n\nAnd some will. Euclid's fifth postulate, about parallel lines, was taken as obviously true for two thousand years. Then in the nineteenth century mathematicians built perfectly consistent geometries without it, and in the twentieth, Einstein found that space itself near heavy bodies does not obey it. A chandelier hung from a broken hook falls all at once. A web just sags a little and gets rewoven.\n\nHere is the tangent. Your law courts work more like the physicist than the geometer. A judge often reaches a decision by several independent routes, statute, precedent and principle, and feels confident precisely because they agree. When three roads arrive at the same town, you start to believe the town is really there."
+ },
+ {
+  "id": "t033",
+  "teacher": "rogerbacon",
+  "title": "The windmill that faced the wind",
+  "mood": "workmanlike",
+  "thread": "wise-things",
+  "subjects": [
+   "engineering",
+   "history",
+   "law",
+   "economics"
+  ],
+  "source": "Original writing. Facts: post mills appear in north-west Europe in the late twelfth century; Dean Herbert's windmill near Bury St Edmunds, about 1191, ordered demolished by Abbot Samson, as recorded in the chronicle of Jocelin of Brakelond.",
+  "body": "In my grandfather's time a new machine appeared in the flat lands of England, Flanders and northern France. It was the post mill: a whole wooden mill house balanced on a single great upright post, so that the miller could push a long tail pole and turn the entire building, sails and all, to face the wind.\n\nThink how clever that is. The water mill sits by a river that always flows the same way. The wind obeys no such courtesy. So instead of making the wind come to the machine, the miller swings the machine to the wind. And in the fens and on the eastern plains, where rivers are slow and the land too flat for a good fall of water, the windmill brought power where none had been.\n\nNow let me tell you a story that is pure law. Around eleven ninety-one, near Bury Saint Edmunds, a certain Dean Herbert built a windmill on his own land. The abbot of Bury, Samson, flew into a rage and ordered it pulled down. Why? Because the abbey owned the water mills, and every peasant was obliged to grind his corn at the lord's mill and pay for it. A free windmill threatened the abbey's monopoly. The monk Jocelin, who chronicled the abbey, records that the dean's argument, that the wind was free to everyone, did not save his mill. The abbot said he might as well have cut off his feet.\n\nThere is my wise thing, and I keep it close. Every new source of power is also a new argument about who owns it. Water had owners because riverbanks had owners. The wind seemed to belong to no one, which is exactly why lords hurried to claim the right to use it. Your century argues the same question over the airwaves, over sunlight falling on rooftops, over data. Whenever something free becomes useful, someone discovers they own it.\n\nAnd mechanically, consider what the post mill taught. To turn a whole building on one pivot, the carpenters had to balance enormous weights precisely, so the mill house would not tip in a gust. They learned about centres of gravity by doing, centuries before anyone wrote the mathematics. That is often how it goes: the hands understand first, and the books catch up later."
+ },
+ {
+  "id": "t034",
+  "teacher": "gates",
+  "title": "Why mosquitoes are a mathematics problem",
+  "mood": "focused",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "medicine",
+   "mathematics",
+   "economics"
+  ],
+  "source": "Original paraphrase in the spirit of Bill Gates, drawing on publicly known Gates Foundation work on malaria; facts from public health history (Ronald Ross, 1897 to 1902; WHO malaria statistics); not his words.",
+  "body": "The man whose spirit this piece borrows has said publicly, many times, that the mosquito is the deadliest animal in the world, because of the diseases it carries, malaria above all. His foundation has spent a great deal on fighting it. Let me take that and follow it somewhere stranger.\n\nThe story of how we learned that mosquitoes spread malaria belongs to Ronald Ross, a doctor in the Indian Medical Service, who in eighteen ninety-seven found the malaria parasite in the stomach of a mosquito that had fed on an infected patient. He won the Nobel Prize in nineteen oh two. But Ross was also something you might not expect: an amateur mathematician, and a poet and novelist.\n\nAnd it was the mathematics that mattered next. Ross asked a question nobody had asked properly before: how many mosquitoes does it take to keep malaria going in a village? He built equations describing how infection passes from humans to mosquitoes and back. Out of that work came an extraordinary insight: you do not need to kill every mosquito. You only need to push the numbers below a threshold where each infection, on average, leads to fewer than one new infection. Below that line, the disease dies away by itself.\n\nLater epidemiologists gave that average a name, the reproduction number, and you all heard it every evening on the news in twenty twenty. A Victorian doctor's sums about mosquitoes in India became the language of a global pandemic.\n\nSo the tangent lands here. A war against an insect turned out to be a problem in arithmetic. And that is a hopeful thought, because arithmetic can be planned, budgeted and measured. You cannot negotiate with a mosquito, but you can count."
+ },
+ {
+  "id": "t035",
+  "teacher": "enheduanna",
+  "title": "The exile poem, and how to argue with a god",
+  "mood": "defiant",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "law",
+   "politics"
+  ],
+  "source": "Original paraphrase in the spirit of Enheduanna, summarising the poem known as the Exaltation of Inanna (nin-me-sara); no modern translation quoted.",
+  "body": "There is a poem of mine that your scholars call the Exaltation of Inanna. It is unusual among ancient hymns, because it is not only praise. It is a complaint, and in parts a legal petition.\n\nThe circumstances, as the poem tells them, were these. A rebel named Lugal-Ane rose up in the time of my nephew, and I, the high priestess, was driven out of my temple at Ur. I was cast out into the wilderness. The poem speaks of my being made to wander, of my lips becoming bitter. And in that state I did not merely pray. I laid my case before the goddess Inanna, and through her before the moon god Nanna, who seemed to have abandoned me.\n\nWhat fascinates your readers is the structure. I describe my injury. I name the wrongdoer. I appeal to a higher court, if you like, because the god I served had failed to act, so I went over his head to the goddess. And at the end, the poem tells of my restoration, my case heard and my standing given back.\n\nNow here is my turn. Look at that pattern: grievance, accused, appeal to a higher authority, judgement and restitution. It is the shape of a lawsuit, and of every petition ever submitted by a wronged person to a power above the one that failed them. Your appeal courts, your ombudsmen, your right to petition a parliament: the form is very old. And perhaps also the shape of a certain kind of poem, the lament that ends in vindication, from the Psalms to the blues.\n\nSo when you hear a song that begins with injury and ends with the singer standing again, you are hearing something close to a legal brief set to music. Poetry and justice, in their oldest forms, may have been the same speech, addressed upward."
+ },
+ {
+  "id": "t036",
+  "teacher": "johnson",
+  "title": "Words are the daughters of earth",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "English literature",
+   "natural philosophy",
+   "law"
+  ],
+  "quotes": [
+   {
+    "text": "I am not yet so lost in lexicography, as to forget that words are the daughters of earth, and that things are the sons of heaven.",
+    "source": "Samuel Johnson, Preface to A Dictionary of the English Language, 1755 (Johnson died 1784; public domain)",
+    "of": "johnson"
+   }
+  ],
+  "body": "In the preface to my Dictionary I wrote a sentence that I still think rather fine: \"I am not yet so lost in lexicography, as to forget that words are the daughters of earth, and that things are the sons of heaven.\"\n\nI meant it as a warning to myself. The dictionary maker is in constant danger of thinking that because he has defined a thing, he understands it. But the word is a human product, muddy, inherited and changeable. The thing it names belongs to nature, or to God, and does not care what we call it.\n\nWhen I began, I had hoped, in my youthful vanity, to fix the language: to settle it so that it would no longer decay. By the end of nine years I had given up that hope. I wrote in the same preface that to expect to fix a language is as foolish as to expect to change sublunary nature, or to clear the world at once from folly, vanity and affectation. Languages change as surely as fashions do.\n\nAnd here my thoughts wander to the natural philosophers. Your chemists name elements, your biologists name species, and every so often nature corrects them. The planet Pluto was demoted from its rank in two thousand and six, not because Pluto changed, but because the definition did. The daughters of earth were reorganised; the son of heaven went on circling the sun exactly as before.\n\nThe lawyers know this too. A statute defines a vehicle, and then someone invents a thing with no wheels that flies, and the courts must decide whether the daughters of the earth have room for it. I find that comforting. It means that words will always need careful people, as long as the world keeps producing things that refuse to be filed."
+ },
+ {
+  "id": "t037",
+  "teacher": "blackstone",
+  "title": "The ghost of the Saxon jury",
+  "mood": "scholarly",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "mathematics",
+   "English literature"
+  ],
+  "body": "People ask me where the jury came from, expecting a heroic answer: the free Saxons in their forests, perhaps, or Magna Carta. I must be honest with you. The jury began as something much less romantic: a royal tool for gathering information.\n\nAfter the Norman conquest, the king's officials needed to know facts: who owned what land, what customs a district kept, who had committed a crime. So they summoned groups of local men, under oath, and asked them. The Domesday survey of ten eighty-six used sworn local juries to answer questions about every manor. The jury, at first, was not a panel of judges. It was a panel of witnesses, chosen precisely because they already knew the facts.\n\nNow notice the reversal that time has produced. Today, a juror is disqualified for knowing too much about a case. In the Middle Ages, he was chosen for it. The institution kept its name and its number of twelve, but turned its purpose upside down: from neighbours who know, to strangers who are told.\n\nHow did it happen? Partly because, in twelve fifteen, the Church forbade its clergy from taking part in trial by ordeal, the old method of carrying hot iron or being thrown into water to let God decide. Without priests, the ordeal stopped working, and English judges had to find some other way to decide guilt in criminal cases. They turned to the jury they already had. Over centuries, as communities grew and cases grew more complex, jurors became less like witnesses and more like assessors of the evidence others produced.\n\nHere is where I would take you, if you will come. There is a quiet piece of mathematics in this. A single witness may be mistaken or corrupt. Twelve independent judgements, each probably right, combine to make a verdict far more likely to be right than any one of them. A French nobleman, the Marquis de Condorcet, proved something like this in seventeen eighty-five: if each voter is more likely right than wrong, and they judge independently, the chance that the majority is right climbs towards certainty as the group grows.\n\nBut note the condition: independently. The medieval jury of neighbours who had all heard the same gossip was, in Condorcet's terms, rather less than twelve voices. The modern jury of strangers is truer to his mathematics. The law stumbled, over five centuries, onto a theorem it had never read."
+ },
+ {
+  "id": "t038",
+  "teacher": "faraday",
+  "with": [
+   "herodotus"
+  ],
+  "title": "Faraday weighs Herodotus's evidence",
+  "mood": "courteous but firm",
+  "thread": "cross-commentary",
+  "subjects": [
+   "natural philosophy",
+   "history",
+   "law",
+   "education"
+  ],
+  "source": "Original writing in the spirit of Michael Faraday. The Phoenician circumnavigation of Africa appears in Herodotus, Histories, Book 4, chapter 42; Faraday's 1853 letter to The Times and article in The Athenaeum on table-turning are summarised, not quoted.",
+  "body": "My dear Herodotus, I have spent an agreeable evening with your Histories, and I should like, if you will permit a chemist, to examine one of your stories as I would examine a claim in my laboratory.\n\nYou report that Phoenician sailors, sent out by the Egyptian king Necho, sailed round Africa, setting out from the Red Sea and returning through the Pillars of Heracles in the third year. And you add that they claimed, as they sailed westward round the southern end of Africa, that the sun was on their right hand, to the north. And you say plainly that you do not believe it.\n\nNow here is what delights me. The detail you rejected is precisely the detail that makes the story credible. A sailor who passes south of the equator and turns west will indeed find the midday sun to the north, on his right. In your day, no Greek knew that. A liar would not have invented an observation so strange and so specific; it would only have damaged his tale. It is the kind of fact that tells you somebody was really there.\n\nWe have a rule in experimental philosophy, though we rarely state it: an unexpected result that nobody wished for is often more trustworthy than an expected one that everybody hoped for. When I investigated the table-turning craze in eighteen fifty-three, in which respectable people claimed that tables moved by spiritual forces under their hands, I built a simple apparatus with glass rollers and a pointer to show whether the sitters themselves were pushing, unconsciously. They were. Their hands moved the table, and they did not know it. The expected result, a spirit, dissolved; the unexpected one, unconscious muscular action, stood.\n\nSo my verdict on your evidence is this. You were an excellent recorder, because you wrote down what you disbelieved. A poorer historian would have left the sun on the left, and thrown away the clue. Every laboratory notebook should be kept in your manner: record the strange reading, even when you are sure the instrument is faulty, for sometimes the instrument is right and you are not."
+ },
+ {
+  "id": "t039",
+  "teacher": "alkhwarizmi",
+  "title": "The inheritance problem",
+  "mood": "meticulous",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "mathematics",
+   "ethics"
+  ],
+  "body": "A man dies, leaving a widow, two sons and a daughter, and he has bequeathed to a stranger a sum equal to one son's share, minus a fifth of what remains of a third of the estate after that share. How much does each receive?\n\nDo not groan. Problems like this fill a great part of my book on algebra. They were not puzzles for leisure. They came from the courts of Baghdad, where the law of inheritance sets fixed fractions for each relative, and where bequests to outsiders are limited to a third of the estate. A judge faced with a complicated will needed exact answers, because each fraction was a person's living.\n\nWhat I gave the judges was a method. Call the unknown share a thing, in my Arabic shay, and write down every condition of the will in terms of that thing. Then restore and balance until the thing stands alone on one side, and its value on the other. The will, which looked like a riddle, becomes a straight line to the answer.\n\nThe tangent I cannot resist: when my book reached Spain and was translated into Latin, the word shay, thing, was rendered as res, and in some later traditions as cosa, Italian for thing. For centuries, European algebraists were called cossists, the people of the thing. Your x, they say, may come by a long route through Spanish scholars from my thing as well, though historians argue about that and I cannot swear to it.\n\nWhat I can swear to is this. Algebra was born as a servant of justice, so that orphans would receive exactly what the law allowed them. Mathematics, at its root, was a way of making fairness precise enough that nobody could cheat."
+ },
+ {
+  "id": "t040",
+  "teacher": "gilgamesh",
+  "title": "Short: beer, bread and a wage",
+  "mood": "hearty",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "mathematics"
+  ],
+  "body": "In Uruk, workers were paid in rations. Clay tablets record daily allocations of barley and of beer, measured out in standard vessels. A bowl with a bevelled rim, mass-produced in moulds and found by archaeologists in astonishing numbers, may have been a ration measure. If so, it is one of the oldest units of wages on earth. The word for eating in the earliest writing appears to combine the sign for a head with the sign for that bowl. Language, money and lunch, all in one pot."
+ }
+]
