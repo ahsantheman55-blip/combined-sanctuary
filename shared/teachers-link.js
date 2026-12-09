@@ -49,7 +49,9 @@
     }
     var wantInterlude = state.sinceInterlude >= (state.gapTarget || 5);
     var fits = function (p) { return p.meta.seconds / rate <= left + 20 && (!opts.force || side(p) === opts.force); };
-    var tiers = wantInterlude ? [isInterlude, function (p) { return !isInterlude(p); }] : [function (p) { return !isInterlude(p); }, isInterlude];
+    /* An interlude slot opens after 4 to 6 core pieces and must be filled by an interlude piece. Between slots any piece may
+       play (interlude pieces are a third of the library, so they also appear in the main flow, at a lower weight). */
+    var tiers = wantInterlude ? [isInterlude, function () { return true; }] : [function () { return true; }];
     var want = state.prevClose || 'history';
     var adj = ADJ[want] || [];
     var tuned = !neutral(tune);
@@ -60,7 +62,7 @@
       var best = null, bestScore = -1;
       for (var j = 0; j < pool.length; j++) {
         var q = pool[j], m = q.meta.opens === want ? 3 : adj.indexOf(q.meta.opens) >= 0 ? (q.meta.opens === 'history' ? 1.8 : 1.6) : 1;
-        var score = m * (tuned ? affinity(q, tune) : 1) * (1 - j / (pool.length * 4));
+        var score = m * (tuned ? affinity(q, tune) : 1) * (1 - j / (pool.length * 4)) * (!wantInterlude && isInterlude(q) ? 0.55 : 1);
         if (opts.balance && state.prevLen && lenClass(q.meta.seconds) !== state.prevLen) score *= 1.15;
         if (score > bestScore) { bestScore = score; best = q; }
       }

@@ -1,0 +1,222 @@
+[
+ {
+  "id": "t105",
+  "teacher": "rogerbacon",
+  "title": "Paper, from Samarkand to Fabriano",
+  "mood": "methodical",
+  "thread": "wise-things",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History travelled on a cheap material for a thousand years.",
+  "bridgeOut": "Without cheap paper, there would have been very little literature for the printers to print.",
+  "source": "Original writing in the spirit of Roger Bacon. Facts: Chinese tradition credits Cai Lun with improving papermaking in AD 105; papermaking in Samarkand and Baghdad from the eighth century; Fabriano in Italy a major paper centre by the late thirteenth century, using water-powered stamping mills and watermarks.",
+  "body": "I wrote my great works on parchment, the scraped and stretched skins of sheep and calves. A large book could consume the skins of a whole flock. That is why books in my time were treasures chained to library desks. But a cheaper material was creeping across the world towards me, and by the end of my century the Italians were making it in quantity.\n\nPaper came from China. Tradition credits a court official named Cai Lun, around the year one hundred and five, with improving the method: soak plant fibres, rags and bark, beat them into a pulp, spread the pulp thin on a screen, drain it, press it and dry it. The result was light, cheap and smooth.\n\nThe craft travelled west slowly. It was being made in Samarkand in central Asia by the eighth century, and then in Baghdad, where the caliphs' clerks found it ideal for records, because writing on paper could not easily be scraped off and altered like parchment. From the Islamic world it reached Spain and Sicily, and then Italy.\n\nAt Fabriano, in the hills of central Italy, papermakers in my century made two changes I would have loved, because they are pure mechanism. They used water-powered stamping hammers, driven by a wheel and cams, to beat the rags into pulp, replacing tired arms with a river. And they pressed a pattern of wire into the mould so that each sheet carried a faint design visible against the light: the watermark, a maker's signature inside the paper itself.\n\nHere is the wise thing. When Gutenberg built his press two centuries later, he printed a few copies of his Bible on parchment, but most on paper. A press can print thousands of pages a day; no flock of sheep could have kept up. The printing revolution rode on a quieter revolution in material that had taken a thousand years to cross Asia. The famous invention needed the unglamorous one beneath it."
+ },
+ {
+  "id": "t106",
+  "teacher": "blackstone",
+  "title": "Habeas corpus: produce the body",
+  "mood": "stirring",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "law",
+   "philosophy",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History's most powerful legal words are Latin for a simple command.",
+  "bridgeOut": "And beneath the procedure lies a philosophical claim: that liberty must be answerable, every time, to reason in public.",
+  "source": "Original writing in the spirit of Blackstone, who praised the writ of habeas corpus in Commentaries, Book 3, chapter 8, and the Habeas Corpus Act 1679 (his phrase calling the Act a second Magna Carta is paraphrased, not quoted).",
+  "body": "Of all the remedies of English law, I gave my warmest praise to the writ of habeas corpus. The words are Latin, from the opening of the old writ: you shall have the body. It is an order from a court to anyone holding a prisoner, a jailer, a sheriff, even an officer of the Crown, to bring the prisoner before the judges and show by what lawful authority he is detained.\n\nConsider how simple and how radical that is. It does not ask whether the prisoner is guilty. It asks only: on what legal ground do you hold this person? If the jailer cannot show a lawful cause, the prisoner goes free. The writ turns every detention into a question that must be answered in public, in court.\n\nThe writ is old, but kings found ways round it: delaying, moving prisoners to places beyond the court's reach, refusing to state a cause. So in sixteen seventy-nine Parliament passed the Habeas Corpus Act, closing those loopholes, with penalties for judges and jailers who obstructed it. I called it, in effect, another Magna Carta.\n\nNow I must tell you a turn of the story that honours a judge after my time. In seventeen seventy-two, a man named James Somerset, brought to England as a slave, escaped, was recaptured, and was put on a ship to be sold in Jamaica. Friends applied for habeas corpus. Lord Mansfield ruled that there was no law in England to support his forcible removal, and Somerset walked free. The case did not abolish slavery, but it showed what the writ could do: the question, by what authority, was put to slavery itself, and slavery had no good answer.\n\nHere is the philosophy. Habeas corpus embodies an idea: that power must give reasons. Not that power is always wrong, but that it must always explain itself in public, before someone who can say no. That idea has travelled further than English law, into the constitutions of many countries. A single procedural question, asked over and over, can do more for liberty than a hundred speeches."
+ },
+ {
+  "id": "t107",
+  "teacher": "socrates",
+  "title": "Short: I know that I know nothing",
+  "mood": "wry",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "history",
+   "science"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "A short philosophical confession.",
+  "bridgeOut": "And so my small advantage entered history.",
+  "quotes": [
+   {
+    "text": "he knows nothing, and thinks that he knows; I neither know nor think that I know",
+    "source": "Plato, Apology, translated by Benjamin Jowett (Jowett died 1893; public domain); Project Gutenberg ebook 1656",
+    "of": "socrates"
+   }
+  ],
+  "body": "The oracle at Delphi said nobody was wiser than I. Puzzled, I questioned a politician famed for wisdom, and left thinking, in Jowett's words: \"he knows nothing, and thinks that he knows; I neither know nor think that I know.\" That was my only advantage, and I spent my life sharing it, which is not how one makes friends."
+ },
+ {
+  "id": "t108",
+  "teacher": "faraday",
+  "with": [
+   "rogerbacon"
+  ],
+  "title": "Faraday answers Roger Bacon across six centuries",
+  "mood": "warm",
+  "thread": "cross-commentary",
+  "subjects": [
+   "science",
+   "history",
+   "philosophy",
+   "engineering"
+  ],
+  "opens": "science",
+  "closes": "philosophy",
+  "bridgeIn": "Science has ancestors who never saw a laboratory like ours.",
+  "bridgeOut": "And that, for both of us, was less a method than a philosophy of humility.",
+  "source": "Original writing in the spirit of Michael Faraday, imagining a reply to Roger Bacon's praise of experimental science. Faraday's own notebooks and his habit of repeating experiments are summarised.",
+  "body": "Brother Roger, I have read what you wrote for the Pope in twelve sixty-seven: that argument concludes but does not remove doubt, and that only experience lets the mind rest in the truth. I should like to tell you that six hundred years later, in a basement in Albemarle Street, a bookbinder's apprentice lived by that rule, and found it harder than you might suppose.\n\nThe difficulty is that experience is not simple. When I first saw the needle jump in my induction experiment, it might have been a loose wire, a draught, a passing cart shaking the bench. One observation is a rumour. So I repeated, and varied, and repeated again, keeping a numbered record of every experiment, more than sixteen thousand entries in my notebooks over the years. Experience, to remove doubt, must be organised.\n\nAnd experience can deceive. You yourself showed that the rainbow's colours come from the sun and the drops, not the sky. But how many people, before you, had seen rainbows and concluded something false? Seeing is not knowing. One must ask the right question, as you did with your astrolabe, measuring the angle instead of admiring the colours.\n\nYou also wrote, I am told, that one should not trust authorities merely because they are old. I had no authorities to speak of; I had no university education at all. Perhaps that helped. I was not afraid to find that a respected man was wrong, because I did not owe him my career.\n\nHere is what I think we share, Brother Roger, beyond the method. It is a kind of humility before nature. Nature is the final judge, not the professor, not the Pope, not the Royal Society. A man who truly believes that does not need to win arguments. He needs only to keep asking nature, patiently, until she answers."
+ },
+ {
+  "id": "t109",
+  "teacher": "gilgamesh",
+  "with": [
+   "herodotus"
+  ],
+  "title": "Gilgamesh and the Sumerian King List",
+  "mood": "boastful, then thoughtful",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "literature",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History's earliest chronicle mixes fact and fable freely.",
+  "bridgeOut": "And the question of where a legend ends and a man begins is one for philosophy.",
+  "source": "Original writing. Facts: the Sumerian King List (early second millennium BC copies) gives antediluvian kings reigns of tens of thousands of years and Gilgamesh a reign of 126 years; inscriptions of Enmebaragesi of Kish, named in Gilgamesh stories, are among the earliest attested royal names.",
+  "body": "The scribes of Sumer compiled a list of kings, from the time when kingship first descended from heaven. It is the oldest chronicle you have from my land, and it is very strange.\n\nBefore the flood, it says, eight kings reigned in five cities for a total of two hundred and forty-one thousand two hundred years. One king, Alulim of Eridu, ruled for twenty-eight thousand eight hundred years. Then the flood swept over the land. After it, kingship came down again, and the reigns begin to shrink: hundreds of years, then dozens. And there I am, Gilgamesh, of Uruk, given a reign of one hundred and twenty-six years.\n\nYou will smile at the numbers, as Herodotus smiled at the priests of Egypt. But look at them closely. Twenty-eight thousand eight hundred is eight times three thousand six hundred, and three thousand six hundred, sixty times sixty, was a great round unit in our counting, called a shar. The early reigns are written in big round sexagesimal units, as if the scribes were filling a mythical past with numbers that sounded suitably vast and tidy.\n\nAnd then something interesting happens. Some kings on the later part of the list, like Enmebaragesi of Kish, whom stories name as the father of my rival Agga, appear in real inscriptions. A legend list begins to touch the solid ground of evidence. The chronicle is a bridge from myth to history, built in clay, with the planks of fact getting closer together as it nears the scribes' own time.\n\nSo was I real? Many historians think a king of Uruk named Gilgamesh probably lived, around two thousand seven hundred years before your era, and that the stories grew around him as ivy grows around an old wall. But where exactly the man stops and the legend starts, nobody can say. And that question, of how much truth a story needs before we call it history, is older than any of us."
+ },
+ {
+  "id": "t110",
+  "teacher": "gates",
+  "with": [
+   "ibnkhaldun"
+  ],
+  "title": "A software founder reads Ibn Khaldun on cycles",
+  "mood": "reflective",
+  "thread": "cross-commentary",
+  "subjects": [
+   "history",
+   "economics",
+   "engineering",
+   "philosophy"
+  ],
+  "opens": "history",
+  "closes": "engineering",
+  "bridgeIn": "History's patterns turn up in unexpected industries.",
+  "bridgeOut": "Which is why the best engineering companies keep trying to rebuild their own desert, so to speak.",
+  "source": "Original paraphrase in the spirit of Bill Gates, imagining a technology founder's response to Ibn Khaldun's cycle of dynasties; Gates's publicly reported 1995 'Internet Tidal Wave' memo at Microsoft is mentioned. Not his words.",
+  "body": "Imagine someone who founded a software company in the nineteen seventies reading Ibn Khaldun's theory of dynasties: a hungry band with fierce solidarity conquers, the next generations soften, and a new hungry band overthrows them. In the spirit of the man this piece borrows, here is how that might land.\n\nThe technology industry is full of fallen dynasties. Companies that dominated mainframes were challenged by minicomputers; minicomputer makers were challenged by personal computers; personal computer giants had to scramble when the internet and then mobile phones arrived. Each time, the challengers were small, cohesive, often underestimated, working absurd hours. Each time, the incumbent had palaces: profitable products, large organisations, customers who did not want change.\n\nIt is publicly known that in May nineteen ninety-five, the founder in question sent his company a long memo titled The Internet Tidal Wave, arguing that the internet was the most important development since the personal computer and that the firm must reorient around it. One way to read that memo is as an attempt to defeat Ibn Khaldun's cycle from the inside: to make the third generation think like the first, before the desert band arrived.\n\nDid it work? Partly. The company survived and adapted, which is more than many dynasties managed. But it also missed other shifts, and its founder has said publicly that he regretted missing the mobile platform opportunity.\n\nHere is the turn. Ibn Khaldun thought the cycle was almost natural, rooted in human psychology: comfort erodes solidarity. Engineers prefer to treat any recurring failure as a design problem. So technology companies try organisational devices: small independent teams, internal competitions, deliberately funding projects that threaten their own products. These are attempts to engineer asabiyya, to keep the hunger of the desert alive inside the palace. Whether that can be engineered, or only rediscovered by each new generation of founders, is still an open experiment."
+ },
+ {
+  "id": "t111",
+  "teacher": "euclid",
+  "title": "The fifth postulate and the shape of the universe",
+  "mood": "awed",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "mathematics",
+  "closes": "science",
+  "bridgeIn": "Mathematics carried one awkward sentence for two thousand years.",
+  "bridgeOut": "And so a geometer's unease about parallel lines ended in the science of the cosmos.",
+  "quotes": [
+   {
+    "text": "That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.",
+    "source": "Euclid, Elements, Book 1, Postulate 5, translated by Sir Thomas L. Heath, 1908 (Heath died 1940; public domain)",
+    "of": "euclid"
+   }
+  ],
+  "body": "Four of my postulates are short. Draw a straight line between two points. Extend it. Draw a circle with any centre and radius. All right angles are equal. The fifth is long and ungainly. In Heath's translation: \"That, if a straight line falling on two straight lines make the interior angles on the same side less than two right angles, the two straight lines, if produced indefinitely, meet on that side on which are the angles less than the two right angles.\"\n\nIt is, in effect, the postulate about parallel lines. And from the beginning, mathematicians disliked it. It did not feel self-evident like the others; it felt like something that ought to be proved. I myself avoided using it for the first twenty-eight propositions of my first book, as if reluctant.\n\nFor two thousand years, people tried to prove it from the other four. Ptolemy tried. Arab mathematicians tried, Ibn al-Haytham and Omar Khayyam among them. Later Europeans tried. Some thought they had succeeded, and each time someone found that the proof had smuggled in an assumption equivalent to the postulate itself.\n\nThen, in the nineteenth century, Gauss, Bolyai and Lobachevsky, working separately, did something daring. They assumed the fifth postulate was false, and built geometry anyway. Instead of a contradiction, they found strange but perfectly consistent worlds, in which a triangle's angles add up to less than two right angles. Later Riemann described geometries where they add up to more.\n\nAnd then the physicists took over. In nineteen fifteen Einstein's general theory of relativity described gravity as the curvature of space and time, using exactly this kind of non-Euclidean geometry. Light bending around the sun, observed during an eclipse in nineteen nineteen, confirmed it. My awkward fifth postulate turned out to be not a truth of logic but a question about the universe: is space flat? Astronomers measure it to this day, and find it remarkably close to flat. My postulate survives, demoted from axiom to excellent approximation."
+ },
+ {
+  "id": "t112",
+  "teacher": "enheduanna",
+  "title": "The scribal school, and its homework",
+  "mood": "fond",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "literature",
+   "mathematics",
+   "education"
+  ],
+  "opens": "history",
+  "closes": "mathematics",
+  "bridgeIn": "History has preserved the homework of children who lived four thousand years ago.",
+  "bridgeOut": "And alongside the poems, the pupils learned their tables, which is where literature and mathematics share a classroom.",
+  "source": "Original paraphrase in the spirit of Enheduanna; facts: Old Babylonian scribal schools (eduba, tablet house), school exercise tablets from Nippur and Ur, and the Sumerian composition known as Schooldays. Not her words.",
+  "body": "In the land of Sumer, the place where scribes were trained was called the tablet house. Boys, and a few girls, mostly from wealthy families, went there for years to learn the hardest skill of the age: to read and write the wedge-shaped script on clay.\n\nYou can see their homework. Archaeologists have found thousands of school tablets, especially from houses in Nippur and in my own city of Ur, from a few centuries after my time. Many are round, palm-sized tablets: the teacher wrote a line on one side, the pupil copied it on the other, and the clay could be wetted, smoothed and used again. Sometimes you can see where a child pressed too hard, or misspelled a word, or gave up halfway.\n\nWhat did they copy? Lists of signs, then lists of words, grouped by subject: trees, wooden objects, animals, professions. Then proverbs. Then contracts and letters as models. And then literature: hymns, laments, stories of heroes, and, I am glad to say, some of the hymns attributed to me, copied over and over by pupils for generations. My words survived partly because they were set as homework.\n\nThere is even a Sumerian composition about school itself, which modern scholars call Schooldays. A boy describes his day: reciting his tablet, eating his lunch, being caned by one monitor after another for talking, for standing up, for going out of the gate. Then his father invites the teacher home, feeds him and gives him gifts, and suddenly the teacher praises the boy. Four thousand years ago, parents already knew how to improve a school report.\n\nAnd alongside the poems, the pupils did mathematics: multiplication tables, reciprocals, problems about fields and bricks, all in base sixty. The tablet house taught literature and arithmetic side by side, because a scribe needed both: to copy a hymn in the morning and calculate a ration in the afternoon."
+ },
+ {
+  "id": "t113",
+  "teacher": "socrates",
+  "with": [
+   "gates"
+  ],
+  "round": "r06",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round six: do machines make us wiser? The philosopher's case",
+  "mood": "sceptical",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "engineering",
+   "education",
+   "history"
+  ],
+  "opens": "philosophy",
+  "closes": "engineering",
+  "bridgeIn": "The contest returns, and the philosophers question the machines.",
+  "bridgeOut": "So, says the philosopher, judge every new engine by what it leaves the mind to do, which is a test for engineering as much as for ethics.",
+  "source": "Original writing in the spirit of Socrates; the Theuth and Thamus story from Plato's Phaedrus, paraphrased (Jowett translation public domain).",
+  "body": "The question for this round is whether machines make us wiser. I argued, in an earlier round, that writing trades memory for storage. Let me extend the argument to your engines.\n\nWisdom, as I understood it, is not the possession of information. It is the activity of examining: asking what a thing is, testing answers, discovering that one does not know. That activity happens in conversation and in solitary thought. It is slow. It is uncomfortable. It cannot be delegated, any more than someone else can exercise your muscles for you.\n\nNow consider a machine that answers every question instantly. It is a marvellous servant. It will tell you the date of a battle, the boiling point of mercury, the meaning of a word. But notice what it removes: the moment of not knowing, the puzzlement that starts inquiry. The slave boy in the Meno learned because he was stuck, and stayed stuck long enough to think. A machine that unsticks you at once may prevent the very learning it seems to provide.\n\nI do not say machines make us foolish. A lever does not weaken the arm unless the arm stops lifting anything else. The danger is subtler. It is that we will mistake access for understanding, as Thamus warned: being hearers of many things and having learned nothing, appearing to be omniscient while knowing nothing.\n\nSo my case for the philosophers is not against machines. It is a test. For each new engine, ask: what does it leave for the mind to do? If it frees the mind for harder questions, it may make us wiser. If it merely saves us the trouble of thinking, it will make us more efficient fools."
+ },
+ {
+  "id": "t114",
+  "teacher": "gates",
+  "with": [
+   "socrates"
+  ],
+  "round": "r06",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round six: do machines make us wiser? The historian's case",
+  "mood": "optimistic but careful",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "engineering",
+   "economics",
+   "education"
+  ],
+  "opens": "engineering",
+  "closes": "history",
+  "bridgeIn": "The historians answer with the record of machines that changed how people learn.",
+  "bridgeOut": "So, says the historian, look at the long record: machines have repeatedly widened who gets to think at all, and that is history's answer.",
+  "source": "Original paraphrase in the spirit of Bill Gates, who has publicly argued that technology can improve education and health when distributed widely; historical facts on literacy after printing and on the slide rule and calculator. Not his words.",
+  "body": "Socrates asks what a machine leaves for the mind to do. In the spirit of the man this piece borrows, a technologist who reads a lot of history, let me answer with the historical record rather than a theory.\n\nWhen printing spread in Europe after the fifteenth century, critics feared it would flood the world with rubbish and weaken scholarship. It did flood the world with rubbish. It also made books cheap enough that literacy, over centuries, spread from a small clerical class to most of the population. More people thinking, even badly at first, eventually meant more people thinking well.\n\nWhen pocket calculators appeared in the nineteen seventies, teachers feared children would forget arithmetic. Some did. But engineers who had spent hours on slide rules and logarithm tables could spend those hours on the design itself. The tool removed drudgery, and the mind moved up a level.\n\nThe historian's observation is this: each machine has been accused of making people stupid, and each has also widened the circle of who gets to do intellectual work at all. Socrates taught in a city where most people were slaves, women or foreigners and could not join his conversations. Machines that make knowledge cheap have repeatedly let more people into the conversation.\n\nBut a careful technologist should concede the philosopher's point too. Access is not understanding. A child with a library card can still read nothing. The public evidence on education technology is mixed: devices alone rarely improve learning; good teaching with good tools often does. Machines amplify whatever learning culture they enter.\n\nSo the historian's case is not that machines make us wiser automatically. It is that they make wisdom available to more people, and that what those people do with it is up to teachers, families and, yes, the occasional annoying philosopher in the marketplace."
+ }
+]

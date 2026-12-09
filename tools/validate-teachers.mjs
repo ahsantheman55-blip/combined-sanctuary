@@ -91,15 +91,16 @@ for (let t = 0; t < 20; t++) {
     if (prev) { joins++; if (pk.match === 'exact' || pk.match === 'adjacent' || pk.match === 'pair') good++; }
     if (prev && prev.meta.round && prev.meta.round === p.meta.round) pairsOk++;
     if (p.meta.round && rounds[p.meta.round] && rounds[p.meta.round].length === 2 && (!prev || prev.meta.round !== p.meta.round)) pairsSeen++;
-    if (LINK.isInterlude(p) && !(prev && prev.meta.round && prev.meta.round === p.meta.round)) { if (since >= 0 && bag.some(id => !LINK.isInterlude(byId[id]))) gaps.push(since); since = 0; } else if (!LINK.isInterlude(p)) since++;
+    if (LINK.isInterlude(p) && !(prev && prev.meta.round && prev.meta.round === p.meta.round)) { if (since >= 0 && bag.some(id => LINK.isInterlude(byId[id]))) gaps.push(since); since = 0; } else if (!LINK.isInterlude(p)) since++;
     LINK.advance(st, p, rnd); prev = p;
   }
 }
 const linkRate = joins ? good / joins : 1;
-const early = gaps; // only gaps while core pieces remain in the bag
+const early = gaps; // gaps while interlude pieces remain in the bag
 const avgGap = early.length ? early.reduce((a, c) => a + c, 0) / early.length : 5;
 if (linkRate < 0.8) err('only ' + (linkRate * 100).toFixed(0) + '% of joins match the bridge subject or an adjacent one');
-if (gaps.length && (avgGap < 3.5 || avgGap > 7)) err('interludes come about every ' + avgGap.toFixed(1) + ' pieces, not every 4 to 6');
+const maxGap = gaps.length ? Math.max(...gaps) : 0;
+if (gaps.length && maxGap > 6) err('a run of ' + maxGap + ' core pieces without an interlude; the limit is 6');
 if (pairsSeen && pairsOk / pairsSeen < 0.9) err('contest pairs are not played back to back');
 
 /* Tuned sessions: the 25 percent floor from the other side, both directions, many settings. */
@@ -144,7 +145,7 @@ console.log(manifest.collections.length + ' collection(s), ' + n + ' pieces, ' +
 console.log('Lengths: ' + JSON.stringify(cls) + '. Threads: ' + JSON.stringify(threads) + '. Contest rounds: ' + Object.keys(rounds).length + '.');
 console.log('Linking anchors (opens plus closes): ' + rank.map(k => k + ' ' + anchor[k]).join(', ') + '. Philosophy-to-empirical doorways: ' + doorway + '.');
 console.log('Discipline shares: ' + Object.keys(discShare).sort((a, b) => discShare[b] - discShare[a]).map(k => k + ' ' + (discShare[k] / dTot * 100).toFixed(0) + '%').join(', '));
-console.log('Simulation: ' + (linkRate * 100).toFixed(1) + '% of joins exact, adjacent or contest pair; interlude every ' + avgGap.toFixed(1) + ' pieces; contest pairs back to back ' + pairsOk + '/' + pairsSeen + '.');
+console.log('Simulation: ' + (linkRate * 100).toFixed(1) + '% of joins exact, adjacent or contest pair; interlude on average every ' + avgGap.toFixed(1) + ' core pieces, never more than ' + (gaps.length ? Math.max(...gaps) : 0) + ' apart; contest pairs back to back ' + pairsOk + '/' + pairsSeen + '.');
 console.log('Tuned floor: ' + floorRuns + ' simulated sessions, smallest other-side share ' + (floorWorst * 100).toFixed(1) + '%. Automatic 90 min: ' + LINK.describe(auto.shares, null));
 console.log('Per teacher: ' + Object.keys(TEACHERS).map(k => k + ' ' + (per[k] || 0)).join(', '));
 console.log(fail ? fail + ' problems.' : 'All checks passed.');
