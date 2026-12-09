@@ -1,0 +1,171 @@
+[
+ {
+  "id": "t157",
+  "teacher": "euclid",
+  "title": "Measuring the Earth with a shadow and a camel road",
+  "mood": "admiring",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "mathematics",
+   "science",
+   "engineering"
+  ],
+  "opens": "history",
+  "closes": "science",
+  "bridgeIn": "History measured the whole Earth from a library in Alexandria.",
+  "bridgeOut": "And that is the quiet triumph of science: a world too big to walk round, measured by a stick and a theorem.",
+  "source": "Original writing in the voice of Euclid as a character. Facts: Eratosthenes of Cyrene (about 276 to 194 BC), head of the Library of Alexandria, estimated the Earth's circumference from the noon sun at Syene and Alexandria at the summer solstice, as reported by Cleomedes (an angle of one fiftieth of a circle and a distance of 5,000 stadia, giving 250,000 stadia); the uncertainty in the length of the stadion.",
+  "body": "I taught in Alexandria in the time of the first King Ptolemy. A generation or two after me, the library there was run by a man named Eratosthenes, a scholar so wide-ranging that his rivals nicknamed him Beta: second best at everything, never first. He had his revenge on them. He measured the Earth.\n\nHere is the story as a later writer, Cleomedes, tells it. Eratosthenes had heard that at Syene, far up the Nile near the first cataract, at noon on the longest day of the year, the sun shone straight down to the bottom of a deep well, and upright pillars cast no shadow. The sun was directly overhead. But at Alexandria, at the same moment, an upright stick did cast a short shadow.\n\nNow, here is where my Elements come in, and I confess to a certain pride. Eratosthenes assumed three things: that the Earth is a sphere, that the sun is so far away that its rays arrive parallel, and that Syene lies due south of Alexandria. Then he measured the angle of the shadow at Alexandria, and found it was about one fiftieth of a full circle.\n\nPicture a line from Syene straight down to the centre of the Earth, and another from Alexandria to the centre. The angle between those two lines, at the Earth's centre, must equal the angle of the shadow at Alexandria. Why? Because when a straight line crosses two parallel lines, it makes equal alternate angles. That is my twenty-ninth proposition of the first book. The sun's parallel rays are the parallel lines; the line from Alexandria to the centre crosses them.\n\nSo the distance from Syene to Alexandria is one fiftieth of the whole way round the Earth. The distance was reckoned at five thousand stadia, perhaps from the reports of surveyors, or of the travel times of caravans and royal pacers. Multiply by fifty: two hundred and fifty thousand stadia for the circumference of the Earth.\n\nHow close was he? That depends on how long a stadion was, and different Greek cities used different ones. If he used one of the shorter values, his answer is within a few per cent of the true figure, about forty thousand kilometres. If a longer one, he was off by perhaps fifteen per cent. Scholars still argue. But even the worst reading is astonishingly good for a man with a stick, a shadow and a reported distance.\n\nThere were errors that roughly cancelled. Syene is not exactly due south of Alexandria, nor exactly on the line where the sun stands overhead at the solstice. The distance was rounded. A careful critic would say he was partly lucky. A fair critic would say the method was perfectly sound, and that is what matters most.\n\nHere is my tangent. Many centuries later, people sometimes said that before Columbus, everyone believed the world was flat. That is a myth. Educated people in Europe throughout the Middle Ages knew it was round. The real argument about Columbus's voyage was about its size. Columbus believed the Earth was much smaller than Eratosthenes had said, and so that Asia lay a short sail to the west. The scholars who doubted him were right about the distance. He was saved only by the accident of two continents no one in Europe had counted on.\n\nSo the idea I leave with you is that the grandest measurement can come from the humblest observation, when it is joined to sound geometry. That union of looking and reasoning is the heart of science."
+ },
+ {
+  "id": "t158",
+  "teacher": "gilgamesh",
+  "title": "The snake that stole my youth",
+  "mood": "wistful",
+  "thread": "core",
+  "subjects": [
+   "literature",
+   "science",
+   "philosophy",
+   "history"
+  ],
+  "opens": "literature",
+  "closes": "science",
+  "bridgeIn": "Literature's oldest hero lost eternal youth to a snake.",
+  "bridgeOut": "And the creatures that seem to renew themselves are now a serious question for the science of ageing.",
+  "source": "Original writing in the voice of Gilgamesh as a character, summarising Tablet 11 of the Standard Babylonian epic (the plant called 'the old man grows young' and the serpent that eats it and sheds its skin). Biological facts: moulting in snakes; the freshwater Hydra's very low signs of ageing in laboratory studies (Daniel Martinez, 1998); the 'immortal jellyfish' Turritopsis dohrnii's ability to revert to a polyp stage.",
+  "body": "After my friend Enkidu died, I could not bear the thought that I would die too. So I crossed the mountains, the waters of death, all the edges of the world, to find Utnapishtim, the one man the gods had made immortal after the flood. I wanted his secret.\n\nHe told me there was none to give. The gods had granted immortality to him once, for a reason that would not come again. Then, at his wife's urging, he gave me a consolation. At the bottom of the deep waters, he said, grows a plant with thorns, like a rose. If you can get it, it will restore your youth.\n\nI tied heavy stones to my feet and sank to the bottom. I grasped the plant, though it tore my hands. I cut away the stones and rose to the surface. I named the plant: the old man grows young. I would carry it home to my city of Uruk, I said, and test it on an old man first, and then eat it myself, and return to my youth.\n\nOn the way home, I saw a cool pool and went down to bathe. While I was in the water, a snake smelled the fragrance of the plant. It came up silently and carried it away. And as it went, it shed its skin.\n\nI sat down and wept. For whom, I asked, have my hands laboured? For whom has my heart's blood been spent? I have gained nothing for myself. I have done a good deed for the serpent.\n\nThe poets who made my story were explaining something they had seen. A snake sheds its old skin and emerges glossy and new. To them, it looked like rejuvenation, a creature that had found the secret humanity lost. The poem gives the reason: it ate my plant.\n\nNow, the tangent. Your scientists know that a snake's moulting is not rejuvenation. It is growth and renewal of skin; the snake still ages and dies. But they have found creatures that seem to come strangely close to what I sought.\n\nThere is a tiny freshwater animal called the hydra, a few millimetres long, a tube with tentacles. In the nineteen nineties, a biologist named Daniel Martinez kept groups of them in his laboratory for years and found no sign that their death rate rose with age, as it does in nearly every animal. Hydras renew their bodies constantly from stem cells. Later and larger studies have broadly supported the idea that, in good laboratory conditions, they show remarkably little sign of ageing.\n\nAnd there is a small jellyfish, called Turritopsis dohrnii, which, when stressed or injured, can turn its adult body back into the early stage of its life, a polyp fixed to the sea floor, and grow up again. People call it the immortal jellyfish, though in the wild it is eaten, or dies of disease, like anything else.\n\nSo the old man grows young does exist, in a sense: in a few small creatures in ponds and seas, not as a plant but as a way of being built. Scientists study them hoping to learn about stem cells, repair and the biology of ageing. I wish them more luck than I had.\n\nBut here is the idea I leave you with. When I came home empty-handed, I showed my boatman the walls of Uruk, the brickwork, the gardens, the temple. That is where the poem ends. Perhaps it was saying that the only immortality open to me was what I built for others. Or perhaps it was simply waiting for science."
+ },
+ {
+  "id": "t159",
+  "teacher": "hammurabi",
+  "title": "The price of borrowed barley",
+  "mood": "businesslike",
+  "thread": "core",
+  "subjects": [
+   "law",
+   "economics",
+   "history",
+   "mathematics"
+  ],
+  "opens": "law",
+  "closes": "economics",
+  "bridgeIn": "Law has always had to decide how much a lender may take.",
+  "bridgeOut": "And so the oldest rules about debt still frame one of the central questions of economics.",
+  "source": "Original writing in the voice of Hammurabi as a character. Facts: Old Babylonian interest conventions of about 20 per cent on silver and 33 and a third per cent on grain (recorded in the Laws of Hammurabi as reconstructed from later copies, and in contracts); Law 117 of the Code limiting debt servitude of a wife, son or daughter to three years, released in the fourth (King translation, summarised); Babylonian kings' periodic misharum edicts cancelling certain debts, such as that of Ammi-saduqa.",
+  "body": "Let me speak to you about debt, because in my kingdom debt was as common as dust, and as dangerous as floods.\n\nA farmer plants barley in autumn. He harvests in spring. Between planting and harvest, he may run out of food, seed or silver. So he borrows from a merchant or a temple, promising to repay at harvest, with something extra. That extra is interest, and the question of how much it should be is one of the oldest questions in law.\n\nIn my time, the customary rates were well known. A loan of silver bore interest of one shekel on five, which is twenty in a hundred. A loan of barley bore one third, which is thirty-three and a third in a hundred. Why was grain dearer to borrow? Partly because grain is borrowed in hunger and repaid in plenty: you borrow when barley is scarce and valuable, and repay at harvest when it is abundant and cheap. Partly, too, because grain loans went to poorer people, and were riskier. Merchants had to protect themselves.\n\nAnd what happened when a debtor could not repay? He could pledge members of his household to work off the debt. My law one hundred and seventeen says, in King's translation, that if a man owes a debt and sells his wife, son or daughter, or gives them into service for the debt, they shall work three years in the house of the buyer, and in the fourth year they shall be set free. Three years, and no more. Debt could buy a person's labour for a while; it could not buy them for ever.\n\nNow here is a custom of my land that your economists have found fascinating. From time to time, a new king, on coming to the throne or at a moment of crisis, would proclaim a misharum, an act of justice, cancelling certain kinds of debt. Consumer debts of farmers, especially in arrears, were wiped clean; the tablets recording them were broken. Commercial loans between merchants were usually excluded. A later king of my dynasty, Ammi-saduqa, left a long edict of this kind, listing exactly which debts were cancelled and which were not.\n\nWhy would a king do something so disruptive? Because if debts are never cancelled, they accumulate. Small farmers fall into servitude, their land passes to creditors, and the king loses the free men who fight in his army and pay his taxes. The cancellation reset the board. It was not charity. It was maintenance.\n\nHere is the tangent. Some modern scholars have argued that these debt cancellations echo in the Hebrew Bible's idea of the jubilee, when debts were to be forgiven and land returned, and in the word for liberty, which in my language was andurarum, release. Whether the link is direct is debated. But the problem they addressed is the same.\n\nSo the idea I leave you with is a hard question for your economists. Interest compounds, and debts can grow faster than the ability to repay them. Every society with lending must decide what happens when the mathematics of debt outruns the reality of harvests. My kingdom chose periodic forgiveness. You have chosen bankruptcy law and, sometimes, crises. Which is better is still one of the great open questions in economics."
+ },
+ {
+  "id": "t160",
+  "teacher": "enheduanna",
+  "title": "Writing began as bookkeeping",
+  "mood": "knowing",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "economics",
+   "literature",
+   "mathematics"
+  ],
+  "opens": "history",
+  "closes": "literature",
+  "bridgeIn": "History's first writing was not a poem, but a receipt.",
+  "bridgeOut": "And it took nearly a thousand years for the accountants' tool to be lent to poets, which is how literature was born.",
+  "source": "Original writing in the spirit of Enheduanna; modern translations of her works are not quoted. Facts: proto-cuneiform tablets from Uruk (about 3400 to 3000 BC), mostly administrative records; Denise Schmandt-Besserat's hypothesis that clay tokens and sealed envelopes (bullae) preceded writing; literary texts in Sumerian appearing later, around the middle of the 3rd millennium BC.",
+  "body": "What you will hear is in the spirit of Enheduanna, not her own words.\n\nI am called the first author with a name. But I was not the first to write. Writing had already existed for about a thousand years before me. And I must tell you, with a priestess's honesty, that for most of those thousand years, writing was not used for poetry at all. It was used for counting sheep.\n\nThe earliest tablets come from Uruk, a great city south of my own, from around three thousand four hundred to three thousand years before your era. Archaeologists have found thousands of them, small pads of clay pressed with signs. Almost all are records of the temple economy: rations of barley issued to workers, numbers of sheep and goats, amounts of beer, bread, cloth, land. A sign for a sheep, and beside it marks for the number. A sign for a worker, and a ration.\n\nWhy was writing invented for this? Because the temples of Uruk had become vast households, employing many people, feeding them, collecting harvests, storing goods. No one could hold all of that in memory. Writing was the memory of the institution.\n\nOne scholar, Denise Schmandt-Besserat, has argued that writing grew from something even older: small clay tokens, shaped like cones, spheres, discs and little jars, which people in the Near East used for thousands of years to stand for goods. A cone might mean a measure of grain. To guarantee a deal, tokens were sealed inside a hollow clay ball. But then you could not see them without breaking the ball, so people pressed the tokens on the outside before sealing them in. And at some point, the thought came: if the marks on the outside say what is inside, why do we need the tokens at all? Her theory is debated by other scholars, but the idea is lovely: writing as the shadow of a counting stone.\n\nThe early signs were not yet language. They could record that ten sheep went to a temple, but not a sentence like, the shepherd wept for his lost lamb. Over centuries, scribes learned to use signs for their sounds, not only their meanings, and that let them write names, then grammar, then whole sentences in spoken Sumerian.\n\nOnly then, around the middle of the third millennium, do we find literature: proverbs, hymns, stories of gods and kings. And by my time, the scribes' schools taught both. A student copied lists of goods and lists of gods, contracts and poems, all in the same hand.\n\nHere is the tangent. In the earliest Uruk tablets, the numbers are written differently depending on what is being counted. Grain had its own counting system, with its own units; animals another; land another. It was as if you used different numerals for money and for apples. Only gradually did a single abstract system of numbers emerge, the one that later became the Babylonians' famous base sixty. Abstraction, the idea of a number apart from the things counted, may have been born from bookkeeping too.\n\nSo the idea I leave you with: the tools of power are made first for counting and controlling. Poets borrow them later. When I signed my hymns, I was using an accountant's invention to say something that no ledger could hold. That, perhaps, is what literature always does with the instruments of its age."
+ },
+ {
+  "id": "t161",
+  "teacher": "johnson",
+  "with": [
+   "gates"
+  ],
+  "round": "r09",
+  "side": "philosophers",
+  "title": "Philosophers versus Historians, round nine: is the world getting better? The philosopher's case",
+  "mood": "melancholy wit",
+  "thread": "contest",
+  "subjects": [
+   "philosophy",
+   "literature",
+   "history",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "literature",
+  "bridgeIn": "The contest returns, and the philosophers ask whether better means happier.",
+  "bridgeOut": "So, says the moralist, measure what you like, but the heart keeps its own accounts, and those are written in literature.",
+  "source": "Original writing in the spirit of Samuel Johnson as a moral philosopher; summarises his poem The Vanity of Human Wishes (1749) and his tale Rasselas (1759), quoting the opening couplet of the poem (public domain; Johnson died 1784).",
+  "quotes": [
+   {
+    "text": "Let observation with extensive view, / Survey mankind, from China to Peru;",
+    "source": "Samuel Johnson, The Vanity of Human Wishes, 1749, lines 1 and 2 (public domain; Johnson died 1784)",
+    "of": "johnson"
+   }
+  ],
+  "body": "The question for this round is whether the world is getting better. My opponent, Mr Gates, will bring charts. I bring a poem and a fable, and I represent the philosophers, which would have astonished my friends.\n\nIn seventeen forty-nine I published a poem called The Vanity of Human Wishes. It begins: \"Let observation with extensive view, / Survey mankind, from China to Peru;\" and then it surveys them, and finds that whatever people wish for, wealth, power, learning, beauty, long life, brings disappointment or ruin. The scholar wins fame and dies poor. The general conquers and is forgotten. The old man prays for long life and receives it, with all its pains.\n\nTen years later, in a week of evenings, to pay for my mother's funeral, I wrote Rasselas. A young prince lives in the Happy Valley, where every pleasure is provided. He is miserable. He escapes into the world to discover what makes people happy, and examines every way of life: the hermit, the philosopher, the family, the court, the shepherd. None is satisfactory. The last chapter is titled, the conclusion, in which nothing is concluded.\n\nNow, I do not deny that some things improve. I lived to see better roads, more books, cheaper print. I would gladly have accepted your medicines; I suffered a great deal from disease, including the scrofula for which, as a child, I was taken to be touched by Queen Anne. If you tell me fewer children die, I rejoice, without reservation. That is a real good.\n\nBut here is my philosophical question. Is a world with more comforts a world with more contentment? The prince in the Happy Valley had every comfort, and he was restless. I observed that people adapt to their circumstances. What was a luxury to the father becomes a necessity to the son, and a grievance to the grandson when it is lacking. The mind, I wrote in many essays, is never satisfied with the present. It lives in hope, which is to say in the future, and therefore it is always a little discontented.\n\nYour century, I understand, has studied this with numbers. Some economists have found that, within a country, people's reported happiness does not always rise as much as their incomes, once basic needs are met. Others dispute it, and say that richer countries and people are, on the whole, more satisfied. I will not pretend to judge their statistics. I note only that the dispute exists, which is itself a kind of evidence that comfort and happiness are not the same thing.\n\nSo my case is this. The historian can count bushels of wheat, years of life, books printed, and the counts will rise. I do not dispute them. But better is not only a quantity. It includes whether people know how to use what they have, whether they are wise, whether they are kind, whether they are reconciled to the limits of life. On those, I see no obvious march of progress since Socrates. Each person must learn them afresh, in a single lifetime, and most fail as I failed.\n\nThat knowledge of the heart, which cannot be charted, is kept not in tables but in poems, fables and memoirs, in literature."
+ },
+ {
+  "id": "t162",
+  "teacher": "gates",
+  "with": [
+   "johnson"
+  ],
+  "round": "r09",
+  "side": "historians",
+  "title": "Philosophers versus Historians, round nine: is the world getting better? The historian's case",
+  "mood": "earnest",
+  "thread": "contest",
+  "subjects": [
+   "history",
+   "economics",
+   "science",
+   "philosophy"
+  ],
+  "opens": "literature",
+  "closes": "history",
+  "bridgeIn": "The historians answer, starting with the literature of loss and turning to the record.",
+  "bridgeOut": "So, says the historian, the long record shows things can get better because people make them better, and that is the hopeful lesson of history.",
+  "source": "Original paraphrase in the spirit of Bill Gates, who has often argued that measurable progress in health and poverty is real and that measurement drives improvement; not his words. Facts: estimates (for example from Our World in Data, drawing on Gapminder and the UN) that around 40 per cent or more of children died before age five in 1800 worldwide versus under 5 per cent today; Johnson's own children: he had none; the tradition of the royal touch for scrofula.",
+  "body": "What follows is in the spirit of Bill Gates, not his words.\n\nDr Johnson, I have read The Vanity of Human Wishes, and I think it is a great poem. I also notice something in it that supports my side. Many of the sorrows it describes are sorrows of disease, poverty and early death. And those are exactly the things that have changed most.\n\nLet me start with the starkest number I know. Researchers who reconstruct historical records estimate that around the year eighteen hundred, roughly four in ten children around the world died before their fifth birthday. That was normal everywhere, rich families and poor, for all of human history up to then. Today, worldwide, it is under one in twenty. In the richest countries, it is well under one in a hundred. That change, more than anything else, is what I mean when I say the world is better.\n\nJohnson mentions being taken as a little boy to be touched by Queen Anne for scrofula, which is tuberculosis of the lymph glands. The royal touch was what medicine had to offer. Today tuberculosis can usually be cured with a course of antibiotics, though it still kills over a million people a year because those medicines do not reach everyone. That last part matters, and I will come back to it.\n\nHere is my historian's case. For most of history, almost everyone was poor in a way that is hard to imagine now: most people farmed, most went hungry in bad years, few could read. Over the last two centuries, and especially in the last few decades, the share of humanity living in extreme poverty has fallen dramatically, by most estimates. Literacy has gone from a small minority to a large majority of adults. These are not feelings. They are measurements, gathered by people in many countries with many methods, and they broadly agree.\n\nJohnson's point is that comfort is not contentment, and I accept that. Measuring happiness is genuinely hard. But I would answer that some sorrows are not a matter of adaptation. No one gets used to burying their children. A mother in the year eighteen hundred who lost three of her six children did not grieve less because it was common. Removing that sorrow from billions of lives is not a matter of luxury becoming necessity. It is a removal of grief.\n\nNow, my honest caveat. Better is not the same as good. Millions of children still die of diseases that are cheap to prevent. There are wars, and setbacks, and new problems like climate change that our progress itself has caused. Saying things have improved is not saying we can relax. It is saying effort works, which is the strongest reason to keep making it.\n\nAnd here is the tangent that answers the philosopher, I think. Measurement is not the enemy of the heart. You cannot improve what you do not measure. When people started counting how many children died of measles, they could see whether vaccines were working, and fund what worked. Counting was an act of care.\n\nSo my case is that the long record shows progress is real, uneven, and made by people. Things got better because someone refused to accept that they could not. That, I think, is the most hopeful lesson in all of history."
+ },
+ {
+  "id": "t163",
+  "teacher": "herodotus",
+  "title": "Call no one happy until the end",
+  "mood": "reflective",
+  "thread": "core",
+  "subjects": [
+   "philosophy",
+   "history",
+   "literature",
+   "economics"
+  ],
+  "opens": "philosophy",
+  "closes": "history",
+  "bridgeIn": "Philosophy's question about happiness was posed by a lawgiver to a king.",
+  "bridgeOut": "And so a philosopher's answer turned into one of the great tragedies of history.",
+  "source": "Original writing in the voice of Herodotus as a character, retelling Histories, Book 1, chapters 29 to 33 and 86 to 87 (Solon and Croesus; Tellus, Cleobis and Biton; Croesus on the pyre calling Solon's name), paraphrased, not quoted. Chronological note: most historians doubt Solon and Croesus could have met.",
+  "body": "I placed this story near the very beginning of my history, because I wanted readers to carry it with them through everything that followed.\n\nCroesus was king of Lydia, in what you call western Turkey, and he was so rich that his name became a proverb: rich as Croesus. His capital, Sardis, was full of gold, much of it washed down from the mountains by the river Pactolus. To his court came Solon of Athens, the great lawgiver, who had left his city for ten years after giving it laws, so that the Athenians could not pressure him to change them.\n\nCroesus showed Solon all his treasures, then asked him: whom, of all the men you have seen, do you consider the happiest? He expected to hear his own name.\n\nSolon said: Tellus of Athens. Tellus lived in a prosperous city, had fine sons, saw grandchildren born to them all, and all survived. Then he died gloriously in battle, defending his city, and the Athenians gave him a public funeral where he fell.\n\nCroesus, annoyed, asked who was second. Solon named two young men of Argos, Cleobis and Biton, strong and well-off. Their mother needed to go to a festival of the goddess Hera, but the oxen had not come in from the fields. So the young men harnessed themselves to the cart and pulled her six miles to the temple. The crowd praised them, and their mother prayed to the goddess to grant her sons the best thing a human can have. That night, after the feast, they lay down to sleep in the temple and never woke.\n\nCroesus was now angry. Is my happiness worth nothing, he asked? Solon replied, in effect: you are very rich, and rule many people. But I cannot call you happy until I know that you have ended your life well. A man's life is about seventy years, which is about twenty-six thousand days, and no one of those days brings anything exactly like another. Look to the end of every matter, and see how it turns out.\n\nCroesus dismissed him as a fool. Then the sorrows came. His son was killed in a hunting accident. Croesus, misreading an oracle, made war on Cyrus of Persia, and lost. His city was captured, and he himself was placed on a great pyre to be burned. And on the pyre, I wrote, he remembered Solon, and groaned and called out his name three times. Cyrus, curious, asked what he meant. When Croesus explained, Cyrus reflected that he too was human, and that nothing is certain, and ordered the fire put out. In my account, rain from a clear sky helped.\n\nI must confess something. Most historians since have pointed out that Solon's travels were probably too early for him to have met Croesus. The dates are hard to reconcile. I told it anyway, because it was told to me, and because it is true in a deeper way.\n\nSo here is the idea. Solon's philosophy says happiness belongs to a whole life, not a moment. But if so, history becomes the only judge of happiness, because only after the end can the story be read. That turns every life into a piece of history."
+ },
+ {
+  "id": "t164",
+  "teacher": "ibnkhaldun",
+  "title": "Lowered from the walls to meet Timur",
+  "mood": "tense",
+  "thread": "core",
+  "subjects": [
+   "history",
+   "philosophy",
+   "science",
+   "literature"
+  ],
+  "opens": "history",
+  "closes": "philosophy",
+  "bridgeIn": "History once let a historian interview its most feared conqueror.",
+  "bridgeOut": "And the historian, face to face with power, discovered how thin the line can be between flattery and philosophy.",
+  "source": "Original paraphrase in the spirit of Ibn Khaldun, based on his autobiography (the Ta'rif): in January 1401, during Timur's siege of Damascus, he was let down from the city wall by ropes and spent some weeks in Timur's camp, discussing history and North African geography and writing a description of the Maghrib at Timur's request. Not quoted.",
+  "body": "What you will hear is in the spirit of Ibn Khaldun, not his own words.\n\nIn the winter of fourteen hundred and one, I was in Damascus with the army of the Mamluk sultan of Egypt, who had come to defend the city against Timur, the conqueror you call Tamerlane. Timur had already devastated cities from Delhi to Baghdad, and his reputation preceded him like smoke. Then the young sultan, hearing of a plot in Cairo, hurried home with his commanders, and left Damascus to fend for itself.\n\nThe leaders of the city began to negotiate. I had heard that Timur had asked about me. I was by then an old man, nearly seventy, with some reputation as a scholar and judge. My friends in the city feared for me. But curiosity, I confess, was stronger than fear. So, before dawn one morning, I was let down from the city wall on ropes, and walked out to Timur's camp.\n\nHe received me in his tent, reclining on cushions. I kissed his hand, as custom required. And then, for some weeks, we talked.\n\nTimur wanted to know about the Maghrib, the far west of the Islamic world, where I was born: its cities, its rivers, its tribes, its distances. He asked me to write a description of it for him, and I did, in some detail. Was that a scholar's courtesy, or giving intelligence to a conqueror? I have asked myself that.\n\nWe talked of history, too. Timur was intensely interested in the past, and in himself as part of it. I spoke with him about kings and dynasties, and about the prophecies people had made about a great conqueror. I will be candid: in such a tent, before such a man, a wise guest flatters. I praised him. I compared him with the great conquerors of history. I told him that the world had never seen a king like him, and in a sense that was true.\n\nBut I also watched. I was writing a theory of how dynasties rise and fall, of the solidarity that binds conquering peoples. And here before me was the purest example I would ever see: a ruler with immense group feeling among his followers, terrifying energy, and the habit of conquest. I tried to understand him as a case, even while I bowed to him as a man.\n\nI came away safely, with a mule he bought from me, and eventually returned to Cairo. Damascus did not fare so well. The city was sacked and burned, and many of its people were killed or carried off. Timur died four years later, on campaign towards China, and his empire began to divide among his heirs, as my theory would have predicted.\n\nHere is the tangent. Some modern writers have blamed me for that meeting, as a scholar who served a destroyer. Others have praised it as one of the most remarkable interviews in history. I think both are right. I went because I wanted to know. Knowledge, for a historian, does not always come from safe places.\n\nSo here is the idea I leave you with. When the scholar sits with the powerful, is he studying them, or are they using him? Perhaps both at once. That question, whether one can understand power without serving it, is not a matter for historians alone. It belongs to philosophy."
+ }
+]

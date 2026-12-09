@@ -7,8 +7,8 @@
    "date": "2026-12-09",
    "description": "The first collection: fifteen imagined teachers from Gilgamesh to Bill Gates, with a wise-things thread on inventions, cross-commentary between teachers, and Philosophers versus Historians contest rounds.",
    "file": "c01.json",
-   "pieces": 156,
-   "minutes": 397,
+   "pieces": 164,
+   "minutes": 429,
    "teachers": [
     "gilgamesh",
     "enheduanna",
@@ -27,10 +27,10 @@
     "socrates"
    ],
    "threads": {
-    "core": 95,
+    "core": 101,
     "wise-things": 26,
     "cross-commentary": 21,
-    "contest": 14
+    "contest": 16
    }
   }
  ]
