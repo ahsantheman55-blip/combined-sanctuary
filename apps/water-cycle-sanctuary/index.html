@@ -41,7 +41,7 @@ a{color:var(--acc)}
 <body>
 <main id="top">
 <h1>Water Cycle Sanctuary</h1>
-<p>A sound-only meditation space that follows water around its cycle: mountain stream, brook, river, waterfall, cave water, a little underwater, ocean tides and rain, with wind, leaves in the wind, a little hail and a dawn chorus. Mix the sounds yourself, or travel through them with the water journey. Brainwave tones and solfeggio tones can sit quietly under the water. Nothing plays until you tap Start.</p>
+<p>A sound-only meditation space that follows water around its cycle, always in this fixed order: mountain stream, brook, river, waterfall, underground cave, lagoon, ocean waves and rain, with wind, leaves in the wind, a little hail and a dawn chorus. Mix the sounds yourself, or travel through them with the water journey. Brainwave tones and solfeggio tones can sit quietly under the water. Nothing plays until you tap Start.</p>
 <p id="status" role="status" aria-live="polite" aria-atomic="true">Getting ready. The water recordings are downloading.</p>
 <p id="loadInfo" class="note">Downloading water recordings…</p>
 
@@ -90,16 +90,19 @@ a{color:var(--acc)}
 
 <section aria-labelledby="h-journey">
 <h2 id="h-journey">Water journey</h2>
-<p class="note">The journey follows the water from a mountain stream, down through a brook, a river and a waterfall, underground into cave water, briefly beneath the waves, out to the open ocean, and up again as rain on the mountains. A little wind and rustling leaves come and go along the way, at the volumes set on their sliders. Each stage crossfades slowly into the next. You can linger at any stage for as long as you like.</p>
+<p class="note">The journey follows the water in a fixed order that is never shuffled or remixed: from a mountain stream, down through a brook, a river and a waterfall, underground into a cave, into a calm lagoon that bridges the cave to the sea, out to ocean waves, and up again as rain on the mountains. A little wind and rustling leaves come and go along the way, at the volumes set on their sliders. Each stage crossfades slowly into the next. You can linger at any stage for as long as you like.</p>
 <button id="journeyBtn" type="button" class="big">Start the water journey</button>
 <h3 id="h-jlength">Water journey length</h3>
-<p class="note">Choose a ready-made length, from short up to four, six or eight hours for a whole evening or a whole night, or set your own: type the minutes for one full cycle, from 8 to 480, and every stage stretches or shrinks in proportion. Cave water and underwater stay shorter and the ocean a little longer. Changing the length during the journey keeps your place in the current stage.</p>
+<p class="note">Choose a ready-made length, from short up to four, six or eight hours for a whole evening or a whole night, or set your own: type the minutes for one full cycle, from 8 to 480, and every stage stretches or shrinks in proportion. Cave water and the lagoon stay shorter and the ocean a little longer. Changing the length during the journey keeps your place in the current stage.</p>
 <div class="field"><label for="journeyLength">Water journey length</label><select id="journeyLength"></select></div>
 <div class="field"><label for="journeyCustomMin">My own water journey length, in minutes for one full cycle, 8 to 480</label><input id="journeyCustomMin" type="number" min="8" max="480" step="1" inputmode="numeric"></div>
 <p id="journeyLenNow" class="note"></p>
 <h3 id="h-jloop">Looping</h3>
 <label class="switch"><input id="journeyRepeat" type="checkbox" role="switch"> Loop the water journey: after the rain, go back to the mountain stream</label>
 <p class="note">On by default. When on, the rain crossfades slowly back into the mountain stream and the whole cycle goes round again, for as long as you like. When off, the journey stays with the rain until you stop.</p>
+<h3 id="h-j8">Eight-hour continuous play</h3>
+<label class="switch"><input id="journeyContinuous8" type="checkbox" role="switch"> Eight-hour continuous play: loop the water cycle for up to eight hours, then fade out gently</label>
+<p class="note">Off by default. When on, the journey stays in its fixed order, never shuffled, and loops from the rain back to the mountain stream for up to eight hours. In the last five minutes the sound fades out gently and then stops. Looping stays on while this mode is on. This is separate from choosing an eight-hour length for one single cycle, under Water journey length.</p>
 <label class="switch"><input id="journeyHail" type="checkbox" role="switch"> A brief hail shower during the rain stage</label>
 <p class="note">Off by default. When on, a short shower of hail, about a minute or so, swells up and passes once in the middle of each rain stage, at the volume set on the hail slider.</p>
 <div class="field"><label for="journeySignal">At each new stage</label>
@@ -203,7 +206,8 @@ a{color:var(--acc)}
 <h3 id="h-hearwhere">Hearing where you are</h3>
 <p>Tap Where am I in the water cycle, at the top under Play or in the Water journey section. When a new stage begins, its name and a short line about it appear in the status message, which VoiceOver reads out if the screen is on. The app itself never speaks.</p>
 <h3 id="h-hjourney">Water journey length and looping</h3>
-<p>Under Water journey, the Water journey length heading has ready-made lengths, including four, six and eight hours, and a box for your own length in minutes, from 8 to 480, for one full cycle. On an eight-hour cycle each main stage lasts about three quarters of an hour. Under the Looping heading, the switch Loop the water journey is on by default: after the rain, the journey goes back to the mountain stream and round again. Turn it off to stay with the rain at the end.</p>
+<p>Under Water journey, the Water journey length heading has ready-made lengths, including four, six and eight hours, and a box for your own length in minutes, from 8 to 480, for one full cycle. On an eight-hour cycle each main stage lasts about three quarters of an hour. The stages always run in a fixed order that is never shuffled: mountain stream, brook, river, waterfall, underground cave, lagoon, ocean waves, rain. Under the Looping heading, the switch Loop the water journey is on by default: after the rain, the journey goes back to the mountain stream and round again. Turn it off to stay with the rain at the end.</p>
+<p>There is also a switch called Eight-hour continuous play: loop the water cycle for up to eight hours, then fade out gently. When that is on, the journey loops in the same fixed order for up to eight hours, then fades out over the last five minutes and stops. That is different from choosing an eight-hour length, which stretches one single cycle to last the whole eight hours.</p>
 <h3 id="h-hdrift">Beat drift</h3>
 <p>Every brainwave tone has a drift slider. Above 0 it wanders the beat gently and slowly by itself, over a minute or two, so a session never feels fixed. 0 keeps the beat steady. New tones start at 30 percent. Drift pauses while a beat journey runs.</p>
 <h3 id="h-hwake">Wake-up session</h3>
@@ -291,6 +295,7 @@ const WATER_PRESETS={
  riverbank:{name:'Riverbank',about:'A broad river flowing past, with a brook joining it.',mix:{river:70,brook:25}},
  falls:{name:'By the waterfall',about:'Falling water close by, with the river running on below it.',mix:{waterfall:65,river:30}},
  cave:{name:'Into the cave',about:'Water dripping in a great dark cave, with a faint underground murmur.',mix:{cave:75,underwater:12}},
+ lagoon:{name:'Calm lagoon',about:'Still, enclosed water: a quiet underwater bed with soft cave drips, between the underground and the sea.',mix:{underwater:70,cave:25}},
  beneath:{name:'Beneath the waves',about:'Underwater by the rocks, with the ocean above.',mix:{underwater:75,ocean:25}},
  ocean:{name:'Open ocean',about:'Big waves rolling in, with a slow tidal swell.',mix:{ocean:75}},
  rainhills:{name:'Rain on the hills',about:'Steady rain feeding a mountain stream.',mix:{rain:65,stream:30}},
@@ -305,26 +310,47 @@ const WATER_PRESETS={
 
 /* ---------- the water journey ----------
    Each stage features one sound with a little of its neighbours. Hold, then crossfade into the next stage.
-   Cave water and underwater are deliberately shorter ("a little"). */
+   The sequence is fixed and is never shuffled, randomised or remixed. Random micro-variation inside a layer is fine.
+   Cave water and the lagoon are deliberately shorter; the ocean is a little longer.
+   The lagoon is a new stage (v5): it is not a separate recording. It is mixed from the existing quiet
+   hydrophone underwater bed plus soft cave drips at a low level, bridging the cave to the ocean. */
+const FIXED_STAGE_ORDER=['stream','brook','river','waterfall','cave','lagoon','ocean','rain'];
 const STAGES=[
- {key:'stream',name:'Mountain stream',mix:{stream:1,rain:0.12,wind:0.3,leaves:0.25},len:1,
+ {key:'stream',name:'Mountain stream',ph:'the mountain stream',mix:{stream:1,rain:0.12,wind:0.3,leaves:0.25},len:1,
   words:'High in the mountains, snowmelt and rain gather into a tumbling stream, with the wind moving in the trees.'},
- {key:'brook',name:'Brook',mix:{brook:1,stream:0.25,leaves:0.3},len:1,
+ {key:'brook',name:'Brook',ph:'the brook',mix:{brook:1,stream:0.25,leaves:0.3},len:1,
   words:'The stream slows into a brook, murmuring over stones beneath rustling leaves.'},
- {key:'river',name:'River',mix:{river:1,brook:0.2},len:1,
+ {key:'river',name:'River',ph:'the river',mix:{river:1,brook:0.2},len:1,
   words:'Brooks join to make a broad river, flowing steadily onward.'},
- {key:'waterfall',name:'Waterfall',mix:{waterfall:1,river:0.3},len:1,
+ {key:'waterfall',name:'Waterfall',ph:'the waterfall',mix:{waterfall:1,river:0.3},len:1,
   words:'The river pours over a ledge as a waterfall.'},
- {key:'cave',name:'Cave water',mix:{cave:1,waterfall:0.07},len:0.6,
+ {key:'cave',name:'Cave water',ph:'the cave water',mix:{cave:1,waterfall:0.07},len:0.6,
   words:'Some of the water sinks underground and drips through a dark cave.'},
- {key:'underwater',name:'Underwater',mix:{underwater:0.9,ocean:0.18},len:0.5,
-  words:'The water reaches the sea. For a moment, you are beneath the waves.'},
- {key:'ocean',name:'Ocean tides',mix:{ocean:1,wind:0.35},len:1.2,
+ {key:'lagoon',name:'Lagoon',ph:'the lagoon',mix:{underwater:0.8,cave:0.22},len:0.6,
+  words:'The cave opens onto a calm lagoon: still, enclosed water, with a quiet underwater bed and soft drips, before the open sea.'},
+ {key:'ocean',name:'Ocean tides',ph:'the ocean tides',mix:{ocean:1,wind:0.35},len:1.2,
   words:'You surface into the open ocean, with big waves, a sea wind and the slow pull of the tide.'},
- {key:'rain',name:'Rain',mix:{rain:1,ocean:0.18,wind:0.3},len:1,hailHint:true,
+ {key:'rain',name:'Rain',ph:'the rain',mix:{rain:1,ocean:0.18,wind:0.3},len:1,hailHint:true,
   words:'Warmed by the sun, the sea rises as cloud and blows inland on the wind, falling again as rain on the mountains.'},
 ];
-STAGES.forEach(s=>{ s.ph=WATER.find(w=>w.key===s.key).ph; });
+STAGES.forEach(s=>{ if(!s.ph) s.ph=WATER.find(w=>w.key===s.key).ph; });
+function stageOrder(){ return STAGES.map(s=>s.key); }
+function stagesAreFixed(){ return stageOrder().join()===FIXED_STAGE_ORDER.join(); }
+/* eight-hour continuous play: loop the fixed sequence for up to 8 hours, then fade out gently */
+const CONTINUOUS8_MIN=480, CONTINUOUS8_FADE_MIN=5;
+function journeyLoops(repeat,continuous8){ return !!(continuous8||repeat); }
+function playTimer(journey,timer,extras){
+  extras=extras||{};
+  if(extras.wakeRunning) return {mins:0,fade:0,repeat:false,continuous8:false};
+  if(journey&&journey.continuous8) return {mins:CONTINUOUS8_MIN,fade:CONTINUOUS8_FADE_MIN,repeat:true,continuous8:true};
+  const m=timer&&timer.mins, fade=num(timer&&timer.fade,3);
+  let mins=0;
+  if(m==='cycle') mins=extras.journeyOn?cycleSeconds(extras.lengthKey||'medium')/60:0;
+  else if(m==='beat') mins=extras.beatOn?num(extras.beatMins,0):0;
+  else mins=num(m,0);
+  return {mins,fade,repeat:!!(journey&&journey.repeat),continuous8:false};
+}
+function continuous8Overview(){ return 'Eight-hour continuous play loops the water cycle in a fixed order that is never shuffled, for up to eight hours, then fades out gently over the last five minutes.'; }
 const JOURNEY_LENGTHS={ // minutes at a full-length stage, crossfade minutes
  short:{name:'Short',hold:2,fade:1},
  medium:{name:'Unhurried (default)',hold:4,fade:1.5},
@@ -392,8 +418,9 @@ function journeyWhere(j,lengthKey,repeat){
   if(j.phase==='hold') return 'Stage '+(j.stage+1)+' of '+n+': '+s.name+'. '+minutesWords(j.leftInPhase/60)+' until the crossfade to the next stage, '+STAGES[j.next].ph+'.'+cyc+' About '+minutesWords(left/60)+' left in this cycle.';
   return 'Crossfading from '+s.ph+' to '+STAGES[j.next].ph+', '+Math.round(j.frac*100)+' percent of the way. '+minutesWords(j.leftInPhase/60)+' until stage '+(j.next+1)+', '+STAGES[j.next].name.toLowerCase()+', takes over.'+cyc;
 }
-function journeyOverview(lengthKey,repeat){ const L=lengthSpec(lengthKey);
-  return 'The water journey has '+STAGES.length+' stages: '+STAGES.map((s,i)=>(i+1)+', '+s.name.toLowerCase()).join('; ')+'. Each stage lasts about '+minutesWords(L.hold)+' (cave water and underwater are shorter, the ocean a little longer), with '+minutesWords(L.fade)+' crossfades. One full cycle takes about '+minutesWords(cycleSeconds(lengthKey)/60)+'. A little wind blows on the mountain, over the ocean and with the rain, and leaves rustle by the stream and the brook. '+(repeat?'Looping is on: after the rain it crossfades back to the mountain stream and goes round again, for as long as you like.':'Looping is off: after the rain it stays with the rain until you stop.'); }
+function journeyOverview(lengthKey,repeat,continuous8){ const L=lengthSpec(lengthKey);
+  const loopWords=continuous8?'Eight-hour continuous play is on: the cycle loops in this fixed order for up to eight hours, then fades out gently over the last five minutes.':(repeat?'Looping is on: after the rain it crossfades back to the mountain stream and goes round again, for as long as you like.':'Looping is off: after the rain it stays with the rain until you stop.');
+  return 'The water journey has '+STAGES.length+' stages, always in this fixed order, never shuffled: '+STAGES.map((s,i)=>(i+1)+', '+s.name.toLowerCase()).join('; ')+'. Each stage lasts about '+minutesWords(L.hold)+' (cave water and the lagoon are shorter, the ocean a little longer), with '+minutesWords(L.fade)+' crossfades. One full cycle takes about '+minutesWords(cycleSeconds(lengthKey)/60)+'. The lagoon is mixed from the quiet underwater bed and soft cave drips, and bridges the cave to the ocean. A little wind blows on the mountain, over the ocean and with the rain, and leaves rustle by the stream and the brook. '+loopWords; }
 
 /* ---------- tones ---------- */
 let idSeq=0; function newId(p){ idSeq++; return (p||'l')+Date.now().toString(36)+idSeq; }
@@ -547,7 +574,7 @@ function pulseGain(volPct){ return 0.16*volCurve(volPct); }
 function timerGain(elapsedSec,totalMin,fadeMin){ if(!totalMin) return 1; const T=totalMin*60,F=Math.min(fadeMin*60,T); const left=T-elapsedSec; if(left<=0) return 0; if(left>=F) return 1; return left/F; }
 
 const API={MAX_LAYERS,MIN_BEAT,MAX_BEAT,MIN_CARRIER,MAX_CARRIER,MAX_SOLF,HARMONIC_CARRIERS,SOLFEGGIO,clamp,num,hz,minutesWords,pct,TONE_BASE,volCurve,masterCurve,toneLayerGain,worstCaseTonePeak,
-  CUSTOM_MIN,CUSTOM_MAX,customKey,isCustom,lengthSpec,mediumCycleMin,DEFAULT_DRIFT,driftPhases,driftWave,driftBeat,driftCarrier,driftWords,normLayer,WATER_TARGET_LUFS,waterTrim,waterGain,solfGain,WATER,WATER_KEYS,WEATHER_KEYS,HAIL_HINT,hailHintWeight,waterByKey,defaultWater,WATER_PRESETS,STAGES,JOURNEY_LENGTHS,journeyPlan,cycleSeconds,lengthLabel,journeyAt,blendMix,stageStart,stageEvents,journeyWhere,journeyOverview,
+  CUSTOM_MIN,CUSTOM_MAX,customKey,isCustom,lengthSpec,mediumCycleMin,DEFAULT_DRIFT,driftPhases,driftWave,driftBeat,driftCarrier,driftWords,normLayer,WATER_TARGET_LUFS,waterTrim,waterGain,solfGain,WATER,WATER_KEYS,WEATHER_KEYS,HAIL_HINT,hailHintWeight,waterByKey,defaultWater,WATER_PRESETS,FIXED_STAGE_ORDER,STAGES,stageOrder,stagesAreFixed,CONTINUOUS8_MIN,CONTINUOUS8_FADE_MIN,journeyLoops,playTimer,continuous8Overview,JOURNEY_LENGTHS,journeyPlan,cycleSeconds,lengthLabel,journeyAt,blendMix,stageStart,stageEvents,journeyWhere,journeyOverview,
   newId,nextCarrier,makeLayer,binauralFreqs,bandName,makeSolf,MOODS,moodLayers,moodSummary,SOLF_PRESETS,BEAT_TEMPLATES,templateStages,cleanStages,beatTotalMin,lerpGeo,beatAt,beatEvents,beatStageWords,beatSummary,layerBeatUnderJourney,moveItem,timerGain,CARRIER_MODES,GLIDE_MIN,GLIDE_MAX,GLIDE_DEFAULT,GLIDE_LENGTHS,smooth01,glideTarget,glideCarrier,glideLenWords,carrierModeWords,WAKE,WAKE_LENGTHS,keyAt,wakeAt,wakeEvents,wakeOverview,pulseGain};
 if(typeof module!=='undefined'&&module.exports) module.exports=API; else root.WCL=API;
 })(typeof window!=='undefined'?window:globalThis);
@@ -684,7 +711,7 @@ const L=window.WCL, $=id=>document.getElementById(id);
 const KEY='waterCycleSanctuary.v1';
 const W=L.WATER, META=WATER_META;
 function defaults(){ return {v:1,master:75,water:L.defaultWater(),swell:{on:true,depth:35,period:'120'},
-  journey:{on:false,length:'medium',customMin:45,repeat:true,signal:'announce',hail:false},
+  journey:{on:false,length:'medium',customMin:45,repeat:true,continuous8:false,signal:'announce',hail:false},
   toneVol:80,bin:[L.makeLayer('binaural',8,220,30)],iso:[],
   beat:{on:false,follow:'proportional',signal:'screen',stages:L.templateStages('staircase')},
   solfVol:70,solf:[],timer:{mins:'0',fade:'3'},audioMode:'playback',mood:null,wpreset:null,
@@ -692,6 +719,8 @@ function defaults(){ return {v:1,master:75,water:L.defaultWater(),swell:{on:true
 let S=load();
 /* the water journey length key the logic uses: a preset, or 'custom:<minutes>' for Set my own length */
 function JL(){ return S.journey.length==='custom'?L.customKey(S.journey.customMin):S.journey.length; }
+function JR(){ return L.journeyLoops(S.journey.repeat,S.journey.continuous8); }
+function sessionPlayTimer(){ return L.playTimer(S.journey,S.timer,{wakeRunning,journeyOn:S.journey.on,lengthKey:JL(),beatOn:S.beat.on,beatMins:L.beatTotalMin(S.beat.stages)}); }
 function load(){ try{ const s=JSON.parse(localStorage.getItem(KEY)); if(s&&s.v===1){ const d=defaults();
   const water=d.water; for(const k in water) if(s.water&&s.water[k]) water[k]=Object.assign(water[k],s.water[k]);
   return Object.assign(d,s,{water,swell:Object.assign(d.swell,s.swell||{}),journey:Object.assign(d.journey,s.journey||{}),beat:Object.assign(d.beat,s.beat||{}),timer:Object.assign(d.timer,s.timer||{}),pulse:Object.assign(d.pulse,s.pulse||{}),wake:Object.assign(d.wake,s.wake||{}),
@@ -755,7 +784,7 @@ function evict(keep){ const ks=Object.keys(BUF); if(ks.length<=MAX_DECODED) retu
 /* ---------- water mix ---------- */
 let jRef=0, jFrozen=0, lingering=false, jLast=0, jEndNote=false, journeyRunning=false;
 function jt(){ return lingering||!ctx?jFrozen:jFrozen+(ctx.currentTime-jRef); }
-function journeyState(){ return journeyRunning&&playing&&!wakeRunning?L.journeyAt(jt(),JL(),S.journey.repeat,S.journey.hail):null; }
+function journeyState(){ return journeyRunning&&playing&&!wakeRunning?L.journeyAt(jt(),JL(),JR(),S.journey.hail):null; }
 function waterTargets(){ const j=journeyState(), wk=wakeState(), out={};
   W.forEach(w=>{ const c=S.water[w.key], m=META[w.key]; const lufs=m?m.lufs:L.WATER_TARGET_LUFS;
     out[w.key]= wk ? L.waterGain(c.vol,lufs,wk.mix[w.key]||0,w.trimMax,w.levelDb) : j ? L.waterGain(c.vol,lufs,j.mix[w.key]||0,w.trimMax,w.levelDb) : (c.on?L.waterGain(c.vol,lufs,1,w.trimMax,w.levelDb):0); });
@@ -790,7 +819,7 @@ async function start(){
   if(wakeRunning){ const m='Wake-up session started, '+L.minutesWords(S.wake.len)+'. '+L.wakeAt(0,S.wake.len).phaseName+'.'+(S.pulse.on?' Isochronic pulse on.':'')+(!packsSettled()?' Some recordings are still downloading and will fade in when ready.':''); $('wakeOut').textContent=m; say(m); return; }
   const wn=W.filter(w=>S.water[w.key].on).length, tn=activeTones().length, sn=S.solf.filter(s=>s.on).length;
   let msg='Playing. ';
-  if(journeyRunning) msg+='Water journey: stage 1, mountain stream. '+L.STAGES[0].words+(S.journey.repeat?' Looping is on.':'')+' ';
+  if(journeyRunning) msg+='Water journey: stage 1, mountain stream. '+L.STAGES[0].words+(S.journey.continuous8?' Eight-hour continuous play is on: it will loop for up to eight hours, then fade out gently.':(S.journey.repeat?' Looping is on.':''))+' ';
   else msg+=(wn?wn+(wn===1?' water sound':' water sounds'):'No water sounds on')+'. ';
   msg+=tn+(tn===1?' brainwave tone':' brainwave tones')+(sn?', '+sn+' solfeggio':'')+'.'+(timerTotalMin()?' Timer '+L.minutesWords(timerTotalMin())+'.':'');
   if(!packsSettled()) msg+=' Some water recordings are still downloading and will fade in when ready.';
@@ -805,26 +834,33 @@ function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ const
 /* ---------- water journey control ---------- */
 /* change the water journey length, keeping the same relative place in the current stage (and lingering, if lingering) */
 function changeLength(apply){ const old=JL(); const t0=jt(); apply(); save(); const nw=JL(); setTimeout(refreshGlideWords,0);
-  if(journeyRunning&&old!==nw){ const j=L.journeyAt(t0,old,S.journey.repeat); const C0=L.cycleSeconds(old); const into=t0-Math.floor(t0/C0)*C0; const P0=L.journeyPlan(old)[j.stage], P1=L.journeyPlan(nw)[j.stage];
+  if(journeyRunning&&old!==nw){ const j=L.journeyAt(t0,old,JR()); const C0=L.cycleSeconds(old); const into=t0-Math.floor(t0/C0)*C0; const P0=L.journeyPlan(old)[j.stage], P1=L.journeyPlan(nw)[j.stage];
     const f=L.clamp((into-L.stageStart(j.stage,old))/(P0.hold+P0.fade),0,1); jFrozen=L.stageStart(j.stage,nw)+f*(P1.hold+P1.fade); jLast=jFrozen; jRef=ctx?ctx.currentTime:0; if(playing) syncWater(4); }
   renderJourneyControls();
-  const msg='Water journey length: '+L.lengthLabel(nw)+'.'+(S.journey.repeat?' Looping is on, so after the rain it goes round again.':' Looping is off, so after the rain it stays with the rain.');
+  const msg='Water journey length: '+L.lengthLabel(nw)+'.'+(S.journey.continuous8?' Eight-hour continuous play is on, so it loops in a fixed order for up to eight hours, then fades out gently.':(S.journey.repeat?' Looping is on, so after the rain it goes round again.':' Looping is off, so after the rain it stays with the rain.'));
   $('journeyOut').textContent=msg; say(msg); }
 function startJourneyClock(t){ journeyRunning=true; jFrozen=t; jLast=t; lingering=false; jEndNote=false; jRef=ctx?ctx.currentTime:0; }
 function setJourneyTime(t,sec,msg){ jFrozen=Math.max(0,t); jLast=jFrozen; jRef=ctx.currentTime; jEndNote=false; syncWater(sec==null?8:sec); renderJourneyControls(); mediaSession(true); if(msg) announceJ(msg,true); }
 function toggleJourney(){
   S.journey.on=!S.journey.on; save(); setTimeout(refreshGlideWords,0);
   if(S.journey.on){ S.wpreset=null;
-    if(playing){ startJourneyClock(0); syncWater(8); mediaSession(true); announceJ('Water journey started. Stage 1 of '+L.STAGES.length+': mountain stream. '+L.STAGES[0].words+(S.journey.repeat?' Looping is on.':' Looping is off; it will stay with the rain at the end.'),true); }
-    else { jFrozen=0; say('Water journey on. It begins at the mountain stream when you tap Start. '+L.journeyOverview(JL(),S.journey.repeat)); } }
+    if(playing){ startJourneyClock(0); syncWater(8); mediaSession(true); announceJ('Water journey started. Stage 1 of '+L.STAGES.length+': mountain stream. '+L.STAGES[0].words+(S.journey.continuous8?' Eight-hour continuous play is on.':' '+(S.journey.repeat?'Looping is on.':'Looping is off; it will stay with the rain at the end.')),true); }
+    else { jFrozen=0; say('Water journey on. It begins at the mountain stream when you tap Start. '+L.journeyOverview(JL(),S.journey.repeat,S.journey.continuous8)); } }
   else { journeyRunning=false; lingering=false; if(playing){ syncWater(8); mediaSession(true); } say('Water journey stopped. Your own water mix fades back in.'); }
   renderJourneyControls(); }
+function setContinuous8(on){
+  S.journey.continuous8=!!on;
+  if(S.journey.continuous8){ S.journey.repeat=true; if(!S.journey.on){ S.journey.on=true; S.wpreset=null;
+    if(playing&&!wakeRunning){ startJourneyClock(0); syncWater(8); mediaSession(true); } } }
+  save(); setTimeout(refreshGlideWords,0); if(engine) engine.setTimerFactor(1); renderJourneyControls();
+  const msg=S.journey.continuous8?(L.continuous8Overview()+(playing?' The eight hours count from when you tapped Start.':(S.journey.on?' It begins when you tap Start.':' Start the water journey, then tap Start.'))):(JR()?'Eight-hour continuous play off. Looping is still on.':'Eight-hour continuous play off.');
+  $('journeyOut').textContent=msg; say(msg); }
 function announceJ(msg,force){ $('journeyOut').textContent=msg; if(force||S.journey.signal!=='off') say(msg); }
 function stageWordsFull(i){ return 'Stage '+(i+1)+' of '+L.STAGES.length+': '+L.STAGES[i].name+'. '+L.STAGES[i].words; }
 function linger(){ if(!journeyRunning||!playing){ say(S.journey.on?'The journey is not playing yet. Tap Start first.':'Start the water journey first.'); return; }
   if(wakeRunning){ say('The wake-up session is playing, so the water journey waits.'); return; }
-  if(!lingering){ jFrozen=jt(); lingering=true; const j=L.journeyAt(jFrozen,JL(),S.journey.repeat); announceJ('Lingering '+(j.phase==='fade'?'between '+L.STAGES[j.stage].ph+' and '+L.STAGES[j.next].ph:'with '+L.STAGES[j.stage].ph)+'. The journey waits here until you tap Carry on.',true); }
-  else { lingering=false; jRef=ctx.currentTime; announceJ('Carrying on. '+L.journeyWhere(L.journeyAt(jFrozen,JL(),S.journey.repeat),JL(),S.journey.repeat),true); }
+  if(!lingering){ jFrozen=jt(); lingering=true; const j=L.journeyAt(jFrozen,JL(),JR()); announceJ('Lingering '+(j.phase==='fade'?'between '+L.STAGES[j.stage].ph+' and '+L.STAGES[j.next].ph:'with '+L.STAGES[j.stage].ph)+'. The journey waits here until you tap Carry on.',true); }
+  else { lingering=false; jRef=ctx.currentTime; announceJ('Carrying on. '+L.journeyWhere(L.journeyAt(jFrozen,JL(),JR()),JL(),JR()),true); }
   renderJourneyControls(); }
 function cycleBase(){ const C=L.cycleSeconds(JL()); return Math.floor(jt()/C)*C; }
 function gotoStage(i){ if(!journeyRunning||!playing){ say('Start the water journey and tap Start first.'); return; }
@@ -836,7 +872,7 @@ function stepStage(d){ if(!journeyRunning||!playing){ say('Start the water journ
   gotoStage(i); }
 function whereText(){ if(!S.journey.on) return 'The water journey is off. '+describeWater();
   if(!playing) return 'The water journey is on and will begin at the mountain stream when you tap Start.';
-  const j=journeyState(); return (lingering?'Lingering. ':'')+L.journeyWhere(j,JL(),S.journey.repeat); }
+  const j=journeyState(); return (lingering?'Lingering. ':'')+L.journeyWhere(j,JL(),JR()); }
 
 /* ---------- tones ---------- */
 function activeTones(){ return S.bin.concat(S.iso).filter(l=>l.on&&l.vol>0); }
@@ -882,7 +918,8 @@ let beatSig='';
 function syncTones(sec,retune){ if(!engine||!playing) return; beatSig=beatSignature(); engine.pulseCfg=S.pulse; engine.syncTones(wakeRunning?wakeLayers():allLayers(),baseBeat,sec,!!retune); }
 function beatSignature(){ return JSON.stringify([S.beat.on,S.beat.follow,S.beat.stages,beatStart,wakeRunning,wakeStart,S.wake.len,S.timer.mins,S.journey.on,JL()]); } // also the things a session-length glide follows
 function restartBeat(quiet){ if(!ctx) return; beatStart=ctx.currentTime; beatLastT=0; beatEndNote=false; if(!quiet){ syncTones(1,true); say('Beat journey restarted at stage 1, '+L.hz(beatRef())+'.'); } }
-function timerTotalMin(){ const m=S.timer.mins; if(wakeRunning) return 0; if(m==='cycle') return S.journey.on?L.cycleSeconds(JL())/60:0; if(m==='beat') return S.beat.on?L.beatTotalMin(S.beat.stages):0; return +m||0; }
+function timerTotalMin(){ return sessionPlayTimer().mins; }
+function timerFadeMin(){ return sessionPlayTimer().fade; }
 
 /* ---------- the half-second loop ---------- */
 function loop(){
@@ -890,7 +927,7 @@ function loop(){
   if(ctx.state==='suspended'||ctx.state==='interrupted') ctx.resume().catch(()=>{});
   const t=ctx.currentTime;
   if(wakeRunning){ wakeLoop(t); return; }
-  if(journeyRunning&&!lingering){ const now=jt(); const ev=L.stageEvents(jLast,now,JL(),S.journey.repeat); jLast=now;
+  if(journeyRunning&&!lingering){ const now=jt(); const ev=L.stageEvents(jLast,now,JL(),JR()); jLast=now;
     for(const e of ev){ if(e.type==='flow'){ announceJ('Crossfading from '+L.STAGES[e.stage].ph+' to '+L.STAGES[e.to].ph+(e.to===0?', as the cycle begins again':'')+'.'); }
       else { announceJ(stageWordsFull(e.stage)+(e.stage===0&&e.cycle>0?' Cycle '+(e.cycle+1)+'.':'')); if(S.journey.signal==='chime') engine.chime(); mediaSession(true); } }
     const j=journeyState(); if(j&&j.done&&!jEndNote){ jEndNote=true; announceJ('The water cycle is complete. The rain carries on until you stop.'); }
@@ -899,7 +936,7 @@ function loop(){
   if(S.beat.on){ const bt=t-beatStart; const ev=L.beatEvents(S.beat.stages,beatLastT,bt); beatLastT=bt;
     for(const e of ev){ let msg=null; if(e.type==='hold') msg='Beat journey stage '+(e.stage+1)+': holding at '+L.hz(e.hz)+(e.hold?' for '+L.minutesWords(e.hold):'')+'.'; else if(e.type==='glide') msg='Beat journey stage '+(e.stage+1)+': moving to '+L.hz(e.to)+'.'; else if(e.type==='end'&&!beatEndNote){ msg='Beat journey complete. The beat stays at '+L.hz(L.beatAt(S.beat.stages,bt).hz)+'.'; beatEndNote=true; }
       if(!msg) continue; $('beatOut').textContent=msg; if(S.beat.signal!=='off') say(msg); if(S.beat.signal==='chime') engine.chime(0.07); } }
-  const tm=timerTotalMin(); if(tm){ const e=t-sessionStart; engine.setTimerFactor(L.timerGain(e,tm,+S.timer.fade)); if(e>=tm*60){ stop('Sleep timer finished. Sound stopped.'); return; } }
+  const tm=timerTotalMin(); if(tm){ const e=t-sessionStart; engine.setTimerFactor(L.timerGain(e,tm,timerFadeMin())); if(e>=tm*60){ stop(S.journey.continuous8?'Eight-hour continuous play finished. Sound faded out and stopped.':'Sleep timer finished. Sound stopped.'); return; } }
 }
 function wakeLoop(t){ const T=S.wake.len*60, e=t-wakeStart, ev=L.wakeEvents(wakeLast,e,S.wake.len); wakeLast=e;
   for(const x of ev){ if(x.type==='phase') $('wakeOut').textContent=x.name+'.'; } // on screen only, for VoiceOver to read when wanted: no spoken interruptions
@@ -922,10 +959,10 @@ function describe(){ const p=[]; p.push(playing?'Playing.':'Stopped.'); p.push('
   p.push(S.pulse.on?'Isochronic pulse with the beat on, at '+pct(S.pulse.vol)+'.':''); if(b.length+is.length) p.push('All brainwave tones volume '+pct(S.toneVol)+'.');
   p.push(S.beat.on?'Beat journey on, '+L.minutesWords(L.beatTotalMin(S.beat.stages))+'.':'Beat journey off.');
   const so=S.solf.filter(s=>s.on); p.push(so.length?so.length+' solfeggio '+(so.length===1?'tone':'tones')+': '+so.map(s=>L.hz(s.freq)+' at '+pct(s.vol)).join('; ')+'.':'No solfeggio tones on.');
-  const tm=timerTotalMin(); p.push(tm?'Sleep timer '+L.minutesWords(tm)+'.':'No sleep timer.');
+  const tm=timerTotalMin(); p.push(S.journey.continuous8?'Eight-hour continuous play is on: the cycle loops for eight hours, then fades out gently.':(tm?'Sleep timer '+L.minutesWords(tm)+'.':'No sleep timer.'));
   if(S.mood&&L.MOODS[S.mood]) p.push('Last mood preset: '+L.MOODS[S.mood].name+'.'); return p.filter(Boolean).join(' '); }
 function timeInfo(){ if(!playing) return 'Not playing.'; const e=ctx.currentTime-sessionStart; const p=['Playing for '+L.minutesWords(e/60)+'.'];
-  const tm=timerTotalMin(); if(tm) p.push(L.minutesWords(Math.max(0,tm-e/60))+' left on the sleep timer.'); else p.push('No sleep timer.');
+  const tm=timerTotalMin(); if(S.journey.continuous8&&tm) p.push(L.minutesWords(Math.max(0,tm-e/60))+' left of eight-hour continuous play, then a gentle fade-out.'); else if(tm) p.push(L.minutesWords(Math.max(0,tm-e/60))+' left on the sleep timer.'); else p.push('No sleep timer.');
   if(S.beat.on){ const bt=ctx.currentTime-beatStart, j=L.beatAt(S.beat.stages,bt), tot=L.beatTotalMin(S.beat.stages);
     p.push(j.done?'Beat journey complete; the beat stays at '+L.hz(j.hz)+'.':'Beat journey stage '+(j.stage+1)+' of '+S.beat.stages.length+', '+(j.phase==='glide'?'moving towards '+L.hz(j.to):'holding at '+L.hz(j.hz))+', '+L.minutesWords(Math.max(0,tot-bt/60))+' left in the beat journey.'); }
   return p.join(' '); }
@@ -955,7 +992,7 @@ function applyWaterPreset(k){ const p=L.WATER_PRESETS[k]; W.forEach(w=>{ const v
 function renderJourneyControls(){ const b=$('journeyBtn'); b.textContent=S.journey.on?'Stop the water journey':'Start the water journey'; b.classList.toggle('primary',!S.journey.on);
   const can=S.journey.on&&playing; ['lingerBtn','prevStage','nextStage','gotoBtn'].forEach(id=>{ $(id).disabled=!can; });
   $('lingerBtn').textContent=lingering&&journeyRunning?'Carry on with the journey':'Linger here';
-  $('journeyLength').value=S.journey.length; $('journeyCustomMin').value=S.journey.customMin; $('journeyLenNow').textContent='Now: '+L.lengthLabel(JL())+'.'; $('journeyRepeat').checked=S.journey.repeat; $('journeySignal').value=S.journey.signal; $('journeyHail').checked=!!S.journey.hail; }
+  $('journeyLength').value=S.journey.length; $('journeyCustomMin').value=S.journey.customMin; $('journeyLenNow').textContent='Now: '+L.lengthLabel(JL())+'.'; $('journeyRepeat').checked=JR(); $('journeyContinuous8').checked=!!S.journey.continuous8; $('journeySignal').value=S.journey.signal; $('journeyHail').checked=!!S.journey.hail; }
 function renderStageInfo(){ const box=$('stageInfo'); box.innerHTML='';
   L.STAGES.forEach((s,i)=>box.appendChild(el('li',{},[el('strong',{text:s.name+'. '}),s.words+(s.len<1?' A shorter stage.':s.len>1?' A slightly longer stage.':'')]))); 
   const g=$('gotoStage'); g.innerHTML=''; L.STAGES.forEach((s,i)=>g.appendChild(el('option',{value:String(i),text:(i+1)+'. '+s.name}))); }
@@ -1066,14 +1103,17 @@ function init(){
   $('journeyLength').addEventListener('change',e=>changeLength(()=>{ S.journey.length=e.target.value; }));
   $('journeyCustomMin').addEventListener('change',e=>{ const v=L.clamp(Math.round(L.num(e.target.value,S.journey.customMin)),L.CUSTOM_MIN,L.CUSTOM_MAX); e.target.value=v;
     changeLength(()=>{ S.journey.customMin=v; S.journey.length='custom'; }); });
-  $('journeyRepeat').addEventListener('change',e=>{ S.journey.repeat=e.target.checked; save(); say(S.journey.repeat?'Looping on. After the rain, the water journey crossfades back to the mountain stream and goes round again.':'Looping off. After the rain, the journey stays with the rain until you stop.'); });
+  $('journeyRepeat').addEventListener('change',e=>{ S.journey.repeat=e.target.checked;
+    if(!S.journey.repeat&&S.journey.continuous8){ S.journey.continuous8=false; save(); renderJourneyControls(); say('Looping off. Eight-hour continuous play has also been turned off, because that mode needs looping. After the rain, the journey stays with the rain until you stop.'); return; }
+    save(); say(S.journey.repeat?'Looping on. After the rain, the water journey crossfades back to the mountain stream and goes round again.':'Looping off. After the rain, the journey stays with the rain until you stop.'); });
+  $('journeyContinuous8').addEventListener('change',e=>{ setContinuous8(e.target.checked); });
   $('journeySignal').addEventListener('change',e=>{ S.journey.signal=e.target.value; save(); });
   $('journeyHail').addEventListener('change',e=>{ S.journey.hail=e.target.checked; save(); if(journeyRunning) syncWater(4); say(S.journey.hail?'A brief hail shower will pass through once, part-way through each rain stage.':'No hail in the journey.'); });
   $('journeyWhere').addEventListener('click',()=>{ const d=whereText(); $('journeyOut').textContent=d; say(d); });
   $('lingerBtn').addEventListener('click',linger);
   $('prevStage').addEventListener('click',()=>stepStage(-1)); $('nextStage').addEventListener('click',()=>stepStage(1));
   $('gotoBtn').addEventListener('click',()=>gotoStage(+$('gotoStage').value));
-  $('journeyOverview').addEventListener('click',()=>{ const d=L.journeyOverview(JL(),S.journey.repeat); $('journeyOut').textContent=d; say(d); });
+  $('journeyOverview').addEventListener('click',()=>{ const d=L.journeyOverview(JL(),S.journey.repeat,S.journey.continuous8); $('journeyOut').textContent=d; say(d); });
   $('addBin').addEventListener('click',()=>addLayer('binaural')); $('addIso').addEventListener('click',()=>addLayer('isochronic')); $('addSolf').addEventListener('click',addSolf);
   $('beatOn').addEventListener('change',e=>{ S.beat.on=e.target.checked; save(); if(playing){ if(S.beat.on) restartBeat(true); syncTones(1); } say(S.beat.on?'Beat journey on. '+(playing?'Starting at stage 1.':'It will start when you tap Start.'):'Beat journey off. Tones return to their own beats.'); });
   $('beatFollow').addEventListener('change',e=>{ S.beat.follow=e.target.value; save(); syncTones(1); });
@@ -1091,7 +1131,7 @@ function init(){
 }
 init();
 window.__wc={get wakeRunning(){return wakeRunning;},wakeStart:()=>wakeStart,setWakeClock:t=>{ wakeStart=ctx.currentTime-t; wakeLast=t; },startWake,wakeWhere,glideT0:()=>glideT0,glideTotalSec,sessionLenMin,get S(){return S;},JL,changeLength,beatStart:()=>beatStart,get engine(){return engine;},get ctx(){return ctx;},get playing(){return playing;},RAW,BUF,getBuffer,describe,whereText,timeInfo,applyMood,applyWaterPreset,addLayer,addSolf,start,stop,toggleJourney,gotoStage,linger,
-  jt,journeyState,setJourneyClock:t=>{ jFrozen=t; jLast=t; jRef=ctx.currentTime; },packState,waterTargets};
+  jt,journeyState,setJourneyClock:t=>{ jFrozen=t; jLast=t; jRef=ctx.currentTime; },packState,waterTargets,JR,sessionPlayTimer,setContinuous8};
 })();
 </script>
 </body>
