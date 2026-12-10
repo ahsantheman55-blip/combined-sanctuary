@@ -21,7 +21,7 @@ const EQUAL_IN=new Float32Array(32), EQUAL_OUT=new Float32Array(32); for(let i=0
 /* ---------- settings ---------- */
 let MAN=null, LAY={}, WORLD={};
 const SOLF=[[100,'100 hertz, low and soft'],[136.1,'136.1 hertz, the Om or Earth-year tone'],[174,'174 hertz solfeggio'],[285,'285 hertz solfeggio'],[396,'396 hertz solfeggio'],[417,'417 hertz solfeggio'],[432,'432 hertz'],[528,'528 hertz solfeggio'],[639,'639 hertz solfeggio'],[741,'741 hertz solfeggio'],[852,'852 hertz solfeggio'],[963,'963 hertz solfeggio']];
-const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,curve:'linear',drift:true,driftHz:0.3,driftMin:8,bin:true,iso:false,isoVol:30,isoSame:true,isoCarrier:136.1,isoShape:'sine',solf:0,solfVol:20};
+const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,curve:'linear',drift:true,driftHz:0.3,driftMin:8,bin:true,iso:false,isoVol:30,isoSame:true,isoCarrier:136.1,isoSoft:60,solf:0,solfVol:20};
 /* Brainwave doctor slots: slot 1 keeps the key 'brainwave' and S.bw, so saved settings and presets still load; slots 2 to 8 are S.bwx. The carrier never drifts: an old saved carrierDrift value is ignored. */
 const BW_N=8, BW_KEYS=['brainwave'].concat(Array.from({length:BW_N-1},(_,i)=>'brainwave'+(i+2)));
 const isBw=k=>typeof k==='string'&&k.indexOf('brainwave')===0;
@@ -321,7 +321,8 @@ class EnsemblePlayer{ // the Night Fire Clock Ensemble's own conductor and clock
  stop(at){ try{ this.ens.stopAll(Math.max(0,at-this.c.currentTime)); }catch(e){} }
  info(){ let segs=0; for(const k in this.ens.voices) segs+=this.ens.voices[k].segCount; return {segs,decoded:Object.keys(ENS_BUF).length,describe:this.ens.describe()}; }
 }
-function softSquareWave(c){ const n=12, re=new Float32Array(n), im=new Float32Array(n); for(let k=1;k<n;k+=2) im[k]=(1/k)*Math.pow(0.55,(k-1)/2); return c.createPeriodicWave(re,im); }
+/* isochronic pulse softness, from Sound Sanctuary Night Fire: 0 is hard and nearly square, 100 is very soft and sine-like */
+function pulseCurve(soft){ const sf=clamp(soft==null?60:soft,0,100)/100, k=0.05+14*Math.pow(1-sf,2.2), th=Math.tanh(k), cv=new Float32Array(1025); for(let i=0;i<1025;i++){ const x=i/512-1; cv[i]=0.5*(1+Math.tanh(k*x)/th); } return cv; }
 class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfeggio tone; the beat glides along a chosen curve and drifts on the audio clock; the carrier is steady
  constructor(eng,L,strip){ const c=this.c=eng.ctx; this.L=L; this.key=L.key; this.nodes=[]; const N=n=>{ this.nodes.push(n); return n; }; const B=this.B, t=c.currentTime+0.05;
   this.out=N(c.createGain()); this.out.connect(strip.in);
@@ -331,20 +332,19 @@ class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfe
   const half=N(c.createGain()); half.gain.value=0.5; const nhalf=N(c.createGain()); nhalf.gain.value=-0.5; this.beat.connect(half); this.beat.connect(nhalf);
   this.oL=N(c.createOscillator()); this.oR=N(c.createOscillator()); this.oL.frequency.value=B.carrier; this.oR.frequency.value=B.carrier; nhalf.connect(this.oL.frequency); half.connect(this.oR.frequency);
   const m=N(c.createChannelMerger(2)); this.binG=N(c.createGain()); this.binG.gain.value=B.bin?0.22:0; this.oL.connect(m,0,0); this.oR.connect(m,0,1); m.connect(this.binG); this.binG.connect(this.out);
-  this.iso=N(c.createOscillator()); this.iso.frequency.value=B.isoSame?B.carrier:B.isoCarrier; this.am=N(c.createGain()); this.am.gain.value=0.5; this.pulse=N(c.createOscillator()); this.pulse.frequency.value=0; this.beat.connect(this.pulse.frequency);
-  this.wave=softSquareWave(c); this.shape='sine'; this.setShape(B.isoShape);
-  const pg=N(c.createGain()); pg.gain.value=0.5; this.pulse.connect(pg); pg.connect(this.am.gain); this.iso.connect(this.am); this.isoG=N(c.createGain()); this.isoG.gain.value=B.iso?g2(B.isoVol,0.35):0; this.am.connect(this.isoG); this.isoG.connect(this.out);
+  this.iso=N(c.createOscillator()); this.iso.frequency.value=B.isoSame?B.carrier:B.isoCarrier; this.am=N(c.createGain()); this.am.gain.value=0; this.pulse=N(c.createOscillator()); this.pulse.frequency.value=0; this.beat.connect(this.pulse.frequency);
+  this.sh=N(c.createWaveShaper()); this.soft=B.isoSoft; this.sh.curve=pulseCurve(B.isoSoft); this.pulse.connect(this.sh); this.sh.connect(this.am.gain); this.iso.connect(this.am); this.isoG=N(c.createGain()); this.isoG.gain.value=B.iso?g2(B.isoVol,0.35):0; this.am.connect(this.isoG); this.isoG.connect(this.out);
   this.solf=N(c.createOscillator()); this.solf.frequency.value=B.solf||432; this.solfG=N(c.createGain()); this.solfG.gain.value=B.solf?g2(B.solfVol,0.12):0; const sw=lfo(c,23,0.3,null); N(sw.o); const swG=N(c.createGain()); swG.gain.value=0.7; sw.g.connect(swG.gain); this.solf.connect(swG); swG.connect(this.solfG); this.solfG.connect(this.out);
   [this.oL,this.oR,this.iso,this.pulse,this.solf].forEach(o=>o.start(t)); this.t0=t; this.journey(0); }
  get B(){ return bwOf(this.key); }
- setShape(sh){ if(sh===this.shape) return; this.shape=sh; try{ if(sh==='soft') this.pulse.setPeriodicWave(this.wave); else this.pulse.type='sine'; }catch(e){} }
+ setSoft(v){ if(v===this.soft) return; this.soft=v; this.sh.curve=pulseCurve(v); }
  /* the beat path: piecewise linear ramps along the chosen curve, scheduled ahead on the audio clock, so the beat changes continuously with no steps, clicks or zipper noise */
  journey(elapsed){ const c=this.c, B=this.B, now=c.currentTime, J=Math.max(1,B.journey)*60, e=clamp(elapsed||0,0,J); this.t0=now-(elapsed||0); const p=this.beat.offset; hold(p,now);
   const f=bwCurve(B.curve), u0=e/J, val=u=>B.beatStart+(B.beatEnd-B.beatStart)*f(u); p.setValueAtTime(val(u0),now);
   if(e<J){ const K=clamp(Math.ceil((J-e)/20),2,400); for(let i=1;i<=K;i++){ const u=u0+(1-u0)*i/K; p.linearRampToValueAtTime(val(u),now+(u-u0)*J); } } }
  elapsed(){ return this.c.currentTime-this.t0; }
  apply(){ const c=this.c, B=this.B; setG(this.oL.frequency,B.carrier,c,0.5); setG(this.oR.frequency,B.carrier,c,0.5); setG(this.iso.frequency,B.isoSame?B.carrier:B.isoCarrier,c,0.5);
-  setG(this.drift.g.gain,B.drift?B.driftHz:0,c,0.5); this.drift.o.frequency.setValueAtTime(1/(Math.max(60,B.driftMin*60)*this.dscale),c.currentTime); setG(this.binG.gain,B.bin?0.22:0,c,0.3); this.setShape(B.isoShape);
+  setG(this.drift.g.gain,B.drift?B.driftHz:0,c,0.5); this.drift.o.frequency.setValueAtTime(1/(Math.max(60,B.driftMin*60)*this.dscale),c.currentTime); setG(this.binG.gain,B.bin?0.22:0,c,0.3); this.setSoft(B.isoSoft);
   setG(this.isoG.gain,B.iso?g2(B.isoVol,0.35):0,c,0.3); if(B.solf) setG(this.solf.frequency,B.solf,c,0.3); setG(this.solfG.gain,B.solf?g2(B.solfVol,0.12):0,c,0.5); }
  beatNow(){ const B=this.B, J=Math.max(1,B.journey)*60, e=clamp(this.elapsed(),0,J); return B.beatStart+(B.beatEnd-B.beatStart)*bwCurve(B.curve)(e/J); }
  load(){ return Promise.resolve(); } schedule(){}
@@ -552,7 +552,7 @@ function savePreset(){ const nm=($('presetName').value||'').trim()||('My sanctua
 
 
 /* ---------- brainwave doctor slots (8): each is the same set of controls, with its own beat path, drift and steady carrier ---------- */
-const BW_IDS=['bwOn','bwVol','bwCarrier','bwCarrierHz','bwStart','bwEnd','bwJourney','bwCurve','bwDrift','bwDriftHz','bwDriftMin','bwBin','bwIso','bwIsoVol','bwIsoSame','bwIsoCar','bwIsoShape','bwSolf','bwSolfVol'];
+const BW_IDS=['bwOn','bwVol','bwCarrier','bwCarrierHz','bwStart','bwEnd','bwJourney','bwCurve','bwDrift','bwDriftHz','bwDriftMin','bwBin','bwIso','bwIsoVol','bwIsoSame','bwIsoCar','bwIsoSoft','bwSolf','bwSolfVol'];
 function bwTitle(k){ const n=bwNum(k); if(n===1) return 'Brainwave tones'; return 'Brainwave doctor slot '+n+(bwOf(k).on?', filled':', empty. Open it to fill this slot'); }
 function bwSection(key,hint){ const n=bwNum(key), sf=n===1?'':String(n), id=sf, B=()=>bwOf(key);
  const A=()=>{ const d=room.present.get(key); if(d) d.player.apply(); }, J=()=>{ const d=room.present.get(key); if(d) d.player.journey(d.player.elapsed()); };
@@ -562,9 +562,9 @@ function bwSection(key,hint){ const n=bwNum(key), sf=n===1?'':String(n), id=sf, 
  kids.push(checkbox('bwOn'+sf,'Invite '+who,()=>B().on,v=>invite(key,v)));
  kids.push(slider('bwVol'+sf,'Brainwave volume'+tag,0,100,1,()=>B().vol,v=>{ B().vol=v; const d=room.present.get(key); if(d) d.strip.setVol(layerVol(key)); },volTxt));
  kids.push(select('bwCarrier'+sf,'Carrier tone, quick choice'+tag,SOLF.concat([['custom','Custom: set with the carrier pitch slider below']]),()=>SOLF.some(x=>x[0]===B().carrier)?B().carrier:'custom',v=>{ if(v==='custom') return; B().carrier=+v; A(); CTL['bwCarrierHz'+sf]&&CTL['bwCarrierHz'+sf].refresh(); }));
- kids.push(slider('bwCarrierHz'+sf,'Carrier pitch, held steady, in hertz'+tag,40,600,0.5,()=>B().carrier,v=>{ B().carrier=v; A(); CTL['bwCarrier'+sf]&&CTL['bwCarrier'+sf].refresh(); },v=>(Math.round(v*10)/10)+' hertz, steady'+(v>500?', high for a binaural beat':'')));
- kids.push(slider('bwStart'+sf,'Beat at the start'+tag,0.5,40,0.5,()=>B().beatStart,v=>{ B().beatStart=v; J(); },hzTxt));
- kids.push(slider('bwEnd'+sf,'Beat at the end of the glide'+tag,0.5,40,0.5,()=>B().beatEnd,v=>{ B().beatEnd=v; J(); },hzTxt));
+ kids.push(slider('bwCarrierHz'+sf,'Carrier pitch, held steady, in hertz'+tag,40,1000,0.5,()=>B().carrier,v=>{ B().carrier=v; A(); CTL['bwCarrier'+sf]&&CTL['bwCarrier'+sf].refresh(); },v=>(Math.round(v*10)/10)+' hertz, steady'+(v>500?', high for a binaural beat':'')));
+ kids.push(slider('bwStart'+sf,'Beat at the start'+tag,0.5,40,0.1,()=>B().beatStart,v=>{ B().beatStart=v; J(); },hzTxt));
+ kids.push(slider('bwEnd'+sf,'Beat at the end of the glide'+tag,0.5,40,0.1,()=>B().beatEnd,v=>{ B().beatEnd=v; J(); },hzTxt));
  kids.push(slider('bwJourney'+sf,'Length of the glide'+tag,5,480,5,()=>B().journey,v=>{ B().journey=v; J(); },v=>minsWords(v)));
  kids.push(select('bwCurve'+sf,'Shape of the glide'+tag,BW_CURVES,()=>B().curve,v=>{ B().curve=v; J(); }));
  kids.push(checkbox('bwDrift'+sf,'Beat drift, a slow wandering around the glide'+tag,()=>B().drift,v=>{ B().drift=v; A(); }));
@@ -575,7 +575,7 @@ function bwSection(key,hint){ const n=bwNum(key), sf=n===1?'':String(n), id=sf, 
  kids.push(slider('bwIsoVol'+sf,'Isochronic pulse volume'+tag,0,100,1,()=>B().isoVol,v=>{ B().isoVol=v; A(); },volTxt));
  kids.push(checkbox('bwIsoSame'+sf,'Isochronic pulse uses the same carrier pitch'+tag,()=>B().isoSame,v=>{ B().isoSame=v; A(); }));
  kids.push(slider('bwIsoCar'+sf,'Isochronic carrier pitch, held steady, in hertz'+tag+' (used when the box above is unticked)',40,1000,0.5,()=>B().isoCarrier,v=>{ B().isoCarrier=v; A(); },v=>(Math.round(v*10)/10)+' hertz, steady'));
- kids.push(select('bwIsoShape'+sf,'Isochronic pulse shape'+tag,[['sine','Soft sine pulse, the gentlest'],['soft','Softened square pulse, clearer and more defined']],()=>B().isoShape,v=>{ B().isoShape=v; A(); }));
+ kids.push(slider('bwIsoSoft'+sf,'Isochronic pulse softness'+tag,0,100,1,()=>B().isoSoft,v=>{ B().isoSoft=v; A(); },v=>pct(v)+(v<30?', hard and clear, nearly square':v<70?', balanced':', very soft, sine-like')));
  kids.push(select('bwSolf'+sf,'Extra solfeggio tone, softly swelling'+tag,[[0,'None']].concat(SOLF.filter(x=>x[0]>=174)),()=>B().solf,v=>{ B().solf=+v; A(); }));
  kids.push(slider('bwSolfVol'+sf,'Solfeggio tone volume'+tag,0,100,1,()=>B().solfVol,v=>{ B().solfVol=v; A(); },volTxt));
  kids.push(el('p',{id:'st-'+sid(key),class:'lstate'}), el('button',{type:'button',id:'ask-'+sid(key),class:'ask',text:'Ask '+who+' to leave',onclick:()=>askToLeave(key)}));
@@ -599,7 +599,7 @@ const BEAT_PRESETS=[
  {id:'morning',name:'Gentle morning lift, delta to beta in twenty minutes',desc:'From 2 hertz up to 16 over 20 minutes on a brighter 220 hertz carrier, rising slowly at first, to wake without a jolt.',
   slots:[{carrier:220,beatStart:2,beatEnd:16,journey:20,curve:'slow',vol:22}]},
  {id:'focus',name:'Focus, alpha to low beta, forty minutes',desc:'10 hertz rising to 15 over 40 minutes on 200 hertz, with an isochronic pulse on 400 hertz at the same beat for a speaker.',
-  slots:[{carrier:200,beatStart:10,beatEnd:15,journey:40,curve:'ease',vol:22},{carrier:400,beatStart:10,beatEnd:15,journey:40,curve:'ease',bin:false,iso:true,isoVol:20,isoSame:true,isoShape:'soft',vol:18}]}
+  slots:[{carrier:200,beatStart:10,beatEnd:15,journey:40,curve:'ease',vol:22},{carrier:400,beatStart:10,beatEnd:15,journey:40,curve:'ease',bin:false,iso:true,isoVol:20,isoSame:true,vol:18}]}
 ];
 function applyBeatPreset(p){ BW_KEYS.forEach((k,i)=>{ const o=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.slots[i]||{}); o.on=!!p.slots[i]; if(!o.on) o.vol=BW_DEF.vol; if(k==='brainwave') S.bw=o; else S.bwx[k]=o; });
  save(); refreshAll(); refreshAllLayers(); if(playing){ reconcile(); for(const bk of BW_KEYS){ const d=room.present.get(bk); if(d){ d.player.apply(); d.player.journey(0); } } }
