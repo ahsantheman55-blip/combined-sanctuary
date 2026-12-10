@@ -29,7 +29,7 @@ const bwNum=k=>k==='brainwave'?1:(+k.slice(9)||1);
 function bwOf(k){ return k==='brainwave'?S.bw:(S.bwx&&S.bwx[k])||S.bw; }
 const BW_CURVES=[['linear','A straight line'],['ease','Gentle at both ends, a smooth S'],['fast','Quick at first, then slowing down'],['slow','Slow at first, then quicker']];
 function bwCurve(k){ return k==='ease'?(u=>u*u*(3-2*u)):k==='fast'?(u=>1-(1-u)*(1-u)):k==='slow'?(u=>u*u):(u=>u); }
-const EXT_DEF={noise:{type:'brown',vol:0},bowl:{vol:0,pitch:87,every:60},gong:{vol:0,size:58,every:45},crystal:{vol:0,pitch:130.8,every:50},didg:{vol:0,pitch:73.4}};
+const EXT_DEF={noise:{type:'brown',vol:0},bowl:{vol:0,pitch:87,every:60},gong:{vol:0,size:58,every:45},crystal:{vol:0,pitch:130.8,every:50},didg:{vol:0,pitch:73.4},tuned:{vol:0,root:'follow',scale:'penta',mix:'both',every:75,style:'city'},rec:{vol:0,every:90,mix:35}};
 const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:120,style:'lowpass'},breath:{on:false,depth:15,bpm:6}};
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
   layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),bwx:Object.fromEntries(BW_KEYS.slice(1).map(k=>[k,JSON.parse(JSON.stringify(BW_DEF))])),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,balance:0,imp:{},impOpts:{autoTrim:false,scanMin:20},extras:JSON.parse(JSON.stringify(EXT_DEF)),nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
@@ -124,10 +124,10 @@ class Engine{
 class Extras{
  constructor(eng){ const c=this.c=eng.ctx; this.bus=c.createGain(); this.bus.connect(eng.mix);
   const G=()=>{ const g=c.createGain(); g.gain.value=0; g.connect(this.bus); return g; };
-  this.bowlG=G(); this.gongG=G(); this.crysG=G(); this.didgG=G(); this.noiseG=G(); this.next={bowl:0,gong:0,crys:0}; this.noise=null; this.noiseType=null; this.didg=null;
+  this.bowlG=G(); this.gongG=G(); this.crysG=G(); this.didgG=G(); this.noiseG=G(); this.tunG=G(); this.recG=G(); this.nextS={tun:0,rec:0}; this.recBuf={}; this.next={bowl:0,gong:0,crys:0}; this.noise=null; this.noiseType=null; this.didg=null;
   const sr=c.sampleRate, n=Math.floor(sr*0.05); this.click=c.createBuffer(1,n,sr); const d=this.click.getChannelData(0); for(let i=0;i<n;i++) d[i]=(Math.random()*2-1)*Math.exp(-i/(n/6)); }
- apply(){ if(!playing) return; const X=S.extras, c=this.c, M=IMP.mult('brainwave'); setG(this.bowlG.gain,g2(X.bowl.vol*M,1),c,0.2); setG(this.gongG.gain,g2(X.gong.vol*M,1),c,0.2); setG(this.crysG.gain,g2(X.crystal.vol*M,1),c,0.2); setG(this.didgG.gain,g2(X.didg.vol*M,0.5),c,0.3); setG(this.noiseG.gain,g2(X.noise.vol*M,0.6),c,0.3); this.setNoise(); this.setDidg(); }
- silence(){ const c=this.c, t=c.currentTime; for(const g of [this.bowlG,this.gongG,this.crysG,this.didgG,this.noiseG]) setG(g.gain,0,c,0.4); this.next={bowl:0,gong:0,crys:0};
+ apply(){ if(!playing) return; const X=S.extras, c=this.c, M=IMP.mult('brainwave'); setG(this.bowlG.gain,g2(X.bowl.vol*M,1),c,0.2); setG(this.gongG.gain,g2(X.gong.vol*M,1),c,0.2); setG(this.crysG.gain,g2(X.crystal.vol*M,1),c,0.2); setG(this.didgG.gain,g2(X.didg.vol*M,0.5),c,0.3); setG(this.noiseG.gain,g2(X.noise.vol*M,0.6),c,0.3); this.setNoise(); this.setDidg(); setG(this.tunG.gain,g2(X.tuned.vol*M,1),c,0.2); setG(this.recG.gain,g2(X.rec.vol*M,1),c,0.2); }
+ silence(){ const c=this.c, t=c.currentTime; for(const g of [this.bowlG,this.gongG,this.crysG,this.didgG,this.noiseG,this.tunG,this.recG]) setG(g.gain,0,c,0.4); this.next={bowl:0,gong:0,crys:0}; this.nextS={tun:0,rec:0};
   if(this.noise){ try{ this.noise.stop(t+2.5); }catch(e){} this.noise=null; this.noiseType=null; } if(this.didg){ const o=this.didg; this.didg=null; setTimeout(()=>{ [o.o,o.sub,...o.lfos].forEach(x=>{ try{x.stop();}catch(e){} }); },2500); } }
  setNoise(){ const c=this.c, X=S.extras.noise;
   if(X.vol>0&&(!this.noise||this.noiseType!==X.type)){ if(this.noise){ try{ this.noise.stop(c.currentTime+1); }catch(e){} }
@@ -162,8 +162,43 @@ class Extras{
  schedule(until){ const c=this.c, X=S.extras, now=c.currentTime;
   for(const [k,key,fn] of [['bowl','bowl','strikeBowl'],['gong','gong','strikeGong'],['crys','crystal','strikeCrystal']]){ const x=X[key];
    if(!(x.vol>0)){ this.next[k]=0; continue; } if(!this.next[k]||this.next[k]<now) this.next[k]=now+rnd(3,8);
-   while(this.next[k]<until){ this[fn](this.next[k]); this.next[k]+=x.every*rnd(0.6,1.4); } } }
+   while(this.next[k]<until){ this[fn](this.next[k]); this.next[k]+=x.every*rnd(0.6,1.4); } } this.scheduleSets(until); }
 }
+
+/* ---------- bowl sets (December 2026) ----------
+   Tuned synthesised set: from the City and Country Sanctuary (cityland-drift), the best-tuned synthesised bowls found. Whole-number (just intonation) ratios of one root, so the bowls blend without clashing; the root follows the first brainwave tone's carrier by whole octaves, or is fixed to A 220, C 264, D 293.3, G 196 or A 216 (the 432 tuning). Singing bowls use the inharmonic partial ratios 1, 2.76, 5.4 and 8.9 with beating pairs (the gentle wah of a real bowl); crystal bowls are almost pure tones with a soft mallet attack and a very long ring.
+   Recorded set: the five real recordings from Cosmic Sanctuary version 2 (two crystal, three Tibetan), credits in packs/bowls/BOWL-CREDITS.txt and in the credits page. Pitches below were estimated by spectrum analysis. */
+const BOWL_KEYS={follow:['Follow the first brainwave tone, kept in step with it',0],A:['A, 220 hertz',220],C:['C, 264 hertz, just-tuned to A 220',264],D:['D, 293.3 hertz, just-tuned to A 220',293.33],G:['G, 196 hertz',196],A432:['A, 216 hertz, the 432 tuning',216]};
+const BOWL_SCALES={penta:{name:'Gentle pentatonic, just intonation (default)',sing:[[0.5,0.6],[0.75,1],[1,3],[9/8,1],[5/4,2],[3/2,3],[2,1.5]],crys:[[2,3],[5/2,1],[3,2],[4,1]]},pure:{name:'Pure: root, fifth and octaves only',sing:[[0.5,0.7],[0.75,1],[1,3],[3/2,3],[2,1.5]],crys:[[2,3],[3,2],[4,1]]}};
+const REC_BOWLS=[
+ {id:'crystal_a',kind:'crystal',name:'Crystal singing bowls, a set of several bowls (about G 399 hertz, with E 333, B 498 and A 444 ringing)'},
+ {id:'crystal_b',kind:'crystal',name:'Quartz crystal singing bowl (A, about 441 hertz, with A 222 below)'},
+ {id:'tibetan_a',kind:'tibetan',name:'Tibetan singing bowl, deep (about 159 hertz, a flat E, with a partial near 468)'},
+ {id:'tibetan_b',kind:'tibetan',name:'Tibetan bowl, centre strike (about 276 hertz, C sharp, with partials near 780 and 1470)'},
+ {id:'tibetan_c',kind:'tibetan',name:'Tibetan singing bowl, one strike (about 168 hertz, E, with partials near 483 and 912)'}];
+const NOTE_NAMES=['C','C sharp','D','D sharp','E','F','F sharp','G','G sharp','A','A sharp','B'];
+function noteName(f){ const n=69+12*Math.log2(f/440), r=Math.round(n), ct=Math.round((n-r)*100); return NOTE_NAMES[((r%12)+12)%12]+' '+(Math.floor(r/12)-1)+(Math.abs(ct)>=5?(ct>0?', '+ct+' cents sharp':', '+(-ct)+' cents flat'):''); }
+function bowlRoot(c){ let r=clamp(+c||220,20,4000); while(r<130) r*=2; while(r>=260) r/=2; return r; }
+function tunedRoot(){ const k=BOWL_KEYS[S.extras.tuned.root]||BOWL_KEYS.follow; return bowlRoot(k[1]||bwOf('brainwave').carrier); }
+function tunedSetWords(){ const T=S.extras.tuned, root=tunedRoot(), sc=BOWL_SCALES[T.scale]||BOWL_SCALES.penta; const f=a=>a.map(([m])=>(Math.round(root*m*10)/10)+' hertz, '+noteName(root*m)).join('; ');
+ return 'Root '+(Math.round(root*10)/10)+' hertz, '+noteName(root)+'. Singing bowls: '+f(sc.sing)+'. Crystal bowls: '+f(sc.crys)+'.'; }
+function pickW(list,u){ const tot=list.reduce((a,x)=>a+x[1],0); let acc=0; for(const x of list){ acc+=x[1]/tot; if(u<acc) return x[0]; } return list[list.length-1][0]; }
+Object.assign(Extras.prototype,{
+ scheduleSets(until){ const c=this.c, X=S.extras, now=c.currentTime;
+  const T=X.tuned; if(T.vol>0){ if(!this.nextS.tun||this.nextS.tun<now) this.nextS.tun=now+rnd(3,8); const ev=T.every*(T.style==='country'?1.7:1); while(this.nextS.tun<until){ this.tunedStrike(this.nextS.tun); this.nextS.tun+=ev*rnd(0.6,1.4); } } else this.nextS.tun=0;
+  const R=X.rec; if(R.vol>0){ if(!this.nextS.rec||this.nextS.rec<now) this.nextS.rec=now+rnd(4,10); while(this.nextS.rec<until){ this.recStrike(this.nextS.rec); this.nextS.rec+=R.every*rnd(0.6,1.4); } } else this.nextS.rec=0; },
+ tunedStrike(t,force){ const T=S.extras.tuned, sc=BOWL_SCALES[T.scale]||BOWL_SCALES.penta, share=T.mix==='singing'?0:T.mix==='crystal'?1:0.3, crystal=force?force==='crystal':Math.random()<share;
+  const m=pickW(crystal?sc.crys:sc.sing,Math.random()), f=tunedRoot()*m, country=T.style==='country', dk=country?1.5:1, pw=country?1:0.7;
+  if(crystal) this.tunedCrystal(t,f,dk,pw); else this.tunedSing(t,f,dk,pw); },
+ tunedSing(t,freq,dk,pw){ const c=this.c, out=this.out(this.tunG,pw), R=[1,2.76,5.4,8.9], A=[0.6,0.16,0.05,0.015], T=[22,12,6.5,3.2], B=[0.6,1.2,2,3], k=(freq<150?1.25:1)*dk;
+  for(let i=0;i<4;i++){ const f=freq*R[i]; if(f>7000) continue; for(const d of [-B[i]/2,B[i]/2]){ const o=c.createOscillator(); o.frequency.value=f+d; const g=c.createGain(); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(A[i]*0.5,t+0.015); g.gain.setTargetAtTime(0,t+0.015,T[i]*k*rnd(0.85,1.15)); o.connect(g); g.connect(out); o.start(t); o.stop(t+T[i]*k*6); } }
+  const s=c.createBufferSource(); s.buffer=this.click; s.playbackRate.value=0.6; const bf=c.createBiquadFilter(); bf.type='bandpass'; bf.frequency.value=Math.min(4000,freq*4); bf.Q.value=2; const g=c.createGain(); g.gain.value=0.2; s.connect(bf); bf.connect(g); g.connect(out); s.start(t); },
+ tunedCrystal(t,freq,dk,pw){ const c=this.c, out=this.out(this.tunG,pw), att=rnd(0.3,1.6);
+  for(const [m,a,tau,d] of [[1,1,rnd(28,42)*dk,rnd(0.15,0.45)],[3,0.05,12*dk,0.8],[5.02,0.012,6*dk,1.2]]){ if(freq*m>9000) continue; for(const dd of [-d/2,d/2]){ const o=c.createOscillator(); o.frequency.value=freq*m+dd; const g=c.createGain(); g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(a*0.5,t+att); g.gain.setTargetAtTime(0,t+att,tau); o.connect(g); g.connect(out); o.start(t); o.stop(t+att+tau*5); } } },
+ recLoad(id){ if(!this.recBuf[id]){ const c=this.c; this.recBuf[id]=fetch(new URL('packs/bowls/'+id+'.mp3',document.baseURI)).then(r=>{ if(!r.ok) throw new Error('bowl'); return r.arrayBuffer(); }).then(ab=>new Promise((res,rej)=>c.decodeAudioData(ab,res,rej))).then(buf=>{ const d=buf.getChannelData(0); let ss=0,n=0; for(let i=0;i<d.length;i+=7){ ss+=d[i]*d[i]; n++; } const rms=Math.sqrt(ss/Math.max(1,n))||0.05; return {buf,scale:clamp(0.06/rms,0.2,6)}; }).catch(()=>null); } return this.recBuf[id]; },
+ recStrike(t,id){ const R=S.extras.rec; if(!id){ const crystal=Math.random()*100<R.mix, list=REC_BOWLS.filter(b=>(b.kind==='crystal')===crystal); id=list[(Math.random()*list.length)|0].id; }
+  this.recLoad(id).then(b=>{ if(!b||!playing) return; const c=this.c, s=c.createBufferSource(); s.buffer=b.buf; const g=c.createGain(); g.gain.value=b.scale*rnd(0.8,1); let dst=this.recG; if(c.createStereoPanner){ const pn=c.createStereoPanner(); pn.pan.value=rnd(-0.6,0.6); g.connect(pn); pn.connect(dst); } else g.connect(dst); s.connect(g); s.start(Math.max(c.currentTime+0.02,t)); }); }
+});
 
 /* ---------- a doctor's channel strip: input -> gentle limiter (or bypass) -> volume -> presence -> mix ---------- */
 class Strip{
@@ -647,6 +682,27 @@ function build(){ const host=$('app'); host.innerHTML='';
   el('h3',{text:'Didgeridoo drone'}),
   select('didgPitch','Drone pitch',[[55,'A, very deep, 55 hertz'],[65.4,'C, deep, 65 hertz'],[73.4,'D, classic didgeridoo, 73 hertz'],[87.3,'F, 87 hertz']],()=>S.extras.didg.pitch,v=>ex('didg','pitch',+v)),
   slider('didgVol','Didgeridoo drone volume',0,100,1,()=>S.extras.didg.vol,v=>ex('didg','vol',v),vTxt)],false));
+
+ const tnt=()=>{ const e=$('tunedNotes'); if(e) e.textContent=tunedSetWords(); };
+ host.appendChild(section('bowlsets','Singing and crystal bowl sets, tuned',[
+  el('p',{class:'hint',text:'Two large sets. The tuned set is synthesised in the app: seven singing bowls and four crystal bowls, all in whole-number tuning from one root, so they never clash with each other or with the brainwave carrier. The recorded set is five real recordings: three Tibetan bowls and two crystal bowls. Each volume starts off. Every level is a slider.'}),
+  el('h3',{text:'Tuned set, synthesised'}),
+  select('tunedRoot','Root note of the set',Object.keys(BOWL_KEYS).map(k=>[k,BOWL_KEYS[k][0]]),()=>S.extras.tuned.root,v=>{ ex('tuned','root',v); tnt(); }),
+  select('tunedScale','Scale',Object.keys(BOWL_SCALES).map(k=>[k,BOWL_SCALES[k].name]),()=>S.extras.tuned.scale,v=>{ ex('tuned','scale',v); tnt(); }),
+  select('tunedMix','Which bowls ring',[['both','Both singing and crystal bowls, mostly singing'],['singing','Singing bowls only'],['crystal','Crystal bowls only']],()=>S.extras.tuned.mix,v=>ex('tuned','mix',v)),
+  select('tunedStyle','Room',[['city','City: rings for the usual time'],['country','Country: rings on longer, wider apart, less often']],()=>S.extras.tuned.style,v=>ex('tuned','style',v)),
+  slider('tunedEvery','A bowl rings about every',15,300,5,()=>S.extras.tuned.every,v=>ex('tuned','every',v),everyTxt),
+  slider('tunedVol','Tuned bowls volume',0,100,1,()=>S.extras.tuned.vol,v=>ex('tuned','vol',v),vTxt),
+  el('button',{type:'button',id:'tunedSing',text:'Strike a tuned singing bowl now',onclick:()=>{ if(!playing){ say('Press Start first.'); return; } if(!(S.extras.tuned.vol>0)){ say('Raise the tuned bowls volume above off first.'); return; } engine.ext.tunedStrike(ctx.currentTime+0.05,'singing'); }}),
+  el('button',{type:'button',id:'tunedCrys',text:'Strike a tuned crystal bowl now',onclick:()=>{ if(!playing){ say('Press Start first.'); return; } if(!(S.extras.tuned.vol>0)){ say('Raise the tuned bowls volume above off first.'); return; } engine.ext.tunedStrike(ctx.currentTime+0.05,'crystal'); }}),
+  el('button',{type:'button',id:'tunedSay',text:'Say the notes of this set',onclick:()=>{ tnt(); say(tunedSetWords()); }}),
+  el('p',{id:'tunedNotes',class:'hint',text:tunedSetWords()}),
+  el('h3',{text:'Recorded set, five real bowls'}),
+  slider('recVol','Recorded bowls volume',0,100,1,()=>S.extras.rec.vol,v=>ex('rec','vol',v),vTxt),
+  slider('recEvery','A recorded bowl rings about every',20,600,10,()=>S.extras.rec.every,v=>ex('rec','every',v),everyTxt),
+  slider('recMix','How many are crystal bowls rather than Tibetan',0,100,5,()=>S.extras.rec.mix,v=>ex('rec','mix',v),v=>pct(v)+' crystal, '+pct(100-v)+' Tibetan')
+ ].concat(REC_BOWLS.map(b=>el('button',{type:'button',id:'rec-'+b.id,text:'Ring now: '+b.name,onclick:()=>{ if(!playing){ say('Press Start first.'); return; } if(!(S.extras.rec.vol>0)){ say('Raise the recorded bowls volume above off first.'); return; } engine.ext.recStrike(ctx.currentTime+0.05,b.id); say('Ringing: '+b.name+'. Pitches are estimated.'); }}))).concat([
+  el('p',{class:'hint',text:'Pitches of the recordings were estimated by spectrum analysis and are approximate. Credits and licences are on the credits page and in packs/bowls/BOWL-CREDITS.txt.'})]),false));
  host.appendChild(section('output','Sound output and sleep timer',[
   select('outMode','Output',[['stereo','Stereo, for the living room or headphones'],['mono','Mono, for one bedroom speaker']],()=>S.out,v=>{ S.out=v; if(engine) engine.applyOut(); say(v==='mono'?'Mono, bedroom. Both sides are blended into one. Binaural beats need stereo, so add the isochronic pulse if you want the beat.':'Stereo, living room or headphones.'); }),
   slider('master','Master volume',0,100,1,()=>S.master,v=>{ S.master=v; if(engine) engine.applyMaster(); },volTxt),

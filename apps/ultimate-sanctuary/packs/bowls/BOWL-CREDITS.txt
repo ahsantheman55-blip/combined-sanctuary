@@ -1,0 +1,7 @@
+Bowl recordings used in the Bowl sets of the Cross-disciplinary Sanctuary (copied unchanged from Cosmic Sanctuary version 2, which cut, loudness-matched and encoded them as MP3).
+
+crystal_a: "Serene Crystal Singing Bowls" by RedwoodRunner, Crystal singing bowls. https://freesound.org/s/460416/. Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/). Cut, loudness matched, MP3.
+crystal_b: "Quartz crystal singing bowl.wav" by juskiddink, Quartz crystal singing bowl. https://freesound.org/s/129219/. Licence: Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/). Cut, loudness matched, MP3.
+tibetan_a: "Tibetan singing bowl" by enhuber, Tibetan singing bowl. https://freesound.org/s/400819/. Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/). Cut, loudness matched, MP3.
+tibetan_b: "Tibetan bowl_center hit.wav" by dersinnsspace, Tibetan bowl, centre strike. https://freesound.org/s/421829/. Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/). Cut, loudness matched, MP3.
+tibetan_c: "Tibetan singing bowl one strike." by poiqwepoi, Tibetan singing bowl, one strike. https://freesound.org/s/848027/. Licence: Creative Commons Zero 1.0 (public domain) (https://creativecommons.org/publicdomain/zero/1.0/). Cut, loudness matched, MP3.
