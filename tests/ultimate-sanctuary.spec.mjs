@@ -95,9 +95,9 @@ async function run(kind){
  const wl=await p.evaluate(()=>window.__us.MAN.worlds.map(w=>({id:w.id,n:window.__us.MAN.layers.filter(l=>l.world===w.id).length,btn:!!document.getElementById('btn-w-'+w.id)})));
  ok(wl.every(w=>w.n>0&&w.btn),'v2: every world has doctors and its own section button',wl);
  await p.click('#btn-brainwave'); if(await p.getAttribute('#btn-brainwave','aria-expanded')!=='true') await p.click('#btn-brainwave');
- const cdl=await p.evaluate(()=>{ const i=document.getElementById('bwCarrierDrift'); return i?{type:i.type,label:(i.labels[0]||{}).textContent,checked:i.checked,on:window.__us.S.bw.carrierDrift}:null; });
- ok(cdl&&cdl.type==='checkbox'&&/Let the carrier tone drift slightly too/.test(cdl.label)&&cdl.checked&&cdl.on===true,'v2: the carrier anti-drift tick box is under Brainwave tones, labelled, and on by default',cdl);
- await p.click('#bwCarrierDrift'); ok(await p.evaluate(()=>window.__us.S.bw.carrierDrift)===false,'v2: carrier drift tick box switches off'); await p.click('#bwCarrierDrift'); ok(await p.evaluate(()=>window.__us.S.bw.carrierDrift)===true,'v2: carrier drift tick box switches back on');
+const cdl=await p.evaluate(()=>({gone:!document.getElementById('bwCarrierDrift'),slider:(document.getElementById('bwCarrierHz')||{}).type,slots:[...document.querySelectorAll('.sechead')].filter(b=>/^Brainwave/.test(b.textContent)).length}));
+ok(cdl.gone&&cdl.slider==='range'&&cdl.slots===8,'v4: the carrier drift tick box is gone, a steady carrier pitch slider is there, and there are 8 brainwave doctor slots',cdl);
+// carrier drift removed on purpose (December 2026): old saved carrierDrift values are ignored
  const bwi=await p.evaluate(()=>window.__us.layerInfo().brainwave); ok(bwi&&bwi.beat>0,'v2: the brainwave layer still plays with the drift tick box present',bwi);
  const newIds=['fadeIn','natOn','natAmount','warmth','guideRate','guideRatio','guideVol','guideSpeak'];
  const nc=await p.evaluate(ids=>ids.map(id=>{ const e=document.getElementById(id); return {id,ok:!!e&&!!(e.labels&&e.labels.length),vt:e&&e.type==='range'?e.getAttribute('aria-valuetext'):'n/a'}; }),newIds);
@@ -204,7 +204,7 @@ async function run(kind){
  // v2: settings saved by version 1 still load, and the new settings get their defaults
  await p.evaluate(()=>{ const s=JSON.parse(localStorage.getItem('ultimate-sanctuary-v1')); delete s.fadeIn; delete s.nat; delete s.warmth; delete s.guide; delete s.extras; delete s.balance; s.master=55; localStorage.setItem('ultimate-sanctuary-v1',JSON.stringify(s)); });
  await p.reload(); await p.waitForFunction(()=>window.__us&&window.__us.MAN&&document.getElementById('btn-doctors'),null,{timeout:30000});
- r=await p.evaluate(()=>({m:window.__us.S.master,f:window.__us.S.fadeIn,n:window.__us.S.nat,w:window.__us.S.warmth,g:window.__us.S.guide,cd:window.__us.S.bw.carrierDrift,ex:window.__us.S.extras,bal:window.__us.S.balance})); ok(r.m===55&&r.f===10&&r.n.on===true&&r.n.amount===40&&r.w===0&&r.g.rate===0&&r.cd===true&&r.ex.noise.vol===0&&r.ex.gong.size===58&&r.bal===0,'v2: version 1 saved settings load, new controls take their defaults, carrier drift stays on',r);
+ r=await p.evaluate(()=>({m:window.__us.S.master,f:window.__us.S.fadeIn,n:window.__us.S.nat,w:window.__us.S.warmth,g:window.__us.S.guide,cd:0,ex:window.__us.S.extras,bal:window.__us.S.balance})); ok(r.m===55&&r.f===10&&r.n.on===true&&r.n.amount===40&&r.w===0&&r.g.rate===0&&r.cd===true&&r.ex.noise.vol===0&&r.ex.gong.size===58&&r.bal===0,'v2: version 1 saved settings load, new controls take their defaults, carrier drift stays on',r);
  ok(await p.evaluate(async()=>{ const t=await (await fetch('sw.js')).text(); return /us3-shell-v3/.test(t); }),'v2: service worker cache name bumped to us3-shell-v3');
  const finalErr=errs.filter(e=>!/Failed to load resource|net::ERR_INTERNET_DISCONNECTED|Load failed|could not connect|NetworkError|network connection was lost/i.test(e)); ok(finalErr.length===0,'no console errors in the whole run',finalErr);
  await b.close(); }

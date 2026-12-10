@@ -21,16 +21,23 @@ const EQUAL_IN=new Float32Array(32), EQUAL_OUT=new Float32Array(32); for(let i=0
 /* ---------- settings ---------- */
 let MAN=null, LAY={}, WORLD={};
 const SOLF=[[100,'100 hertz, low and soft'],[136.1,'136.1 hertz, the Om or Earth-year tone'],[174,'174 hertz solfeggio'],[285,'285 hertz solfeggio'],[396,'396 hertz solfeggio'],[417,'417 hertz solfeggio'],[432,'432 hertz'],[528,'528 hertz solfeggio'],[639,'639 hertz solfeggio'],[741,'741 hertz solfeggio'],[852,'852 hertz solfeggio'],[963,'963 hertz solfeggio']];
-const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,drift:true,driftHz:0.3,driftMin:8,carrierDrift:true,iso:false,isoVol:30,solf:0,solfVol:20};
+const BW_DEF={on:false,vol:25,carrier:136.1,beatStart:6,beatEnd:3,journey:40,curve:'linear',drift:true,driftHz:0.3,driftMin:8,bin:true,iso:false,isoVol:30,isoSame:true,isoCarrier:136.1,isoShape:'sine',solf:0,solfVol:20};
+/* Brainwave doctor slots: slot 1 keeps the key 'brainwave' and S.bw, so saved settings and presets still load; slots 2 to 8 are S.bwx. The carrier never drifts: an old saved carrierDrift value is ignored. */
+const BW_N=8, BW_KEYS=['brainwave'].concat(Array.from({length:BW_N-1},(_,i)=>'brainwave'+(i+2)));
+const isBw=k=>typeof k==='string'&&k.indexOf('brainwave')===0;
+const bwNum=k=>k==='brainwave'?1:(+k.slice(9)||1);
+function bwOf(k){ return k==='brainwave'?S.bw:(S.bwx&&S.bwx[k])||S.bw; }
+const BW_CURVES=[['linear','A straight line'],['ease','Gentle at both ends, a smooth S'],['fast','Quick at first, then slowing down'],['slow','Slow at first, then quicker']];
+function bwCurve(k){ return k==='ease'?(u=>u*u*(3-2*u)):k==='fast'?(u=>1-(1-u)*(1-u)):k==='slow'?(u=>u*u):(u=>u); }
 const EXT_DEF={noise:{type:'brown',vol:0},bowl:{vol:0,pitch:87,every:60},gong:{vol:0,size:58,every:45},crystal:{vol:0,pitch:130.8,every:50},didg:{vol:0,pitch:73.4}};
 const HYP_DEF={xfeed:{on:true,depth:25,period:90},filt:{on:true,depth:25,period:120,style:'lowpass'},breath:{on:false,depth:15,bpm:6}};
 function defaults(){ const s={v:1,master:70,out:'stereo',audioMode:'background',doctors:{cap:6,full:'swap',turns:true,turnMin:15,limiter:true,limit:60},
-  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,balance:0,imp:{},impOpts:{autoTrim:false,scanMin:20},extras:JSON.parse(JSON.stringify(EXT_DEF)),nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
+  layers:{},ens:normEns({}),ensPreset:'',bw:JSON.parse(JSON.stringify(BW_DEF)),bwx:Object.fromEntries(BW_KEYS.slice(1).map(k=>[k,JSON.parse(JSON.stringify(BW_DEF))])),hyp:JSON.parse(JSON.stringify(HYP_DEF)),timer:{min:0,fade:10},fadeIn:10,warmth:0,balance:0,imp:{},impOpts:{autoTrim:false,scanMin:20},extras:JSON.parse(JSON.stringify(EXT_DEF)),nat:{on:true,amount:40},guide:{rate:0,ratio:0.4,vol:30,speak:false},open:{},presets:[]};
  if(MAN) for(const l of MAN.layers) s.layers[l.key]=layerDefault(l); return s; }
 function layerDefault(l){ const o={on:!!l.on&&l.world==='clockfire',vol:l.vol==null?40:l.vol}; if(l.type==='event') o.interval=l.interval||600; if(l.type==='sequence') o.xfade=l.xfade||15; return o; }
 function merge(base,o){ if(!o||typeof o!=='object') return base; for(const k in base){ if(!(k in o)) continue; const b=base[k], v=o[k];
   if(b&&typeof b==='object'&&!Array.isArray(b)) base[k]=merge(b,v); else if(typeof v===typeof b||b==null) base[k]=v; } return base; }
-function normS(o){ const s=defaults(); merge(s,o||{}); if(o&&o.layers) for(const k in s.layers) if(o.layers[k]) merge(s.layers[k],o.layers[k]); s.ens=normEns(o&&o.ens||{}); if(o&&o.imp&&typeof o.imp==='object') s.imp=JSON.parse(JSON.stringify(o.imp)); if(o&&Array.isArray(o.presets)) s.presets=o.presets.slice(0,30); s.doctors.cap=clamp(+s.doctors.cap||6,1,12); return s; }
+function normS(o){ const s=defaults(); merge(s,o||{}); if(o&&o.layers) for(const k in s.layers) if(o.layers[k]) merge(s.layers[k],o.layers[k]); s.ens=normEns(o&&o.ens||{}); if(o&&o.imp&&typeof o.imp==='object') s.imp=JSON.parse(JSON.stringify(o.imp)); if(o&&Array.isArray(o.presets)) s.presets=o.presets.slice(0,30); s.doctors.cap=clamp(+s.doctors.cap||6,1,24); return s; }
 let S={ens:normEns({}),device:'',out:'stereo'};
 function load(){ try{ return normS(JSON.parse(localStorage.getItem(SKEY))); }catch(e){ return normS(null); } }
 function save(){ try{ localStorage.setItem(SKEY,JSON.stringify(S)); }catch(e){} }
@@ -277,63 +284,69 @@ class EnsemblePlayer{ // the Night Fire Clock Ensemble's own conductor and clock
  stop(at){ try{ this.ens.stopAll(Math.max(0,at-this.c.currentTime)); }catch(e){} }
  info(){ let segs=0; for(const k in this.ens.voices) segs+=this.ens.voices[k].segCount; return {segs,decoded:Object.keys(ENS_BUF).length,describe:this.ens.describe()}; }
 }
-class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfeggio tone; the beat glides and drifts on the audio clock
- constructor(eng,L,strip){ const c=this.c=eng.ctx; this.L=L; this.nodes=[]; const N=n=>{ this.nodes.push(n); return n; }; const B=S.bw, t=c.currentTime+0.05;
+function softSquareWave(c){ const n=12, re=new Float32Array(n), im=new Float32Array(n); for(let k=1;k<n;k+=2) im[k]=(1/k)*Math.pow(0.55,(k-1)/2); return c.createPeriodicWave(re,im); }
+class BrainwavePlayer{ // binaural tones, an optional isochronic pulse and solfeggio tone; the beat glides along a chosen curve and drifts on the audio clock; the carrier is steady
+ constructor(eng,L,strip){ const c=this.c=eng.ctx; this.L=L; this.key=L.key; this.nodes=[]; const N=n=>{ this.nodes.push(n); return n; }; const B=this.B, t=c.currentTime+0.05;
   this.out=N(c.createGain()); this.out.connect(strip.in);
   this.beat=N(c.createConstantSource()); this.beat.offset.value=B.beatStart; this.beat.start(t);
-  this.drift=lfo(c,Math.max(60,B.driftMin*60),B.drift?B.driftHz:0,this.beat.offset); N(this.drift.o);
+  this.dscale=1+0.13*(bwNum(this.key)-1); // each slot wanders at its own pace, so layered tones drift independently
+  this.drift=lfo(c,Math.max(60,B.driftMin*60)*this.dscale,B.drift?B.driftHz:0,this.beat.offset); N(this.drift.o);
   const half=N(c.createGain()); half.gain.value=0.5; const nhalf=N(c.createGain()); nhalf.gain.value=-0.5; this.beat.connect(half); this.beat.connect(nhalf);
   this.oL=N(c.createOscillator()); this.oR=N(c.createOscillator()); this.oL.frequency.value=B.carrier; this.oR.frequency.value=B.carrier; nhalf.connect(this.oL.frequency); half.connect(this.oR.frequency);
-  const m=N(c.createChannelMerger(2)); this.binG=N(c.createGain()); this.binG.gain.value=0.22; this.oL.connect(m,0,0); this.oR.connect(m,0,1); m.connect(this.binG); this.binG.connect(this.out);
-  this.iso=N(c.createOscillator()); this.iso.frequency.value=B.carrier; this.am=N(c.createGain()); this.am.gain.value=0.5; this.pulse=N(c.createOscillator()); this.pulse.frequency.value=0; this.beat.connect(this.pulse.frequency);
-  const cAmt0=(B.carrierDrift!==false)?(30/100)*0.025*B.carrier:0; this.carDrift=[];
-  [[127,0.55],[53,0.3],[23,0.15]].forEach(([per,w])=>{ const x=lfo(c,per,cAmt0*w,null); N(x.o); x.g.connect(this.oL.frequency); x.g.connect(this.oR.frequency); x.g.connect(this.iso.frequency); this.carDrift.push(x); });
+  const m=N(c.createChannelMerger(2)); this.binG=N(c.createGain()); this.binG.gain.value=B.bin?0.22:0; this.oL.connect(m,0,0); this.oR.connect(m,0,1); m.connect(this.binG); this.binG.connect(this.out);
+  this.iso=N(c.createOscillator()); this.iso.frequency.value=B.isoSame?B.carrier:B.isoCarrier; this.am=N(c.createGain()); this.am.gain.value=0.5; this.pulse=N(c.createOscillator()); this.pulse.frequency.value=0; this.beat.connect(this.pulse.frequency);
+  this.wave=softSquareWave(c); this.shape='sine'; this.setShape(B.isoShape);
   const pg=N(c.createGain()); pg.gain.value=0.5; this.pulse.connect(pg); pg.connect(this.am.gain); this.iso.connect(this.am); this.isoG=N(c.createGain()); this.isoG.gain.value=B.iso?g2(B.isoVol,0.35):0; this.am.connect(this.isoG); this.isoG.connect(this.out);
   this.solf=N(c.createOscillator()); this.solf.frequency.value=B.solf||432; this.solfG=N(c.createGain()); this.solfG.gain.value=B.solf?g2(B.solfVol,0.12):0; const sw=lfo(c,23,0.3,null); N(sw.o); const swG=N(c.createGain()); swG.gain.value=0.7; sw.g.connect(swG.gain); this.solf.connect(swG); swG.connect(this.solfG); this.solfG.connect(this.out);
   [this.oL,this.oR,this.iso,this.pulse,this.solf].forEach(o=>o.start(t)); this.t0=t; this.journey(0); }
- journey(elapsed){ const c=this.c, B=S.bw, now=c.currentTime, J=Math.max(1,B.journey)*60, e=clamp(elapsed||0,0,J); this.t0=now-(elapsed||0); const p=this.beat.offset; hold(p,now);
-  const cur=B.beatStart+(B.beatEnd-B.beatStart)*(e/J); p.setValueAtTime(cur,now); if(e<J) p.linearRampToValueAtTime(B.beatEnd,now+(J-e)); }
+ get B(){ return bwOf(this.key); }
+ setShape(sh){ if(sh===this.shape) return; this.shape=sh; try{ if(sh==='soft') this.pulse.setPeriodicWave(this.wave); else this.pulse.type='sine'; }catch(e){} }
+ /* the beat path: piecewise linear ramps along the chosen curve, scheduled ahead on the audio clock, so the beat changes continuously with no steps, clicks or zipper noise */
+ journey(elapsed){ const c=this.c, B=this.B, now=c.currentTime, J=Math.max(1,B.journey)*60, e=clamp(elapsed||0,0,J); this.t0=now-(elapsed||0); const p=this.beat.offset; hold(p,now);
+  const f=bwCurve(B.curve), u0=e/J, val=u=>B.beatStart+(B.beatEnd-B.beatStart)*f(u); p.setValueAtTime(val(u0),now);
+  if(e<J){ const K=clamp(Math.ceil((J-e)/20),2,400); for(let i=1;i<=K;i++){ const u=u0+(1-u0)*i/K; p.linearRampToValueAtTime(val(u),now+(u-u0)*J); } } }
  elapsed(){ return this.c.currentTime-this.t0; }
- apply(){ const c=this.c, B=S.bw; [this.oL,this.oR,this.iso].forEach(o=>setG(o.frequency,B.carrier,c,0.5)); setG(this.drift.g.gain,B.drift?B.driftHz:0,c,0.5); this.drift.o.frequency.setValueAtTime(1/Math.max(60,B.driftMin*60),c.currentTime);
-  const cAmt=(B.carrierDrift!==false)?(30/100)*0.025*B.carrier:0; this.carDrift.forEach((x,i)=>setG(x.g.gain,cAmt*[0.55,0.3,0.15][i],c,0.5));
+ apply(){ const c=this.c, B=this.B; setG(this.oL.frequency,B.carrier,c,0.5); setG(this.oR.frequency,B.carrier,c,0.5); setG(this.iso.frequency,B.isoSame?B.carrier:B.isoCarrier,c,0.5);
+  setG(this.drift.g.gain,B.drift?B.driftHz:0,c,0.5); this.drift.o.frequency.setValueAtTime(1/(Math.max(60,B.driftMin*60)*this.dscale),c.currentTime); setG(this.binG.gain,B.bin?0.22:0,c,0.3); this.setShape(B.isoShape);
   setG(this.isoG.gain,B.iso?g2(B.isoVol,0.35):0,c,0.3); if(B.solf) setG(this.solf.frequency,B.solf,c,0.3); setG(this.solfG.gain,B.solf?g2(B.solfVol,0.12):0,c,0.5); }
- beatNow(){ const B=S.bw, J=Math.max(1,B.journey)*60, e=clamp(this.elapsed(),0,J); return B.beatStart+(B.beatEnd-B.beatStart)*(e/J); }
+ beatNow(){ const B=this.B, J=Math.max(1,B.journey)*60, e=clamp(this.elapsed(),0,J); return B.beatStart+(B.beatEnd-B.beatStart)*bwCurve(B.curve)(e/J); }
  load(){ return Promise.resolve(); } schedule(){}
  stop(at){ this.nodes.forEach(n=>{ try{ if(n.stop) n.stop(at); }catch(e){} }); setTimeout(()=>this.nodes.forEach(n=>{ try{ n.disconnect(); }catch(e){} }),Math.max(0,(at-this.c.currentTime)*1000)+300); }
- info(){ return {beat:+this.beatNow().toFixed(2),carrier:S.bw.carrier,iso:this.isoG.gain.value}; }
+ info(){ return {beat:+this.beatNow().toFixed(2),carrier:this.B.carrier,iso:this.isoG.gain.value}; }
 }
-const BW_LAYER={key:'brainwave',world:'',name:'The brainwave doctor',type:'brainwave',files:[]};
+const BW_LAYERS={}; BW_KEYS.forEach((k,i)=>{ BW_LAYERS[k]={key:k,world:'',name:i?'Brainwave doctor '+(i+1):'The brainwave doctor',type:'brainwave',files:[]}; });
 
 /* ---------- the room: who is invited, who is in, who waits ---------- */
 const room={present:new Map(),leaving:new Map(),waitSince:new Map(),lastTurn:0,turnJit:1,log:[]};
-function lay(key){ return key==='brainwave'?BW_LAYER:LAY[key]; }
-function invitedKeys(){ const k=MAN.layers.filter(l=>S.layers[l.key].on).map(l=>l.key); if(S.bw.on) k.push('brainwave'); return k; }
-function layerVol(key){ const v=key==='brainwave'?S.bw.vol:S.layers[key].vol; return v*(window.IMP?IMP.mult(key):1); }
+function lay(key){ return isBw(key)?BW_LAYERS[key]:LAY[key]; }
+function invitedKeys(){ const k=MAN.layers.filter(l=>S.layers[l.key].on).map(l=>l.key); BW_KEYS.forEach(b=>{ if(bwOf(b).on) k.push(b); }); return k; }
+function layerVol(key){ const v=isBw(key)?bwOf(key).vol:S.layers[key].vol; return v*(window.IMP?IMP.mult(isBw(key)?'brainwave':key):1); }
 function admit(key,fade){ if(room.present.has(key)) return; const L=lay(key); const strip=new Strip(engine); strip.setVol(layerVol(key),true);
  const P=L.type==='import'?ImportPlayer:L.type==='bed'?BedPlayer:L.type==='sequence'?SequencePlayer:L.type==='event'?EventPlayer:L.type==='synth'?SynthPlayer:L.type==='ensemble'?EnsemblePlayer:BrainwavePlayer;
- strip.drift=key==='brainwave'?'none':L.type==='ensemble'?'gain':'full'; const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
+ strip.drift=isBw(key)?'none':L.type==='ensemble'?'gain':'full'; const pl=new P(engine,L,strip); const d={key,strip,player:pl,since:ctx.currentTime,loaded:false,failed:false}; room.present.set(key,d); room.waitSince.delete(key);
  pl.load().then(()=>{ d.loaded=true; renderRoomSoon(); }).catch(()=>{ d.failed=true; renderRoomSoon(); if(room.present.get(key)===d) say(L.name+' could not be downloaded. If you are offline, save '+(WORLD[L.world]?WORLD[L.world].name:'this world')+' for offline the next time you have internet.'); });
  strip.fadeIn(fade==null?6:fade); room.log.push(['in',key,Math.round(ctx.currentTime)]); if(room.log.length>60) room.log.shift(); }
 function dismiss(key,fade,stayInvited){ const d=room.present.get(key); if(!d) return; room.present.delete(key); const f=fade==null?8:fade; d.strip.fadeOut(f); d.player.stop(ctx.currentTime+f+0.2);
  room.leaving.set(key,d); setTimeout(()=>{ d.strip.disconnect(); if(room.leaving.get(key)===d) room.leaving.delete(key); },(f+0.6)*1000); if(stayInvited) room.waitSince.set(key,Date.now()); room.log.push(['out',key,Math.round(ctx.currentTime)]); }
-function longestPresent(except){ let best=null; for(const [k,d] of room.present){ if(k==='brainwave'||k===except) continue; if(!best||d.since<best.since) best=d; } return best; }
+function longestPresent(except){ let best=null; for(const [k,d] of room.present){ if(isBw(k)||k===except) continue; if(!best||d.since<best.since) best=d; } return best; }
+const pc=()=>{ let n=0; for(const k of room.present.keys()) if(!isBw(k)) n++; return n; };
 function reconcile(newcomer){ if(!playing||!engine) return ''; const inv=new Set(invitedKeys()), cap=S.doctors.cap; const msgs=[];
  for(const k of [...room.present.keys()]) if(!inv.has(k)) dismiss(k,8);
  for(const k of [...room.waitSince.keys()]) if(!inv.has(k)) room.waitSince.delete(k);
  for(const k of inv) if(!room.present.has(k)&&!room.waitSince.has(k)) room.waitSince.set(k,Date.now());
- if(newcomer&&inv.has(newcomer)&&!room.present.has(newcomer)&&room.present.size>=cap&&S.doctors.full==='swap'){ const o=longestPresent(newcomer); if(o){ dismiss(o.key,10,true); msgs.push(lay(o.key).name+' steps out to wait for a turn.'); } }
- while(room.present.size>cap){ const o=longestPresent(); if(!o) break; dismiss(o.key,10,true); }
+ if(newcomer&&inv.has(newcomer)&&!room.present.has(newcomer)&&!isBw(newcomer)&&pc()>=cap&&S.doctors.full==='swap'){ const o=longestPresent(newcomer); if(o){ dismiss(o.key,10,true); msgs.push(lay(o.key).name+' steps out to wait for a turn.'); } }
+ while(pc()>cap){ const o=longestPresent(); if(!o) break; dismiss(o.key,10,true); }
  const order=[...room.waitSince.entries()].sort((a,b)=>(a[0]===newcomer?-1:b[0]===newcomer?1:a[1]-b[1]));
- for(const [k] of order){ if(room.present.size>=cap) break; admit(k); if(k===newcomer) msgs.unshift(lay(k).name+' joins the room.'); }
- if(newcomer&&room.waitSince.has(newcomer)) msgs.push('The room is full with '+cap+' doctors, so '+lay(newcomer).name+' waits outside for a turn.');
+ for(const [k] of order){ if(!isBw(k)&&pc()>=cap) continue; admit(k); if(k===newcomer) msgs.unshift(lay(k).name+' joins the room.'); }
+ if(newcomer&&!isBw(newcomer)&&room.waitSince.has(newcomer)) msgs.push('The room is full with '+cap+' doctors, so '+lay(newcomer).name+' waits outside for a turn.');
  renderRoomSoon(); return msgs.join(' '); }
 function turnTaking(){ if(!S.doctors.turns||!room.waitSince.size) return; const now=Date.now(); if(!room.lastTurn) room.lastTurn=now; const want=S.doctors.turnMin*60e3*room.turnJit;
  if(now-room.lastTurn<want) return; room.lastTurn=now; room.turnJit=rnd(0.75,1.25); const o=longestPresent(); const w=[...room.waitSince.entries()].sort((a,b)=>a[1]-b[1])[0]; if(!o||!w) return;
  dismiss(o.key,30,true); admit(w[0],30); renderRoomSoon(); }
-function askToLeave(key){ const was=room.present.has(key); if(key==='brainwave') S.bw.on=false; else S.layers[key].on=false; save(); if(playing) reconcile(); refreshLayer(key); renderRoomSoon();
+function askToLeave(key){ const was=room.present.has(key); if(isBw(key)) bwOf(key).on=false; else S.layers[key].on=false; save(); if(playing) reconcile(); refreshLayer(key); renderRoomSoon();
  say(lay(key).name+(was?' thanks you and leaves the room, fading out gently.':' is no longer invited.')); }
-function everyoneLeave(){ invitedKeys().forEach(k=>{ if(k==='brainwave') S.bw.on=false; else S.layers[k].on=false; }); save(); if(playing) reconcile(); refreshAllLayers(); renderRoomSoon(); say('Every doctor has been asked to leave. The room fades to silence.'); }
-function invite(key,on){ if(key==='brainwave') S.bw.on=on; else S.layers[key].on=on; save(); let m=''; if(playing) m=reconcile(on?key:null)||''; refreshLayer(key); renderRoomSoon();
+function everyoneLeave(){ invitedKeys().forEach(k=>{ if(isBw(k)) bwOf(k).on=false; else S.layers[k].on=false; }); save(); if(playing) reconcile(); refreshAllLayers(); renderRoomSoon(); say('Every doctor has been asked to leave. The room fades to silence.'); }
+function invite(key,on){ if(isBw(key)) bwOf(key).on=on; else S.layers[key].on=on; save(); let m=''; if(playing) m=reconcile(on?key:null)||''; refreshLayer(key); renderRoomSoon();
  if(!on) say(lay(key).name+(playing?' leaves the room, fading out gently.':' is no longer invited.')); else say(playing?(m||lay(key).name+' joins the room.'):lay(key).name+' is invited. Press Start to begin.'); }
 function roomWords(){ const inr=[...room.present.keys()].map(k=>lay(k).name), wt=[...room.waitSince.keys()].map(k=>lay(k).name);
  if(!playing){ const inv=invitedKeys().map(k=>lay(k).name); return inv.length?'Nothing is playing. Invited: '+inv.join(', ')+'.':'Nothing is playing and no doctors are invited yet.'; }
@@ -357,7 +370,7 @@ async function routeOutput(){ const out=$('liveOut'); try{ engine.output.disconn
 
 /* ---------- start, stop, the one-second loop ---------- */
 async function start(R){ ensureCtx(); if(playing) return; playing=true; sessionStart=ctx.currentTime-(R&&R.session||0); room.present.clear(); room.waitSince.clear(); room.lastTurn=Date.now();
- engine.applyAll(); engine.startFade(R?3:S.fadeIn); reconcile(); if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
+ engine.applyAll(); engine.startFade(R?3:S.fadeIn); reconcile(); if(R&&R.bwAll){ for(const k in R.bwAll){ const d=room.present.get(k); if(d&&d.player.journey) d.player.journey(R.bwAll[k]); } } else if(R&&R.bw!=null){ const d=room.present.get('brainwave'); if(d) d.player.journey(R.bw); }
  setTimer(R&&R.timerLeft); clearInterval(loopT); loopT=setInterval(loop,1000); loop(); mediaSession(true); renderPlay(); hideResume();
  say(room.present.size?'Started. '+roomWords():'Started, but no doctors are invited yet. Open a world below and invite some, and they will come straight in.'); }
 function stop(msg){ if(!playing) return; playing=false; if(window.USLectures) window.USLectures.stopAll(); if(window.USTeachers) window.USTeachers.stopAll(); IMP.stopPreview(); if(engine&&engine.ext) engine.ext.silence(); clearSession(); clearInterval(loopT); loopT=null; for(const k of [...room.present.keys()]) dismiss(k,2); room.waitSince.clear(); timerEnd=0; mediaSession(false); renderPlay(); renderRoomSoon(); renderTimerLeft(); say(msg||'Stopped. The doctors fade out.'); }
@@ -378,7 +391,7 @@ function mediaSession(on){ if(!('mediaSession' in navigator)) return; try{ navig
  navigator.mediaSession.playbackState=on?'playing':'paused'; navigator.mediaSession.setActionHandler('pause',()=>stop()); navigator.mediaSession.setActionHandler('play',()=>{ if(!playing) start(); }); }catch(e){} }
 
 /* ---------- phone calls and other interruptions: pause, then carry on where it was ---------- */
-function sessionSnap(){ if(!playing||!ctx) return null; const b=room.present.get('brainwave'); return {v:1,savedAt:Date.now(),session:ctx.currentTime-sessionStart,timerLeft:timerEnd?timerLeft():null,bw:b?b.player.elapsed():null,settings:JSON.parse(JSON.stringify(S))}; }
+function sessionSnap(){ if(!playing||!ctx) return null; const b=room.present.get('brainwave'); return {v:1,savedAt:Date.now(),session:ctx.currentTime-sessionStart,timerLeft:timerEnd?timerLeft():null,bw:b?b.player.elapsed():null,bwAll:Object.fromEntries(BW_KEYS.filter(k=>room.present.has(k)).map(k=>[k,room.present.get(k).player.elapsed()])),settings:JSON.parse(JSON.stringify(S))}; }
 function saveSession(){ const s=sessionSnap(); if(!s) return; lastSaveAt=Date.now(); try{ localStorage.setItem(SESS,JSON.stringify(s)); }catch(e){} }
 function readSession(){ try{ const s=JSON.parse(localStorage.getItem(SESS)); if(s&&s.v===1&&Date.now()-s.savedAt<48*3600e3) return s; }catch(e){} return null; }
 function clearSession(){ try{ localStorage.removeItem(SESS); }catch(e){} }
@@ -437,7 +450,7 @@ function section(id,title,kids,openDefault){ const open=S.open[id]!=null?S.open[
  return el('section',{class:'sec'},[el('h2',{},[b]),body]); }
 const volTxt=v=>v==0?'silent':pct(v);
 const ivTxt=v=>'about every '+secsWords(v);
-function hzTxt(v){ const b=v<4?'delta':v<8?'theta':v<13?'alpha':'beta'; return (Math.round(v*100)/100)+' hertz, '+b; }
+function hzTxt(v){ const b=v<4?'delta':v<8?'theta':v<13?'alpha':v<30?'beta':'gamma'; return (Math.round(v*100)/100)+' hertz, '+b; }
 const sid=k=>k.replace(/\W/g,'_');
 function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',id:'st-'+id});
  const ask=el('button',{type:'button',class:'ask',id:'ask-'+id,text:'Ask '+L.name+' to leave'}); ask.addEventListener('click',()=>askToLeave(k));
@@ -453,16 +466,16 @@ function layerUI(L){ const k=L.key, id=sid(k); const st=el('p',{class:'lstate',i
    slider('ensChimeVol','Chime volume',0,100,1,()=>S.ens.chimeVol,v=>{ S.ens.chimeVol=v; ensUp(); },volTxt),
    slider('ensRoom','Room echo around the clocks',0,100,5,()=>S.ens.room,v=>{ S.ens.room=v; ensUp(); },v=>v==0?'dry':pct(v))); }
  kids.push(st,ask); return el('div',{class:'layer',id:'layer-'+id},kids); }
-function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-','xf-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(k==='brainwave'){ CTL.bwOn&&CTL.bwOn.refresh(); CTL.bwVol&&CTL.bwVol.refresh(); CTL.bwCarrierDrift&&CTL.bwCarrierDrift.refresh(); } stateText(k); }
-function refreshAllLayers(){ MAN.layers.forEach(l=>refreshLayer(l.key)); refreshLayer('brainwave'); }
-function stateText(k){ const id=sid(k), st=$('st-'+id), ask=$('ask-'+id); if(!st) return; const on=k==='brainwave'?S.bw.on:S.layers[k].on, d=room.present.get(k);
+function refreshLayer(k){ const id=sid(k); ['inv-','vol-','iv-','xf-'].forEach(p=>CTL[p+id]&&CTL[p+id].refresh()); if(isBw(k)){ const sf=bwNum(k)===1?'':String(bwNum(k)); BW_IDS.forEach(i=>CTL[i+sf]&&CTL[i+sf].refresh()); const bb=$('btn-'+k); if(bb) bb.textContent=bwTitle(k); } stateText(k); }
+function refreshAllLayers(){ MAN.layers.forEach(l=>refreshLayer(l.key)); BW_KEYS.forEach(refreshLayer); }
+function stateText(k){ const id=sid(k), st=$('st-'+id), ask=$('ask-'+id); if(!st) return; const on=isBw(k)?bwOf(k).on:S.layers[k].on, d=room.present.get(k);
  st.textContent=!on?'Not invited.':!playing?'Invited. Comes in when you press Start.':d?(d.failed?'In the room, but its sound could not be downloaded.':d.loaded?'In the room.':'Coming in, downloading.'):'Invited, waiting outside for a turn.'; if(ask) ask.hidden=!on; }
 let rrT=null; function renderRoomSoon(){ clearTimeout(rrT); rrT=setTimeout(renderRoom,120); }
 function renderRoom(){ const ul=$('roomList'); if(!ul) return; ul.innerHTML=''; const keys=playing?[...room.present.keys(),...room.waitSince.keys()]:invitedKeys();
  if(!keys.length) ul.appendChild(el('li',{text:playing?'The room is empty.':'No doctors are invited yet.'}));
  keys.forEach(k=>{ const L=lay(k), inr=room.present.has(k); const b=el('button',{type:'button',text:'Ask '+L.name+' to leave'}); b.addEventListener('click',()=>askToLeave(k));
   ul.appendChild(el('li',{},[el('span',{text:L.name+(WORLD[L.world]?', '+WORLD[L.world].name:'')+(playing?(inr?', in the room. ':', waiting for a turn. '):', invited. ')}),b])); });
- $('roomSummary').textContent=roomWords(); MAN.layers.forEach(l=>stateText(l.key)); stateText('brainwave'); }
+ $('roomSummary').textContent=roomWords(); MAN.layers.forEach(l=>stateText(l.key)); BW_KEYS.forEach(stateText); }
 function renderPlay(){ $('playState').textContent=playing?'Playing.':'Stopped.'; }
 function renderTimerLeft(){ const e=$('timerLeft'); if(!e) return; e.textContent=!+S.timer.min?'The sleep timer is off.':!playing||!timerEnd?'The sleep timer starts when you press Start.':'About '+minsWords(Math.max(1,timerLeft()/60))+' left, fading out over the last '+minsWords(S.timer.fade)+'.'; }
 function refreshAll(){ for(const k in CTL) CTL[k].refresh(); if(engine) engine.applyAll(); for(const d of room.present.values()){ d.strip.setVol(layerVol(d.key)); d.strip.applyLimiter(); if(d.player.apply) d.player.apply(); } renderRoomSoon(); renderTimerLeft(); }
@@ -490,13 +503,44 @@ const BUILTIN=[
 ];
 function applyPreset(p,user){ if(user){ const keep={presets:S.presets,open:S.open}; S=normS(Object.assign(JSON.parse(JSON.stringify(p.s)),keep)); IMP.applyWorlds(); }
  else { for(const k in S.layers) S.layers[k].on=false; for(const k in p.on){ if(S.layers[k]){ S.layers[k].on=true; S.layers[k].vol=p.on[k]; } } for(const k in (p.iv||{})) if(S.layers[k]) S.layers[k].interval=p.iv[k];
-  S.bw=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.bw||{}); S.extras=merge(JSON.parse(JSON.stringify(EXT_DEF)),p.extras||{}); if(p.doctors) Object.assign(S.doctors,p.doctors); }
- save(); if(user) build(); refreshAll(); refreshAllLayers(); if(playing){ engine.ext.apply(); reconcile(); const d=room.present.get('brainwave'); if(d){ d.player.apply(); d.player.journey(0); } }
+  S.bw=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.bw||{}); for(const bk of BW_KEYS.slice(1)) S.bwx[bk]=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),(p.bwx&&p.bwx[bk])||{}); S.extras=merge(JSON.parse(JSON.stringify(EXT_DEF)),p.extras||{}); if(p.doctors) Object.assign(S.doctors,p.doctors); }
+ save(); if(user) build(); refreshAll(); refreshAllLayers(); if(playing){ engine.ext.apply(); reconcile(); for(const bk of BW_KEYS){ const d=room.present.get(bk); if(d){ d.player.apply(); d.player.journey(0); } } }
  say((p.name||'Preset')+' loaded. '+(p.desc||'')+(playing?'':' Press Start to hear it.')); }
 function renderPresets(){ const ul=$('userPresets'); ul.innerHTML=''; if(!S.presets.length) ul.appendChild(el('li',{text:'No saved presets yet.'}));
  S.presets.forEach((p,i)=>{ const lb=el('button',{type:'button',text:'Load '+p.name}); lb.addEventListener('click',()=>applyPreset(p,true)); const db=el('button',{type:'button',text:'Delete '+p.name}); db.addEventListener('click',()=>{ S.presets.splice(i,1); save(); renderPresets(); say(p.name+' deleted.'); }); ul.appendChild(el('li',{},[lb,' ',db])); }); }
 function savePreset(){ const nm=($('presetName').value||'').trim()||('My sanctuary '+(S.presets.length+1)); if(S.presets.length>=30){ say('You have 30 saved presets, the most allowed. Delete one first.'); return; }
  const s=JSON.parse(JSON.stringify(S)); delete s.presets; delete s.open; const ex=S.presets.findIndex(p=>p.name===nm); if(ex>=0) S.presets[ex].s=s; else S.presets.push({name:nm,s}); save(); renderPresets(); $('presetName').value=''; say('Saved as '+nm+'.'); }
+
+
+/* ---------- brainwave doctor slots (8): each is the same set of controls, with its own beat path, drift and steady carrier ---------- */
+const BW_IDS=['bwOn','bwVol','bwCarrier','bwCarrierHz','bwStart','bwEnd','bwJourney','bwCurve','bwDrift','bwDriftHz','bwDriftMin','bwBin','bwIso','bwIsoVol','bwIsoSame','bwIsoCar','bwIsoShape','bwSolf','bwSolfVol'];
+function bwTitle(k){ const n=bwNum(k); if(n===1) return 'Brainwave tones'; return 'Brainwave doctor slot '+n+(bwOf(k).on?', filled':', empty. Open it to fill this slot'); }
+function bwSection(key,hint){ const n=bwNum(key), sf=n===1?'':String(n), id=sf, B=()=>bwOf(key);
+ const A=()=>{ const d=room.present.get(key); if(d) d.player.apply(); }, J=()=>{ const d=room.present.get(key); if(d) d.player.journey(d.player.elapsed()); };
+ const who=n===1?'the brainwave doctor':'brainwave doctor '+n, tag=n===1?'':', brainwave doctor '+n;
+ const kids=[];
+ kids.push(el('p',{class:'hint',text:(n===1?hint+' There are '+BW_N+' brainwave doctor slots in all. This is slot 1. Slots 2 to '+BW_N+' follow in their own sections below, empty until you invite a doctor into them, and each has the same controls.':'This slot is '+(B().on?'filled':'empty')+'. Tick the box below to invite a brainwave doctor into it. It has the same controls as the first slot, so you can layer two to '+BW_N+' tones, each with its own beat path, drift and carrier pitch.')}));
+ kids.push(checkbox('bwOn'+sf,'Invite '+who,()=>B().on,v=>invite(key,v)));
+ kids.push(slider('bwVol'+sf,'Brainwave volume'+tag,0,100,1,()=>B().vol,v=>{ B().vol=v; const d=room.present.get(key); if(d) d.strip.setVol(layerVol(key)); },volTxt));
+ kids.push(select('bwCarrier'+sf,'Carrier tone, quick choice'+tag,SOLF.concat([['custom','Custom: set with the carrier pitch slider below']]),()=>SOLF.some(x=>x[0]===B().carrier)?B().carrier:'custom',v=>{ if(v==='custom') return; B().carrier=+v; A(); CTL['bwCarrierHz'+sf]&&CTL['bwCarrierHz'+sf].refresh(); }));
+ kids.push(slider('bwCarrierHz'+sf,'Carrier pitch, held steady, in hertz'+tag,40,600,0.5,()=>B().carrier,v=>{ B().carrier=v; A(); CTL['bwCarrier'+sf]&&CTL['bwCarrier'+sf].refresh(); },v=>(Math.round(v*10)/10)+' hertz, steady'+(v>500?', high for a binaural beat':'')));
+ kids.push(slider('bwStart'+sf,'Beat at the start'+tag,0.5,40,0.5,()=>B().beatStart,v=>{ B().beatStart=v; J(); },hzTxt));
+ kids.push(slider('bwEnd'+sf,'Beat at the end of the glide'+tag,0.5,40,0.5,()=>B().beatEnd,v=>{ B().beatEnd=v; J(); },hzTxt));
+ kids.push(slider('bwJourney'+sf,'Length of the glide'+tag,5,480,5,()=>B().journey,v=>{ B().journey=v; J(); },v=>minsWords(v)));
+ kids.push(select('bwCurve'+sf,'Shape of the glide'+tag,BW_CURVES,()=>B().curve,v=>{ B().curve=v; J(); }));
+ kids.push(checkbox('bwDrift'+sf,'Beat drift, a slow wandering around the glide'+tag,()=>B().drift,v=>{ B().drift=v; A(); }));
+ kids.push(slider('bwDriftHz'+sf,'How far the beat drifts'+tag,0.05,1.5,0.05,()=>B().driftHz,v=>{ B().driftHz=v; A(); },v=>'up and down by '+(Math.round(v*100)/100)+' hertz'));
+ kids.push(slider('bwDriftMin'+sf,'How slowly it drifts'+tag,2,30,1,()=>B().driftMin,v=>{ B().driftMin=v; A(); },v=>'one wander every '+minsWords(v)));
+ kids.push(checkbox('bwBin'+sf,'Binaural tone, one pitch in each ear'+tag,()=>B().bin,v=>{ B().bin=v; A(); }));
+ kids.push(checkbox('bwIso'+sf,'Isochronic pulse'+(n===1?' underneath':tag),()=>B().iso,v=>{ B().iso=v; A(); }));
+ kids.push(slider('bwIsoVol'+sf,'Isochronic pulse volume'+tag,0,100,1,()=>B().isoVol,v=>{ B().isoVol=v; A(); },volTxt));
+ kids.push(checkbox('bwIsoSame'+sf,'Isochronic pulse uses the same carrier pitch'+tag,()=>B().isoSame,v=>{ B().isoSame=v; A(); }));
+ kids.push(slider('bwIsoCar'+sf,'Isochronic carrier pitch, held steady, in hertz'+tag+' (used when the box above is unticked)',40,1000,0.5,()=>B().isoCarrier,v=>{ B().isoCarrier=v; A(); },v=>(Math.round(v*10)/10)+' hertz, steady'));
+ kids.push(select('bwIsoShape'+sf,'Isochronic pulse shape'+tag,[['sine','Soft sine pulse, the gentlest'],['soft','Softened square pulse, clearer and more defined']],()=>B().isoShape,v=>{ B().isoShape=v; A(); }));
+ kids.push(select('bwSolf'+sf,'Extra solfeggio tone, softly swelling'+tag,[[0,'None']].concat(SOLF.filter(x=>x[0]>=174)),()=>B().solf,v=>{ B().solf=+v; A(); }));
+ kids.push(slider('bwSolfVol'+sf,'Solfeggio tone volume'+tag,0,100,1,()=>B().solfVol,v=>{ B().solfVol=v; A(); },volTxt));
+ kids.push(el('p',{id:'st-'+sid(key),class:'lstate'}), el('button',{type:'button',id:'ask-'+sid(key),class:'ask',text:'Ask '+who+' to leave',onclick:()=>askToLeave(key)}));
+ const sec=section(key,bwTitle(key),kids,false); return sec; }
 
 /* ---------- build the page ---------- */
 function build(){ const host=$('app'); host.innerHTML='';
@@ -514,24 +558,9 @@ function build(){ const host=$('app'); host.innerHTML='';
   const sv=el('button',{type:'button',id:'offsave-'+W.id,text:'Save '+W.name+' for offline'}); sv.addEventListener('click',()=>saveWorld(W.id));
   const rm=el('button',{type:'button',id:'offrm-'+W.id,text:'Remove the offline copy of '+W.name}); rm.hidden=true; rm.addEventListener('click',()=>removeWorld(W.id));
   host.appendChild(section('w-'+W.id,W.name,[el('p',{class:'hint',text:W.about+' '+ls.length+' doctors. Download size about '+mb(W.bytes)+'.'}),el('div',{class:'offline'},[el('p',{id:'off-'+W.id,text:'Checking the offline copy.'}),sv,' ',rm])].concat(ls.map(layerUI)),false)); }
- const bwA=()=>{ const d=room.present.get('brainwave'); if(d) d.player.apply(); }, bwJ=()=>{ const d=room.present.get('brainwave'); if(d) d.player.journey(d.player.elapsed()); };
- host.appendChild(section('brainwave','Brainwave tones',[
-  el('p',{class:'hint',text:'Binaural beats: a slightly different tone in each ear, so wear stereo headphones and keep the output on Stereo. The beat glides from a start rate to an end rate and drifts a little around it. An isochronic pulse can be added underneath; it also works on a speaker. The brainwave doctor counts as one doctor and never takes turns.'}),
-  checkbox('bwOn','Invite the brainwave doctor',()=>S.bw.on,v=>invite('brainwave',v)),
-  slider('bwVol','Brainwave volume',0,100,1,()=>S.bw.vol,v=>{ S.bw.vol=v; const d=room.present.get('brainwave'); if(d) d.strip.setVol(layerVol('brainwave')); },volTxt),
-  select('bwCarrier','Carrier tone',SOLF,()=>S.bw.carrier,v=>{ S.bw.carrier=+v; bwA(); if(+v>500) say('Binaural beats are clearest on carriers under about 500 hertz; high carriers suit the isochronic pulse better.'); }),
-  slider('bwStart','Beat at the start',0.5,14,0.5,()=>S.bw.beatStart,v=>{ S.bw.beatStart=v; bwJ(); },hzTxt),
-  slider('bwEnd','Beat at the end of the glide',0.5,14,0.5,()=>S.bw.beatEnd,v=>{ S.bw.beatEnd=v; bwJ(); },hzTxt),
-  slider('bwJourney','Length of the glide',5,480,5,()=>S.bw.journey,v=>{ S.bw.journey=v; bwJ(); },v=>minsWords(v)),
-  checkbox('bwDrift','Beat drift, a slow wandering around the glide',()=>S.bw.drift,v=>{ S.bw.drift=v; bwA(); }),
-  slider('bwDriftHz','How far the beat drifts',0.05,1.5,0.05,()=>S.bw.driftHz,v=>{ S.bw.driftHz=v; bwA(); },v=>'up and down by '+(Math.round(v*100)/100)+' hertz'),
-  slider('bwDriftMin','How slowly it drifts',2,30,1,()=>S.bw.driftMin,v=>{ S.bw.driftMin=v; bwA(); },v=>'one wander every '+minsWords(v)),
-  checkbox('bwCarrierDrift','Let the carrier tone drift slightly too',()=>S.bw.carrierDrift!==false,v=>{ S.bw.carrierDrift=v; bwA(); }),
-  checkbox('bwIso','Isochronic pulse underneath',()=>S.bw.iso,v=>{ S.bw.iso=v; bwA(); }),
-  slider('bwIsoVol','Isochronic pulse volume',0,100,1,()=>S.bw.isoVol,v=>{ S.bw.isoVol=v; bwA(); },volTxt),
-  select('bwSolf','Extra solfeggio tone, softly swelling',[[0,'None']].concat(SOLF.filter(x=>x[0]>=174)),()=>S.bw.solf,v=>{ S.bw.solf=+v; bwA(); }),
-  slider('bwSolfVol','Solfeggio tone volume',0,100,1,()=>S.bw.solfVol,v=>{ S.bw.solfVol=v; bwA(); },volTxt),
-  el('p',{id:'st-brainwave',class:'lstate'}), el('button',{type:'button',id:'ask-brainwave',class:'ask',text:'Ask the brainwave doctor to leave',onclick:()=>askToLeave('brainwave')})],false));
+
+ const BW_HINT='Binaural beats: a slightly different tone in each ear, so wear stereo headphones and keep the output on Stereo. The beat glides from a start rate to an end rate, along the curve you choose, and can drift a little around it. The carrier pitch is held steady and never drifts. An isochronic pulse can be added underneath or used on its own; it also works on a speaker. Brainwave doctors are tone layers: they never take turns and do not use up the room places.';
+ BW_KEYS.forEach(key=>host.appendChild(bwSection(key,BW_HINT)));
  const H=()=>{ if(engine) engine.applyHyp(); };
  host.appendChild(section('hypnotic','Hypnotic modules',[
   el('p',{class:'hint',text:'Slow, low-intensity movements across the whole mix, each with its own switch. They start gentle. No voices, no guidance and nothing hidden.'}),
