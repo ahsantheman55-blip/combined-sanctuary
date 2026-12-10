@@ -482,6 +482,7 @@ function refreshAll(){ for(const k in CTL) CTL[k].refresh(); if(engine) engine.a
 
 /* ---------- presets ---------- */
 const BUILTIN=[
+ {id:'waterjourney8',name:'The Water Journey, eight hours, continuous',desc:'Opens the Water Cycle Sanctuary with eight-hour continuous play switched on: mountain stream, brook, river, waterfall, cave, lagoon, ocean and rain, then back to the mountain stream, with the same balanced water sounds, looping for eight hours and fading out over the last five minutes. Tap Start there. It replaces this page while it plays, so close it when you want to come back here.',go:'water-cycle-sanctuary/journey8'},
  {id:'nightfire',name:'Night Fire Clock Ensemble',desc:'The crackling fire, crickets, cicadas and night wind with the ten clocks in conversation, and a theta binaural beat gliding from 6 to 3 hertz.',
   on:{'clockfire.fire':60,'clockfire.crickets':35,'clockfire.cicadas':25,'clockfire.wind':30,'clockfire.clocks':55},bw:{on:true,carrier:136.1,beatStart:6,beatEnd:3,journey:40}},
  {id:'undersea',name:'Eight hours under the sea',desc:'Deep underwater all night, dolphins visiting about every seven minutes, faint surf above, and a slow delta beat on a low carrier. Set the sleep timer to eight hours if you like.',
@@ -501,7 +502,8 @@ const BUILTIN=[
  ,{id:'bowlsrain',name:'Singing bowls and river',desc:'A deep singing bowl now and then over a mountain stream and rain, with a very gentle brown noise bed and a slow beat.',
   on:{'river.stream':35,'river.rain':35},bw:{on:true,carrier:87,beatStart:6,beatEnd:4,journey:40},extras:{bowl:{vol:55,pitch:87,every:75},noise:{type:'brown',vol:8}}}
 ];
-function applyPreset(p,user){ if(user){ const keep={presets:S.presets,open:S.open}; S=normS(Object.assign(JSON.parse(JSON.stringify(p.s)),keep)); IMP.applyWorlds(); }
+function openWaterJourney(){ try{ (window.top||window).location.hash='#app/water-cycle-sanctuary/journey8'; if(window.top===window) location.href='../water-cycle-sanctuary/index.html#journey8'; }catch(e){ location.href='../water-cycle-sanctuary/index.html#journey8'; } }
+function applyPreset(p,user){ if(p.go){ say('Opening the Water Journey. Tap Start there to begin the eight-hour continuous journey.'); openWaterJourney(); return; } if(user){ const keep={presets:S.presets,open:S.open}; S=normS(Object.assign(JSON.parse(JSON.stringify(p.s)),keep)); IMP.applyWorlds(); }
  else { for(const k in S.layers) S.layers[k].on=false; for(const k in p.on){ if(S.layers[k]){ S.layers[k].on=true; S.layers[k].vol=p.on[k]; } } for(const k in (p.iv||{})) if(S.layers[k]) S.layers[k].interval=p.iv[k];
   S.bw=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.bw||{}); for(const bk of BW_KEYS.slice(1)) S.bwx[bk]=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),(p.bwx&&p.bwx[bk])||{}); S.extras=merge(JSON.parse(JSON.stringify(EXT_DEF)),p.extras||{}); if(p.doctors) Object.assign(S.doctors,p.doctors); }
  save(); if(user) build(); refreshAll(); refreshAllLayers(); if(playing){ engine.ext.apply(); reconcile(); for(const bk of BW_KEYS){ const d=room.present.get(bk); if(d){ d.player.apply(); d.player.journey(0); } } }
@@ -542,6 +544,30 @@ function bwSection(key,hint){ const n=bwNum(key), sf=n===1?'':String(n), id=sf, 
  kids.push(el('p',{id:'st-'+sid(key),class:'lstate'}), el('button',{type:'button',id:'ask-'+sid(key),class:'ask',text:'Ask '+who+' to leave',onclick:()=>askToLeave(key)}));
  const sec=section(key,bwTitle(key),kids,false); return sec; }
 
+
+/* ---------- beat journey presets: a beat path and a ready-made carrier for each tone; every slider stays adjustable afterwards ---------- */
+const BEAT_PRESETS=[
+ {id:'wind-down',name:'Wind down to deep sleep, one hour',desc:'Beta eases through alpha and theta into delta over 60 minutes on a warm 136.1 hertz carrier, with a soft isochronic pulse at 100 hertz following the same path. Start at 14 hertz, finish at 2.',
+  slots:[{carrier:136.1,beatStart:14,beatEnd:2,journey:60,curve:'ease',vol:26},{carrier:100,beatStart:14,beatEnd:2,journey:60,curve:'ease',bin:false,iso:true,isoVol:22,isoSame:true,vol:20}]},
+ {id:'allnight',name:'Alpha to delta, all night, eight hours',desc:'A very slow glide from 10 hertz down to 1.5 over eight hours on a low 110 hertz carrier, quick at first and then settling. Pair it with the sleep timer at eight hours.',
+  slots:[{carrier:110,beatStart:10,beatEnd:1.5,journey:480,curve:'fast',vol:22}]},
+ {id:'beta-calm',name:'Beta to alpha, calm down in half an hour',desc:'From a busy 18 hertz beta down to a relaxed 10 hertz alpha over 30 minutes on a clear 200 hertz carrier.',
+  slots:[{carrier:200,beatStart:18,beatEnd:10,journey:30,curve:'linear',vol:25}]},
+ {id:'theta-med',name:'Theta meditation, slow descent',desc:'Alpha at 9 hertz settles into theta at 5 over 45 minutes on 174 hertz, with a second, deeper layer at 100 hertz gliding from 6 to 4.',
+  slots:[{carrier:174,beatStart:9,beatEnd:5,journey:45,curve:'ease',vol:24},{carrier:100,beatStart:6,beatEnd:4,journey:45,curve:'slow',vol:18}]},
+ {id:'deep-delta',name:'Deep delta, long and steady',desc:'A near-steady 2.5 hertz drifting to 1.5 over 90 minutes on a low 100 hertz carrier, for the deepest rest.',
+  slots:[{carrier:100,beatStart:2.5,beatEnd:1.5,journey:90,curve:'linear',vol:24}]},
+ {id:'four-layers',name:'Four layers, layered descent',desc:'Four tones, each with its own path and carrier, all settling over 90 minutes: binaural 12 to 3 on 136.1, binaural 9 to 2 on 174 (slow at first), an isochronic pulse 7 to 1.5 on 220 (quick at first), and a deep binaural 4 to 1 on 100.',
+  slots:[{carrier:136.1,beatStart:12,beatEnd:3,journey:90,curve:'ease',vol:18},{carrier:174,beatStart:9,beatEnd:2,journey:90,curve:'slow',vol:14},{carrier:220,beatStart:7,beatEnd:1.5,journey:90,curve:'fast',bin:false,iso:true,isoVol:20,isoSame:true,vol:14},{carrier:100,beatStart:4,beatEnd:1,journey:90,curve:'linear',vol:14}]},
+ {id:'morning',name:'Gentle morning lift, delta to beta in twenty minutes',desc:'From 2 hertz up to 16 over 20 minutes on a brighter 220 hertz carrier, rising slowly at first, to wake without a jolt.',
+  slots:[{carrier:220,beatStart:2,beatEnd:16,journey:20,curve:'slow',vol:22}]},
+ {id:'focus',name:'Focus, alpha to low beta, forty minutes',desc:'10 hertz rising to 15 over 40 minutes on 200 hertz, with an isochronic pulse on 400 hertz at the same beat for a speaker.',
+  slots:[{carrier:200,beatStart:10,beatEnd:15,journey:40,curve:'ease',vol:22},{carrier:400,beatStart:10,beatEnd:15,journey:40,curve:'ease',bin:false,iso:true,isoVol:20,isoSame:true,isoShape:'soft',vol:18}]}
+];
+function applyBeatPreset(p){ BW_KEYS.forEach((k,i)=>{ const o=Object.assign(JSON.parse(JSON.stringify(BW_DEF)),p.slots[i]||{}); o.on=!!p.slots[i]; if(!o.on) o.vol=BW_DEF.vol; if(k==='brainwave') S.bw=o; else S.bwx[k]=o; });
+ save(); refreshAll(); refreshAllLayers(); if(playing){ reconcile(); for(const bk of BW_KEYS){ const d=room.present.get(bk); if(d){ d.player.apply(); d.player.journey(0); } } }
+ say(p.name+' loaded into '+p.slots.length+' brainwave slot'+(p.slots.length===1?'':'s')+'. '+(playing?'The beat path starts again from the beginning.':'Press Start to hear it.')+' Every slider is still yours to change.'); }
+
 /* ---------- build the page ---------- */
 function build(){ const host=$('app'); host.innerHTML='';
  host.appendChild(section('doctors','The doctors',[
@@ -554,6 +580,7 @@ function build(){ const host=$('app'); host.innerHTML='';
   checkbox('limiter','Gentle limiter, so no doctor gets louder than you set',()=>S.doctors.limiter,v=>{ S.doctors.limiter=v; for(const d of room.present.values()) d.strip.applyLimiter(); say(v?'Gentle limiter on.':'Gentle limiter off.'); }),
   slider('limit','How lightly the limiter holds back loud moments',0,100,5,()=>S.doctors.limit,v=>{ S.doctors.limit=v; for(const d of room.present.values()) d.strip.applyLimiter(); },v=>v<30?pct(v)+', firm':v<70?pct(v)+', gentle':pct(v)+', very light'),
   el('button',{type:'button',id:'allLeave',text:'Ask every doctor to leave',onclick:()=>everyoneLeave()}) ],true));
+ host.appendChild(section('waterjourney','The Water Journey, eight hours',[el('p',{class:'hint',text:'The full water journey as one continuous eight-hour piece: mountain stream, brook, river, waterfall, cave, lagoon, ocean and rain, then back to the mountain stream, with the same balanced water sounds as the Water Cycle Sanctuary. It opens in that app with eight-hour continuous play already switched on; tap Start there. It takes the place of this page while it plays.'}),el('button',{type:'button',id:'openWaterJourney',text:'Open the eight-hour Water Journey',onclick:()=>{ say('Opening the Water Journey. Tap Start there to begin.'); openWaterJourney(); }})],false));
  for(const W of MAN.worlds){ const ls=MAN.layers.filter(l=>l.world===W.id);
   const sv=el('button',{type:'button',id:'offsave-'+W.id,text:'Save '+W.name+' for offline'}); sv.addEventListener('click',()=>saveWorld(W.id));
   const rm=el('button',{type:'button',id:'offrm-'+W.id,text:'Remove the offline copy of '+W.name}); rm.hidden=true; rm.addEventListener('click',()=>removeWorld(W.id));
@@ -561,6 +588,8 @@ function build(){ const host=$('app'); host.innerHTML='';
 
  const BW_HINT='Binaural beats: a slightly different tone in each ear, so wear stereo headphones and keep the output on Stereo. The beat glides from a start rate to an end rate, along the curve you choose, and can drift a little around it. The carrier pitch is held steady and never drifts. An isochronic pulse can be added underneath or used on its own; it also works on a speaker. Brainwave doctors are tone layers: they never take turns and do not use up the room places.';
  BW_KEYS.forEach(key=>host.appendChild(bwSection(key,BW_HINT)));
+ const bpl=el('ul',{class:'presets'}); BEAT_PRESETS.forEach(p=>{ const b=el('button',{type:'button',id:'beatpreset-'+p.id,text:p.name}); b.addEventListener('click',()=>applyBeatPreset(p)); bpl.appendChild(el('li',{},[b,el('p',{class:'hint',text:p.desc})])); });
+ host.appendChild(section('beatpresets','Beat journey presets',[el('p',{class:'hint',text:'Ready-made beat paths with a good carrier for each tone. Loading one fills the brainwave doctor slots and leaves your sounds as they are. Then change anything: every beat, carrier, length, curve and drift is still a slider.'}),bpl],false));
  const H=()=>{ if(engine) engine.applyHyp(); };
  host.appendChild(section('hypnotic','Hypnotic modules',[
   el('p',{class:'hint',text:'Slow, low-intensity movements across the whole mix, each with its own switch. They start gentle. No voices, no guidance and nothing hidden.'}),
