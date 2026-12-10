@@ -4,6 +4,7 @@ window.COMBINED_APPS = [
   { id: 'sound-sanctuary', cat: 'nature', name: 'Sound Sanctuary', desc: 'Brainwave tones and nature sounds.' },
   { id: 'sound-sanctuary-night-fire', cat: 'nature', name: 'Sound Sanctuary Night Fire', desc: 'Fire, crickets, cicadas, wind and tones.' },
   { id: 'city-sanctuary', cat: 'nature', name: 'City Sanctuary: London', desc: 'London sounds and tones.' },
+  { id: 'cityland-drift', cat: 'nature', name: 'Cityland Drift: London, coast, river and countryside', desc: 'A long drift from London through the coast, a river and the countryside and back, with seasons, travel sounds, tuned singing and crystal bowls, wandering beat journeys and a country wake-up.' },
   { id: 'clock-sanctuary', cat: 'nature', name: 'Clock Sanctuary', desc: 'Ticking clocks, chimes, tones and a journey mode.' },
   { id: 'water-cycle-sanctuary', cat: 'nature', name: 'Water Cycle Sanctuary', desc: 'Water, weather, journeys and tones.' },
   { id: 'cosmic-sanctuary-v2', cat: 'nature', name: 'Cosmic Sanctuary version 2', desc: 'The universe in sound, with the Cosmologist Library.' },
