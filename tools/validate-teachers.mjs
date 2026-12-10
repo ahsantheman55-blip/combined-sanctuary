@@ -22,6 +22,7 @@ const ix = JSON.parse(fs.readFileSync(path.join(root, 'data/lectures/index.json'
 const entry = ix.find(s => s.id === 'teachers');
 if (!entry || entry.count !== pieces.length) err('index.json entry missing or count wrong');
 
+const CAP_MINUTES = { highbrow: 15 };  // collection id -> cap in minutes; every other collection keeps 5
 const THR = THREADS.concat(['contest']);
 const REQ = ['id', 'collection', 'teacher', 'seconds', 'subjects', 'disciplines', 'opens', 'closes', 'bridgeIn', 'bridgeOut', 'abstract', 'mood', 'satire', 'text', 'source', 'thread', 'intro', 'label'];
 const split = t => (t.match(/[^.!?]+(?:[.!?]+["'\u201d\u2019)]*|$)/g) || [t]).map(s => s.trim()).filter(Boolean);
@@ -33,8 +34,10 @@ for (const L of pieces) {
   if (ids.has(m.id)) err('duplicate id ' + m.id); ids.add(m.id);
   if (!TEACHERS[m.teacher]) err(m.id + ': unknown teacher ' + m.teacher);
   (m.with || []).forEach(w => { if (!TEACHERS[w]) err(m.id + ': unknown co-teacher ' + w); });
-  /* Hard cap: 5 minutes at the default speed of 1 times (750 words at 150 a minute). Floor 30 seconds. */
-  if (m.seconds > 300 || m.words > 750) err(m.id + ': ' + m.seconds + ' s, ' + m.words + ' words, over the 5 minute cap');
+  /* Hard cap: 5 minutes at the default speed of 1 times (750 words at 150 a minute). Floor 30 seconds.
+     Per collection: CAP_MINUTES raises it for the named collection only (Highbrow Study Segments: 15 minutes). */
+  const capMin = CAP_MINUTES[m.collection] || 5;
+  if (m.seconds > capMin * 60 || m.words > capMin * 150) err(m.id + ': ' + m.seconds + ' s, ' + m.words + ' words, over the ' + capMin + ' minute cap');
   if (m.seconds < 30) err(m.id + ': under 30 seconds');
   if (!LINK.SUBJECTS.includes(m.opens)) err(m.id + ': opens in unknown subject ' + m.opens);
   if (!LINK.SUBJECTS.includes(m.closes)) err(m.id + ': closes in unknown subject ' + m.closes);
