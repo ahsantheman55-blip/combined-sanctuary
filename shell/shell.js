@@ -47,7 +47,7 @@
   /* ---- Frames: one slot per kind, so a sanctuary and a lecture can run together ---- */
   var slots = {};  // cat -> {frame, app}
   var ALLOW = 'autoplay; camera; microphone; accelerometer; gyroscope; magnetometer; fullscreen; screen-wake-lock';
-  function openApp(id) {
+  function openApp(id, extra) {
     var a = byId[id]; if (!a) return show('home');
     if (a.kind === 'reader') { location.hash = '#reader/' + (a.series || a.id); return; }
     if (a.cat === 'lecture' && window.CombinedReader) window.CombinedReader.stopForOtherVoice(a.name);
@@ -55,7 +55,7 @@
     if (!s || s.app.id !== a.id) {
       if (s) s.frame.remove();
       var f = document.createElement('iframe');
-      f.title = a.name; f.src = 'apps/' + a.id + '/index.html'; f.setAttribute('allow', ALLOW); f.dataset.app = a.id; f.dataset.cat = a.cat;
+      f.title = a.name; f.src = 'apps/' + a.id + '/index.html' + (extra ? '#' + extra : ''); f.setAttribute('allow', ALLOW); f.dataset.app = a.id; f.dataset.cat = a.cat;
       $('frames').appendChild(f); s = slots[a.cat] = { frame: f, app: a };
     }
     Object.keys(slots).forEach(function (c) { slots[c].frame.hidden = (c !== a.cat); });
@@ -105,7 +105,7 @@
   }
   function route() {
     var h = decodeURIComponent(location.hash.slice(1)) || 'home';
-    if (h.indexOf('app/') === 0) openApp(h.slice(4));
+    if (h.indexOf('app/') === 0) { var parts = h.slice(4).split('/'); openApp(parts[0], parts[1]); }
     else if (h.indexOf('reader') === 0) {
       var series = h.indexOf('reader/') === 0 ? h.slice(7) : '';
       if (series && window.CombinedReader && window.CombinedReader.selectSeries) window.CombinedReader.selectSeries(series);

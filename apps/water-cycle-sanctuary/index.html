@@ -130,7 +130,7 @@ a{color:var(--acc)}
 <h2 id="h-bin">Binaural tones</h2>
 <p class="note">Each binaural tone plays a slightly different pitch in each ear; the difference is the beat. Headphones are needed, as speakers mix the two ears together. Up to ten tones.</p>
 <p class="note">Beat drift lets each tone's beat wander gently by itself, so you don't have to keep moving the beat. Set a tone's drift slider to 0 for a steady beat. Beat drift pauses while a beat journey is running, because the journey sets the beat.</p>
-<p class="note">Each tone also has a Carrier pitch choice: Steady; Drift slightly, which follows the drift amount; or Glide, which slides the carrier slowly and smoothly by a set amount, 10 hertz down by default, over the whole session or a length you choose, then stays there. Both ears glide together, so the beat stays exact.</p>
+<p class="note">Each tone has a steady Carrier pitch, in hertz. The carrier never drifts or glides.</p>
 <div class="field"><label for="toneVol">All brainwave tones volume</label><input id="toneVol" type="range" min="0" max="100" step="5"></div>
 <ul id="binList" class="layers"></ul>
 <button id="addBin" type="button">Add a binaural tone</button>
@@ -212,8 +212,6 @@ a{color:var(--acc)}
 <p>Every brainwave tone has a drift slider. Above 0 it wanders the beat gently and slowly by itself, over a minute or two, so a session never feels fixed. 0 keeps the beat steady. New tones start at 30 percent. Drift pauses while a beat journey runs.</p>
 <h3 id="h-hwake">Wake-up session</h3>
 <p>Near the top, under Wake-up session, choose 10, 20 or 30 minutes and tap Start the wake-up session. It plays on its own, with no words: the beat climbs from deep delta to gamma and comes back down to calm beta, while the water wakes from a still pool into a mountain stream with birdsong. By default it fades out gently and stops at the end. Stage names appear on screen only, so nothing interrupts you; tap Where am I in the wake-up session to hear them. Tap Stop, or Stop the wake-up session, at any time.</p>
-<h3 id="h-hglide">Carrier glide</h3>
-<p>On each brainwave tone, set Carrier pitch to Glide. The carrier then slides gently, 10 hertz down by default, over the whole session or the length you choose. The whole session means the sleep timer if one is set, otherwise one water journey cycle, otherwise the beat journey, otherwise one hour. The glide starts when you tap Start, or straight away if you choose Glide while playing.</p>
 <h3 id="h-silent">If you hear nothing</h3>
 <p>Check the volume buttons and the master volume. If the sound mode is Mix with other apps, the silent switch mutes the page, so turn silent mode off or choose the first sound mode. If iOS paused the sound, tap Start again. If a water sound says it could not be downloaded, reload the page.</p>
 <h3 id="h-honest">An honest note on brainwave and solfeggio tones</h3>
@@ -441,8 +439,8 @@ function driftCarrier(C,drift,carrierDrift,t,ph){ const amt=carrierDrift===true|
 function driftWords(d){ d=num(d,0); return d>0?'drift '+Math.round(d)+' percent':'steady'; }
 function normLayer(l){ if(l.drift==null) l.drift=0; l.drift=clamp(num(l.drift,0),0,100); if(l.carrierDrift==null) l.carrierDrift=true; // saved layers from before drift existed stay steady
   /* carrier mode (v4): saved layers from before v4 keep exactly what they did: drift if their carrier drift switch was on, otherwise steady; glide is never on for them */
-  if(!CARRIER_MODES.includes(l.cmode)) l.cmode=l.carrierDrift!==false?'drift':'steady';
-  l.carrierDrift=l.cmode==='drift';
+  /* Dec 2026 (combined app): carrier drift and glide are removed; the carrier is always steady. Saved values are read and ignored. */
+  l.cmode='steady'; l.carrierDrift=false;
   l.glideHz=clamp(num(l.glideHz,GLIDE_DEFAULT),GLIDE_MIN,GLIDE_MAX); if(l.glideDir!=='up') l.glideDir='down';
   if(!GLIDE_LENGTHS.some(g=>String(g)===String(l.glideLen))) l.glideLen='session';
   return l; }
@@ -1022,7 +1020,7 @@ function carrierFields(l,i,word,upd){ const n=word.toLowerCase()+' tone '+(i+1),
   const len=el('select',{id:'gt-'+l.id},L.GLIDE_LENGTHS.map(g=>el('option',{value:String(g),text:g==='session'?'The whole session (default)':L.minutesWords(g)}))); len.value=String(l.glideLen);
   len.addEventListener('change',()=>{ l.glideLen=len.value==='session'?'session':+len.value; after(glideWords(l)); });
   box.appendChild(amt); box.appendChild(el('div',{class:'field'},[el('label',{for:'gd-'+l.id,text:'Glide direction, '+n}),dir])); box.appendChild(el('div',{class:'field'},[el('label',{for:'gt-'+l.id,text:'Glide over, '+n}),len])); box.appendChild(info);
-  wrap.appendChild(el('div',{class:'field'},[el('label',{for:'cm-'+l.id,text:'Carrier pitch, '+n}),sel])); wrap.appendChild(box); return wrap; }
+  return wrap; } /* carrier drift and glide controls removed in the combined app: the carrier pitch is the steady number field above */
 function refreshGlideWords(){ allLayers().forEach(l=>{ const e=$('gw-'+l.id); if(e) e.textContent=glideWords(l); }); }
 function driftField(l,i,word,upd){ const id='drift-'+l.id, label=(l.kind==='binaural'?'Beat drift amount, binaural tone ':'Pulse drift amount, isochronic tone ')+(i+1);
   const r=el('input',{type:'range',id,min:'0',max:'100',step:'5'}); const vt=v=>+v===0?'off, steady':pct(v); r.value=l.drift||0; r.setAttribute('aria-valuetext',vt(r.value));
@@ -1127,6 +1125,7 @@ function init(){
   $('audioMode').addEventListener('change',e=>{ S.audioMode=e.target.value; save(); if(playing) stop('Sound mode changed. Tap Start to play again.'); });
   $('resetAll').addEventListener('click',()=>{ if(!confirm('Reset all Water Cycle Sanctuary settings to the defaults?')) return; if(playing) stop(); S=defaults(); journeyRunning=false; lingering=false; save(); renderAll(); renderSolf(); say('Everything reset to the defaults.'); });
   loadPacks();
+  if(location.hash==='#journey8'){ setContinuous8(true); say('Eight-hour water journey is ready. Tap Start. It plays the whole water cycle in a fixed order, looping for eight hours, then fades out.'); }
   if(!PACKS.length){ packState.announced=true; say('Ready. Tap Start.'); }
 }
 init();
